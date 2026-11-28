@@ -146,7 +146,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         <Header nav={nav} regions={regions} sale={saleStrip(new Date().toISOString().slice(0, 10))} />
-        <HolidayStrip sale={saleStrip(new Date().toISOString().slice(0, 10))} />
+        <HolidayStrip sale={saleStrip(new Date().toISOString().slice(0, 10))} now={Date.now()} />
         <RegionNotice />
         <main>{children}</main>
         <Footer />

@@ -10,7 +10,7 @@ import { BfModeBar } from "@/components/BfModeBar";
 import { bfModeOn, bfPhase } from "@/lib/bf-mode";
 import { ebayDeals, SPONSORED_REL } from "@/lib/ebay";
 
-export function HolidayStrip({ sale }: { sale: { path: string; name: string } | null }) {
+export function HolidayStrip({ sale, now }: { sale: { path: string; name: string } | null; now: number }) {
   const region = useRegion();
   const strip = sale ? (
     <div className="border-b border-line bg-bg-card" data-holiday-strip={sale.path.slice(1)}>
@@ -22,7 +22,9 @@ export function HolidayStrip({ sale }: { sale: { path: string; name: string } | 
     </div>
   ) : null;
   // For Black Friday itself (lib/bf-mode.ts, owner 2026-11-27) the line becomes the bold Black Friday bar, which falls back to it.
-  const now = Date.now();
+  // `now` is the server's clock when it drew the page (the layout passes it), never the browser clock in render: a page the CDN kept from
+  // before a phase change (Black Friday → Cyber Weekend, 28 Nov 10:00 UTC) would hydrate with another label and React throws
+  // #418 (QA guard, TCGEmpire #735). BfModeBar reads the browser's clock again after mount and switches the bar then.
   const on = bfModeOn(now);
   // After the sale the bar keeps running with the offer calendar (lib/offer-calendar.ts, owner 2026-11-28): the season and our
   // own deals pages. Its paid link (owner, 2026-11-28: "for the other websites … something with eBay and Amazon") is eBay's own
