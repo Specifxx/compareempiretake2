@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-27T23:39:16.465Z",
+ "scrapedAt": "2026-11-28T22:37:44.246Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -8,6 +8,26 @@
    "url": "https://www.jbhifi.com.au/products/beko-caffeexperto-automatic-espresso-coffee-maker-with-milk-frother",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/9718c4df5ca9450a9f043e87210bcc51.jpg?v=1794535590",
+   "inStock": true,
+   "brand": "Beko"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10105985",
+   "title": "Beko Caffeexperto Easytouch Manual Espresso Machine",
+   "url": "https://www.jbhifi.com.au/products/beko-caffeexperto-easytouch-manual-espresso-machine",
+   "price": 129,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/b39b661cbf6745c5a62b2f9dae1136ea.jpg?v=1795534765",
+   "inStock": true,
+   "brand": "Beko"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10105984",
+   "title": "Beko Caffeexperto Fully Automatic Espresso Coffee Maker With Milk Frother",
+   "url": "https://www.jbhifi.com.au/products/beko-caffeexperto-fully-automatic-espresso-coffee-maker-with-milk-frother",
+   "price": 409,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/f5ca6d4a22344700b1b84c71e4c54ccc.png?v=1795626656",
    "inStock": true,
    "brand": "Beko"
   },
@@ -398,16 +418,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "940160",
-   "title": "Breville the Oracle Espresso Machine (Black Sesame)",
-   "url": "https://www.jbhifi.com.au/products/breville-the-oracle-espresso-machine-black-sesame",
-   "price": 1303,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/940160-Product-0-I-637405119736611765.jpg?v=1721972829",
-   "inStock": true,
-   "brand": "Breville"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "750572",
    "title": "Breville The Oracle Jet Manual Coffee Machine (Black Truffle)",
    "url": "https://www.jbhifi.com.au/products/breville-the-oracle-jet-manual-coffee-machine-black-truffle",
@@ -624,16 +634,6 @@
    "price": 1545,
    "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904932-Product-0-I-639214871404444591.jpg?v=1785890405",
-   "inStock": true,
-   "brand": "Delonghi"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "527446",
-   "title": "De'Longhi La Specialista Arte Manual Pump Coffee Machine",
-   "url": "https://www.jbhifi.com.au/products/delonghi-la-specialista-arte-manual-pump-coffee-machine",
-   "price": 497,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/527446-Product-0-I-637649820153229964.jpg?v=1791233158",
    "inStock": true,
    "brand": "Delonghi"
   },
@@ -1282,7 +1282,7 @@
    "price": 698,
    "wasPrice": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847688-Product-0-I-638973961806065876.jpg?v=1761799447",
-   "inStock": true,
+   "inStock": false,
    "brand": "Smeg"
   },
   {
