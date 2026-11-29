@@ -1,0 +1,94 @@
+// The daily reel (social/reels): what it is about rotates by week, how it looks never repeats, and every story only
+// says what the data backs (owner, 2026-11-29).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+// @ts-expect-error plain ESM script, no types
+import { pickLook, weekPlan, season, lookKey } from "../social/reels/looks.mjs";
+// @ts-expect-error plain ESM script, no types
+import { dealsFrom, trendFrom, storesFrom, moversFrom } from "../social/reels/data-rift.mjs";
+
+const days = (from: string, n: number) => Array.from({ length: n }, (_, i) => new Date(Date.parse(from) + i * 86400000).toISOString().slice(0, 10));
+
+test("a look is never used twice, and the skin, cover and chart change every day", () => {
+  for (const account of ["empire", "rift"]) {
+    const history: { day: string; key: string; format: string }[] = [];
+    for (const day of days("2026-11-30", 200)) {
+      const format = ["deals", "trend", "stores"][history.length % 3];
+      const look = pickLook({ account, day, format, history });
+      assert.ok(!history.some((h) => h.key === look.key), `${account} ${day} reused ${look.key}`);
+      const prev = history.at(-1)?.key.split("|");
+      if (prev) {
+        assert.notEqual(look.skin, prev[0].split(".")[0]);
+        assert.notEqual(look.cover, prev[1]);
+        assert.notEqual(look.chart, prev[2]);
+      }
+      assert.equal(look.key, lookKey(look));
+      history.push({ day, key: look.key, format });
+    }
+  }
+});
+
+test("the same day picks the same look (a rerun posts the same reel)", () => {
+  const a = pickLook({ account: "rift", day: "2026-12-03", format: "deals", history: [] });
+  const b = pickLook({ account: "rift", day: "2026-12-03", format: "deals", history: [] });
+  assert.deepEqual(a, b);
+});
+
+test("the week's formats: every format each week, never two days running, reshuffled weekly", () => {
+  const formats = ["deals", "trend", "stores", "movers", "gifts"];
+  let prev = "";
+  const weeks = new Set<string>();
+  for (const day of days("2026-11-30", 364)) {
+    const { today, order } = weekPlan("rift", day, formats);
+    assert.ok(formats.includes(today));
+    assert.notEqual(today, prev, `${day} repeats ${prev}`);
+    assert.equal(new Set(order).size, formats.length);
+    prev = today;
+    if (new Date(day).getUTCDay() === 1) weeks.add(order.join(","));
+  }
+  assert.ok(weeks.size > 20, "the order changes from week to week");
+});
+
+test("seasons: Black Friday, Christmas gifts, Boxing Day, then nothing", () => {
+  assert.equal(season("2026-11-29").id, "blackfriday");
+  assert.equal(season("2026-12-10").id, "christmas");
+  assert.equal(season("2026-12-26").id, "boxing");
+  assert.equal(season("2026-03-10").id, "none");
+});
+
+test("deals: 15-60% under the median, with a photo, one market, 2+", () => {
+  const item = (region: string, savingPct: number, title: string) => ({ kind: "deal", region, title, image: "x", cents: 100 - savingPct, refCents: 100, savingPct, currency: "USD", store: "S" });
+  const got = dealsFrom({ items: [item("US", 70, "a"), item("US", 40, "b"), item("US", 20, "c"), item("US", 10, "d"), item("AU", 30, "e")] });
+  assert.equal(got.region, "US");
+  assert.deepEqual(got.deals.map((d: { title: string }) => d.title), ["b", "c"]);
+  assert.equal(dealsFrom({ items: [item("US", 40, "b")] }), null);
+});
+
+test("trend: 20+ days of one product, no jump of 25% in a day", () => {
+  const file = (d: number, v: number, w = v) => ({ day: `2026-11-${String(d).padStart(2, "0")}`, prices: { "RAD|Booster Box": { US: v }, "VEN|Booster Box": { US: w } } });
+  const smooth = Array.from({ length: 25 }, (_, i) => file(i + 1, 10000 + i * 100, i === 12 ? 20000 : 9000));
+  const t = trendFrom(smooth, "2026-11-25");
+  assert.equal(t.product, "Radiance Booster Box");
+  assert.equal(t.first, 10000);
+  assert.equal(t.now, 12400);
+  assert.equal(trendFrom(smooth.slice(0, 10), "2026-11-10"), null);
+});
+
+test("stores: 6+ US stores in stock, mismatched listings dropped, the dearest drawn last", () => {
+  const l = (retailerName: string, priceCents: number, extra = {}) => ({ groupKey: "RAD|Booster Box", setCode: "RAD", productType: "Booster Box", country: "US", inStock: true, retailerName, priceCents, ...extra });
+  const rows = [l("a", 10000), l("b", 10500), l("c", 11000), l("d", 11500), l("e", 12000), l("f", 13000), l("g", 2000), l("h", 9000, { inStock: false })];
+  const s = storesFrom(rows);
+  assert.equal(s.storeCount, 6);
+  assert.equal(s.cheapest, 10000);
+  assert.equal(s.dearest, 13000);
+  assert.deepEqual(s.rows.map((r: { label: string }) => r.label), ["a", "b", "c", "d", "e", "f"]);
+  assert.equal(storesFrom(rows.slice(0, 4)), null);
+});
+
+test("movers: US$5+, 10%+, never more than double", () => {
+  const cards = ["a", "b", "c", "d", "e"].map((id) => ({ id, name: id, setName: "S", imageUrl: "x" }));
+  const now = { day: "2026-11-29", prices: { a: 1500, b: 1200, c: 3000, d: 400, e: 1100 } };
+  const before = { day: "2026-11-22", prices: { a: 1000, b: 1000, c: 1000, d: 300, e: 1000 } };
+  const m = moversFrom(now, before, cards);
+  assert.deepEqual(m.moves.map((x: { title: string }) => x.title), ["a", "b", "e"]);
+});

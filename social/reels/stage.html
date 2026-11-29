@@ -1,120 +1,265 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
+<!-- The daily reel's stage (owner, 2026-11-29: every cover different, much bigger text, a small real chart on it,
+     seasonal themes). window.SPEC comes from pick.mjs: brand, look (looks.mjs), season and the story (data-*.mjs).
+     render(t) draws frame t; render.mjs films it. The cover is the first scene at rest (coverAt), so the grid
+     thumbnail and the reel's first second are the same picture. Keep essentials inside y 240-1560: the profile grid
+     crops a reel to 3:4 and the reel viewer's buttons sit over the bottom. -->
 <style>
-@font-face{font-family:Brico;src:url(../../src/app/fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800}
-@font-face{font-family:InterV;src:url(../../src/app/fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Brico;src:url(fonts/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:InterV;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Archivo;src:url(fonts/archivo-black-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Bebas;src:url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Serif;src:url(fonts/dm-serif-display-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Mono;src:url(fonts/space-mono-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Mono;src:url(fonts/space-mono-latin-700-normal.woff2) format("woff2");font-weight:700}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{width:1080px;height:1920px;overflow:hidden;background:#0c0a18}
-body{font-family:InterV,sans-serif;color:#fff;position:relative}
-#bg{position:absolute;inset:0;background:
-  radial-gradient(900px 700px at 20% 10%,rgba(91,61,245,.38),transparent 70%),
-  radial-gradient(800px 800px at 90% 85%,rgba(91,61,245,.22),transparent 70%),#0c0a18}
-#grain{position:absolute;inset:0;opacity:.05;background-image:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
-.scene{position:absolute;inset:0;opacity:0}
-.brand{position:absolute;top:150px;left:0;right:0;display:flex;justify-content:center;align-items:center;gap:18px;font-family:Brico;font-weight:700;font-size:38px;letter-spacing:.5px}
-.brand svg{width:56px;height:56px}
-.hook{position:absolute;left:90px;right:60px;top:560px;font-family:Brico;font-weight:800;font-size:124px;line-height:1.02;letter-spacing:-4px}
-.hook .l{display:block}
-.hook .g{color:#3ee08f}
-.sub{position:absolute;left:90px;right:90px;top:860px;font-size:44px;color:#c9c4ea;font-weight:500;line-height:1.3}
-.chip{position:absolute;top:190px;left:90px;display:inline-flex;align-items:center;gap:14px;padding:16px 28px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.14);font-weight:700;font-size:36px}
-.chip i{width:18px;height:18px;border-radius:50%;display:block}
-.count{position:absolute;top:202px;right:90px;font-size:34px;color:#8d87b5;font-weight:600}
-.plate{position:absolute;left:210px;top:300px;width:660px;height:560px;border-radius:44px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 40px 120px rgba(0,0,0,.5)}
-.plate img{width:580px;height:490px;object-fit:contain}
-.title{position:absolute;left:90px;right:90px;top:900px;font-family:Brico;font-weight:700;font-size:58px;line-height:1.1;letter-spacing:-1px}
-.ref{position:absolute;left:90px;top:1060px;font-size:40px;color:#a9a3cf;font-weight:500}
-.ref b{position:relative;color:#fff;font-weight:700;margin-left:10px}
-.ref b s{position:absolute;left:-6px;right:-6px;top:50%;height:6px;background:#ff5d73;border-radius:3px;transform-origin:left center;display:block}
-.price{position:absolute;left:84px;top:1105px;font-family:Brico;font-weight:800;font-size:190px;letter-spacing:-6px;color:#3ee08f;font-variant-numeric:tabular-nums}
-.store{position:absolute;left:90px;top:1335px;font-size:40px;color:#e6e2ff;font-weight:600}
-.badge{position:absolute;left:90px;top:1405px;padding:14px 26px;border-radius:18px;background:#3ee08f;color:#06281a;font-weight:800;font-size:36px}
-.end .mark{position:absolute;left:400px;top:290px;width:280px;height:280px}
-.url{position:absolute;left:90px;top:1500px;font-size:34px;color:#a9a3cf;font-weight:600}
-.end h1{position:absolute;left:0;right:0;top:620px;text-align:center;font-family:Brico;font-weight:800;font-size:112px;letter-spacing:-3px}
-.end p.t{position:absolute;left:110px;right:110px;top:770px;text-align:center;font-size:46px;color:#c9c4ea;line-height:1.3;font-weight:500}
-.sites{position:absolute;left:80px;right:80px;top:950px;display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
-.sites span{padding:12px 22px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.12);font-size:30px;font-weight:600;color:#e6e2ff}
-.cta{position:absolute;left:290px;width:500px;top:1290px;padding:30px 0;border-radius:999px;background:#5b3df5;text-align:center;font-weight:800;font-size:46px;box-shadow:0 20px 60px rgba(91,61,245,.55)}
-.fine{position:absolute;left:90px;right:90px;top:1430px;text-align:center;font-size:27px;color:#8d87b5;line-height:1.45}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--body),sans-serif;position:relative}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden}
+.abs{position:absolute}
+.head{font-family:var(--head);line-height:1.02;letter-spacing:var(--track)}
+.num{font-family:var(--num);font-variant-numeric:tabular-nums;line-height:.9;letter-spacing:var(--track)}
+.soft{color:var(--soft)}
+.brand{display:flex;align-items:center;gap:18px;font-family:var(--head);font-size:46px;letter-spacing:0}
+.brand .logo{width:74px;height:74px}
+.logo{position:relative;flex:none;display:block;width:100%;height:100%}
+.col{position:absolute;display:flex;flex-direction:column}
+.logo svg{width:100%;height:100%;display:block}
+.hat{position:absolute;left:-20%;top:-38%;width:74%;transform:rotate(-18deg)}
+.chip{display:inline-flex;align-items:center;gap:14px;padding:14px 28px;border-radius:999px;font-weight:800;font-size:38px;font-family:var(--body);background:var(--hi);color:var(--onhi)}
+.card{background:var(--card);border-radius:var(--radius);border:var(--border)}
+.img{background:#fff;border-radius:calc(var(--radius) * .8);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.img img{max-width:88%;max-height:88%;object-fit:contain}
+.rule{height:6px;background:var(--ink)}
+.tag{display:inline-block;padding:10px 24px;font-family:var(--head);font-size:44px;background:var(--hi);color:var(--onhi);border:var(--border)}
+.cta{display:inline-flex;align-items:center;gap:18px;padding:30px 54px;border-radius:999px;background:var(--brand);color:var(--onbrand);font-weight:900;font-size:52px;font-family:var(--body)}
+.fine{font-size:27px;line-height:1.45;color:var(--soft)}
+svg text{font-family:var(--body)}
+.snow{position:absolute;border-radius:50%;background:var(--ink);opacity:.12}
 </style></head>
 <body>
-<div id="bg"></div><div id="grain"></div>
 <div id="root"></div>
 <script>
-const CROWN='<svg viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#5B3DF5"/><path d="M14 44V22l9 8 9-12 9 12 9-8v22z" fill="#fff"/><rect x="14" y="47" width="36" height="5" rx="2.5" fill="#fff" opacity=".7"/></svg>';
-const S=window.SPEC;
+const S=window.SPEC, L=S.look, P=S.palette, B=S.brand, ST=S.story;
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const ease=x=>{x=clamp(x);return 1-Math.pow(1-x,3)};
 const easeIO=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
-const money=(c,cur)=>{const sym={USD:'$',AUD:'A$',GBP:'£',CAD:'C$',EUR:'€',SGD:'S$',NZD:'NZ$'}[cur]||'';return sym+(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})};
+const SYM={USD:'$',AUD:'A$',GBP:'£',CAD:'C$',EUR:'€',SGD:'S$',NZD:'NZ$'};
+const money=(c,cur)=>(SYM[cur]||'')+(c/100).toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+const fmt=(v,ch)=>ch.unit==='money'?money(v,ch.currency):ch.unit==='pct'?`+${v}%`:String(v);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const root=document.getElementById('root');
-// timeline
-const HOOK=2.6, DEAL=5.6, END=4.0;
-const T=[];let t0=0;
-T.push({k:'hook',a:0,b:HOOK});t0=HOOK;
-S.deals.forEach((d,i)=>{T.push({k:'deal',i,a:t0,b:t0+DEAL});t0+=DEAL});
-T.push({k:'end',a:t0,b:t0+END});
-window.DURATION=t0+END;
-window.CUTS=T.map(s=>s.a);
-let html='';
-html+=`<div class="scene" id="s-hook"><div class="brand">${CROWN}<span>COMPARE EMPIRE</span></div>
-<div class="hook"><span class="l" id="h1">${esc(S.hook[0])}</span><span class="l g" id="h2">${esc(S.hook[1])}</span></div>
-<div class="sub" id="hs">${esc(S.sub)}</div></div>`;
-S.deals.forEach((d,i)=>{html+=`<div class="scene" id="s-d${i}">
-<div class="chip"><i style="background:${d.accent}"></i>${esc(d.siteName)} · ${esc(d.topic)}</div>
-<div class="count">${i+1}/${S.deals.length}</div>
-<div class="plate"><img src="${d.img}"></div>
-<div class="title">${esc(d.title)}</div>
-<div class="ref">${esc(d.refLabel)}:<b>${money(d.refCents,d.currency)}<s></s></b></div>
-<div class="price">${money(d.refCents,d.currency)}</div>
-<div class="store">at ${esc(d.store)}</div>
-<div class="badge">${d.savingPct}% under the ${esc(d.refShort)}</div><div class="url">Compare all stores → ${esc(d.url)}</div></div>`});
-html+=`<div class="scene end" id="s-end"><div class="mark">${CROWN}</div><h1>Compare Empire</h1>
-<p class="t">${esc(S.endLine)}</p>
-<div class="sites">${S.sites.map(s=>`<span>${esc(s)}</span>`).join('')}</div>
-<div class="cta">Link in bio</div>
-<div class="fine">${esc(S.fine)}</div></div>`;
-root.innerHTML=html;
-const $=(sel,el=document)=>el.querySelector(sel);
-function sceneAlpha(t,a,b){return clamp((t-a)/.25)*clamp((b-t)/.25)}
-window.render=function(t){
-  for(const s of T){
-    const el=document.getElementById(s.k==='deal'?'s-d'+s.i:'s-'+s.k);
-    const op=sceneAlpha(t,s.a,s.b); el.style.opacity=op; if(op<=0)continue;
-    const u=t-s.a;
-    if(s.k==='hook'){
-      const h1=$('#h1'),h2=$('#h2'),hs=$('#hs');
-      h1.style.transform=`translateY(${(1-ease(u/.6))*60}px)`;h1.style.opacity=ease(u/.5);
-      h2.style.transform=`translateY(${(1-ease((u-.55)/.6))*60}px)`;h2.style.opacity=ease((u-.55)/.5);
-      hs.style.opacity=ease((u-1.2)/.5);
-      const z=1+u*.012;$('.hook',el).style.scale=z;
-    } else if(s.k==='deal'){
-      const d=S.deals[s.i];
-      const p=$('.plate',el);const e=ease(u/.7);
-      p.style.transform=`translateY(${(1-e)*120}px) scale(${.9+.1*e+u*.006})`;p.style.opacity=e;
-      $('.chip',el).style.opacity=ease((u-.1)/.4);
-      const ti=$('.title',el);ti.style.opacity=ease((u-.35)/.45);ti.style.transform=`translateY(${(1-ease((u-.35)/.5))*30}px)`;
-      $('.ref',el).style.opacity=ease((u-.8)/.4);
-      $('.ref s',el).style.transform=`scaleX(${easeIO((u-1.5)/.35)})`;
-      const pr=$('.price',el);pr.style.opacity=ease((u-1.3)/.3);
-      const k=easeIO((u-1.6)/1.0);
-      const cents=Math.round(d.refCents+(d.cents-d.refCents)*k);
-      pr.textContent=money(cents,d.currency);
-      pr.style.color=k>=1?'#3ee08f':'#ffffff';
-      pr.style.transform=`scale(${1+(k>=1?.06*Math.max(0,1-(u-2.6)/.4):0)})`;pr.style.transformOrigin='left center';
-      $('.store',el).style.opacity=ease((u-2.7)/.4);
-      $('.url',el).style.opacity=ease((u-3.4)/.4);const b=$('.badge',el);b.style.opacity=ease((u-3.0)/.3);b.style.transform=`scale(${.8+.2*ease((u-3.0)/.35)})`;b.style.transformOrigin='left center';
-    } else {
-      const m=$('.mark',el);const e=ease(u/.7);m.style.transform=`scale(${.6+.4*e}) rotate(${(1-e)*-12}deg)`;m.style.opacity=e;
-      $('h1',el).style.opacity=ease((u-.3)/.5);$('p.t',el).style.opacity=ease((u-.6)/.5);
-      [...el.querySelectorAll('.sites span')].forEach((sp,j)=>{const q=ease((u-.9-j*.05)/.35);sp.style.opacity=q;sp.style.transform=`translateY(${(1-q)*20}px)`});
-      const c=$('.cta',el);const q=ease((u-1.8)/.4);c.style.opacity=q;c.style.transform=`scale(${.85+.15*q})`;
-      $('.fine',el).style.opacity=ease((u-2.0)/.5);
-    }
+// Skin variables. A dark page gets light text on the accent; the brand colour (RiftCompare green) is never swapped.
+const dark=c=>{const n=parseInt(c.slice(1),16);return ((n>>16)*299+((n>>8)&255)*587+(n&255)*114)/1000<140};
+const R=document.documentElement.style;
+const fonts=S.fonts;
+R.setProperty('--bg',P.bg);R.setProperty('--ink',P.ink);R.setProperty('--soft',P.soft);R.setProperty('--line',P.line);R.setProperty('--card',P.card);
+R.setProperty('--hi',P.hi);R.setProperty('--onhi',dark(P.hi)?'#fff':'#111');R.setProperty('--brand',B.color);R.setProperty('--onbrand',dark(B.color)?'#fff':'#0b1a12');
+R.setProperty('--head',fonts.head);R.setProperty('--body',fonts.body);R.setProperty('--num',fonts.num);
+const SK=L.skin;
+R.setProperty('--radius',{paper:'6px',poster:'0px',terminal:'4px',clean:'36px',night:'28px',sticker:'26px'}[SK]);
+R.setProperty('--border',{poster:'6px solid '+P.ink,sticker:'6px solid '+P.ink,terminal:'2px solid '+P.line,paper:'2px solid '+P.line}[SK]||'0');
+R.setProperty('--track',{poster:'0px',sticker:'1px',terminal:'-2px',paper:'-2px',clean:'-4px',night:'-4px'}[SK]);
+const HEADW={Anton:1,Bebas:1}[fonts.head]?400:800;
+
+// ---------------------------------------------------------------- charts (SVG, every value real, bars from zero)
+function chartSVG(ch,type,w,h,k,o={}){
+  const ink=P.ink,soft=P.soft,hi=P.hi,line=P.line,br=B.color;
+  const fs=o.small?30:36, it=ch.items;
+  let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">`;
+  const lbl=(x,y,t,a='middle',c=soft,f=fs,wt=600)=>`<text x="${x}" y="${y}" text-anchor="${a}" fill="${c}" font-size="${f}" font-weight="${wt}">${esc(t)}</text>`;
+  if(type==='line'||type==='area'||type==='steps'){
+    const vs=it.map(p=>p.value),lo=Math.min(...vs),hiV=Math.max(...vs),pad=(hiV-lo)*.12||hiV*.05;
+    const y0=lo-pad,y1=hiV+pad,top=o.small?20:40,bot=h-(o.small?46:70),left=o.small?8:10,right=w-(o.small?8:10);
+    const X=i=>left+(right-left)*i/(it.length-1),Y=v=>bot-(bot-top)*(v-y0)/(y1-y0);
+    const n=Math.max(2,Math.ceil(it.length*k));let d='';
+    for(let i=0;i<n;i++){const x=X(i),y=Y(vs[i]);if(type==='steps'&&i>0)d+=`L${x},${Y(vs[i-1])}`;d+=(i?'L':'M')+x+','+y}
+    for(let g=0;g<=3;g++){const y=top+(bot-top)*g/3;s+=`<line x1="${left}" x2="${right}" y1="${y}" y2="${y}" stroke="${line}" stroke-width="2" ${SK==='terminal'?'stroke-dasharray="6 8"':''}/>`}
+    if(type==='area'&&n>1)s+=`<path d="${d}L${X(n-1)},${bot}L${X(0)},${bot}Z" fill="${br}" opacity=".22"/>`;
+    s+=`<path d="${d}" fill="none" stroke="${br}" stroke-width="${o.small?8:10}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const li=n-1;s+=`<circle cx="${X(li)}" cy="${Y(vs[li])}" r="${o.small?13:18}" fill="${br}" stroke="${P.bg}" stroke-width="6"/>`;
+    if(!o.small){s+=lbl(left,h-16,it[0].label,'start');s+=lbl(right,h-16,it[it.length-1].label,'end');
+      s+=lbl(right,top-8+30,'High '+money(hiV,ch.currency),'end',soft,30);s+=lbl(left+4,bot-14,'Low '+money(lo,ch.currency),'start',soft,30)}
+    else{s+=lbl(left,h-8,it[0].label,'start',soft,26);s+=lbl(right,h-8,'today','end',soft,26)}
+  } else if(type==='donut'){
+    const tot=it.reduce((a,b)=>a+b.value,0),cx=o.small?h/2:Math.min(w*.3,h/2),cy=h/2,r=Math.min(cx,cy)-10,wd=o.small?44:90;
+    const cols=[br,hi,'#ff6b6b','#ffc83d','#7aa7ff',soft];let a0=-Math.PI/2;
+    it.forEach((p,i)=>{const a1=a0+2*Math.PI*p.value/tot*k;const large=a1-a0>Math.PI?1:0;
+      const ri=r-wd/2;s+=`<path d="M${cx+ri*Math.cos(a0)},${cy+ri*Math.sin(a0)} A${ri},${ri} 0 ${large} 1 ${cx+ri*Math.cos(a1)},${cy+ri*Math.sin(a1)}" fill="none" stroke="${cols[i%cols.length]}" stroke-width="${wd}"/>`;
+      a0+=2*Math.PI*p.value/tot});
+    if(o.small){it.slice(0,4).forEach((p,i)=>{s+=`<rect x="${h+20}" y="${30+i*56}" width="30" height="30" rx="6" fill="${cols[i]}"/>`;s+=lbl(h+64,56+i*56,`${p.label} ${p.value}`,'start',ink,30,700)})}
+    else{s+=lbl(cx,cy+10,String(tot),'middle',ink,100,900);s+=lbl(cx,cy+60,'deals','middle',soft,32);const lx=cx*2+30,gap=Math.min(70,(h-20)/it.length);it.forEach((p,i)=>{const y=cy-gap*it.length/2+i*gap+gap/2;s+=`<rect x="${lx}" y="${y-18}" width="34" height="34" rx="8" fill="${cols[i%cols.length]}" stroke="${line}" stroke-width="2"/>`;s+=lbl(lx+50,y+11,`${p.label} ${p.value}`,'start',ink,32,700)})}
+  } else if(type==='hbars'){
+    const n=it.length,gap=o.small?10:20,bh=(h-gap*(n-1))/n,max=Math.max(...it.map(p=>p.value)),lw=o.small?0:300;
+    it.forEach((p,i)=>{const y=i*(bh+gap),bw=(w-lw-(o.small?0:200))*p.value/max*easeIO(k*1.4-i*.08);
+      s+=`<rect x="${lw}" y="${y}" width="${Math.max(0,bw)}" height="${bh}" rx="${Math.min(14,bh/3)}" fill="${i===0?br:ink}" opacity="${i===0?1:.82}"/>`;
+      if(!o.small){s+=lbl(lw-18,y+bh/2+12,p.label.length>15?p.label.slice(0,14)+'…':p.label,'end',ink,32,700);s+=lbl(lw+bw+16,y+bh/2+12,fmt(p.value,ch),'start',ink,34,800)}});
+  } else if(type==='dots'){
+    const vs=it.map(p=>p.value),lo=Math.min(...vs),hv=Math.max(...vs),X=v=>40+(w-80)*(v-lo)/((hv-lo)||1),y=h/2;
+    s+=`<line x1="40" x2="${w-40}" y1="${y}" y2="${y}" stroke="${line}" stroke-width="8" stroke-linecap="round"/>`;
+    it.forEach((p,i)=>{const q=ease(k*1.6-i*.12);s+=`<circle cx="${X(p.value)}" cy="${y}" r="${(o.small?16:26)*q}" fill="${i===0?br:ink}"/>`});
+    if(!o.small){s+=lbl(40,y+80,money(lo,ch.currency),'start',ink,40,800);s+=lbl(w-40,y+80,money(hv,ch.currency),'end',ink,40,800);s+=lbl(40,y-50,'cheapest','start');s+=lbl(w-40,y-50,'dearest','end')}
+  } else {
+    // pairs (price beside the median), columns (one value each), lollipop (price dot on a stem from the median)
+    const n=it.length,max=Math.max(...it.map(p=>Math.max(p.value,p.ref||0))),labelH=o.small?0:64,valH=o.small?24:100,ph=h-labelH-valH,slot=w/n;
+    it.forEach((p,i)=>{const cx=slot*i+slot/2,q=easeIO(k*1.5-i*.12);
+      const val=ch.kind==='deals'&&type==='columns'?p.pct:p.value,vmax=ch.kind==='deals'&&type==='columns'?Math.max(...it.map(x=>x.pct)):max;
+      const Y=v=>valH+ph-ph*v/vmax;
+      if(type==='pairs'&&p.ref){const bw=slot*.3;
+        s+=`<rect x="${cx-bw-6}" y="${Y(p.ref*q)}" width="${bw}" height="${valH+ph-Y(p.ref*q)}" rx="8" fill="${soft}" opacity=".45"/>`;
+        s+=`<rect x="${cx+6}" y="${Y(p.value*q)}" width="${bw}" height="${valH+ph-Y(p.value*q)}" rx="8" fill="${br}"/>`;
+        if(!o.small)s+=lbl(cx+6+bw/2,Y(p.value*q)-14,fmt(p.value,ch),'middle',ink,30,800);
+      } else if(type==='lollipop'){const yv=Y(val*q),yr=p.ref?Y(p.ref*q):valH+ph;
+        s+=`<line x1="${cx}" x2="${cx}" y1="${yr}" y2="${yv}" stroke="${ink}" stroke-width="${o.small?6:8}"/>`;
+        if(p.ref)s+=`<circle cx="${cx}" cy="${yr}" r="${o.small?10:14}" fill="${soft}"/>`;
+        s+=`<circle cx="${cx}" cy="${yv}" r="${o.small?18:26}" fill="${br}"/>`;
+        if(!o.small)s+=lbl(cx,yv-40,ch.kind==='deals'?`-${p.pct}%`:fmt(val,ch),'middle',ink,32,800);
+      } else {const bw=slot*.56;
+        s+=`<rect x="${cx-bw/2}" y="${Y(val*q)}" width="${bw}" height="${valH+ph-Y(val*q)}" rx="${SK==='poster'?0:12}" fill="${i===0?br:ink}"/>`;
+        if(!o.small)s+=lbl(cx,Y(val*q)-16,ch.kind==='deals'?`-${val}%`:fmt(val,ch),'middle',ink,32,800);}
+      if(!o.small)s+=lbl(cx,h-14,p.label.length>11?p.label.slice(0,10)+'…':p.label,'middle',soft,26,600);
+    });
+    s+=`<line x1="0" x2="${w}" y1="${valH+ph}" y2="${valH+ph}" stroke="${ink}" stroke-width="3"/>`;
   }
+  return s+'</svg>';
+}
+const chartNote=()=>({deals:'Store price vs the median store price',trend:'Cheapest US store, each day',stores:'The 5 cheapest US stores and the dearest, in stock today',movers:'Up the most in 7 days',insight:'Deals per site today'})[ST.chart.kind]||'';
+
+// ---------------------------------------------------------------- building blocks
+const logo=()=>`<span class="logo">${B.logo}${B.hat?`<svg class="hat" viewBox="0 0 64 56"><path d="M9 43C11 27 21 10 37 7c10-2 18 3 22 12 1 3 1 6 0 8-3-5-8-8-13-6 3 6 6 14 8 22z" fill="#d42a3c"/><circle cx="58" cy="29" r="6.2" fill="#fff"/><rect x="4" y="39.5" width="55" height="13" rx="6.5" fill="#fff"/></svg>`:''}</span>`;
+const pic=(src,t)=>src?`<img src="${src}">`:`<span class="head" style="font-size:120px;color:#222">${esc((t||'?').replace(/^Riftbound\s*/,'').slice(0,2))}</span>`;
+const brandRow=()=>`<div class="brand">${logo()}<span>${esc(B.name)}</span></div>`;
+const kicker=()=>S.season.kicker||({deals:"Today's deals",gifts:'Gift ideas',trend:'Price check',stores:'Store check',movers:'Market movers',insight:'Market insight'})[ST.format];
+const heroImg=()=>ST.imgFile?ST.img:(ST.items&&ST.items[0]&&ST.items[0].img)||null;
+function snow(n=26){if(S.season.deco!=='snow')return'';let h='',r=S.seed;for(let i=0;i<n;i++){r=(r*9301+49297)%233280;const x=r/233280*1080;r=(r*9301+49297)%233280;const y=r/233280*1920;h+=`<i class="snow" style="left:${x}px;top:${y}px;width:${10+i%3*6}px;height:${10+i%3*6}px"></i>`}return h}
+function shapeDeco(){const c=P.hi;return[
+  `<div class="abs" style="right:-180px;top:-180px;width:560px;height:560px;border-radius:50%;background:${c};opacity:.16"></div>`,
+  `<div class="abs" style="left:0;right:0;bottom:0;height:300px;background:${c};opacity:.12"></div>`,
+  `<div class="abs" style="left:-120px;top:980px;width:1400px;height:90px;background:${c};opacity:.18;transform:rotate(${L.tilt-8}deg)"></div>`,
+  ''][L.shape]}
+
+// ---------------------------------------------------------------- the cover (four layouts)
+// Text sits in flowing columns (.col), so a long name wraps and pushes what follows down instead of running into it.
+const chartBox=(w,h,note,small)=>`<div class="card" style="padding:${small?22:34}px">${note?`<div class="soft" style="font-size:${small?24:30}px;font-weight:700;margin-bottom:12px">${esc(note)}</div>`:''}<div class="cv-svg" data-w="${w}" data-h="${h}"${small?' data-small="1"':''}></div></div>`;
+const bigEl=(max,extra='')=>`<div class="num fit" id="cv-big" data-max="${max}" style="font-weight:${HEADW};${extra}">${esc(ST.big)}</div>`;
+const headEl=(max,extra='')=>`<div class="head fit" data-max="${max}" style="font-weight:${HEADW};${extra}">${esc(ST.head)}</div>`;
+function coverHTML(){
+  const img=heroImg();
+  const deco=SK==='terminal'?'':shapeDeco();
+  if(L.cover==='split') return `${deco}${snow()}
+    <div class="col" style="left:70px;right:70px;top:150px;gap:34px">${brandRow()}
+      ${chartBox(860,470,chartNote())}
+      <div><span class="chip">${esc(kicker())}</span></div>
+      ${bigEl(290)}${headEl(116)}</div>`;
+  if(L.cover==='frame') return `${deco}${snow()}
+    <div class="col" style="left:70px;right:70px;top:150px;gap:40px">${brandRow()}
+      ${img?`<div class="img" style="margin:0 70px;height:620px;transform:rotate(${L.tilt}deg);box-shadow:0 30px 80px rgba(0,0,0,.25);border:var(--border)">${pic(img,'')}</div>`:chartBox(800,520,chartNote())}
+      <div style="margin:0 -70px;padding:24px 70px;background:var(--hi);color:var(--onhi);transform:rotate(${-L.tilt/2}deg)">${bigEl(250)}</div>
+      <div style="display:flex;gap:30px;align-items:flex-start"><div style="flex:1;min-width:0">${headEl(96)}</div>${img?`<div style="width:390px;flex:none">${chartBox(346,220,'',true)}</div>`:''}</div></div>`;
+  if(L.cover==='headline') return `${snow()}
+    <div class="col" style="left:70px;right:70px;top:150px;gap:26px">
+      <div style="display:flex;justify-content:space-between;align-items:center">${brandRow()}<span class="soft" style="font-size:30px;font-weight:700">${esc(S.dateLabel)}</span></div>
+      <div class="rule"></div>
+      <div style="font-size:40px;font-weight:800;text-transform:uppercase;letter-spacing:3px;color:var(--hi)">${esc(kicker())}</div>
+      ${headEl(140)}${bigEl(300,'color:var(--hi)')}
+      <div style="font-size:42px;line-height:1.3;font-weight:600">${esc(ST.sub)}</div>
+      <div style="border-top:3px solid var(--ink);padding-top:22px"><div class="soft" style="font-size:28px;font-weight:700;margin-bottom:10px">Chart: ${esc(chartNote())}</div><div class="cv-svg" data-w="940" data-h="380"></div></div></div>`;
+  return `${deco}${snow()}
+    <div class="col" style="left:70px;right:70px;top:150px;gap:34px">${brandRow()}
+      <div><span class="chip">${esc(kicker())}</span></div>
+      ${bigEl(330)}${headEl(124,'color:var(--hi)')}
+      ${chartBox(868,420,chartNote())}</div>`;
+}
+
+// ---------------------------------------------------------------- item scenes (deals, gifts, movers)
+function itemHTML(d,i,n){
+  const mv=ST.format==='movers';
+  const refTxt=mv?`was ${money(d.refCents,d.currency)} a week ago`:`${esc(d.refLabel)}: ${money(d.refCents,d.currency)}`;
+  const badge=mv?`+${d.pct}% in 7 days`:`${d.savingPct}% under the median`;
+  const where=mv?esc(d.store):`at ${esc(d.store)}`;
+  const price=`<div class="num it-price" style="font-size:210px;color:var(--brand);font-weight:${HEADW}">${money(d.cents,d.currency)}</div>`;
+  const title=`<div class="head fit" data-max="80" style="font-weight:${HEADW}">${esc(d.title)}</div>`;
+  if(L.scene==='bleed') return `<div class="abs" style="left:0;right:0;top:0;height:930px;background:${i%2?'var(--card)':'var(--hi)'}"></div>
+    <div class="abs" style="left:70px;top:150px;font-size:40px;font-weight:800;color:${i%2?'var(--ink)':'var(--onhi)'}">${i+1} / ${n}</div>
+    <div class="abs img it-img" style="left:170px;top:240px;width:740px;height:640px;border:var(--border)">${pic(d.img,d.title)}</div>
+    <div class="col" style="left:70px;right:70px;top:980px;gap:22px">${title}${price}
+      <div class="it-more" style="font-size:40px;font-weight:700">${where} · <span class="soft">${refTxt}</span></div>
+      <div class="it-more"><span class="tag" style="display:inline-block;transform:rotate(-2deg)">${esc(badge)}</span></div></div>`;
+  return `<div class="abs" style="left:70px;top:150px">${brandRow()}</div><div class="abs soft" style="right:70px;top:170px;font-size:40px;font-weight:800">${i+1}/${n}</div>
+    <div class="abs img it-img" style="left:190px;top:280px;width:700px;height:580px;box-shadow:0 30px 90px rgba(0,0,0,.22);border:var(--border)">${pic(d.img,d.title)}</div>
+    <div class="col" style="left:70px;right:70px;top:920px;gap:20px">${title}
+      <div class="it-more soft" style="font-size:42px;font-weight:600">${refTxt}</div>${price}
+      <div class="it-more" style="font-size:44px;font-weight:800">${where}</div>
+      <div class="it-more"><span class="chip">${esc(badge)}</span></div></div>`;
+}
+function ticketHTML(){
+  const rows=ST.items.map((d,i)=>`<div class="tk" style="display:flex;gap:30px;align-items:center;padding:26px 0;border-bottom:3px dashed var(--line)">
+    <div class="img" style="width:210px;height:210px;flex:none;border:var(--border)">${pic(d.img,d.title)}</div>
+    <div style="min-width:0;flex:1"><div style="font-size:38px;font-weight:800;line-height:1.15">${esc(d.title.length>48?d.title.slice(0,47)+'…':d.title)}</div>
+    <div class="soft" style="font-size:32px;font-weight:600;margin-top:8px">${ST.format==='movers'?esc(d.store):'at '+esc(d.store)}</div>
+    <div style="display:flex;gap:20px;align-items:baseline;margin-top:10px"><span class="num" style="font-size:88px;color:var(--brand);font-weight:${HEADW}">${money(d.cents,d.currency)}</span><span class="soft" style="font-size:34px">${ST.format==='movers'?'from ':'median '}${money(d.refCents,d.currency)}</span></div></div></div>`).join('');
+  return `<div class="col" style="left:60px;right:60px;top:150px;gap:30px">${brandRow()}
+    <div class="card" style="padding:34px 44px"><div class="head" style="font-size:72px;font-weight:${HEADW};margin-bottom:10px">${esc(ST.head)}</div>
+    <div class="soft" style="font-size:32px;font-weight:600">${esc(S.dateLabel)} · ${esc(ST.basis)}</div>${rows}</div></div>`;
+}
+// ---------------------------------------------------------------- chart scene (trend, stores, insight, and the recap)
+function chartSceneHTML(){
+  const img=ST.format==='stores'&&ST.img;
+  return `<div class="col" style="left:60px;right:60px;top:150px;gap:30px">${brandRow()}
+    <div style="display:flex;gap:30px;align-items:center"><div style="flex:1;min-width:0"><div class="head fit" data-max="92" style="font-weight:${HEADW}">${esc(ST.product||ST.head)}</div>
+      <div class="soft" style="font-size:36px;font-weight:600;line-height:1.3;margin-top:14px">${esc(chartNote())}</div></div>
+      ${img?`<div class="img" style="width:220px;height:220px;flex:none;border:var(--border)">${pic(img,'')}</div>`:''}</div>
+    <div class="card" style="height:${ST.stats?700:860}px;padding:40px"><div class="sc-svg"></div></div>
+    ${ST.stats?`<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">${ST.stats.map(s=>`<div class="card st" style="padding:24px"><div class="soft" style="font-size:30px;font-weight:700">${esc(s.k)}</div><div class="num fit" data-max="58" style="margin-top:10px;font-weight:${HEADW}">${esc(s.v)}</div></div>`).join('')}</div>`:''}</div>`;
+}
+function endHTML(){
+  return `${snow()}<div class="col" style="left:90px;right:90px;top:300px;gap:44px;align-items:center;text-align:center">
+    <div style="width:180px;height:180px">${logo()}</div>
+    <div class="head fit" data-max="118" style="font-weight:${HEADW};width:100%">${esc(S.endHead)}</div>
+    <div style="font-size:48px;line-height:1.3;font-weight:600">${esc(S.endLine)}</div>
+    <div class="cta" id="cta">Link in bio <span style="font-size:60px">↗</span></div>
+    <div class="num fit" data-max="72" style="font-weight:${HEADW};width:100%">${esc(S.host)}</div>
+    <div class="fine">${esc(S.fine)}</div></div>`;
+}
+// ---------------------------------------------------------------- timeline
+const T=[];let t0=0;const add=(k,dur,extra={})=>{T.push({k,a:t0,b:t0+dur,...extra});t0+=dur};
+add('cover',2.8);
+if(ST.items){ if(L.scene==='ticket')add('ticket',6.5); else ST.items.forEach((d,i)=>add('item',4.4,{i})); if(L.chartScene)add('chart',4.6); }
+else add('chart',7.5);
+add('end',4.2);
+window.DURATION=t0;window.CUTS=T.map(s=>s.a);
+const root=document.getElementById('root');
+root.innerHTML=T.map((s,j)=>`<div class="scene" id="s${j}">${s.k==='cover'?coverHTML():s.k==='item'?itemHTML(ST.items[s.i],s.i,ST.items.length):s.k==='ticket'?ticketHTML():s.k==='chart'?chartSceneHTML():endHTML()}</div>`).join('');
+// Big text fills its line: shrink to fit the width, never larger than data-max.
+function fitAll(){for(const el of document.querySelectorAll('.fit')){let f=+el.dataset.max;el.style.fontSize=f+'px';el.style.whiteSpace=el.dataset.max>=200?'nowrap':'normal';el.style.width='100%';
+  const maxH=el.dataset.max>=200?Infinity:f*2.2;while((el.scrollWidth>el.clientWidth+2||el.scrollHeight>maxH)&&f>30){f-=4;el.style.fontSize=f+'px'}}}
+const scenes=T.map((s,j)=>document.getElementById('s'+j));
+const coverChart=L.chart;
+window.render=function(t){
+  T.forEach((s,j)=>{
+    const el=scenes[j],fadeIn=s.k==='cover'?1:clamp((t-s.a)/.25),op=fadeIn*(s.k==='end'?1:clamp((s.b-t)/.25));el.style.opacity=op;if(op<=0)return;
+    const u=t-s.a;
+    if(s.k==='cover'){
+      for(const c of el.querySelectorAll('.cv-svg'))c.innerHTML=chartSVG(ST.chart,coverChart,+c.dataset.w,+c.dataset.h,ease(u/1.2),{small:!!c.dataset.small});
+      const b=el.querySelector('#cv-big');b.style.transform=`scale(${.92+.08*ease(u/.5)})`;b.style.transformOrigin='left center';
+    } else if(s.k==='item'){
+      const d=ST.items[s.i],pr=el.querySelector('.it-price'),k=easeIO((u-.9)/.9);
+      if(ST.format!=='movers'){pr.textContent=money(Math.round(d.refCents+(d.cents-d.refCents)*k),d.currency);pr.style.color=k>=1?'var(--brand)':'var(--ink)'}
+      else{pr.textContent=money(Math.round(d.refCents+(d.cents-d.refCents)*k),d.currency)}
+      const im=el.querySelector('.it-img');im.style.transform=`translateY(${(1-ease(u/.6))*80}px) scale(${.94+.06*ease(u/.6)+u*.004})`;
+      el.querySelectorAll('.it-more').forEach((m,q)=>{m.style.opacity=ease((u-1.6-q*.25)/.4)});
+    } else if(s.k==='ticket'){
+      el.querySelectorAll('.tk').forEach((r,q)=>{const e=ease((u-.4-q*.6)/.5);r.style.opacity=e;r.style.transform=`translateX(${(1-e)*60}px)`});
+    } else if(s.k==='chart'){
+      const c=el.querySelector('.sc-svg');const card=c.parentElement;const type=ST.items?(L.chart==='lollipop'?'pairs':L.chart):L.chart;
+      c.innerHTML=chartSVG(ST.chart,ST.items?type:L.chart,card.clientWidth-80,card.clientHeight-80,ease((u-.3)/2.2));
+      el.querySelectorAll('.st').forEach((m,q)=>{m.style.opacity=ease((u-2.4-q*.3)/.4)});
+    } else {
+      const c=el.querySelector('#cta');const q=ease((u-.6)/.4);c.style.transform=`scale(${.85+.15*q+(u>1.4?.03*Math.sin((u-1.4)*5):0)})`;
+    }
+  });
 };
-window.READY=true;
+document.fonts.ready.then(()=>{fitAll();render(0);window.READY=true});
 </script>
 </body></html>

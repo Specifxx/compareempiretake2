@@ -6,7 +6,7 @@ import path from 'path';
 const [specPath, out, flag] = process.argv.slice(2);
 const spec = JSON.parse(readFileSync(specPath, 'utf8'));
 // Photos: the daily reel's deals, or the weekly movers' two lists (social/movers), inlined as data URIs.
-for (const d of [...(spec.deals || []), ...(spec.up || []), ...(spec.down || [])]) if (d.imgFile) d.img = `data:${d.imgType || 'image/jpeg'};base64,` + readFileSync(path.resolve(path.dirname(specPath), d.imgFile)).toString('base64');
+for (const d of [...(spec.deals || []), ...(spec.up || []), ...(spec.down || []), ...(spec.story?.items || []), ...(spec.story ? [spec.story] : [])]) if (d.imgFile) d.img = `data:${d.imgType || 'image/jpeg'};base64,` + readFileSync(path.resolve(path.dirname(specPath), d.imgFile)).toString('base64');
 mkdirSync(out, { recursive: true });
 const here = path.dirname(new URL(import.meta.url).pathname);
 const browser = await chromium.launch();

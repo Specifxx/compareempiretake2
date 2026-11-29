@@ -2760,3 +2760,33 @@ links it exactly as returned (`amazonVendedUrl` in `lib/amazon.ts`): https, the 
 Amazon, this ASIN, our own tag, or our usual tagged /dp/ link stands in. Nothing is appended, so those clicks lose
 `ascsubtag`; the earnings reader groups by tracking ID, so only the ce- sub-tag split of riftcompare-20 loses those clicks. Unpriced Amazon links
 (search links, the ad block's tiles, "Check Amazon") are not API-vended and keep their sub-tags.
+
+## 2026-11-29: The daily reel changes its look every day, and RiftCompare gets its own (owner)
+
+Owner, 29 Nov: "all the reels look absolutely the same … every thumbnail should be a little different … the text must be
+much bigger … some little graphs in the thumbnail … market insights … seasonal: Black Friday, Boxing Day, Christmas
+gifts", and the same pipeline for @riftcompare, with "really good ways to funnel visitors into our website".
+
+- **What a reel is about rotates by week** (`social/reels/looks.mjs` `weekPlan`): each account's formats are shuffled per
+  ISO week from a seed, one a day, never the same format two days running (also across Sunday/Monday). A format the
+  day's data can't back honestly is skipped for the week's next one. Compare Empire: the day's site's deals (twice a
+  week), a market insight across every site's feed, gifts in a gift season. RiftCompare (`data-rift.mjs`, from
+  TCGEmpire main): store deals, one sealed product's 30-day cheapest US price, one product's spread across US stores,
+  the singles that rose most in 7 days, gifts in a gift season.
+- **How it looks never repeats** (`pickLook`): a look is a skin (six: paper, poster, terminal, clean, night, sticker,
+  each with three palettes and its own fonts in `social/reels/fonts/`, all OFL), a cover layout (four), a chart (three
+  per format) and a scene layout (three). Every look used is logged forever in `looks-<account>.json` on the `reels`
+  branch, and a look is never picked twice; the skin, cover and chart also differ from the day before. Same day, same
+  pick, so a rerun posts the same reel. The music's tempo and chords change with the day too.
+- **The cover is the first scene at rest**: huge text (up to 330 px, shrunk only to fit), a kicker (the season, or the
+  format), and a small chart of the reel's real numbers. Charts never invent: bars start at zero, a donut only where the
+  slices add up to the big number, a line chart labels its high and low. Trend refuses a product whose cheapest price
+  jumps 25%+ in a day (a store selling out, not a market); stores drop listings under 60% or over 250% of the median.
+- **Seasons** (`season`) change the kicker and a little decoration, never a claim: "Christmas gift ideas" with gifts
+  under a cap, not "on sale". RiftCompare keeps its green, with the Santa hat on the mark until 27 December.
+- **Funnel**: Instagram makes no link in a reel or caption clickable, so every reel ends on "Link in bio" and the
+  host, and the caption names the bio page and asks a question to comment on. @riftcompare's bio link is
+  riftcompare.com/ig (the page carries `utm_source=instagram&utm_medium=social&utm_campaign=bio`).
+- **Posting**: one matrix job per account, one at a time. @riftcompare posts once `IG_ACCESS_TOKEN_RIFT` exists
+  (`IG_USERNAME` makes `publish.mjs` refuse a token for another account); until then its reels are rendered to
+  `rift/<day>/` only. BandaiCompare's rotation slot is TCG Prices (merged, 2026-11-26); DexCompare is dexcompare.io.
