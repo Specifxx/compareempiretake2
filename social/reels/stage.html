@@ -50,7 +50,7 @@ const SYM={USD:'$',AUD:'A$',GBP:'£',CAD:'C$',EUR:'€',SGD:'S$',NZD:'NZ$'};
 const money=(c,cur)=>(SYM[cur]||'')+(c/100).toLocaleString('en-US',{minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
 const fmt=(v,ch)=>ch.unit==='money'?money(v,ch.currency):ch.unit==='pct'?`+${v}%`:String(v);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-// Skin variables. A dark page gets light text on the accent; the brand colour (RiftCompare green) is never swapped.
+// Skin variables. A dark page gets light text on the accent; the brand colour (TCG Prices blue, Compare Empire per site) is never swapped.
 const dark=c=>{const n=parseInt(c.slice(1),16);return ((n>>16)*299+((n>>8)&255)*587+(n&255)*114)/1000<140};
 const R=document.documentElement.style;
 const fonts=S.fonts;

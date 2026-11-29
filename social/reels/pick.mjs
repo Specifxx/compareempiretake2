@@ -37,7 +37,7 @@ export async function chooseStory(account, day, history = [], force) {
     if (seenFormats.has(f)) continue; seenFormats.add(f);
     // k: which candidate inside the format (a different product on a rerun of the format the same week).
     const k = history.filter((h) => h.format === f).length;
-    const st = await A.data.story(f, day, k);
+    const st = account === 'rift' ? await A.data.story(f, day, k, history) : await A.data.story(f, day, k);
     if (st) return { story: st, season: sea };
     console.error(`skip ${f}: no honest story in today's data`);
   }
@@ -99,7 +99,7 @@ export function caption(spec, A) {
   const st = spec.story, s = spec.season;
   const hook = `${s.kicker ? s.kicker + ': ' : ''}${st.hook || `${st.big}. ${st.head}`}`.replace(/\.\.$/, '.');
   const cta = spec.account === 'rift'
-    ? `👉 Tap the link in our bio (${A.bio}) for today's cheapest store on every box, in every game. Free, no sign-up.\n➕ Follow @tcgprices.app for a new price check every day.`
+    ? `👉 Tap the link in our bio (${A.bio}) for today's cheapest store on every box, in every game. Free, no sign-up.${st.site?.host ? `\n📍 Every ${st.site.topic} price, every day: ${st.site.host}` : ''}\n➕ Follow @tcgprices.app for a new price check every day.`
     : `👉 Every store compared on ${spec.host}: tap the link in our bio.`;
   const ask = spec.account === 'rift' ? '💬 Which game or box should we price next? Comment it.' : '💬 What should we compare next? Comment it.';
   const tags = spec.account === 'rift' ? `${st.tags || ''} ${tcg.BRAND.tags}`.trim().split(' ').filter((t, i, a) => a.indexOf(t) === i).join(' ') : `${st.tags || ''} ${empire.BRAND.tags}`.trim();

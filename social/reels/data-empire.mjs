@@ -26,9 +26,9 @@ const GIFT_CAP = { US: 5000, AU: 8000, UK: 4000, CA: 7000, EU: 5000, SG: 7000 };
 const feedOf = (s) => fetch(s.feed).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 // The day's site: rotation by date over SITES (the same order the old picker used), the first one with a story.
-// ids: only these sites (the TCG Prices account rotates the card sites alone, data-tcg.mjs).
+// ids: only these sites, in this order, no date offset (the TCG Prices account sets its own turn order, data-tcg.mjs).
 export async function story(format, day, k = 0, ids = null) {
-  const n = Math.floor(Date.parse(day) / 86400000);
+  const n = ids ? 0 : Math.floor(Date.parse(day) / 86400000);
   const SITES_ = ids ? ids.map((id) => SITES.find((s) => s.id === id)).filter(Boolean) : SITES;
   if (format === 'insight') {
     // Across every site: how many of today's store deals are 15-60% under the median store price, per site.
