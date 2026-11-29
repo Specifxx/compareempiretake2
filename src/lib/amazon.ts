@@ -52,6 +52,26 @@ export function amazonStore(region: AmazonRegion): { host: string; name: string;
 }
 
 /**
+ * Amazon's own vended link to an item whose price the Creators API gave this build (its detailPageURL), EXACTLY as
+ * returned (owner, 2026-11-29). Amazon counts only clicks on vended links ("retain all the URL parameters", "do not
+ * edit"; linkCode=ogi marks them) toward the shipped revenue that sets our daily API limit after the first 30 days, so
+ * nothing is added, not even ascsubtag. Kept only when it is https, on the region's own Amazon, for this ASIN and carries
+ * our own tag; otherwise null and the caller keeps our tagged /dp/ link.
+ */
+export function amazonVendedUrl(region: AmazonRegion, asin: string, url: string | undefined): string | null {
+  const a = amazonStore(region);
+  if (!a || !url || !/^[A-Z0-9]{10}$/.test(asin)) return null;
+  let u: URL;
+  try {
+    u = new URL(url);
+  } catch {
+    return null;
+  }
+  if (u.protocol !== "https:" || u.host !== a.host || !u.pathname.includes(`/dp/${asin}`) || u.searchParams.get("tag") !== a.tag) return null;
+  return url;
+}
+
+/**
  * The region's tagged Amazon link (product page for an ASIN, else a search), or null where the
  * region has no tag. `placement` adds ascsubtag=ce-<region>-<placement>, which splits Associates'
  * reports by site: riftcompare-20 is shared with RiftCompare.
