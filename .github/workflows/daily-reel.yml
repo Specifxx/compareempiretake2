@@ -1,8 +1,9 @@
 name: Daily reel
 
-# One Instagram reel a day for each account (owner: @compareempire 2026-11-08, @riftcompare 2026-11-29). The week's
+# One Instagram reel a day for each account (owner: @compareempire 2026-11-08, @riftcompare 2026-11-29, renamed
+# @tcgprices.app the same day: one account for every card game; its key stays `rift`). The week's
 # format rotation picks what the reel is about (social/reels/looks.mjs weekPlan) from the account's own public data
-# (data-empire.mjs: every site's family feed; data-rift.mjs: RiftCompare's deals, price history and store listings), and
+# (data-empire.mjs: every site's family feed; data-tcg.mjs: the card sites' feeds and Riftbound's store listings), and
 # a look never used before (pickLook: skin, palette, cover layout, chart, scene; logged forever in looks-<account>.json
 # on the reels branch). Rendered to a 1080x1920 MP4 with original music and a cover with big text and a real chart.
 # Files go to the never-deployed `reels` branch (Compare Empire: reels/<day>/, RiftCompare: rift/<day>/), and
@@ -89,7 +90,7 @@ jobs:
           IG_USER_ID_RIFT: ${{ secrets.IG_USER_ID_RIFT }}
           IG_TOKEN_EMPIRE: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_TOKEN_RIFT: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
-          IG_USERNAME: ${{ matrix.account == 'rift' && 'riftcompare' || 'compareempire' }}
+          IG_USERNAME: ${{ matrix.account == 'rift' && 'tcgprices.app' || 'compareempire' }}
         run: |
           if [ "$ACCOUNT" = rift ]; then export IG_ACCESS_TOKEN="$IG_TOKEN_RIFT" IG_USER_ID="$IG_USER_ID_RIFT"; else export IG_ACCESS_TOKEN="$IG_TOKEN_EMPIRE" IG_USER_ID="$IG_USER_ID_EMPIRE"; fi
           node /tmp/publish.mjs "$DIR/$DAY"

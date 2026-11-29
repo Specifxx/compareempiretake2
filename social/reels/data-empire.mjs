@@ -26,12 +26,14 @@ const GIFT_CAP = { US: 5000, AU: 8000, UK: 4000, CA: 7000, EU: 5000, SG: 7000 };
 const feedOf = (s) => fetch(s.feed).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 // The day's site: rotation by date over SITES (the same order the old picker used), the first one with a story.
-export async function story(format, day, k = 0) {
+// ids: only these sites (the TCG Prices account rotates the card sites alone, data-tcg.mjs).
+export async function story(format, day, k = 0, ids = null) {
   const n = Math.floor(Date.parse(day) / 86400000);
+  const SITES_ = ids ? ids.map((id) => SITES.find((s) => s.id === id)).filter(Boolean) : SITES;
   if (format === 'insight') {
     // Across every site: how many of today's store deals are 15-60% under the median store price, per site.
     const rows = [];
-    for (const s of SITES) {
+    for (const s of SITES_) {
       const f = await feedOf(s);
       const ok = (f?.items || []).filter((i) => i.kind === 'deal' && i.refCents > i.cents && i.savingPct >= 15 && i.savingPct <= 60);
       if (ok.length) rows.push({ label: s.topic, value: ok.length, best: Math.max(...ok.map((i) => i.savingPct)), site: s.name });
@@ -46,8 +48,8 @@ export async function story(format, day, k = 0) {
       captionLines: rows.map((r) => `${r.label} (${r.site}): ${r.value} deals, up to ${r.best}% under the median store price`),
       basis: "each site's own store prices", host: 'compareempire.com', tags: '#deals #pricecomparison #tcgdeals #techdeals' };
   }
-  for (let i = 0; i < SITES.length; i++) {
-    const site = SITES[(n + k + i) % SITES.length];
+  for (let i = 0; i < SITES_.length; i++) {
+    const site = SITES_[(n + k + i) % SITES_.length];
     const got = dealsFrom(await feedOf(site), format === 'gifts' ? { capCents: GIFT_CAP } : {});
     if (!got) continue;
     const cur = got.deals[0].currency, best = Math.max(...got.deals.map((d) => d.savingPct));
