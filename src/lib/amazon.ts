@@ -67,7 +67,7 @@ export function amazonVendedUrl(region: AmazonRegion, asin: string, url: string 
   } catch {
     return null;
   }
-  if (u.protocol !== "https:" || u.host !== a.host || !u.pathname.includes(`/dp/${asin}`) || u.searchParams.get("tag") !== a.tag) return null;
+  if (u.protocol !== "https:" || u.host !== a.host || !new RegExp(`/dp/${asin}(?:[/?]|$)`).test(u.pathname) || u.searchParams.get("tag") !== a.tag) return null;
   return url;
 }
 
