@@ -2790,3 +2790,19 @@ gifts", and the same pipeline for @riftcompare, with "really good ways to funnel
 - **Posting**: one matrix job per account, one at a time. @riftcompare posts once `IG_ACCESS_TOKEN_RIFT` exists
   (`IG_USERNAME` makes `publish.mjs` refuse a token for another account); until then its reels are rendered to
   `rift/<day>/` only. BandaiCompare's rotation slot is TCG Prices (merged, 2026-11-26); DexCompare is dexcompare.io.
+
+## 2026-11-29: @tcgprices.app's reels cover every card site in turn (owner)
+
+Owner: "make it so that the TCG Prices Instagram posts content on all of our other compare sites like Dex Compare, OP
+Compare, MTG Compare, Yu-Gi-Oh Compare, and not just Rift Compare stuff." Two Rift-only gaps fixed:
+
+- The store-spread reel read only RiftCompare's listings. It now reads TCG Prices' own published store prices
+  (Specifxx/tcgcompare main: `catalog.json`, `stores.json`, `prices/<set>.json`; US stores only, TCGplayer out, 6+ in
+  stock, 60-250% of the median), so it can show any game.
+- Deals and gifts rotated by date over a weighted list, and the date offset could skip a game for weeks (a two-week
+  simulation showed only Pokémon, Magic and One Piece). Every game reel (deals, gifts, stores) now takes the next game in
+  ONE turn order counted over the account's history (`GAMES`, `turn` in `data-tcg.mjs`): Pokémon and Magic twice in
+  eight, One Piece, Yu-Gi-Oh!, Riftbound and Lorcana once. A game with no honest story that day passes to the next.
+- The caption names the game's own site ("Every Pokémon price, every day: dexcompare.io"). It is plain text in an
+  Instagram caption, not a link on one of our pages, so the two-sides rule's one-footer-link is untouched; the bio link
+  stays tcgprices.app/ig.

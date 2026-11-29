@@ -98,8 +98,28 @@ test("TCG Prices' reel: card sites only, Pokémon most often, every link tcgpric
   const tcg = await import("../social/reels/data-tcg.mjs");
   const card = ["dex", "mtg", "rift", "op", "ygo", "lorcana", "gundam", "cyberpunk"];
   for (const id of [...tcg.DEAL_SITES, ...tcg.INSIGHT_SITES]) assert.ok(card.includes(id), id);
-  const count = (id: string) => tcg.DEAL_SITES.filter((x: string) => x === id).length;
-  assert.ok(count("dex") > count("mtg") && count("mtg") > count("op"));
+  const count = (id: string) => tcg.GAMES.filter((g: { site: string }) => g.site === id).length;
+  assert.ok(count("dex") >= count("mtg") && count("mtg") > count("op"));
+  // Every big card game gets a turn in every eight game reels, whatever the formats.
+  for (const id of ["dex", "mtg", "op", "ygo", "rift", "lorcana"]) assert.ok(count(id) >= 1, id);
+  const hist = (n: number) => Array.from({ length: n }, (_, i) => ({ format: ["deals", "gifts", "stores", "insight"][i % 4] }));
+  assert.equal(tcg.turn(hist(8)), 6, "insight reels don't use a turn");
   assert.ok(!tcg.DEAL_SITES.includes("gundam"), "model kits are not a card game");
   assert.equal(tcg.BRAND.host, "tcgprices.app");
+});
+
+test("TCG Prices' store spread: every big card game in turn, US stores only, 6+ in stock, outliers out", async () => {
+  // @ts-expect-error plain ESM script, no types
+  const tcg = await import("../social/reels/data-tcg.mjs");
+  const lines = new Set(tcg.GAMES.map((g: { line: string }) => g.line));
+  for (const l of ["pkm", "mtg", "op", "ygo", "rb", "lor"]) assert.ok(lines.has(l), l);
+  const stores = [..."abcdefg"].map((k) => ({ key: k, name: k.toUpperCase(), market: "US" })).concat([{ key: "uk", name: "UK", market: "UK" }]);
+  const catalog = { sets: [{ id: 1, line: "pkm", releasedOn: "2026-09-01" }, { id: 2, line: "mtg", releasedOn: "2026-09-01" }],
+    products: [{ id: 10, setId: 1, name: "Box", sealedType: "Booster Box", image: "https://x/10_200w.jpg" }] };
+  const o = [["a", 10000, 1], ["b", 10500, 1], ["c", 11000, 1], ["d", 11500, 1], ["e", 12000, 1], ["f", 13000, 1], ["g", 99000, 1], ["uk", 5000, 1], ["tcgplayer", 9000, 1], ["b", 9999, 0]];
+  const s = tcg.storesFrom({ catalog, stores, prices: { 1: { 10: { o } } } }, "pkm", "2026-11-29");
+  assert.equal(s.storeCount, 6, "the 250%-of-median listing, the UK store, TCGplayer and an out-of-stock row are out");
+  assert.equal(s.cheapest, 10000);
+  assert.equal(s.imgUrl, "https://x/10_in_1000x1000.jpg");
+  assert.equal(tcg.storesFrom({ catalog, stores, prices: { 1: { 10: { o } } } }, "mtg", "2026-11-29"), null);
 });
