@@ -82,11 +82,16 @@ jobs:
           done
           echo "REELS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Post to Instagram
+        # Each account reads only its own secrets: `a && b || c` would fall back to Compare Empire's token when
+        # RiftCompare's is missing, so the run picks by name instead (no token = rendered only).
         env:
-          IG_USER_ID: ${{ matrix.account == 'rift' && secrets.IG_USER_ID_RIFT || secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ matrix.account == 'rift' && secrets.IG_ACCESS_TOKEN_RIFT || secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID_EMPIRE: ${{ secrets.IG_USER_ID }}
+          IG_USER_ID_RIFT: ${{ secrets.IG_USER_ID_RIFT }}
+          IG_TOKEN_EMPIRE: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_TOKEN_RIFT: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
           IG_USERNAME: ${{ matrix.account == 'rift' && 'riftcompare' || 'compareempire' }}
         run: |
+          if [ "$ACCOUNT" = rift ]; then export IG_ACCESS_TOKEN="$IG_TOKEN_RIFT" IG_USER_ID="$IG_USER_ID_RIFT"; else export IG_ACCESS_TOKEN="$IG_TOKEN_EMPIRE" IG_USER_ID="$IG_USER_ID_EMPIRE"; fi
           node /tmp/publish.mjs "$DIR/$DAY"
           if [ -f "$DIR/$DAY/posted.json" ]; then
             for i in 1 2 3; do git add "$DIR/$DAY/posted.json" && git commit -qm "posted $ACCOUNT $DAY" && git push -q origin reels && break; git pull -q --rebase origin reels; done
@@ -96,10 +101,12 @@ jobs:
         # only when GH_SECRETS_TOKEN (a token allowed to set this repo's secrets) exists.
         if: ${{ always() }}
         env:
-          IG_ACCESS_TOKEN: ${{ matrix.account == 'rift' && secrets.IG_ACCESS_TOKEN_RIFT || secrets.IG_ACCESS_TOKEN }}
+          IG_TOKEN_EMPIRE: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_TOKEN_RIFT: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
           SECRET_NAME: ${{ matrix.account == 'rift' && 'IG_ACCESS_TOKEN_RIFT' || 'IG_ACCESS_TOKEN' }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
+          IG_ACCESS_TOKEN=$([ "$ACCOUNT" = rift ] && echo "$IG_TOKEN_RIFT" || echo "$IG_TOKEN_EMPIRE")
           [ -n "$IG_ACCESS_TOKEN" ] || exit 0
           case "$IG_ACCESS_TOKEN" in EAA*) echo "system-user token: never expires, nothing to refresh"; exit 0;; esac
           new=$(curl -sS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_ACCESS_TOKEN" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("access_token",""))')
