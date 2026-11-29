@@ -4,7 +4,7 @@ tl = json.load(open(sys.argv[1])); dur = tl['duration'] + 0.3; cuts = tl['cuts']
 seed = int(sys.argv[3]) if len(sys.argv) > 3 else 1
 rng = np.random.default_rng(seed)
 SR = 44100; N = int(dur * SR); t = np.arange(N) / SR
-bpm = 104; beat = 60 / bpm
+bpm = [92, 98, 104, 110, 116, 122][seed % 6]; beat = 60 / bpm  # a different tempo most days
 mix = np.zeros(N); 
 def add(sig, at, gain=1.0):
     i = int(at * SR); j = min(N, i + len(sig))
@@ -13,7 +13,12 @@ def env(n, a=0.005, r=0.3):
     x = np.arange(n) / SR; e = np.minimum(1, x / a) * np.exp(-x / r); return e
 note = lambda m: 440 * 2 ** ((m - 69) / 12)
 progs = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]]  # Am9-ish, F, C, G
-if seed % 2: progs = [[50, 53, 57, 60], [46, 50, 53, 57], [53, 57, 60, 64], [48, 52, 55, 60]]
+alt = [
+    [[50, 53, 57, 60], [46, 50, 53, 57], [53, 57, 60, 64], [48, 52, 55, 60]],
+    [[52, 55, 59, 62], [48, 52, 55, 59], [55, 59, 62, 66], [50, 54, 57, 61]],
+    [[55, 59, 62, 66], [52, 55, 59, 62], [48, 52, 55, 59], [50, 54, 57, 60]],
+]
+if (seed // 6) % 4: progs = alt[(seed // 6) % 4 - 1]
 bar = 4 * beat
 nb = int(dur / bar) + 1
 for b in range(nb):

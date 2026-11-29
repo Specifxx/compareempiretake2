@@ -1,27 +1,41 @@
 name: Daily reel
 
-# One Instagram reel a day for the Compare Empire account (owner, 2026-11-08): the day's site in rotation
-# (social/reels/pick.mjs), its top store deals from its public family feed, rendered to a 1080x1920 MP4 with original
-# music. The files go to the `reels` branch (never deployed) under reels/<day>/, and social/reels/publish.mjs posts
-# them through Instagram's content-publishing API once IG_ACCESS_TOKEN exists (IG_USER_ID optional) (a no-op before that).
+# One Instagram reel a day for each account (owner: @compareempire 2026-11-08, @riftcompare 2026-11-29). The week's
+# format rotation picks what the reel is about (social/reels/looks.mjs weekPlan) from the account's own public data
+# (data-empire.mjs: every site's family feed; data-rift.mjs: RiftCompare's deals, price history and store listings), and
+# a look never used before (pickLook: skin, palette, cover layout, chart, scene; logged forever in looks-<account>.json
+# on the reels branch). Rendered to a 1080x1920 MP4 with original music and a cover with big text and a real chart.
+# Files go to the never-deployed `reels` branch (Compare Empire: reels/<day>/, RiftCompare: rift/<day>/), and
+# social/reels/publish.mjs posts them with the account's token (IG_ACCESS_TOKEN, IG_ACCESS_TOKEN_RIFT) once it exists:
+# without one the reel is rendered only.
 on:
   schedule:
     - cron: "40 1 * * *"
   workflow_dispatch:
     inputs:
-      site:
-        description: "Site id to force (dex, rift, mtg, empire, op, lorcana, wargame, ygo, figure, gundam, cam, cyberpunk, bandai)"
+      account:
+        description: "empire, rift, or both"
+        required: false
+        default: both
+      format:
+        description: "Force a format (deals, gifts, insight; rift also trend, stores, movers)"
         required: false
 
 permissions:
   contents: write
 
-concurrency: daily-reel
-
 jobs:
   reel:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        account: ${{ fromJSON((github.event.inputs.account == 'empire' && '["empire"]') || (github.event.inputs.account == 'rift' && '["rift"]') || '["empire","rift"]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    concurrency: daily-reel-${{ matrix.account }}
+    env:
+      ACCOUNT: ${{ matrix.account }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -32,10 +46,21 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy
           npm install --no-save --no-audit --no-fund playwright@1.48.2
           npx playwright install --with-deps chromium
+      - name: Earlier looks
+        run: |
+          git fetch -q origin reels || true
+          dir=$([ "$ACCOUNT" = rift ] && echo rift || echo reels)
+          if git rev-parse --verify -q origin/reels >/dev/null && git show "origin/reels:looks-$ACCOUNT.json" > /tmp/history.json 2>/dev/null; then :;
+          elif git rev-parse --verify -q origin/reels >/dev/null; then
+            mkdir -p /tmp/branch && git archive origin/reels "$dir" 2>/dev/null | tar -x -C /tmp/branch 2>/dev/null || true
+            node social/reels/history.mjs "/tmp/branch/$dir" > /tmp/history.json
+          else echo '[]' > /tmp/history.json; fi
+          echo "DIR=$dir" >> "$GITHUB_ENV"
       - name: Build the reel
         run: |
           day=$(date -u +%F)
-          bash social/reels/build.sh "out/$day" ${{ github.event.inputs.site }}
+          extra=""; [ -n "${{ github.event.inputs.format }}" ] && extra="--format ${{ github.event.inputs.format }}"
+          bash social/reels/build.sh "out/$day" --account "$ACCOUNT" --day "$day" --history /tmp/history.json $extra
           echo "DAY=$day" >> "$GITHUB_ENV"
       - name: Publish to the reels branch
         run: |
@@ -43,30 +68,40 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp social/reels/publish.mjs /tmp/publish.mjs
           mkdir -p /tmp/r && cp out/$DAY/reel.mp4 out/$DAY/cover.png out/$DAY/caption.txt out/$DAY/spec.json /tmp/r/
-          git fetch origin reels || true
-          if git rev-parse --verify -q origin/reels >/dev/null; then git checkout -q -B reels origin/reels; else git checkout -q --orphan reels && git rm -rfq .; fi
-          if [ -f "reels/$DAY/posted.json" ]; then echo "already posted today"; echo "REELS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"; exit 0; fi
-          rm -rf "reels/$DAY" && mkdir -p "reels/$DAY" && cp /tmp/r/* "reels/$DAY/"
-          # Keep the branch small: two weeks of reels.
-          ls -d reels/*/ 2>/dev/null | sort | head -n -14 | xargs -r git rm -rq
-          git add reels && git commit -qm "reel $DAY" && git push -q origin reels
+          node -e "const s=require('./out/$DAY/spec.json');const h=require('/tmp/history.json');if(!h.some(x=>x.day===s.day))h.push({day:s.day,key:s.lookKey,format:s.format});require('fs').writeFileSync('/tmp/looks.json',JSON.stringify(h))"
+          for i in 1 2 3; do
+            git fetch -q origin reels || true
+            if git rev-parse --verify -q origin/reels >/dev/null; then git checkout -q -f -B reels origin/reels; else git checkout -q -f --orphan reels && git rm -rfq .; fi
+            if [ -f "$DIR/$DAY/posted.json" ]; then echo "already posted today"; echo "REELS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"; exit 0; fi
+            rm -rf "$DIR/$DAY" && mkdir -p "$DIR/$DAY" && cp /tmp/r/* "$DIR/$DAY/"
+            cp /tmp/looks.json "looks-$ACCOUNT.json"
+            # Keep the branch small: two weeks of reels per account. The looks log is kept forever.
+            ls -d $DIR/????-??-??/ 2>/dev/null | sort | head -n -14 | xargs -r git rm -rq
+            git add "$DIR" "looks-$ACCOUNT.json" && git commit -qm "$ACCOUNT reel $DAY" && git push -q origin reels && break
+            sleep 5
+          done
           echo "REELS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
       - name: Post to Instagram
         env:
-          IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ matrix.account == 'rift' && secrets.IG_USER_ID_RIFT || secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ matrix.account == 'rift' && secrets.IG_ACCESS_TOKEN_RIFT || secrets.IG_ACCESS_TOKEN }}
+          IG_USERNAME: ${{ matrix.account == 'rift' && 'riftcompare' || 'compareempire' }}
         run: |
-          node /tmp/publish.mjs "$DAY"
-          if [ -f "reels/$DAY/posted.json" ]; then git add "reels/$DAY/posted.json" && git commit -qm "posted $DAY" && git push -q origin reels; fi
+          node /tmp/publish.mjs "$DIR/$DAY"
+          if [ -f "$DIR/$DAY/posted.json" ]; then
+            for i in 1 2 3; do git add "$DIR/$DAY/posted.json" && git commit -qm "posted $ACCOUNT $DAY" && git push -q origin reels && break; git pull -q --rebase origin reels; done
+          fi
       - name: Keep the Instagram token alive
-        # Instagram's long-lived token lasts 60 days; refreshing it daily keeps it valid. The new token is written back
+        # An Instagram Login token lasts 60 days; refreshing it daily keeps it valid. The new token is written back
         # only when GH_SECRETS_TOKEN (a token allowed to set this repo's secrets) exists.
         if: ${{ always() }}
         env:
-          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ matrix.account == 'rift' && secrets.IG_ACCESS_TOKEN_RIFT || secrets.IG_ACCESS_TOKEN }}
+          SECRET_NAME: ${{ matrix.account == 'rift' && 'IG_ACCESS_TOKEN_RIFT' || 'IG_ACCESS_TOKEN' }}
           GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: |
           [ -n "$IG_ACCESS_TOKEN" ] || exit 0
           case "$IG_ACCESS_TOKEN" in EAA*) echo "system-user token: never expires, nothing to refresh"; exit 0;; esac
           new=$(curl -sS "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$IG_ACCESS_TOKEN" | python3 -c 'import json,sys;print(json.load(sys.stdin).get("access_token",""))')
-          if [ -n "$new" ] && [ -n "$GH_TOKEN" ]; then echo "::add-mask::$new"; printf %s "$new" | gh secret set IG_ACCESS_TOKEN -R "$GITHUB_REPOSITORY"; echo refreshed; else echo "token not written back (GH_SECRETS_TOKEN missing)"; fi
+          if [ -n "$new" ] && [ -n "$GH_TOKEN" ]; then echo "::add-mask::$new"; printf %s "$new" | gh secret set "$SECRET_NAME" -R "$GITHUB_REPOSITORY"; echo refreshed; else echo "token not written back (GH_SECRETS_TOKEN missing)"; fi
+
