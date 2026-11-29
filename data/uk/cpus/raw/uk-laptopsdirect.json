@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:41:31.792Z",
+ "scrapedAt": "2026-11-29T01:15:03.890Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -282,6 +282,7 @@
    "title": "Intel Core i3 14100 4 Core LGA 1700 Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i3-14100-4-core-lga-1700-raptor-lake-processor-bx8071514100/version.asp",
    "price": 125.97,
+   "wasPrice": 169.97,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514100_1_Classic.png?v=5",
    "inStock": true
   },
@@ -380,7 +381,7 @@
    "title": "Intel Core i5 14600K 14 Core LGA 1700 Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i5-14600k-14-core-lga-1700-raptor-lake-processor-bx8071514600k/version.asp",
    "price": 220.97,
-   "wasPrice": 239.99,
+   "wasPrice": 266.98,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514600K_1_Classic.png?v=9",
    "inStock": true
   },
@@ -435,7 +436,7 @@
    "title": "Intel Core i7 12700KF 12 Core LGA 1700 Alder Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i7-12700kf-12-core-lga-1700-alder-lake-processor-bx8071512700kf/version.asp",
    "price": 238.97,
-   "wasPrice": 316.78,
+   "wasPrice": 315.58,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512700KF_1_Classic.jpg?v=16",
    "inStock": true
   },
@@ -467,8 +468,7 @@
    "mpn": "BX8071514700",
    "title": "Intel Core i7-14700 20 Core LGA 1700 Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-cpu-core-i7-14700-5.4ghz-lga1700-box-bx8071514700/version.asp",
-   "price": 321.97,
-   "wasPrice": 344.98,
+   "price": 320.97,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514700_1_Classic.jpg?v=7",
    "inStock": true
   },
@@ -572,6 +572,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1972661",
+   "mpn": "BX80768265K",
+   "title": "Intel Core Ultra 7 265K 20 Core LGA 1851 Arrow Lake Processor",
+   "url": "https://www.laptopsdirect.co.uk/intel-core-ultra-7-265k-20-core-lga-1851-arrow-lake-processor-bx80768265k/version.asp",
+   "price": 288.97,
+   "wasPrice": 331.99,
+   "image": "https://www.laptopsdirect.co.uk/Images/BX80768265K_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1974013",
    "mpn": "BX80768265KF",
    "title": "Intel Core Ultra 7 265KF 20 Core LGA 1851 Arrow Lake Processor",
@@ -588,7 +599,7 @@
    "title": "Intel Core Ultra 7 270K Plus 24 Core LGA 1851 Arrow Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-ultra-7-270k-plus-24-core-lga-1851-arrow-lake-processor-bx80768270k/version.asp",
    "price": 280.97,
-   "wasPrice": 325,
+   "wasPrice": 301.91,
    "image": "https://www.laptopsdirect.co.uk/Images/BX80768270K_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -599,7 +610,7 @@
    "title": "Intel Core Ultra 9 285K LGA 1851 Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-ultra-9-285k-24-core-lga-1851-arrow-lake-processor-bx80768285k/version.asp",
    "price": 470.97,
-   "wasPrice": 549,
+   "wasPrice": 532.87,
    "image": "https://www.laptopsdirect.co.uk/Images/BX80768285K_1_Classic.png?v=5",
    "inStock": true
   },

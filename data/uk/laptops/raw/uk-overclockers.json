@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:40:48.263Z",
+ "scrapedAt": "2026-11-29T01:16:10.204Z",
  "offers": [
   {
    "retailer": "uk-overclockers",
@@ -43,16 +43,6 @@
   },
   {
    "retailer": "uk-overclockers",
-   "sku": "LAP-ASU-05804",
-   "brand": "ASUS",
-   "title": "ASUS ROG Strix G16 NVIDIA RTX 5060 16GB 16 WUXGA 165Hz AMD Ryzen R9-8940HX Gaming Laptop",
-   "url": "https://www.overclockers.co.uk/asus-rog-strix-g16-nvidia-rtx-5060-16gb-16-wuxga-165hz-amd-ryzen-r9-8940hx-gaming-laptop/LAP-ASU-05804.html",
-   "price": 1499.99,
-   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb14f2368/images/data/product/3f/4cbda0/b297c33b005d6372756cb4fab5bc4ee60bea3cb4.jpg?sw=500",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-overclockers",
    "sku": "LAP-ASU-08428",
    "brand": "ASUS",
    "title": "ASUS ROG Strix G16 NVIDIA RTX 5060 16GB 16 WUXGA 165Hz AMD Ryzen R9-8940HX Gaming Laptop",
@@ -60,6 +50,16 @@
    "price": 1599.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2c005a27/images/data/product/af/c4db5b/f6b7c9349e347525c600e25f19b2fb27ab539295.jpg?sw=500",
    "inStock": true
+  },
+  {
+   "retailer": "uk-overclockers",
+   "sku": "LAP-ASU-05804",
+   "brand": "ASUS",
+   "title": "ASUS ROG Strix G16 NVIDIA RTX 5060 16GB 16 WUXGA 165Hz AMD Ryzen R9-8940HX Gaming Laptop",
+   "url": "https://www.overclockers.co.uk/asus-rog-strix-g16-nvidia-rtx-5060-16gb-16-wuxga-165hz-amd-ryzen-r9-8940hx-gaming-laptop/LAP-ASU-05804.html",
+   "price": 1499.99,
+   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb14f2368/images/data/product/3f/4cbda0/b297c33b005d6372756cb4fab5bc4ee60bea3cb4.jpg?sw=500",
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -219,7 +219,7 @@
    "url": "https://www.overclockers.co.uk/asus-tuf-gaming-a16-nvidia-rtx-5060-16gb-16-wuxga-144hz-amd-ryzen-7-260-gaming-laptop/LAP-ASU-07595.html",
    "price": 1499.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw4e505307/images/data/product/09/498840/1493247fe8d1983de4942478569d1b8c5acfa5e8.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -259,7 +259,7 @@
    "url": "https://www.overclockers.co.uk/asus-v16-v3607vh-nvidia-rtx-5050-16gb-16.0-wuxga-144hz-intel-core-5-210h-gaming-laptop/LAP-ASU-08188.html",
    "price": 999.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dweb05d2d8/images/data/product/7c/9e8db5/8ff965513ab53692c99da67daebe9f262b84a221.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -399,7 +399,7 @@
    "url": "https://www.overclockers.co.uk/gigabyte-gaming-a16-nvidia-rtx-5060-16gb-16-fhd-165hz-intel-i7-13620h-gaming-laptop/LAP-GIG-05501.html",
    "price": 1299.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwd8aba01b/images/data/product/58/0ff3d1/e97669ee8dda8c2f696cfb69bd24b215f31bc12a.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",

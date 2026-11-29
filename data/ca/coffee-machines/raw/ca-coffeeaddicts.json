@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:45:50.654Z",
+ "scrapedAt": "2026-11-29T01:20:45.493Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -77,7 +77,7 @@
    "price": 449.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBambinoPlusblacktruffle.jpg?v=1746151144",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES500BTR1BCA1"
   },
@@ -125,7 +125,7 @@
    "price": 449.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBambinoPlus.jpg?v=1746151143",
-   "inStock": false,
+   "inStock": true,
    "brand": "Breville",
    "mpn": "BES500BSS1BCA1"
   },
@@ -149,7 +149,7 @@
    "price": 879.99,
    "wasPrice": 1149.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaExpressImpressblackstainless.jpg?v=1746151139",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES876BST1BNA1"
   },
@@ -329,7 +329,7 @@
    "price": 1699.99,
    "wasPrice": 2199.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaTouchImpressseasalt.jpg?v=1746151133",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881SST1BNA1"
   },
@@ -341,7 +341,7 @@
    "price": 1699.99,
    "wasPrice": 2199.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaTouchImpress.jpg?v=1746151132",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881BSS1BNA1"
   },
@@ -353,7 +353,7 @@
    "price": 1849.99,
    "wasPrice": 2399.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleDualBoiler.jpg?v=1746151131",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES920BSS1BCA1"
   },
@@ -413,7 +413,7 @@
    "price": 2249.99,
    "wasPrice": 2999.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/OracleJetSSfront.jpg?v=1746150857",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES985BSS1BNA1"
   },
@@ -1232,6 +1232,61 @@
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/NanoGrey_4463936d-1fb9-4e4c-8886-a29b3abb46d8.webp?v=1790981310",
    "inStock": true,
    "brand": "OutIn"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Black",
+   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Black",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578169596",
+   "price": 1749,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0black.jpg?v=1795805260",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Black"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Blue",
+   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Blue",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578267900",
+   "price": 1749,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProftecGO2.0blue.jpg?v=1795899753",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Blue"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Red",
+   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Red",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578235132",
+   "price": 1749,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0red.jpg?v=1795805260",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Red"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-SS",
+   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Stainless Steel",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578202364",
+   "price": 1749,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProftecGO2.0stainless.jpg?v=1795899753",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-SS"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Yellow",
+   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Yellow",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578300668",
+   "price": 1749,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProftecGO2.0yellow.jpg?v=1795899753",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Yellow"
   },
   {
    "retailer": "ca-coffeeaddicts",

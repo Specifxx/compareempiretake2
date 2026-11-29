@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:46:07.436Z",
+ "scrapedAt": "2026-11-29T01:21:00.740Z",
  "offers": [
   {
    "retailer": "ca-idrinkcoffee",
@@ -498,7 +498,7 @@
    "price": 1199.99,
    "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/products/17.webp?v=1653481102",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "SA-BRE-BES880BBS-BSS"
   },
@@ -988,18 +988,20 @@
    "sku": "ECM-MECH-MAX-II",
    "title": "ECM Mechanika Max II Espresso Machine",
    "url": "https://www.idrinkcoffee.com/products/ecm-mechanika-max-ii-espresso-machine",
-   "price": 3999,
+   "price": 3399.15,
+   "wasPrice": 3999,
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/114MSCDF-final_30da19a6-e21f-4e73-b74a-c53e42a3eec1.webp?v=1787421605",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ca-idrinkcoffee",
    "sku": "ECM-MECH-MAX-II-B",
    "title": "ECM Mechanika Max II Espresso Machine - Black",
    "url": "https://www.idrinkcoffee.com/products/ecm-mechanika-max-ii-espresso-machine-black",
-   "price": 4099,
+   "price": 3484.15,
+   "wasPrice": 4099,
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/Mechanika-Max-II-schwarz-schraeg-vorne.jpg?v=1795804962",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2479,18 +2481,6 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FM02",
-   "title": "Profitec Go Espresso Machine - Black + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/profitec-go-espresso-machine-black-eureka-mignon-zero-55s-matte-black-combo-2",
-   "price": 1679,
-   "wasPrice": 2028,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fm02-combo.jpg?v=1795301880",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "BF26-FM02"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
    "sku": "PRO-GO-BLK",
    "title": "Profitec Go Espresso Machine - Black No",
    "url": "https://www.idrinkcoffee.com/products/profitec-go-espresso-machine?variant=43227799420962",
@@ -2546,18 +2536,6 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FM03",
-   "title": "Profitec Go Espresso Machine - Brushed Stainless Steel + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/profitec-go-espresso-machine-brushed-stainless-steel-eureka-mignon-zero-55s-matte-black-combo-1",
-   "price": 1679,
-   "wasPrice": 2028,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fm03-combo.jpg?v=1795301902",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "BF26-FM03"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
    "sku": "PRO-GO-BSS",
    "title": "Profitec Go Espresso Machine - Brushed Stainless Steel No",
    "url": "https://www.idrinkcoffee.com/products/profitec-go-espresso-machine-brushed-stainless-steel?variant=43228444164130",
@@ -2610,18 +2588,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/enhanced_104Profitec_GO_-_Brew_Spire_WoodKits_-_Brushed_Stainless.webp?v=1760741814",
    "inStock": true,
    "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FM04",
-   "title": "Profitec Go Espresso Machine - Red + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/profitec-go-espresso-machine-red-eureka-mignon-zero-55s-matte-black-combo",
-   "price": 1679,
-   "wasPrice": 2028,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fm04-combo.jpg?v=1795301924",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "BF26-FM04"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2801,6 +2767,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S07",
+   "title": "Quick Mill Pop-up Espresso Machine - Black + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-black-eureka-mignon-zero-55s-matte-black-combo-1",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s07-combo.jpg?v=1795302431",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S07"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "QM-POP-J",
    "title": "Quick Mill Pop-up Espresso Machine - Juniper",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-juniper",
@@ -2809,6 +2787,18 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/wmed-1021uickMillPop-Up-Junipercopy.jpg?v=1755905157",
    "inStock": true,
    "brand": "Quick Mill"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S08",
+   "title": "Quick Mill Pop-up Espresso Machine - Juniper + Eureka Mignon Zero 55s - White Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-juniper-eureka-mignon-zero-55s-white-combo-1",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s08-combo.jpg?v=1795302449",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S08"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2823,6 +2813,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S10",
+   "title": "Quick Mill Pop-up Espresso Machine - Stainless Steel + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-stainless-steel-eureka-mignon-zero-55s-matte-black-combo-1",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s10-combo.jpg?v=1795302484",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S10"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "QM-POP-UM",
    "title": "Quick Mill Pop-up Espresso Machine - Ultramarine Blue",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-ultramarine-blue",
@@ -2831,6 +2833,18 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/enhanced_164QuickMillPopUp-UltramarineBlue.webp?v=1763751580",
    "inStock": true,
    "brand": "Quick Mill"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S11",
+   "title": "Quick Mill Pop-up Espresso Machine - Ultramarine Blue + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-ultramarine-blue-eureka-mignon-zero-55s-matte-black-combo-1",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s11-combo.jpg?v=1795302502",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S11"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2845,6 +2859,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S12",
+   "title": "Quick Mill Pop-up Espresso Machine - White + Eureka Mignon Zero 55s - White Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-white-eureka-mignon-zero-55s-white-combo-1",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s12-combo.jpg?v=1795302518",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S12"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "QM-POP-R",
    "title": "Quick Mill Popup Espresso Machine - Red",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-pop-up-espresso-machine-red",
@@ -2853,6 +2879,18 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/red-front-r3-final.webp?v=1791575508",
    "inStock": true,
    "brand": "Quick Mill"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S09",
+   "title": "Quick Mill Popup Espresso Machine - Red + Eureka Mignon Zero 55s - White Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-popup-espresso-machine-red-eureka-mignon-zero-55s-white-combo",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s09-combo.jpg?v=1795302466",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S09"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2867,6 +2905,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S13",
+   "title": "Quick Mill Popup Espresso Machine - Yellow + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/quick-mill-popup-espresso-machine-yellow-eureka-mignon-zero-55s-matte-black-combo",
+   "price": 1499,
+   "wasPrice": 1898,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s13-combo.jpg?v=1795302534",
+   "inStock": true,
+   "brand": "Quick Mill",
+   "mpn": "BF26-S13"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "QM-STR-B",
    "title": "Quick Mill Stretta Espresso Machine - Black",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-black",
@@ -2875,18 +2925,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/QuickMillStretta-Black-1.png?v=1791558023",
    "inStock": true,
    "brand": "Quick Mill"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FE02",
-   "title": "Quick Mill Stretta Espresso Machine - Black + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-black-eureka-mignon-zero-55s-matte-black-combo",
-   "price": 899,
-   "wasPrice": 1148,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fe02-combo.jpg?v=1795302096",
-   "inStock": true,
-   "brand": "Quick Mill",
-   "mpn": "BF26-FE02"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2901,18 +2939,6 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FE03",
-   "title": "Quick Mill Stretta Espresso Machine - Green + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-green-eureka-mignon-zero-55s-matte-black-combo",
-   "price": 899,
-   "wasPrice": 1148,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fe03-combo.jpg?v=1795302112",
-   "inStock": true,
-   "brand": "Quick Mill",
-   "mpn": "BF26-FE03"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
    "sku": "QM-STR-R",
    "title": "Quick Mill Stretta Espresso Machine - Red",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-red",
@@ -2921,18 +2947,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/QuickMillStretta-Red-1.png?v=1791558032",
    "inStock": true,
    "brand": "Quick Mill"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FE04",
-   "title": "Quick Mill Stretta Espresso Machine - Red + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-red-eureka-mignon-zero-55s-matte-black-combo",
-   "price": 899,
-   "wasPrice": 1148,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fe04-combo.jpg?v=1795302129",
-   "inStock": true,
-   "brand": "Quick Mill",
-   "mpn": "BF26-FE04"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -2947,18 +2961,6 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FE05",
-   "title": "Quick Mill Stretta Espresso Machine - White + Eureka Mignon Zero 55s - White Combo",
-   "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-white-eureka-mignon-zero-55s-white-combo",
-   "price": 899,
-   "wasPrice": 1148,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fe05-combo.jpg?v=1795302145",
-   "inStock": true,
-   "brand": "Quick Mill",
-   "mpn": "BF26-FE05"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
    "sku": "QM-STR-Y",
    "title": "Quick Mill Stretta Espresso Machine - Yellow",
    "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-yellow",
@@ -2967,18 +2969,6 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/QuickMillStretta-Yellow-1.png?v=1791558014",
    "inStock": true,
    "brand": "Quick Mill"
-  },
-  {
-   "retailer": "ca-idrinkcoffee",
-   "sku": "BF26-FE06",
-   "title": "Quick Mill Stretta Espresso Machine - Yellow + Eureka Mignon Zero 55s - Matte Black Combo",
-   "url": "https://www.idrinkcoffee.com/products/quick-mill-stretta-espresso-machine-yellow-eureka-mignon-zero-55s-matte-black-combo",
-   "price": 899,
-   "wasPrice": 1148,
-   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-fe06-combo.jpg?v=1795302162",
-   "inStock": true,
-   "brand": "Quick Mill",
-   "mpn": "BF26-FE06"
   },
   {
    "retailer": "ca-idrinkcoffee",
@@ -3141,6 +3131,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S15",
+   "title": "Solis Barista Perfetta Plus Espresso Machine - Black + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/solis-barista-perfetta-plus-espresso-machine-black-eureka-mignon-zero-55s-matte-black-combo",
+   "price": 699,
+   "wasPrice": 948,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s15-combo.jpg?v=1795302568",
+   "inStock": true,
+   "brand": "Solis",
+   "mpn": "BF26-S15"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "SL-PERF-P-SS",
    "title": "Solis Barista Perfetta Plus Espresso Machine - Stainless Steel",
    "url": "https://www.idrinkcoffee.com/products/solis-barista-perfetta-plus-espresso-machine-stainless-steel",
@@ -3152,6 +3154,18 @@
   },
   {
    "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S16",
+   "title": "Solis Barista Perfetta Plus Espresso Machine - Stainless Steel + Eureka Mignon Zero 55s - Matte Black Combo",
+   "url": "https://www.idrinkcoffee.com/products/solis-barista-perfetta-plus-espresso-machine-stainless-steel-eureka-mignon-zero-55s-matte-black-combo",
+   "price": 699,
+   "wasPrice": 948,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s16-combo.jpg?v=1795302585",
+   "inStock": true,
+   "brand": "Solis",
+   "mpn": "BF26-S16"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
    "sku": "SL-PERF-P-W",
    "title": "Solis Barista Perfetta Plus Espresso Machine - White",
    "url": "https://www.idrinkcoffee.com/products/solis-barista-perfetta-plus-espresso-machine-white",
@@ -3160,6 +3174,18 @@
    "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/Solis_Barista_Perfetta_Plus_in_White.png?v=1769799929",
    "inStock": true,
    "brand": "Solis"
+  },
+  {
+   "retailer": "ca-idrinkcoffee",
+   "sku": "BF26-S17",
+   "title": "Solis Barista Perfetta Plus Espresso Machine - White + Eureka Mignon Zero 55s - White Combo",
+   "url": "https://www.idrinkcoffee.com/products/solis-barista-perfetta-plus-espresso-machine-white-eureka-mignon-zero-55s-white-combo",
+   "price": 699,
+   "wasPrice": 948,
+   "image": "https://cdn.shopify.com/s/files/1/1201/3604/files/bf26-s17-combo.jpg?v=1795302601",
+   "inStock": true,
+   "brand": "Solis",
+   "mpn": "BF26-S17"
   }
  ]
 }

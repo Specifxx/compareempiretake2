@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:36:56.974Z",
+ "scrapedAt": "2026-11-29T01:12:25.411Z",
  "offers": [
   {
    "retailer": "uk-hughes",
@@ -109,7 +109,7 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/lg/us90ty",
    "price": 999,
    "image": "https://cdn6.hughes.co.uk/media/37/25/a3/1715347184/LG-US90TY-A.jpg",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -119,6 +119,16 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/majority/1000003084",
    "price": 114.95,
    "image": "https://cdn6.hughes.co.uk/media/87/57/67/1795694549/MAJ-AXISBLK-1_%282%29.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "1000003086",
+   "brand": "Majority",
+   "title": "Majority Bowfell Halo 5.1 Wireless Compact Sound Bar with Dolby Atmos - Black",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/majority/1000003086",
+   "price": 149.95,
+   "image": "https://cdn6.hughes.co.uk/media/f0/b7/21/1795601191/MAJ-HALOBLK-13.jpg",
    "inStock": true
   },
   {
@@ -203,16 +213,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "hws61d",
-   "brand": "Samsung",
-   "title": "Samsung HW-S61D Q-Symphony Soundbar - White",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/samsung/hws61d",
-   "price": 298,
-   "image": "https://cdn6.hughes.co.uk/media/60/de/6f/1712849913/SAM-HWS61D-A.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "hwb650f",
    "brand": "Samsung",
    "title": "Samsung HWB650F 3.1ch 370W Soundbar with Wireless Subwoofer - Black",
@@ -269,6 +269,16 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/sonos/bmultuk1blk",
    "price": 699,
    "image": "https://cdn6.hughes.co.uk/media/56/ef/e3/1788275669/SNS-BEAM-ULTRA-BLK-1.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "bmultuk1",
+   "brand": "Sonos",
+   "title": "Sonos Beam Ultra True Dolby Atmos Soundbar - White",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/dvd-blu-ray-and-homecinema/soundbar/sonos/bmultuk1",
+   "price": 699,
+   "image": "https://cdn6.hughes.co.uk/media/a9/99/3a/1788275633/SNS-BEAM-ULTRA-WHT-1.jpg",
    "inStock": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-28T02:02:10.072Z",
+ "scrapedAt": "2026-11-29T00:38:15.485Z",
  "offers": [
   {
    "retailer": "dell",
@@ -85,6 +85,17 @@
    "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dell27allinoneec27260",
    "price": 2928.2,
    "image": "https://i.dell.com/assetlink/img/en/aio-dell-27-ec27260t-gy-gallery-1-dl1f7d9-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1000&qlt=100,0&resMode=sharp2&size=1000,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "precision7960tower",
+   "brand": "Dell",
+   "title": "Dell Precision 7960 Tower Workstation",
+   "url": "https://www.dell.com/en-au/shop/workstation/spd/precision7960tower",
+   "price": 10377.4,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/precision-t7690/media-gallery/tower/desktop-precision-7960-t-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=595&qlt=100,0&resMode=sharp2&size=595,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -200,6 +211,17 @@
   },
   {
    "retailer": "dell",
+   "sku": "dellproprecision9t6pw9t6260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T6 Desktop",
+   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellproprecision9t6pw9t6260",
+   "price": 22183.7,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t6-pw9t6260/media-gallery/desktop-precision-pw9t6260-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=617&qlt=100,0&resMode=sharp2&size=617,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
    "sku": "dellpromaxwithgb10fcm1253",
    "brand": "Dell",
    "title": "Dell Pro Precision with GB10",
@@ -222,12 +244,67 @@
   },
   {
    "retailer": "dell",
+   "sku": "dellproslimqcs1250",
+   "brand": "Dell",
+   "title": "Dell Pro Slim Desktop",
+   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproslimqcs1250",
+   "price": 2674.1,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qcs1250/media-gallery/non-odd/desktop-pro-qcs1250-slim-nonodd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=580&qlt=100,0&resMode=sharp2&size=580,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "dellproslimqcs1255",
+   "brand": "Dell",
+   "title": "Dell Pro Slim Desktop",
+   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproslimqcs1255",
+   "price": 2962.3,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qcs1255/media-gallery/non-odd/desktop-pro-qcs1255-slim-amd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=577&qlt=100,0&resMode=sharp2&size=577,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
    "sku": "dellproessentialslimqvs1260",
    "brand": "Dell",
    "title": "Dell Pro Slim Essential Desktop",
    "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproessentialslimqvs1260",
    "price": 2071.3,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qvs1260/media-gallery/without-reader/desktop-slim-tower-qvs1260-c-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=485&qlt=100,0&resMode=sharp2&size=485,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "dellproslimplusqbs1250",
+   "brand": "Dell",
+   "title": "Dell Pro Slim Plus Desktop",
+   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproslimplusqbs1250",
+   "price": 3500.2,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qbs1250/media-gallery/non-odd/desktop-dell-pro-qbs1250-slim-plus-nonodd-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=640&qlt=100,0&resMode=sharp2&size=640,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "dellprotowerqct1250",
+   "brand": "Dell",
+   "title": "Dell Pro Tower Desktop",
+   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellprotowerqct1250",
+   "price": 2658.7,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qct1250/media-gallery/desktop-dell-pro-qct1250-tower-nonodd-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=486&qlt=100,0&resMode=sharp2&size=486,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "dellprotowerqct1255",
+   "brand": "Dell",
+   "title": "Dell Pro Tower Desktop",
+   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellprotowerqct1255",
+   "price": 2348.5,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qct1255/media-gallery/desktop-dell-pro-qct1255-tower-nonodd-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=486&qlt=100,0&resMode=sharp2&size=486,804",
    "inStock": true,
    "fromPrice": true
   },
