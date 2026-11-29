@@ -59,7 +59,7 @@ async function region(r: AmazonMarket) {
       const pick = it && pickListing(it, CURRENCY[r]);
       const ref = storeMedian(byKey.get(k)!.p, byKey.get(k)!.v);
       if (!pick || (ref && (pick.amount < ref * 0.6 || pick.amount > ref * 1.6))) continue;
-      prices[k] = { asin: it!.asin, amount: pick.amount };
+      prices[k] = { asin: it!.asin, ...(it!.detailPageURL ? { u: it!.detailPageURL } : {}), amount: pick.amount };
     }
   }
   if (!Object.keys(prices).length) return console.log(`Amazon prices ${r}: none (${api.calls()} calls).`);

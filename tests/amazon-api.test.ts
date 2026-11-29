@@ -95,3 +95,15 @@ test("Amazon prices are fetched by the build and never committed", () => {
   assert.match(readFileSync(".gitignore", "utf8"), /^data\/amazon-live\/$/m);
   assert.match(JSON.parse(readFileSync("package.json", "utf8")).scripts.build, /^\(tsx scripts\/fetch-amazon-prices\.ts \|\| true\) && next build/);
 });
+
+test("a priced Amazon row links Amazon's vended URL unchanged, so the sale counts toward the API limit", async () => {
+  const { amazonStore, amazonVendedUrl } = await import("../src/lib/amazon");
+  const a = amazonStore("us")!;
+  const vended = `https://${a.host}/dp/B0199980K4?tag=${a.tag}&linkCode=ogi&language=en_US&th=1&psc=1`;
+  assert.equal(amazonVendedUrl("us", "B0199980K4", vended), vended);
+  assert.equal(amazonVendedUrl("us", "B0199980K4", vended.replace(a.tag, "someone-20")), null);
+  assert.equal(amazonVendedUrl("us", "B000000000", vended), null);
+  assert.equal(amazonVendedUrl("au", "B0199980K4", vended), null);
+  assert.equal(amazonVendedUrl("us", "B0199980K4", vended.replace("https:", "http:")), null);
+  assert.equal(amazonVendedUrl("us", "B0199980K4", undefined), null);
+});

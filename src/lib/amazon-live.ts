@@ -8,12 +8,12 @@ import "server-only";
  */
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
-import { amazonLink, amazonStore, isFreshAmazonPrice as isFresh, type AmazonRegion } from "./amazon";
+import { amazonLink, amazonStore, amazonVendedUrl, isFreshAmazonPrice as isFresh, type AmazonRegion } from "./amazon";
 import type { Phone } from "./types";
 
 export interface AmazonLive { asin: string; url: string; price?: number; at?: string }
 type AsinFile = Record<string, { asin: string | null; checked: string }>;
-type LiveFile = { fetchedAt: string; prices: Record<string, { asin: string; amount: number }> };
+type LiveFile = { fetchedAt: string; prices: Record<string, { asin: string; u?: string; amount: number }> };
 
 export const asinFile = (region: AmazonRegion) => path.join(process.cwd(), "data", "amazon", `asins-${region}.json`);
 export const liveFile = (region: AmazonRegion) => path.join(process.cwd(), "data", "amazon-live", `${region}.json`);
@@ -48,7 +48,7 @@ export function amazonFor(p: Pick<Phone, "category" | "slug" | "variants">, regi
     if (!asin) continue;
     const l = fresh ? live!.prices[k] : undefined;
     const url = amazonLink(region, asin, "product-asin")!;
-    out[v.id] = l && l.asin === asin ? { asin, url, price: l.amount, at: live!.fetchedAt } : { asin, url };
+    out[v.id] = l && l.asin === asin ? { asin, url: amazonVendedUrl(region, asin, l.u) ?? url, price: l.amount, at: live!.fetchedAt } : { asin, url };
   }
   return Object.keys(out).length ? out : undefined;
 }
