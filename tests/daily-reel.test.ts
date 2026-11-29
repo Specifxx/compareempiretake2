@@ -92,3 +92,14 @@ test("movers: US$5+, 10%+, never more than double", () => {
   const m = moversFrom(now, before, cards);
   assert.deepEqual(m.moves.map((x: { title: string }) => x.title), ["a", "b", "e"]);
 });
+
+test("TCG Prices' reel: card sites only, Pokémon most often, every link tcgprices.app", async () => {
+  // @ts-expect-error plain ESM script, no types
+  const tcg = await import("../social/reels/data-tcg.mjs");
+  const card = ["dex", "mtg", "rift", "op", "ygo", "lorcana", "gundam", "cyberpunk"];
+  for (const id of [...tcg.DEAL_SITES, ...tcg.INSIGHT_SITES]) assert.ok(card.includes(id), id);
+  const count = (id: string) => tcg.DEAL_SITES.filter((x: string) => x === id).length;
+  assert.ok(count("dex") > count("mtg") && count("mtg") > count("op"));
+  assert.ok(!tcg.DEAL_SITES.includes("gundam"), "model kits are not a card game");
+  assert.equal(tcg.BRAND.host, "tcgprices.app");
+});

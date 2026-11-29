@@ -124,7 +124,7 @@ function chartSVG(ch,type,w,h,k,o={}){
   }
   return s+'</svg>';
 }
-const chartNote=()=>({deals:'Store price vs the median store price',trend:'Cheapest US store, each day',stores:'The 5 cheapest US stores and the dearest, in stock today',movers:'Up the most in 7 days',insight:'Deals per site today'})[ST.chart.kind]||'';
+const chartNote=()=>({deals:'Store price vs the median store price',trend:'Cheapest US store, each day',stores:'The 5 cheapest US stores and the dearest, in stock today',movers:'Up the most in 7 days',insight:(S.account==='rift'?'Deals per game today':'Deals per site today')})[ST.chart.kind]||'';
 
 // ---------------------------------------------------------------- building blocks
 const logo=()=>`<span class="logo">${B.logo}${B.hat?`<svg class="hat" viewBox="0 0 64 56"><path d="M9 43C11 27 21 10 37 7c10-2 18 3 22 12 1 3 1 6 0 8-3-5-8-8-13-6 3 6 6 14 8 22z" fill="#d42a3c"/><circle cx="58" cy="29" r="6.2" fill="#fff"/><rect x="4" y="39.5" width="55" height="13" rx="6.5" fill="#fff"/></svg>`:''}</span>`;

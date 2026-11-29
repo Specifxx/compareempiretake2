@@ -1,5 +1,5 @@
 // node social/reels/publish.mjs <dir>   (dir on the reels branch: reels/<day> for @compareempire, rift/<day> for
-// @riftcompare). IG_USERNAME names the account the token must post as (default compareempire).
+// @tcgprices.app, once @riftcompare). IG_USERNAME names the account the token must post as (default compareempire).
 // Posts <dir>/reel.mp4 from the public `reels` branch through Instagram's content-publishing
 // API. Needs IG_ACCESS_TOKEN: a never-expiring system-user token from the Meta app "Compare Empire Reels" (Unified
 // login, starts EAA, served by graph.facebook.com), or an Instagram Login token (graph.instagram.com). IG_USER_ID
