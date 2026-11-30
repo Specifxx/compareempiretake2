@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-29T01:20:45.493Z",
+ "scrapedAt": "2026-11-30T02:09:27.094Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -125,7 +125,7 @@
    "price": 449.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBambinoPlus.jpg?v=1746151143",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES500BSS1BCA1"
   },
@@ -836,7 +836,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Cherry Red",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694904060",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPRORED_1153.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-cherry-red.png?v=1795976171",
    "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Red"
@@ -847,7 +847,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Classic Blue",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694871292",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROBLU.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-classic-blue.png?v=1795976171",
    "inStock": true,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Blue"
@@ -858,7 +858,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Industrial Grey",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694936828",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROGRY_1153.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-industrial-grey.png?v=1795976171",
    "inStock": true,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Grey"
@@ -869,8 +869,8 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Jungle Green",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646695002364",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROGRN_2082.png?v=1759511579",
-   "inStock": true,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-jungle-green.png?v=1795976171",
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Green"
   },
@@ -880,7 +880,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Polar White",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694805756",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROWHT_1153.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-polar-white.png?v=1795976171",
    "inStock": true,
    "brand": "Gaggia",
    "mpn": "GCP-E24-White"
@@ -891,7 +891,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Stainless Steel",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694772988",
    "price": 799,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPRO_1153.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-espresso-machine-front.png?v=1795976171",
    "inStock": true,
    "brand": "Gaggia",
    "mpn": "GCP-E24-SS"
@@ -902,7 +902,7 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Sunshine Yellow",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694969596",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROYLW_2082.png?v=1759511579",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-yellow.png?v=1795976171",
    "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Yellow"
@@ -913,8 +913,8 @@
    "title": "Gaggia Classic Pro E24 Espresso Machine Thunder Black",
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694838524",
    "price": 849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GACLASSICEVOPROBLK_1153.png?v=1772219920",
-   "inStock": true,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-black.png?v=1795976171",
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Black"
   },
@@ -1364,7 +1364,7 @@
    "title": "Profitec Jump Espresso Machine",
    "url": "https://coffeeaddicts.ca/products/profitec-jump-espresso-machine",
    "price": 2899,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-jump-schraeg.jpg?v=1746150634",
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-jump-espresso-machine-angled.jpg?v=1795976171",
    "inStock": true,
    "brand": "Profitec"
   },
@@ -1515,7 +1515,7 @@
    "price": 2559,
    "wasPrice": 3405,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/SilviaProXblack.png?v=1759514287",
-   "inStock": true,
+   "inStock": false,
    "brand": "Rancilio"
   },
   {

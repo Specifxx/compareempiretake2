@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-29T00:42:31.454Z",
+ "scrapedAt": "2026-11-30T01:28:54.986Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -998,7 +998,7 @@
    "url": "https://www.mwave.com.au/products/gigabyte-geforce-rtx-5070-ti-windforce-oc-16gb-video-card-ac82566",
    "price": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_geforce_rtx_5070_ti_windforce_oc_sff_16gb_video_card_ac82566_45253.jpg?v=1787796655",
-   "inStock": false,
+   "inStock": true,
    "brand": "Gigabyte"
   },
   {
@@ -1088,6 +1088,16 @@
    "url": "https://www.mwave.com.au/products/gigabyte-geforce-rtx-5080-windforce-oc-16gb-video-card-ac81991",
    "price": 3499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_geforce_rtx_5080_windforce_oc_sff_16gb_video_card_ac81991_1407.jpg?v=1787785370",
+   "inStock": false,
+   "brand": "Gigabyte"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183398",
+   "title": "Gigabyte GeForce RTX 5080 WINDFORCE OC V2 16GB GDDR7 Video Card",
+   "url": "https://www.mwave.com.au/products/gigabyte-geforce-rtx-5080-windforce-oc-v2-16gb-gddr7-video-card",
+   "price": 3299,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/GeForceRTX_5080WINDFORCEOCV2SFF16G_10.jpg?v=1794782461",
    "inStock": true,
    "brand": "Gigabyte"
   },
@@ -1138,7 +1148,7 @@
    "url": "https://www.mwave.com.au/products/gigabyte-radeon-rx-7600-gaming-oc-8gb-video-card",
    "price": 389,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/670.jpg?v=1790144493",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gigabyte"
   },
   {
@@ -1178,7 +1188,7 @@
    "url": "https://www.mwave.com.au/products/gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-video-card-ac92704",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_radeon_rx_9060_xt_gaming_oc_ice_16gb_video_card_ac92704_74338.jpg?v=1787796665",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gigabyte"
   },
   {
@@ -1407,7 +1417,7 @@
    "url": "https://www.mwave.com.au/products/msi-geforce-rtx-5050-shadow-2x-oc-8gb-video-card-ac86879",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_geforce_rtx_5050_shadow_2x_oc_8gb_video_card_ac86879_69594.jpg?v=1787786534",
-   "inStock": true,
+   "inStock": false,
    "brand": "MSI"
   },
   {
@@ -1927,7 +1937,7 @@
    "url": "https://www.mwave.com.au/products/palit-geforce-rtx-5050-dual-8gb-gddr6-video-card-ac88548",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/palit_geforce_rtx_5050_dual_ac88548_69671.jpg?v=1787798046",
-   "inStock": true,
+   "inStock": false,
    "brand": "Palit"
   },
   {
@@ -1995,7 +2005,7 @@
    "sku": "182284",
    "title": "Palit GeForce RTX 5080 GamingPro OC 16GB GDDR7 Video Card",
    "url": "https://www.mwave.com.au/products/palit-geforce-rtx-5080-gamingpro-oc-16gb-gddr7-video-card",
-   "price": 3299,
+   "price": 3799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/182284_9.png?v=1792033388",
    "inStock": false,
    "brand": "Palit"
@@ -2235,7 +2245,7 @@
    "sku": "AD00484",
    "title": "Zotac Gaming GeForce RTX 5070 Twin Edge OC 12GB Video Card - White",
    "url": "https://www.mwave.com.au/products/zotac-gaming-geforce-rtx-5070-twin-edge-oc-12gb-video-card-white-ad00484",
-   "price": 1399,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/zotac_gaming_geforce_rtx_5070_twin_edge_oc_12gb_video_card_white_ad00484_38863.jpg?v=1790126548",
    "inStock": true,
    "brand": "Zotac"
