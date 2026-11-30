@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "rift",
+ "siteName": "RiftCompare",
+ "topic": "Riftbound",
+ "host": "riftcompare.com",
+ "accent": "#e0a23a",
+ "page": "riftcompare.com/movers",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
+ "range": "23 Nov → 30 Nov",
+ "basis": "Cheapest in-stock store listing, in US$",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Mordekaiser, Dominating · Alt art",
+   "sub": "Radiance · 137a/167",
+   "before": 600,
+   "after": 936,
+   "pct": 56,
+   "image": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/566ec78530cf839148ca0bfb6e7cd7015bcc79fa-744x1039.png?accountingTag=RB",
+   "link": "https://riftcompare.com/card/mordekaiser-dominating-rad-137a-167",
+   "card": true,
+   "imgFile": "img/u0",
+   "imgType": "image/png"
+  },
+  {
+   "name": "The Ruination",
+   "sub": "Unleashed · 180/219",
+   "before": 529,
+   "after": 789,
+   "pct": 49,
+   "image": "https://cdn.riftscribe.gg/cards/thumbnails/large/unl-180-219-b1aec36acf87b479.webp",
+   "link": "https://riftcompare.com/card/the-ruination-unl-180-219",
+   "card": true,
+   "imgFile": "img/u1",
+   "imgType": "image/webp"
+  },
+  {
+   "name": "Rengar, Trophy Hunter",
+   "sub": "Unleashed · 120/219",
+   "before": 2532,
+   "after": 3734,
+   "pct": 47,
+   "image": "https://cdn.riftscribe.gg/cards/thumbnails/large/unl-120-219-80452ddbcd9d9952.webp",
+   "link": "https://riftcompare.com/card/rengar-trophy-hunter-unl-120-219",
+   "card": true,
+   "imgFile": "img/u2",
+   "imgType": "image/webp"
+  }
+ ],
+ "down": [
+  {
+   "name": "Showstopper",
+   "sub": "Origins · 270/298",
+   "before": 1725,
+   "after": 936,
+   "pct": -46,
+   "image": "https://cdn.riftscribe.gg/cards/thumbnails/large/ogn-270-298-eefd4e651aa53b6f.webp",
+   "link": "https://riftcompare.com/card/showstopper-ogn-270-298",
+   "card": true,
+   "imgFile": "img/d0",
+   "imgType": "image/webp"
+  },
+  {
+   "name": "Vex, Apathetic",
+   "sub": "Unleashed · 150/219",
+   "before": 2184,
+   "after": 1353,
+   "pct": -38,
+   "image": "https://cdn.riftscribe.gg/cards/thumbnails/large/unl-150-219-1904f0e8ed200176.webp",
+   "link": "https://riftcompare.com/card/vex-apathetic-unl-150-219",
+   "card": true,
+   "imgFile": "img/d1",
+   "imgType": "image/webp"
+  },
+  {
+   "name": "Seal of Discord",
+   "sub": "Origins · 204/298",
+   "before": 1773,
+   "after": 1150,
+   "pct": -35,
+   "image": "https://cdn.riftscribe.gg/cards/thumbnails/large/ogn-204-298-38bf9cf89c25af85.webp",
+   "link": "https://riftcompare.com/card/seal-of-discord-ogn-204-298",
+   "card": true,
+   "imgFile": "img/d2",
+   "imgType": "image/webp"
+  }
+ ],
+ "fine": "Cheapest in-stock store listing, in US$, 23 Nov vs 30 Nov 2026. Prices change. RiftCompare is fan-made and isn't endorsed by Riot Games."
+}

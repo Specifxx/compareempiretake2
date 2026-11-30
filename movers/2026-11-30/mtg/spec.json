@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "mtg",
+ "siteName": "MTG Compare",
+ "topic": "Magic: The Gathering",
+ "host": "mtgcompare.app",
+ "accent": "#e8743b",
+ "page": "mtgcompare.app/us",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
+ "range": "23 Nov → 30 Nov",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Foundations Commander Deck - Wretched Ranks",
+   "sub": "Commander Deck",
+   "before": 3248,
+   "after": 3999,
+   "pct": 23,
+   "stores": 19,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693142_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-wretched-ranks",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Aetherdrift Commander Deck - Eternal Might",
+   "sub": "Commander Deck",
+   "before": 2999,
+   "after": 3499,
+   "pct": 17,
+   "stores": 33,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/604259_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/aetherdrift-commander-deck-eternal-might",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Marvel Super Heroes Commander Deck - Doom Prevails (Collector's Edition)",
+   "sub": "Commander Deck",
+   "before": 12000,
+   "after": 13800,
+   "pct": 15,
+   "stores": 15,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/675630_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/marvel-super-heroes-commander-deck-doom-prevails-collectors-edition",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Commander 2021 Deck - Quantum Quandrix",
+   "sub": "Commander Deck",
+   "before": 7500,
+   "after": 5400,
+   "pct": -28,
+   "stores": 4,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/235090_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/commander-2021-deck-quantum-quandrix",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Foundations Commander Deck - Tramplesaurus Rex",
+   "sub": "Commander Deck",
+   "before": 5591,
+   "after": 4000,
+   "pct": -28,
+   "stores": 4,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693144_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-tramplesaurus-rex",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Zendikar Rising - Land's Wrath Commander Deck",
+   "sub": "Commander Deck",
+   "before": 5649,
+   "after": 4495,
+   "pct": -20,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/221917_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/zendikar-rising-lands-wrath-commander-deck",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 23 Nov vs 30 Nov 2026. Prices change. Unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards."
+}

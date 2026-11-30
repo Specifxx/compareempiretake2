@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "dex",
+ "siteName": "DexCompare",
+ "topic": "Pokémon TCG",
+ "host": "dexcompare.app",
+ "accent": "#ffcb05",
+ "page": "dexcompare.app/us/price-moves",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
+ "range": "23 Nov → 30 Nov",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Mega Kangaskhan ex Box",
+   "sub": "Collection",
+   "before": 2800,
+   "after": 3790,
+   "pct": 35,
+   "stores": 13,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/654211_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/mega-kangaskhan-ex-box",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Prismatic Evolutions - Binder Collection",
+   "sub": "Collection",
+   "before": 7500,
+   "after": 9799,
+   "pct": 31,
+   "stores": 9,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/593356_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/prismatic-evolutions-binder-collection",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Shining Fates Elite Trainer Box",
+   "sub": "Elite Trainer Box",
+   "before": 12000,
+   "after": 14500,
+   "pct": 21,
+   "stores": 8,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/228821_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/shining-fates-elite-trainer-box",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "30th Celebration - Tech Sticker Collection - Alolan Exeggutor",
+   "sub": "Collection",
+   "before": 2997,
+   "after": 1499,
+   "pct": -50,
+   "stores": 15,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704145_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-tech-sticker-collection-alolan-exeggutor",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "30th Celebration - Tech Sticker Collection - Lucario",
+   "sub": "Collection",
+   "before": 2997,
+   "after": 1499,
+   "pct": -50,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704146_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-tech-sticker-collection-lucario",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "30th Celebration Mewtwo Figure Collection",
+   "sub": "Collection",
+   "before": 5495,
+   "after": 2999,
+   "pct": -45,
+   "stores": 35,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704194_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-mewtwo-figure-collection",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 23 Nov vs 30 Nov 2026. Prices change. Not affiliated with Nintendo, The Pokémon Company or Creatures."
+}

@@ -1,0 +1,110 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "op",
+ "siteName": "OP Compare",
+ "topic": "One Piece Card Game",
+ "host": "opcompare.app",
+ "accent": "#e0454a",
+ "page": "opcompare.app/movers",
+ "from": "2026-11-23",
+ "to": "2026-11-30",
+ "range": "23 Nov → 30 Nov",
+ "basis": "TCGplayer market price",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Nico Robin",
+   "sub": "The Dominance of God",
+   "before": 334,
+   "after": 607,
+   "pct": 82,
+   "image": null,
+   "tile": {
+    "number": "OP18-031",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/nico-robin-op18-031",
+   "card": true
+  },
+  {
+   "name": "Karoo · Alternate Art",
+   "sub": "The Dominance of God",
+   "before": 1049,
+   "after": 1826,
+   "pct": 74,
+   "image": null,
+   "tile": {
+    "number": "OP18-004",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/karoo-op18-004-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Monkey.D.Luffy · Reprint",
+   "sub": "Premium Booster -The Best-",
+   "before": 1688,
+   "after": 2804,
+   "pct": 66,
+   "image": null,
+   "tile": {
+    "number": "OP05-119",
+    "rarity": "SEC"
+   },
+   "link": "https://opcompare.app/card/monkey-d-luffy-op05-119-reprint",
+   "card": true
+  }
+ ],
+ "down": [
+  {
+   "name": "Monkey.D.Luffy · Parallel",
+   "sub": "500 Years in the Future",
+   "before": 2957,
+   "after": 1591,
+   "pct": -46,
+   "image": null,
+   "tile": {
+    "number": "OP07-109",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/monkey-d-luffy-op07-109-parallel",
+   "card": true
+  },
+  {
+   "name": "Laboon · Alternate Art",
+   "sub": "Extra Booster: Memorial Collection",
+   "before": 3658,
+   "after": 2067,
+   "pct": -43,
+   "image": null,
+   "tile": {
+    "number": "EB01-048",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/laboon-eb01-048-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Law & Bepo · SP",
+   "sub": "The Dominance of God",
+   "before": 12705,
+   "after": 8271,
+   "pct": -35,
+   "image": null,
+   "tile": {
+    "number": "ST24-004",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/law-and-bepo-st24-004-sp",
+   "card": true
+  }
+ ],
+ "fine": "TCGplayer market price, 23 Nov vs 30 Nov 2026. Prices change. Not affiliated with Bandai or Toei Animation."
+}
