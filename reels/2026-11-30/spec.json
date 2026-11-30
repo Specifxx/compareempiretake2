@@ -1,0 +1,132 @@
+{
+ "account": "empire",
+ "day": "2026-11-30",
+ "format": "gifts",
+ "lookKey": "paper.1|split|pairs|plate",
+ "look": {
+  "skin": "paper",
+  "palette": 1,
+  "cover": "split",
+  "chart": "pairs",
+  "scene": "plate",
+  "chartScene": true,
+  "tilt": 4,
+  "shape": 2,
+  "key": "paper.1|split|pairs|plate"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#efe9dd",
+  "ink": "#10161f",
+  "soft": "#4c5563",
+  "line": "#cfc6b4",
+  "card": "#fbf7ee",
+  "hi": "#1f4fd1"
+ },
+ "season": {
+  "id": "blackfriday",
+  "kicker": "Black Friday week",
+  "deco": "tag"
+ },
+ "dateLabel": "30 Nov 2026",
+ "seed": 17924,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#ffcb05",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "dexcompare.io",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "dex",
+   "name": "DexCompare",
+   "topic": "Pokémon",
+   "host": "dexcompare.io",
+   "accent": "#ffcb05",
+   "feed": "https://raw.githubusercontent.com/Specifxx/CompareEmpire/main/apps/dexcompare-sealed/data/public/family/family-feed.json",
+   "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Journey Together - 3 Pack Blister - Scrafty",
+    "cents": 1500,
+    "refCents": 2799,
+    "currency": "USD",
+    "store": "Devastation Store Miami",
+    "savingPct": 46,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610948_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Terastal Festival ex Japanese Booster Pack (SV8a)",
+    "cents": 995,
+    "refCents": 1797,
+    "currency": "USD",
+    "store": "Black Wolf Collectibles",
+    "savingPct": 45,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/603429_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "First Partner Illustration Collection (Series 2)",
+    "cents": 1999,
+    "refCents": 2999,
+    "currency": "USD",
+    "store": "jawbreakers",
+    "savingPct": 33,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/688712_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under $50",
+  "head": "Pokémon gifts",
+  "sub": "3 in-stock Pokémon gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Journey Togethe",
+     "value": 1500,
+     "ref": 2799,
+     "pct": 46
+    },
+    {
+     "label": "Terastal Festiv",
+     "value": 995,
+     "ref": 1797,
+     "pct": 45
+    },
+    {
+     "label": "First Partner I",
+     "value": 1999,
+     "ref": 2999,
+     "pct": 33
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Journey Together - 3 Pack Blister - Scrafty: $15 at Devastation Store Miami (median store price $27.99)",
+   "2. Terastal Festival ex Japanese Booster Pack (SV8a): $9.95 at Black Wolf Collectibles (median store price $17.97)",
+   "3. First Partner Illustration Collection (Series 2): $19.99 at jawbreakers (median store price $29.99)"
+  ],
+  "basis": "US store prices",
+  "host": "dexcompare.io",
+  "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
+ },
+ "endHead": "DexCompare",
+ "endLine": "dexcompare.io: every store, compared daily.",
+ "fine": "US store prices, 30 Nov 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
