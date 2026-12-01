@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-29T22:12:14.054Z",
+ "scrapedAt": "2026-12-01T05:16:07.018Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -352,7 +352,7 @@
    "price": 1682.15,
    "wasPrice": 1979,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/629110-Product-0-I-638139638598954689.jpg?v=1791256225",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -511,7 +511,7 @@
    "price": 299,
    "wasPrice": 359,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/656831-Product-0-I-638265409233305291.jpg?v=1690944192",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dji"
   },
   {
@@ -706,16 +706,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10103057",
-   "title": "Freewell Wide Angle Lens Kit for DJI Osmo Pocket 4P / Xtra Muse 2 Pro",
-   "url": "https://www.jbhifi.com.au/products/freewell-wide-angle-lens-kit-for-dji-osmo-pocket-4p-xtra-muse-2-pro",
-   "price": 75,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/ebf72cd80ac34a518bfdccdd9c114182.jpg?v=1794279047",
-   "inStock": true,
-   "brand": "Freewell"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "10103032",
    "title": "Freewell Wide Angle Lens Kit for Insta360 Luna Ultra",
    "url": "https://www.jbhifi.com.au/products/freewell-wide-angle-lens-kit-for-insta360-luna-ultra",
@@ -807,6 +797,16 @@
    "url": "https://www.jbhifi.com.au/products/fujifilm-instax-mini-99-instant-camera",
    "price": 279,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/722355-Product-0-I-638470856408431939.jpg?v=1711488914",
+   "inStock": true,
+   "brand": "Fujifilm"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "919521",
+   "title": "Fujifilm Instax mini EVO 2 Instant Camera (Black)",
+   "url": "https://www.jbhifi.com.au/products/fujifilm-instax-mini-evo-2-instant-camera-black",
+   "price": 399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919521-Product-6-I-639310749006298479.jpg?v=1796080874",
    "inStock": true,
    "brand": "Fujifilm"
   },
@@ -1026,7 +1026,7 @@
    "sku": "788625",
    "title": "Fujifilm X-M5 Mirrorless Camera with XC 15-45mm Lens (Black)",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x-m5-mirrorless-camera-with-xc-15-45mm-lens-black",
-   "price": 1257,
+   "price": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/788625-Product-0-I-638645494802237379.jpg?v=1728952757",
    "inStock": true,
    "brand": "Fujifilm"
@@ -1036,8 +1036,7 @@
    "sku": "652272",
    "title": "Fujifilm X-S20 Mirrorless Camera with XC15-45mm Lens",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x-s20-mirrorless-camera-with-xc15-45mm-lens",
-   "price": 1873,
-   "wasPrice": 1922,
+   "price": 1922,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/652272-Product-0-I-638205100212949422.jpg?v=1684913943",
    "inStock": true,
    "brand": "Fujifilm"
@@ -1047,9 +1046,9 @@
    "sku": "864198",
    "title": "Fujifilm X-T30 III Mirrorless Camera with 13-33mm Lens (Charcoal/Silver)",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x-t30-iii-mirrorless-camera-with-13-33mm-lens-charcoal-silver",
-   "price": 1532,
+   "price": 1459,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/864198-Product-0-I-639004021205886966.jpg?v=1764805387",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm"
   },
   {
@@ -1057,7 +1056,8 @@
    "sku": "750401",
    "title": "Fujifilm X-T50 Mirrorless Camera with 15-45mm Lens (Black)",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x-t50-mirrorless-camera-with-15-45mm-lens-black",
-   "price": 2124,
+   "price": 1952,
+   "wasPrice": 2124,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/750401-Product-0-I-638513207406763159.jpg?v=1715724123",
    "inStock": true,
    "brand": "Fujifilm"
@@ -1431,7 +1431,7 @@
    "price": 397,
    "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/653251-Product-0-I-638235147010918446.jpg?v=1687996117",
-   "inStock": false,
+   "inStock": true,
    "brand": "Kodak"
   },
   {
@@ -1544,7 +1544,8 @@
    "sku": "653250",
    "title": "Kodak Pixpro WPZ2 Waterproof Digital Compact Camera (Yellow)",
    "url": "https://www.jbhifi.com.au/products/kodak-pixpro-wpz2-waterproof-digital-compact-camera-yellow",
-   "price": 349,
+   "price": 286,
+   "wasPrice": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/653250-Product-0-I-638235178806577050.jpg?v=1687996110",
    "inStock": true,
    "brand": "Kodak"
@@ -1615,8 +1616,7 @@
    "sku": "660797",
    "title": "Nikon Z 30 Mirrorless Camera with 16-50mm VR Lens",
    "url": "https://www.jbhifi.com.au/products/nikon-z-30-mirrorless-camera-with-16-50mm-vr-lens-1",
-   "price": 806,
-   "wasPrice": 897,
+   "price": 897,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660797-Product-0-I-638295801004220804.jpg?v=1791256294",
    "inStock": true,
    "brand": "Nikon"
@@ -2055,8 +2055,7 @@
    "sku": "796001",
    "title": "Panasonic LUMIX TZ99 30x Zoom Compact Camera (Silver)",
    "url": "https://www.jbhifi.com.au/products/panasonic-lumix-tz99-30x-zoom-compact-camera-silver",
-   "price": 848,
-   "wasPrice": 899,
+   "price": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796001-Product-0-I-638759680202230759.jpg?v=1741313849",
    "inStock": true,
    "brand": "Panasonic"
@@ -2091,16 +2090,6 @@
    "price": 238,
    "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/812160-Product-0-I-638820127804357747_acd2e434-d702-4364-982f-0fadc3edf606.jpg?v=1752463218",
-   "inStock": true,
-   "brand": "Polaroid"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "675941",
-   "title": "Polaroid Go Generation 2 Instant Camera (Black)",
-   "url": "https://www.jbhifi.com.au/products/polaroid-go-generation-2-instant-camera-black",
-   "price": 99,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/675941-Product-0-I-638433059403329757.jpg?v=1707709234",
    "inStock": true,
    "brand": "Polaroid"
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-29T22:28:10.622Z",
+ "scrapedAt": "2026-12-01T05:32:02.424Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -75,7 +75,7 @@
    "price": 409,
    "wasPrice": 489,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913693-Product-0-I-639246228005192993.jpg?v=1789026065",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -321,16 +321,6 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-42mm-natural-titanium-case-gps-cellular-sport-band-m-l-stone-grey",
    "price": 1059,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835955-Product-0-I-638930669413485387.jpg?v=1757470206",
-   "inStock": true,
-   "brand": "Apple"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "835945",
-   "title": "Apple Watch Series 11 42mm Rose Gold Aluminium Case GPS + Cellular Sport Band (S/M) [Light Blush]",
-   "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-42mm-rose-gold-aluminium-case-gps-cellular-sport-band-s-m-light-blush",
-   "price": 709,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835945-Product-0-I-638930741402653542.jpg?v=1757477423",
    "inStock": true,
    "brand": "Apple"
   },
@@ -625,7 +615,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-12-42mm-space-grey-aluminium-case-gps-sport-band-m-l-navy-blue",
    "price": 519,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913701-Product-0-I-639246044406007654.jpg?v=1789007706",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -645,7 +635,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-12-42mm-space-grey-aluminium-case-gps-sport-band-s-m-navy-blue",
    "price": 519,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913700-Product-0-I-639246042604991857.jpg?v=1789007529",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -677,7 +667,7 @@
    "price": 729,
    "wasPrice": 829,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913755-Product-0-I-639246095406104791.jpg?v=1789012806",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1154,6 +1144,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "662967",
+   "title": "Apple Watch Series 9 41mm Midnight Aluminium Case GPS (S/M)",
+   "url": "https://www.jbhifi.com.au/products/apple-watch-series-9-41mm-midnight-aluminium-case-gps-s-m",
+   "price": 437,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/662967-Product-0-I-638301726919104506.jpg?v=1791256345",
+   "inStock": true,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "835997",
    "title": "Apple Watch Ultra 3 49mm Black Titanium Case GPS + Cellular Black Alpine Loop (Medium)",
    "url": "https://www.jbhifi.com.au/products/apple-watch-ultra-3-49mm-black-titanium-case-gps-cellular-black-alpine-loop-medium",
@@ -1389,7 +1389,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-ultra-4-49mm-natural-titanium-case-gps-cellular-alpine-loop-desert",
    "price": 1349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913764-Product-0-I-639246174609037133.jpg?v=1789020724",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1613,7 +1613,7 @@
    "url": "https://www.jbhifi.com.au/products/garmin-fenix-9-pro-47mm-solar-titanium-pebble-grey-silicone-band",
    "price": 1749,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/911656-Product-0-I-639234702011631513.jpg?v=1787873465",
-   "inStock": true,
+   "inStock": false,
    "brand": "Garmin"
   },
   {
@@ -1880,16 +1880,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "781485",
-   "title": "Garmin fenix® E 47mm Stainless Steel with Black Band",
-   "url": "https://www.jbhifi.com.au/products/garmin-fenix-e-47mm-stainless-steel-with-black-band",
-   "price": 1349,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781485-Product-0-I-638596449005430611.jpg?v=1724107672",
-   "inStock": true,
-   "brand": "Garmin"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "889204",
    "title": "Garmin Forerunner 165 Smart Watch (Black/Slate Grey)",
    "url": "https://www.jbhifi.com.au/products/garmin-forerunner-165-smart-watch-black-slate-grey",
@@ -1937,7 +1927,7 @@
    "price": 397,
    "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/808797-Product-0-I-638790555612860359.jpg?v=1743459011",
-   "inStock": false,
+   "inStock": true,
    "brand": "Garmin"
   },
   {
@@ -2079,7 +2069,7 @@
    "price": 579,
    "wasPrice": 829,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895250-Product-0-I-639106978803217923.jpg?v=1775101173",
-   "inStock": true,
+   "inStock": false,
    "brand": "Garmin"
   },
   {
@@ -2101,16 +2091,6 @@
    "price": 449,
    "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/795993-Product-0-I-638719747803091254.jpg?v=1736378046",
-   "inStock": true,
-   "brand": "Garmin"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "510699",
-   "title": "Garmin Venu 2S Sports Watch (Rose Gold/White)",
-   "url": "https://www.jbhifi.com.au/products/garmin-venu-2s-sports-watch-rose-gold-white",
-   "price": 479,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/510699-Product-0-I-637551271289011051_d3721b16-c4ca-4b6d-bfaf-0f14515a4d8e.jpg?v=1619500884",
    "inStock": true,
    "brand": "Garmin"
   },
@@ -2370,12 +2350,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "780371",
-   "title": "Google Pixel Watch 3 LTE 41mm (Silver with Rose Quartz Active Band)",
-   "url": "https://www.jbhifi.com.au/products/google-pixel-watch-3-lte-41mm-silver-with-rose-quartz-active-band",
-   "price": 147,
-   "wasPrice": 299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/780371-Product-0-I-638591161204493784_9d19780d-3bba-40f6-a5d4-572667af6459.jpg?v=1726804582",
+   "sku": "662770",
+   "title": "Google Pixel Watch 2 LTE (Polished Silver with Bay Active Band)",
+   "url": "https://www.jbhifi.com.au/products/google-pixel-watch-2-lte-polished-silver-with-bay-active-band",
+   "price": 47,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/662770-Product-0-I-638303497204903026.jpg?v=1695359605",
    "inStock": true,
    "brand": "Google"
   },
@@ -2843,7 +2822,7 @@
    "price": 99,
    "wasPrice": 119,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/846898-Product-0-I-638971207204162888.jpg?v=1761523986",
-   "inStock": true,
+   "inStock": false,
    "brand": "Noise"
   },
   {
@@ -3245,11 +3224,21 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "531812",
-   "title": "Samsung Galaxy Watch4 44mm (Black)",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch4-44mm-black",
-   "price": 449,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/531812-Product-0-I-637647134301200366.jpg?v=1629695265",
+   "sku": "531817",
+   "title": "Samsung Galaxy Watch4 44mm LTE (Silver)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch4-44mm-lte-silver",
+   "price": 549,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/531817-Product-0-I-637647125901534317.jpg?v=1791256041",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "531826",
+   "title": "Samsung Galaxy Watch4 Classic 42mm LTE (Silver)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch4-classic-42mm-lte-silver",
+   "price": 649,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/531826-Product-0-I-637647122903923660.jpg?v=1791256040",
    "inStock": true,
    "brand": "Samsung"
   },

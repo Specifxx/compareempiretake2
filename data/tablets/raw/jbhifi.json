@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-29T22:27:12.991Z",
+ "scrapedAt": "2026-12-01T05:30:39.840Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -28,7 +28,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-silver",
    "price": 675,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791808-Product-0-I-638767373420955290.jpg?v=1741140610",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -68,7 +68,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-cellular-silver",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791809-Product-0-I-638767375221077977.jpg?v=1741140823",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -362,7 +362,7 @@
    "price": 2049,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807692-Product-0-I-639080821685148924.jpg?v=1772485447",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -373,7 +373,7 @@
    "price": 2049,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807689-Product-0-I-639080821728788046.jpg?v=1772485445",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -428,7 +428,7 @@
    "price": 2299,
    "wasPrice": 2549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807725-Product-0-I-639080821869485799.jpg?v=1772485446",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -934,7 +934,7 @@
    "price": 2099,
    "wasPrice": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748021-Product-0-I-639080823604045102.jpg?v=1791174801",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -1991,17 +1991,6 @@
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-copilot-ai-pc-12-snapdragon-x-plus-8-core-16gb-512gb-violet",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/805986-Product-0-I-638821709409037281.jpg?v=1746577162",
-   "inStock": true,
-   "brand": "Microsoft"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "749818",
-   "title": "Microsoft Surface Pro Copilot+ AI PC 13\" Snapdragon X Elite 12 Core/16GB/1TB OLED Sapphire (11th Edition)",
-   "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-copilot-ai-pc-13-snapdragon-x-elite-12-core-16gb-1tb-oled-sapphire-11th-edition",
-   "price": 2099,
-   "wasPrice": 2999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/749818-Product-0-I-638518539602921760.jpg?v=1791174800",
    "inStock": true,
    "brand": "Microsoft"
   },
