@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T01:25:38.794Z",
+ "scrapedAt": "2026-12-01T09:07:42.949Z",
  "offers": [
   {
    "retailer": "godfreys",
@@ -10,6 +10,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/31300356.jpg?v=1755746744",
    "inStock": true,
    "brand": "CleanUp"
+  },
+  {
+   "retailer": "godfreys",
+   "sku": "14110139",
+   "title": "i-Vac FlexiVac Hand Vacuum with Blower Function",
+   "url": "https://www.godfreys.com.au/products/i-vac-flexivac-hand-vacuum-with-blower-function",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14110139.jpg?v=1763518794",
+   "inStock": true,
+   "brand": "i-Vac"
   },
   {
    "retailer": "godfreys",
@@ -96,8 +106,7 @@
    "sku": "11500264",
    "title": "Pullman Advance Li-Tek Pro Cordless Dry Vacuum",
    "url": "https://www.godfreys.com.au/products/pullman-advance-li-tek-pro-cordless-dry-vacuum",
-   "price": 799,
-   "wasPrice": 1599,
+   "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11500264-10.jpg?v=1793847445",
    "inStock": true,
    "brand": "Pullman"
@@ -117,8 +126,7 @@
    "sku": "11500265",
    "title": "Pullman Cyclone 15L Wet & Dry Bagless Vacuum with Blower Function",
    "url": "https://www.godfreys.com.au/products/pullman-cyclone-15l-wet-dry-bagless-vacuum",
-   "price": 179,
-   "wasPrice": 229,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11500265-2.jpg?v=1764904674",
    "inStock": true,
    "brand": "Pullman"
@@ -170,7 +178,7 @@
    "url": "https://www.godfreys.com.au/products/sauber-allergy-bagless-vacuum-cleaner",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11120729-4.jpg?v=1778216507",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sauber"
   },
   {
@@ -188,7 +196,8 @@
    "sku": "14110115",
    "title": "Sauber Pro 2-in-1 Handheld & Stick Vacuum",
    "url": "https://www.godfreys.com.au/products/sauber-pro-2-in-1-handheld-stick-vacuum",
-   "price": 199,
+   "price": 99,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14110115-6.jpg?v=1763511235",
    "inStock": true,
    "brand": "Sauber"
@@ -208,8 +217,7 @@
    "sku": "11120842",
    "title": "Sauber Pro Pets Bagless Vacuum Cleaner",
    "url": "https://www.godfreys.com.au/products/sauber-pro-pets-bagless-vacuum-cleaner",
-   "price": 299,
-   "wasPrice": 499,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11120842_Sauber-Pro-Pets-Bagless-Vacuum-Cleaner_1.jpg?v=1729824311",
    "inStock": true,
    "brand": "Sauber"
@@ -229,8 +237,7 @@
    "sku": "11120772",
    "title": "Sauber Smart Bagless Vacuum Cleaner",
    "url": "https://www.godfreys.com.au/products/sauber-smart-bagless-vacuum-cleaner",
-   "price": 179,
-   "wasPrice": 249,
+   "price": 249,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11120772.jpg?v=1778213570",
    "inStock": true,
    "brand": "Sauber"
@@ -270,7 +277,7 @@
    "sku": "14120203",
    "title": "Wertheim Slim Stick Vacuum With Empty Station",
    "url": "https://www.godfreys.com.au/products/wertheim-slim-stick-vacuum-with-empty-station",
-   "price": 349,
+   "price": 249,
    "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14120203.jpg?v=1770355470",
    "inStock": true,
@@ -281,8 +288,7 @@
    "sku": "12300197",
    "title": "Wertheim Trident 3-in-1 Multi Purpose Floor Cleaner Combo. Floor Washer & Stick Vacuum.",
    "url": "https://www.godfreys.com.au/products/wertheim-trident-3-in-1-multi-floors-cleaner",
-   "price": 599,
-   "wasPrice": 1199,
+   "price": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/12300197-17.jpg?v=1770678366",
    "inStock": true,
    "brand": "Wertheim"
@@ -302,8 +308,7 @@
    "sku": "11500266",
    "title": "Work Hero Tradie Wet & Dry Portable Battery Vacuum with Blower Function",
    "url": "https://www.godfreys.com.au/products/work-hero-tradie-wet-dry-portable-vacuum-with-blower-function",
-   "price": 149,
-   "wasPrice": 229,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11500266_3.jpg?v=1781752748",
    "inStock": true,
    "brand": "Work Hero"

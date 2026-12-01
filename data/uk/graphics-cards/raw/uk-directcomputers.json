@@ -1,13 +1,12 @@
 {
- "scrapedAt": "2026-11-30T01:56:25.748Z",
+ "scrapedAt": "2026-12-01T09:37:42.006Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
    "sku": "100-506115",
    "title": "AMD Radeon Pro WX 3200 4 GB GDDR5",
    "url": "https://directcomputers.co.uk/products/radeon-pro-wx-3200-4gb",
-   "price": 172.99,
-   "wasPrice": 173.99,
+   "price": 173.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/206fa56633fe7c3ba2300e0c2137a82a.jpg?v=1781341350",
    "inStock": true
   },
@@ -16,7 +15,7 @@
    "sku": "90YV0LD0-M0NA00",
    "title": "ASUS Dual -RX7600-O8G-EVO AMD Radeon RX 7600 8 GB GDDR6",
    "url": "https://directcomputers.co.uk/products/asus-dual-rx7600-evo-oc-8gb-ddr6-hdmi-3-dp-2715mhz-clock-overclocked",
-   "price": 458.99,
+   "price": 527.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/1d879dd67bab3aac114d67361de45768.jpg?v=1770886944",
    "inStock": true,
    "brand": "ASUS",
@@ -27,7 +26,8 @@
    "sku": "90YV0AT0-M0NA00",
    "title": "ASUS GT1030-SL-2G-BRK NVIDIA GeForce GT 1030 2 GB GDDR5",
    "url": "https://directcomputers.co.uk/products/asus-geforce-gt1030-2gb-ddr5-pcie3-dvi-hdmi-1506mhz-clock-silent-low-profile-bracket-included",
-   "price": 130.99,
+   "price": 129.99,
+   "wasPrice": 130.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a58350f3e7710121c8f84812a5f8d297.jpg?v=1764726515",
    "inStock": true,
    "brand": "ASUS",
@@ -90,6 +90,18 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "GV-N3060GAMING OC-12GD V2",
+   "title": "GIGABYTE GAMING GeForce RTX 3060 OC 12G (rev. 2.0) NVIDIA 12 GB GDDR6",
+   "url": "https://directcomputers.co.uk/products/gpu-nv-3060-gaming-oc-v2-12gb-fan",
+   "price": 300.99,
+   "wasPrice": 494.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ea3738efda87e63da0bbd2a3ac6d1104_67021eba-d412-41d7-95e1-6bb816289e95.jpg?v=1776819002",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N3060GAMING OC-12GD V2"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "GV-R76GAMING OC-8GD",
    "title": "GIGABYTE GAMING Radeon RX 7600 OC 8G AMD 8 GB GDDR6",
    "url": "https://directcomputers.co.uk/products/grgig-r76goc",
@@ -133,6 +145,18 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-N3060WF2OC-12GD V2"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N506TWF2MAX OC-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 Ti WINDFORCE MAX OC 8G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7-graphics-card-4608-cuda-cores-2587-mhz-core-clock-dual-fan-3x-displayports-1x-hdmi-ports",
+   "price": 573.99,
+   "wasPrice": 596.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ef9e0ccb7d2bf19549a10d4720d4312c.jpg?v=1770766139",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N506TWF2MAX OC-8GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -214,6 +238,26 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "GEFORCE RTX 3050 LP E 6G OC",
+   "title": "MSI GEFORCE RTX 3050 LP E 6G OC graphics card NVIDIA 6 GB GDDR6",
+   "url": "https://directcomputers.co.uk/products/msi-rtx-3050-6gb-lp-e-6g-oc-w-lp",
+   "price": 329.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/216154a794c430390c2eaed896c471f6.jpg?v=1773283408",
+   "inStock": true,
+   "mpn": "GEFORCE RTX 3050 LP E 6G OC"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GEFORCE RTX 3050 VENTUS 2X E 6G OC",
+   "title": "MSI VENTUS GeForce RTX 3050 2X E 6G OC NVIDIA 6 GB GDDR6",
+   "url": "https://directcomputers.co.uk/products/msi-rtx-3050-6gb-ventus-2x-e-6g-oc",
+   "price": 321.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/c6d76e03e7ccdfbda3f855507b7ea615.jpg?v=1770893305",
+   "inStock": true,
+   "mpn": "GEFORCE RTX 3050 VENTUS 2X E 6G OC"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "NE63050018JE-1072F",
    "title": "Palit GeForce RTX 3050 StormX 6GB NVIDIA GDDR6",
    "url": "https://directcomputers.co.uk/products/palit-rtx3050-stormx-6gb-ddr6-dvi-hdmi-dp-1470mhz-clock-compact-design",
@@ -290,6 +334,17 @@
    "inStock": true,
    "brand": "PALIT",
    "mpn": "NE75090S19R5-GB2020G"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE7506T019P1-GB2062D",
+   "title": "PALIT RTX5060TI DUAL 8GB",
+   "url": "https://directcomputers.co.uk/products/palit-rtx5060ti-dual-8gb",
+   "price": 615.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/Coming-Soon_c91dfcfa-e9be-4837-8312-7ed013816759.jpg?v=1773498954",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE7506T019P1-GB2062D"
   },
   {
    "retailer": "uk-directcomputers",

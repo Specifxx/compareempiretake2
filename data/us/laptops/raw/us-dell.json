@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T01:41:38.281Z",
+ "scrapedAt": "2026-12-01T09:22:17.920Z",
  "offers": [
   {
    "retailer": "us-dell",
@@ -58,6 +58,16 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "db16250_fixed_20",
+   "brand": "Dell",
+   "title": "Dell 16 Plus Laptop - Intel Core Ultra 7 256V, 16 GB LPDDR5X, 1 TB SSD, 16\" Non Touch QHD+ (2560x1600)",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus16laptopdb16250/db16250_fixed_20",
+   "price": 999.99,
+   "image": "https://i.dell.com/assetlink/img/en/notebook-db16250nt-fpr-bl-gallery-1-dl1ezap-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1032&qlt=100,0&resMode=sharp2&size=1032,804",
+   "inStock": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dell16sds16260",
    "brand": "Dell",
    "title": "Dell 16S Laptop",
@@ -66,16 +76,6 @@
    "image": "https://i.dell.com/assetlink/img/en/laptop-ds16260t-oled-blue-gallery-1-dl111nva-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1010&qlt=100,0&resMode=sharp2&size=1010,804",
    "inStock": true,
    "fromPrice": true
-  },
-  {
-   "retailer": "us-dell",
-   "sku": "ds16260_so_10",
-   "brand": "Dell",
-   "title": "Dell 16S Laptop - Intel Core Ultra 7 355, 16 GB LPDDR5X, 512 GB SSD, 16\" Non Touch QHD+ (2560x1600)",
-   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell16sds16260/ds16260_so_10",
-   "price": 949.99,
-   "image": "https://i.dell.com/assetlink/img/en/laptop-ds16260t-oled-blue-gallery-1-dl111nva-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1010&qlt=100,0&resMode=sharp2&size=1010,804",
-   "inStock": true
   },
   {
    "retailer": "us-dell",
@@ -100,11 +100,21 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "pc14250_so_46",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Laptop - Intel Core 5 120U, 16 GB DDR5, 512 GB SSD, 14\" Non Touch IPS (1920x1200)",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro14laptoppc14250/pc14250_so_46",
+   "price": 1109,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc14250/media-gallery/notebook-dell-pro-pc14250-hd-fhd-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1190&qlt=100,0&resMode=sharp2&size=1190,804",
+   "inStock": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dellpro16laptoppc16250",
    "brand": "Dell",
    "title": "Dell Pro 16 Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro16laptoppc16250",
-   "price": 1119,
+   "price": 1109,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc16250/media-gallery/gray/hd-fhd/notebook-dell-pro-pc16250nt-hd-fhd-scr-copilot-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1333&qlt=100,0&resMode=sharp2&size=1333,804",
    "inStock": true,
    "fromPrice": true
@@ -129,16 +139,6 @@
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-plus/pb16250/media-gallery/notebook-pb16250-nt-c-gy-fpr-mipi-5mp-gallery-20.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1180&qlt=100,0&resMode=sharp2&size=1180,804",
    "inStock": true,
    "fromPrice": true
-  },
-  {
-   "retailer": "us-dell",
-   "sku": "pb16250_so_35",
-   "brand": "Dell",
-   "title": "Dell Pro 16 Plus Laptop - Intel Core Ultra 5 236V, 16 GB LPDDR5X, 512 GB SSD, 16\" Non Touch FHD (1920x1200)",
-   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproplus16laptoppb16250/pb16250_so_35",
-   "price": 1305,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-plus/pb16250/media-gallery/notebook-pb16250-nt-c-gy-fpr-mipi-5mp-gallery-20.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1180&qlt=100,0&resMode=sharp2&size=1180,804",
-   "inStock": true
   },
   {
    "retailer": "us-dell",

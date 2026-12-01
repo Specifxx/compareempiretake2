@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T01:29:21.457Z",
+ "scrapedAt": "2026-12-01T09:11:10.781Z",
  "offers": [
   {
    "retailer": "ple",
@@ -117,7 +117,7 @@
    "url": "https://www.ple.com.au/products/685133/asus-gaming-v16-v3607-16-144hz-ultra-7-240h-rtx-5060-32gb1tb-win-11-notebook",
    "price": 2999,
    "image": "https://plecom.imgix.net/iil-471894-685133.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -688,7 +688,7 @@
    "brand": "Gigabyte",
    "mpn": "AERO X16 1VH93AUC93DH",
    "url": "https://www.ple.com.au/products/687981/gigabyte-aero-x16-1vh-16-165hz-ryzen-7-ai-350-rtx-5060-16gb512gb-win-11-gaming-notebook-lunar-white",
-   "price": 2199,
+   "price": 2299,
    "wasPrice": 2799,
    "image": "https://plecom.imgix.net/iil-484994-687981.jpg?w=600&h=600",
    "inStock": true
@@ -796,18 +796,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "687984",
-   "title": "Gigabyte GAMING A16 (3VH) - 16\" 165Hz, Ryzen 7 260, RTX 5060, 16GB/1TB - Win 11 Gaming Notebook (Black Steel)",
-   "brand": "Gigabyte",
-   "mpn": "GAMING A16 3VHK3AUC94SH",
-   "url": "https://www.ple.com.au/products/687984/gigabyte-gaming-a16-3vh-16-165hz-ryzen-7-260-rtx-5060-16gb1tb-win-11-gaming-notebook-black-steel",
-   "price": 1899,
-   "wasPrice": 2299,
-   "image": "https://plecom.imgix.net/iil-485065-687984.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
    "sku": "687982",
    "title": "Gigabyte GAMING A16 (3VH) - 16\" 165Hz, Ryzen 7 260, RTX 5060, 16GB/512GB - Win 11 Gaming Notebook (Black Steel)",
    "brand": "Gigabyte",
@@ -836,7 +824,7 @@
    "brand": "Gigabyte",
    "mpn": "GAMING A16 5VHP3AU893SH",
    "url": "https://www.ple.com.au/products/685367/gigabyte-gaming-a16-5vh-16-165hz-ryzen-7-170-rtx-5060-16gb512gb-win-11-gaming-notebook",
-   "price": 1699,
+   "price": 1799,
    "wasPrice": 2299,
    "image": "https://plecom.imgix.net/iil-472279-685367.jpg?w=600&h=600",
    "inStock": true
@@ -848,7 +836,8 @@
    "brand": "Gigabyte",
    "mpn": "GAMING A16 CMHI2AU893SH",
    "url": "https://www.ple.com.au/products/689296/gigabyte-gaming-a16-cmh-16-165hz-core-i7-13620h-rtx-4050-16gb512gb-win-11-gaming-notebook-black-steel",
-   "price": 1999,
+   "price": 1749,
+   "wasPrice": 1999,
    "image": "https://plecom.imgix.net/iil-490301-689296.jpg?w=600&h=600",
    "inStock": true
   },
@@ -859,7 +848,8 @@
    "brand": "Gigabyte",
    "mpn": "GAMING A16 CTHI3AU893SH",
    "url": "https://www.ple.com.au/products/689295/gigabyte-gaming-a16-cth-16-165hz-core-i7-13620h-rtx-5050-16gb512gb-win-11-gaming-notebook-black-steel",
-   "price": 2199,
+   "price": 1849,
+   "wasPrice": 2199,
    "image": "https://plecom.imgix.net/iil-490311-689295.jpg?w=600&h=600",
    "inStock": true
   },
@@ -947,7 +937,7 @@
    "brand": "MSI",
    "mpn": "Claw 7 AI+ A2VM-026AU",
    "url": "https://www.ple.com.au/products/677911/msi-claw-7-ai-a2vm-7-120hz-core-ultra-7-258v-32gb512gb-win-11-gaming-handheld",
-   "price": 1349,
+   "price": 1529,
    "wasPrice": 1679,
    "image": "https://plecom.imgix.net/iil-440979-677911.jpg?w=600&h=600",
    "inStock": true
@@ -959,10 +949,20 @@
    "brand": "MSI",
    "mpn": "Claw 8 AI+ A2VM-004AU",
    "url": "https://www.ple.com.au/products/672968/msi-claw-8-ai-a2vm-8-120hz-core-ultra-7-258v-32gb1tb-win-11-gaming-handheld",
-   "price": 1749,
-   "wasPrice": 2099,
+   "price": 2099,
    "image": "https://plecom.imgix.net/iil-420542-672968.jpg?w=600&h=600",
    "inStock": false
+  },
+  {
+   "retailer": "ple",
+   "sku": "688184",
+   "title": "MSI Claw 8 AI+ (A2VM) - 8\" 120Hz, Core Ultra 7 258V, 32GB/1TB - Win 11 Gaming Handheld (Glacier Blue Edition)",
+   "brand": "MSI",
+   "mpn": "Claw 8 AI+ A2VM Glacier Blue Edition-251AU",
+   "url": "https://www.ple.com.au/products/688184/msi-claw-8-ai-a2vm-8-120hz-core-ultra-7-258v-32gb1tb-win-11-gaming-handheld-glacier-blue-edition",
+   "price": 2099,
+   "image": "https://plecom.imgix.net/iil-490188-688184.jpg?w=600&h=600",
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -994,8 +994,7 @@
    "brand": "MSI",
    "mpn": "Crosshair 16 MAX HX E2WGXK-084AU",
    "url": "https://www.ple.com.au/products/688185/msi-crosshair-16-max-hx-e2wgxk-16-165hz-oled-ultra-9-275hx-rtx-5070-16gb1tb-win-11-gaming-notebook",
-   "price": 3499,
-   "wasPrice": 4099,
+   "price": 4099,
    "image": "https://plecom.imgix.net/iil-487075-688185.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1006,8 +1005,7 @@
    "brand": "MSI",
    "mpn": "Crosshair 16 MAX HX E2WGXK-085AU",
    "url": "https://www.ple.com.au/products/688189/msi-crosshair-16-max-hx-e2wgxk-16-oled-165hz-ultra-7-255hx-rtx-5070-16gb1tb-win-11-gaming-notebook",
-   "price": 3299,
-   "wasPrice": 3899,
+   "price": 3899,
    "image": "https://plecom.imgix.net/iil-487943-688189.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1018,8 +1016,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 B13WEKG-1069AU",
    "url": "https://www.ple.com.au/products/682970/msi-cyborg-15-b13w-156-144hz-i5-13420h-rtx-5050-16gb512gb-win-11-gaming-notebook",
-   "price": 1499,
-   "wasPrice": 1999,
+   "price": 1999,
    "image": "https://plecom.imgix.net/iil-462668-682970.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1030,8 +1027,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 C13WEO-628AU",
    "url": "https://www.ple.com.au/products/688175/msi-cyborg-15-c13w-156-144hz-i5-13420h-rtx-5050-16gb512gb-win-11-gaming-notebook",
-   "price": 1899,
-   "wasPrice": 2199,
+   "price": 2199,
    "image": "https://plecom.imgix.net/iil-487180-688175.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1042,8 +1038,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 C13WFO-626AU",
    "url": "https://www.ple.com.au/products/688176/msi-cyborg-15-c13w-156-144hz-i7-13620h-rtx-5060-16gb512gb-win-11-gaming-notebook",
-   "price": 2099,
-   "wasPrice": 2499,
+   "price": 2499,
    "image": "https://plecom.imgix.net/iil-487948-688176.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1054,8 +1049,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 Black Edition A13VEO-2645AU",
    "url": "https://www.ple.com.au/products/688178/msi-cyborg-15-black-edition-a13veo-156-144hz-i5-13420h-rtx-4050-16gb512gb-win-11-gaming-notebook",
-   "price": 1599,
-   "wasPrice": 1899,
+   "price": 1899,
    "image": "https://plecom.imgix.net/iil-487081-688178.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1066,8 +1060,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 Black Edition A13VEO-2644AU",
    "url": "https://www.ple.com.au/products/688179/msi-cyborg-15-black-edition-a13veo-156-144hz-i7-13620h-rtx-4050-16gb512gb-win-11-gaming-notebook",
-   "price": 1699,
-   "wasPrice": 1999,
+   "price": 1999,
    "image": "https://plecom.imgix.net/iil-487185-688179.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1078,8 +1071,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 MAX C2WG-244AU",
    "url": "https://www.ple.com.au/products/688174/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook",
-   "price": 2399,
-   "wasPrice": 2899,
+   "price": 2899,
    "image": "https://plecom.imgix.net/iil-487086-688174.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1090,8 +1082,7 @@
    "brand": "MSI",
    "mpn": "Cyborg 15 MAX C2WG-625AU",
    "url": "https://www.ple.com.au/products/688177/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook",
-   "price": 2399,
-   "wasPrice": 2999,
+   "price": 2999,
    "image": "https://plecom.imgix.net/iil-487953-688177.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1150,7 +1141,7 @@
    "brand": "MSI",
    "mpn": "Modern 16S AI+ G3MG-014AU",
    "url": "https://www.ple.com.au/products/685297/msi-modern-16s-ai-g3m-16-oled-ultra-7-355-16gb512gb-win-11-notebook",
-   "price": 1699,
+   "price": 1899,
    "wasPrice": 2049,
    "image": "https://plecom.imgix.net/iil-473568-685297.jpg?w=600&h=600",
    "inStock": true
@@ -1162,7 +1153,7 @@
    "brand": "MSI",
    "mpn": "Prestige 13 AI+ A3MG-023AU",
    "url": "https://www.ple.com.au/products/688186/msi-prestige-13-ai-a3mg-133-28k-oled-ultra-5-322-32gb1tb-win-11-notebook",
-   "price": 2149,
+   "price": 2249,
    "wasPrice": 2549,
    "image": "https://plecom.imgix.net/iil-487097-688186.jpg?w=600&h=600",
    "inStock": true
@@ -1186,7 +1177,7 @@
    "brand": "MSI",
    "mpn": "Prestige 14 Flip AI+ D3MTG-218AU",
    "url": "https://www.ple.com.au/products/688183/msi-prestige-14-flip-ai-d3mtg-14-fhd-oled-ultra-9-386h-32gb1tb-win-11-notebook",
-   "price": 2599,
+   "price": 2749,
    "wasPrice": 3149,
    "image": "https://plecom.imgix.net/iil-487102-688183.jpg?w=600&h=600",
    "inStock": false
@@ -1198,8 +1189,7 @@
    "brand": "MSI",
    "mpn": "Prestige 16 Flip AI+ C3MTG-243AU",
    "url": "https://www.ple.com.au/products/688188/msi-prestige-16-flip-ai-c3mtg-16-28k-oled-120hz-ultra-9-386h-32gb1tb-win-11-notebook",
-   "price": 2899,
-   "wasPrice": 3349,
+   "price": 3349,
    "image": "https://plecom.imgix.net/iil-487842-688188.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1232,8 +1222,7 @@
    "brand": "MSI",
    "mpn": "Raider 16 MAX HX B2WH-401AU",
    "url": "https://www.ple.com.au/products/688181/msi-raider-16-max-hx-b2wh-16-oled-240hz-ultra-9-290hx-plus-rtx-5070-ti-16gb1tb-win-11-gaming-notebook",
-   "price": 4299,
-   "wasPrice": 4899,
+   "price": 4899,
    "image": "https://plecom.imgix.net/iil-487203-688181.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1244,8 +1233,7 @@
    "brand": "MSI",
    "mpn": "Raider 16 MAX HX B2WI-014AU",
    "url": "https://www.ple.com.au/products/688180/msi-raider-16-max-hx-b2wi-16-oled-240hz-ultra-9-290hx-plus-rtx-5080-32gb2tb-win-11-gaming-notebook",
-   "price": 5599,
-   "wasPrice": 6599,
+   "price": 6599,
    "image": "https://plecom.imgix.net/iil-487207-688180.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1256,8 +1244,7 @@
    "brand": "MSI",
    "mpn": "Raider 16 MAX HX B2WJ-400AU",
    "url": "https://www.ple.com.au/products/688182/msi-raider-16-max-hx-b2wj-16-oled-240hz-ultra-9-290hx-plus-rtx-5090-32gb2tb-win-11-gaming-notebook",
-   "price": 6799,
-   "wasPrice": 7599,
+   "price": 7599,
    "image": "https://plecom.imgix.net/iil-487212-688182.jpg?w=600&h=600",
    "inStock": false
   },

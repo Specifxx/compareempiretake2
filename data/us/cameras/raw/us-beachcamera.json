@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T01:41:13.471Z",
+ "scrapedAt": "2026-12-01T09:21:50.953Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -105,6 +105,17 @@
    "inStock": false,
    "brand": "Canon",
    "mpn": "E65CNEOSR8CCK"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "CNEOSR8MKIIBODY",
+   "title": "Canon EOS R8 Mark II Mirrorless Camera Body",
+   "url": "https://www.beachcamera.com/products/canon-eos-r8-mark-ii-mirrorless-camera-body",
+   "price": 1899,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1216678_1.jpg?v=1789699121",
+   "inStock": true,
+   "brand": "Canon",
+   "mpn": "CNEOSR8MKIIBODY"
   },
   {
    "retailer": "us-beachcamera",
@@ -303,7 +314,7 @@
    "price": 79.95,
    "wasPrice": 93.95,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1167333_1_1205d744-e947-4390-bbe8-67350582f211.jpg?v=1790123873",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm",
    "mpn": "FJMINI13GRN"
   },
@@ -489,7 +500,7 @@
    "sku": "KDFZ45BL",
    "title": "Kodak PIXPRO FZ45 16MP Digital Camera, Blue - FZ45BL",
    "url": "https://www.beachcamera.com/products/kodak-pixpro-fz45-16mp-digital-camera-blue-fz45bl",
-   "price": 109.99,
+   "price": 104.99,
    "wasPrice": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1218054_1.jpg?v=1790613980",
    "inStock": true,
@@ -747,7 +758,7 @@
    "sku": "OMV210041BU000",
    "title": "OM SYSTEM Olympus OM-1 Mark II 12-40mm Pro II Lens Kit - V210041BU000",
    "url": "https://www.beachcamera.com/products/om-system-olympus-om-1-mark-ii-12-40mm-pro-ii-lens-kit-v210041bu000",
-   "price": 2699.99,
+   "price": 2599.99,
    "wasPrice": 2999.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139203_1.jpg?v=1793626500",
    "inStock": true,
@@ -771,7 +782,7 @@
    "sku": "OMV210071BU000",
    "title": "OM SYSTEM Olympus OM-5 Mark II 12-45mm Pro Lens Kit in Black - V210071BU000",
    "url": "https://www.beachcamera.com/products/om-system-olympus-om-5-mark-ii-12-45mm-pro-lens-kit-in-black-v210071bu000",
-   "price": 1449.99,
+   "price": 1349.99,
    "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139238_1.jpg?v=1793626523",
    "inStock": true,
@@ -783,7 +794,7 @@
    "sku": "OMV210071SU000",
    "title": "OM SYSTEM Olympus OM-5 Mark II 12-45mm Pro Lens Kit in Silver - V210071SU000",
    "url": "https://www.beachcamera.com/products/om-system-olympus-om-5-mark-ii-12-45mm-pro-lens-kit-in-silver-v210071su000",
-   "price": 1449.99,
+   "price": 1349.99,
    "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1140270_1.jpg?v=1793626584",
    "inStock": true,
@@ -795,10 +806,10 @@
    "sku": "OMV210070BU000",
    "title": "OM SYSTEM Olympus OM-5 Mark II 20.4MP 4K Digital Camera Body, Black (V210070BU000)",
    "url": "https://www.beachcamera.com/products/om-digital-solutions-om-5-mark-ii-20-4mp-4k-video-digital-camera-body-black-v210070bu000",
-   "price": 1049.99,
+   "price": 949.99,
    "wasPrice": 1199.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139251_1_009c2b8a-27ba-473b-9a01-99ba6a58a847.jpg?v=1790673549",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM SYSTEM",
    "mpn": "OMV210070BU000"
   },
@@ -807,10 +818,10 @@
    "sku": "OMV210070SU000",
    "title": "OM SYSTEM Olympus OM-5 Mark II 20.4MP 4K Digital Camera Body, Silver (V210070SU000)",
    "url": "https://www.beachcamera.com/products/om-digital-solutions-om-5-mark-ii-20-4mp-4k-video-digital-camera-body-silver-v210070su000",
-   "price": 1049.99,
+   "price": 949.99,
    "wasPrice": 1199.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139254_1_80facbf4-718e-47b4-a7c0-5936b8f044d7.jpg?v=1790673557",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM SYSTEM",
    "mpn": "OMV210070SU000"
   },
@@ -900,10 +911,10 @@
    "sku": "E8OMV210050SW000",
    "title": "OM SYSTEMS Olympus OM-3 Mirrorless Micro Four Thirds Lens System Camera + 64GB Memory",
    "url": "https://www.beachcamera.com/products/om-systems-olympus-mirrorless-micro-four-thirds-lens-system-camera-64gb-memory-bundle",
-   "price": 1729,
+   "price": 1629,
    "wasPrice": 2399.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1199026_1.jpg?v=1783035052",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM SYSTEMS",
    "mpn": "E8OMV210050SW000"
   },

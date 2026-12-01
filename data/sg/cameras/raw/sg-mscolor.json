@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T02:10:36.736Z",
+ "scrapedAt": "2026-12-01T09:50:50.344Z",
  "offers": [
   {
    "retailer": "sg-mscolor",
@@ -16,7 +16,8 @@
    "sku": "3909",
    "title": "AKASO V50X Action Camera",
    "url": "https://www.mscolor.com.sg/product/akaso-v50x/",
-   "price": 189,
+   "price": 159,
+   "wasPrice": 189,
    "image": "https://www.mscolor.com.sg/wp-content/uploads/akasov50x.png",
    "inStock": true,
    "brand": "Akaso"
@@ -50,7 +51,7 @@
    "url": "https://www.mscolor.com.sg/product/canon-powershot-sx740hs/",
    "price": 799,
    "image": "https://www.mscolor.com.sg/wp-content/uploads/sx740.webp",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon"
   },
   {
@@ -139,23 +140,12 @@
   },
   {
    "retailer": "sg-mscolor",
-   "sku": "INS360X5",
-   "title": "Insta360 X5 360° Camera",
-   "url": "https://www.mscolor.com.sg/product/insta360-x5/",
-   "price": 769,
-   "image": "https://www.mscolor.com.sg/wp-content/uploads/x5web.png",
-   "inStock": true,
-   "brand": "Insta360",
-   "mpn": "INS360X5"
-  },
-  {
-   "retailer": "sg-mscolor",
    "sku": "3498",
    "title": "Nikon COOLPIX P1100 Digital Camera",
    "url": "https://www.mscolor.com.sg/product/nikon-coolpix-p1100/",
    "price": 1499,
    "wasPrice": 1649,
-   "image": "https://www.mscolor.com.sg/wp-content/uploads/p1100.webp",
+   "image": "https://www.mscolor.com.sg/wp-content/uploads/p1100-1.webp",
    "inStock": true,
    "brand": "Nikon"
   },
@@ -164,9 +154,9 @@
    "sku": "NKP950",
    "title": "Nikon Coolpix P950 Digital Camera",
    "url": "https://www.mscolor.com.sg/product/nikon-coolpix-p950/",
-   "price": 1059,
+   "price": 1038,
    "wasPrice": 1239,
-   "image": "https://www.mscolor.com.sg/wp-content/uploads/p950.webp",
+   "image": "https://www.mscolor.com.sg/wp-content/uploads/p950-1.webp",
    "inStock": true,
    "brand": "Nikon",
    "mpn": "NKP950"
@@ -178,7 +168,7 @@
    "url": "https://www.mscolor.com.sg/product/nikon-z30/",
    "price": 1065,
    "wasPrice": 1309,
-   "image": "https://www.mscolor.com.sg/wp-content/uploads/z30.webp",
+   "image": "https://www.mscolor.com.sg/wp-content/uploads/z30-1.webp",
    "inStock": true,
    "brand": "Nikon",
    "mpn": "NKZ30"
@@ -220,7 +210,7 @@
    "url": "https://www.mscolor.com.sg/product/ricoh-gr4/",
    "price": 1799,
    "image": "https://www.mscolor.com.sg/wp-content/uploads/gr4.webp",
-   "inStock": true,
+   "inStock": false,
    "brand": "Ricoh"
   },
   {

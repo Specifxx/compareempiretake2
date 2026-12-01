@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T01:29:39.096Z",
+ "scrapedAt": "2026-12-01T09:11:30.186Z",
  "offers": [
   {
    "retailer": "ple",
@@ -58,7 +58,7 @@
    "price": 69,
    "wasPrice": 79,
    "image": "https://plecom.imgix.net/iil-330212-658181.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -152,6 +152,17 @@
    "price": 569,
    "wasPrice": 729.95,
    "image": "https://plecom.imgix.net/iil-316027-607563.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "688923",
+   "title": "Razer Mako X - PC Gaming Speakers",
+   "brand": "Razer",
+   "mpn": "RZ05-05790100",
+   "url": "https://www.ple.com.au/products/688923/razer-mako-x-pc-gaming-speakers",
+   "price": 169,
+   "image": "https://plecom.imgix.net/iil-488557-688923.jpg?w=600&h=600",
    "inStock": true
   }
  ]
