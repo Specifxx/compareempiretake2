@@ -14,7 +14,7 @@ const ERRORS: Record<string, string> = {
 const PERKS: { t: string; d: string }[] = [
   { t: "Price alerts that are on at once", d: "Signed in, an alert is live the moment you set it: no confirmation email." },
   { t: "Every alert in one place", d: "See what you're watching and stop any of them with one tap, on any device you sign in on." },
-  { t: "Premium when you want it", d: "No banner ads, 14 days free. Comparing prices stays free for everyone." },
+  { t: "Premium when you want it", d: "14 days free. Comparing prices stays free for everyone." },
 ];
 
 /** Signed out on /account: why it's worth it on the left, the three ways in on the right. Google, Discord or an emailed link; no password. */

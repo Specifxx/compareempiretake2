@@ -12,7 +12,6 @@ const PLANS: Record<Plan, { price: string; per: string; note: string }> = {
 };
 
 const FEATURES = [
-  "No banner ads: the sponsored blocks, the phone ad dock and the deals card",
   "Price alerts that are on the moment you set them (any signed-in account)",
   "Every alert in one place, on every device you sign in on",
   "The same account on our other price comparison sites",
