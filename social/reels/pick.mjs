@@ -101,9 +101,13 @@ export function caption(spec, A) {
   const cta = spec.account === 'rift'
     ? `👉 Tap the link in our bio (${A.bio}) for today's cheapest store on every box, in every game. Free, no sign-up.${st.site?.host ? `\n📍 Every ${st.site.topic} price, every day: ${st.site.host}` : ''}\n➕ Follow @tcgprices.app for a new price check every day.`
     : `👉 Every store compared on ${spec.host}: tap the link in our bio.`;
+  // Cardboard Hero (CA) code, issued 2026-11-24, 5% off, sale items excluded; the owner wants it seen (2026-12-01).
+  // Stops on its own on 2026-12-24, the re-check date, so a lapsed code is never promoted.
+  const codeLine = spec.account === 'rift' && Date.now() < Date.UTC(2026, 11, 24)
+    ? '\n🍁 #ad Canada: 5% off at Cardboard Hero with code COMPEMP5 (sale items excluded; we earn a commission).' : '';
   const ask = spec.account === 'rift' ? '💬 Which game or box should we price next? Comment it.' : '💬 What should we compare next? Comment it.';
   const tags = spec.account === 'rift' ? `${st.tags || ''} ${tcg.BRAND.tags}`.trim().split(' ').filter((t, i, a) => a.indexOf(t) === i).join(' ') : `${st.tags || ''} ${empire.BRAND.tags}`.trim();
-  return `${hook}\n${st.sub.replace(/\.$/, "")}:\n\n${st.captionLines.join('\n')}\n\n${cta}\n${ask}\n\nChecked ${spec.dateLabel} (${st.basis}), before shipping; prices move fast.\n\n${tags}`;
+  return `${hook}\n${st.sub.replace(/\.$/, "")}:\n\n${st.captionLines.join('\n')}\n\n${cta}${codeLine}\n${ask}\n\nChecked ${spec.dateLabel} (${st.basis}), before shipping; prices move fast.\n\n${tags}`;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();
