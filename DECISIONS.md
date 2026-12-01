@@ -2820,3 +2820,9 @@ watch adds it as a site's OfferEvent or a new BF_MODE once it is published.
 ## 2026-12-01 — Premium keeps the ads (owner)
 
 The owner found that "no ads" was a Premium perk while most new accounts were on a free pass or the free week, so those visitors saw no eBay or TCGplayer links at all. Those ads are useful to a buyer and are the sites' income, so **members see every ad**. The `data-adfree` flag is never set now (the boot script is empty, the sync only clears a leftover one) and every "no banner ads" / "ad-free" line is gone from the Premium copy. The pop-up rules still hold: one a visit, never while typing, no eBay or Amazon in pop-ups.
+
+## 2026-12-01: The sale bar's paid link is its button
+
+Owner (1 Dec): "make the see the deals underlined and the ad the actual button for all sites". The partner link (eBay Daily Deals or
+TCGplayer's standing offer) is the yellow pill with its "Ad" label inside; our own deals page is an underlined link. Released urgently on the
+owner's go (decision card, 1 Dec 07:36 UTC).
