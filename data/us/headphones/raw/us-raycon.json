@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:26:09.379Z",
+ "scrapedAt": "2026-12-02T16:07:47.504Z",
  "offers": [
   {
    "retailer": "us-raycon",
@@ -195,7 +195,7 @@
    "url": "https://rayconglobal.com/products/bone-conduction-headphones?variant=42263834132503",
    "price": 99.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/bc-blue.png?v=1771337956",
-   "inStock": true,
+   "inStock": false,
    "brand": "Raycon",
    "mpn": "RBB842-24E-BLU"
   },
@@ -531,8 +531,19 @@
   },
   {
    "retailer": "us-raycon",
-   "sku": "RBE745-26E-PUR",
+   "sku": "RBE745-27E-PUR",
    "title": "Fitness Earbuds Blush Violet",
+   "url": "https://rayconglobal.com/products/the-fitness-earbuds?variant=46290465619991",
+   "price": 119.98,
+   "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E45_PUR_IMG1.png?v=1792510882",
+   "inStock": true,
+   "brand": "Raycon",
+   "mpn": "RBE745-27E-PUR"
+  },
+  {
+   "retailer": "us-raycon",
+   "sku": "RBE745-26E-PUR",
+   "title": "Fitness Earbuds Blush Violet 26E",
    "url": "https://rayconglobal.com/products/the-fitness-earbuds?variant=45782828679191",
    "price": 119.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E45_PUR_IMG1.png?v=1792510882",
@@ -690,7 +701,7 @@
    "url": "https://rayconglobal.com/products/pro-earbuds?variant=40665939640343",
    "price": 149.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E95-blue.png?v=1769610348",
-   "inStock": false,
+   "inStock": true,
    "brand": "Raycon",
    "mpn": "RBE795-23E-BLU"
   },
@@ -701,7 +712,7 @@
    "url": "https://rayconglobal.com/products/pro-earbuds?variant=42602529259543",
    "price": 149.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E95-purple.png?v=1769610348",
-   "inStock": false,
+   "inStock": true,
    "brand": "Raycon",
    "mpn": "RBE795-23E-PUR"
   },
@@ -712,7 +723,7 @@
    "url": "https://rayconglobal.com/products/pro-earbuds?variant=40665917456407",
    "price": 149.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E95-black.png?v=1769610348",
-   "inStock": false,
+   "inStock": true,
    "brand": "Raycon",
    "mpn": "RBE795-23E-BLA"
   },
@@ -723,7 +734,7 @@
    "url": "https://rayconglobal.com/products/pro-earbuds?variant=42602528243735",
    "price": 149.98,
    "image": "https://cdn.shopify.com/s/files/1/2404/0041/files/E95-silver.png?v=1769610348",
-   "inStock": false,
+   "inStock": true,
    "brand": "Raycon",
    "mpn": "RBE795-23E-SIL"
   },

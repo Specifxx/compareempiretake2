@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:10:42.819Z",
+ "scrapedAt": "2026-12-02T15:47:46.728Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -214,7 +214,7 @@
    "url": "https://www.mwave.com.au/products/asus-expertbook-b3-16-wuxga-laptop-ultra-7255h-16gb-ram-512gb-ssd-windows-11-pro-1yr-onsite-ac91872",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_expertbook_b3_16_wuxga_laptop_ultra_7255h_16gb_512gb_w11p_ac91872_99768.jpg?v=1787800084",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -234,7 +234,7 @@
    "url": "https://www.mwave.com.au/products/asus-expertbook-b3-16-wuxga-laptop-ultra-7255h-32gb-512gb-w11p-ac91874",
    "price": 2249,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_expertbook_b3_16_wuxga_laptop_ultra_7255h_32gb_512gb_w11p_ac91874_23828.jpg?v=1787744793",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -264,7 +264,7 @@
    "url": "https://www.mwave.com.au/products/asus-expertbook-b9-14-wqxga-ai-laptop-intel-core-ultra-x7-358h-32gb-512gb-w11p-jet-fog-ac97336",
    "price": 4301.58,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_expertbook_b9_14_wqxga_ai_laptop_intel_core_ultra_x7_358h_32gb_512gb_w11p_jet_fog_ac97336_51595.jpg?v=1787795368",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -274,7 +274,7 @@
    "url": "https://www.mwave.com.au/products/asus-expertbook-b9-14-wqxga-ai-laptop-intel-core-ultra-x7-358h-32gb-512gb-w11p-morn-grey-ac97337",
    "price": 4154.56,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_expertbook_b9_14_wqxga_ai_laptop_intel_core_ultra_x7_358h_32gb_512gb_w11p_morn_grey_ac97337_28485.jpg?v=1787795365",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -932,7 +932,7 @@
    "url": "https://www.mwave.com.au/products/asus-zenbook-14-3k-oled-120hz-ai-laptop-ryzen-ai-7-350-16gb-512gb-w11h-ac98737",
    "price": 2651.68,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gxwno3cp6ltbff89.jpg?v=1790123271",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -2306,16 +2306,6 @@
   },
   {
    "retailer": "mwave",
-   "sku": "AC87885",
-   "title": "Gigabyte Gaming A16 16\" 165Hz WQXGA Laptop i7 13620H 16GB 1TB RTX5070 W11H",
-   "url": "https://www.mwave.com.au/products/gigabyte-gaming-a16-16-165hz-wqxga-laptop-i7-13620h-16gb-1tb-rtx5070-w11h-ac87885",
-   "price": 2199,
-   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_gaming_a16_16_165hz_wqxga_laptop_i7_13620h_16gb_1tb_rtx5070_w11h_ac87885_6661.jpg?v=1787745847",
-   "inStock": true,
-   "brand": "Gigabyte"
-  },
-  {
-   "retailer": "mwave",
    "sku": "AD00127",
    "title": "Gigabyte GAMING A16 16\" 165Hz WUXGA Gaming Laptop Ryzen 7 260 16GB 512GB RTX5050 W11H",
    "url": "https://www.mwave.com.au/products/gigabyte-gaming-a16-16-165hz-wuxga-gaming-laptop-ryzen-7-260-16gb-512gb-rtx5050-w11h-ad00127",
@@ -2331,6 +2321,16 @@
    "url": "https://www.mwave.com.au/products/gigabyte-gaming-a16-16-165hz-wuxga-gaming-laptop-ryzen-7-260-16gb-512gb-rtx5060-w11h-ad00128",
    "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_gaming_a16_16_165hz_wuxga_gaming_laptop_ryzen_7_260_16gb_512gb_rtx5060_w11h_ad00128_48095.jpg?v=1790126470",
+   "inStock": false,
+   "brand": "Gigabyte"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "AC87885",
+   "title": "Gigabyte Gaming A16 16\" 165Hz WUXGA Laptop i7 13620H 16GB 1TB RTX5070 W11H",
+   "url": "https://www.mwave.com.au/products/gigabyte-gaming-a16-16-165hz-wuxga-laptop-i7-13620h-16gb-1tb-rtx5070-w11h-ac87885",
+   "price": 2199,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_gaming_a16_16_165hz_wqxga_laptop_i7_13620h_16gb_1tb_rtx5070_w11h_ac87885_6661.jpg?v=1787745847",
    "inStock": true,
    "brand": "Gigabyte"
   },
@@ -2451,7 +2451,7 @@
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-lte-4g-w11-pro-ac85275",
    "price": 2959.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC85275_2.png?v=1790212552",
-   "inStock": true,
+   "inStock": false,
    "brand": "Hp"
   },
   {
@@ -2471,7 +2471,7 @@
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85274",
    "price": 2947.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85274_67462.jpg?v=1787785619",
-   "inStock": true,
+   "inStock": false,
    "brand": "Hp"
   },
   {
@@ -4279,7 +4279,7 @@
    "url": "https://www.mwave.com.au/products/hp-zbook-fury-g1i-18-wqxga-ai-laptop-ultra-7255hx-32gb-1tb-rtx-2000-w11p-ac94473",
    "price": 6699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_fury_g1i_18_wqxga_ai_laptop_ultra_7255hx_32gb_1tb_rtx_2000_w11p_ac94473_53079.jpg?v=1787796992",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hp"
   },
   {
@@ -4439,7 +4439,7 @@
    "url": "https://www.mwave.com.au/products/hp-zbook-x-g2i-16-wuxga-ai-laptop-intel-core-ultra-9-386h-32gb-1tb-rtx-pro-2000-w11p-ts-ac98400",
    "price": 6999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_x_g2i_16_wuxga_ai_laptop_intel_core_ultra_9_386h_32gb_1tb_rtx_pro_2000_w11p_ts_ac98400_37106.jpg?v=1787746187",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hp"
   },
   {
@@ -4487,7 +4487,7 @@
    "sku": "AC87903",
    "title": "Infinity Cobra 16\" 180Hz WQXGA AI Gaming Laptop Ryzen 5 AI 7 350 16GB 1TB RTX5070P W11H",
    "url": "https://www.mwave.com.au/products/infinity-cobra-16-180hz-wqxga-ai-gaming-laptop-ryzen-5-ai-7-350-16gb-1tb-rtx5070p-w11h-ac87903",
-   "price": 2898.21,
+   "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/infinity_cobra_16_180hz_wqxga_ai_gaming_laptop_ryzen_5_ai_7_350_16gb_1tb_rtx5070p_w11h_ac87903_8188.jpg?v=1787797055",
    "inStock": true,
    "brand": "Infinity"
@@ -4497,7 +4497,7 @@
    "sku": "AC87905",
    "title": "Infinity Cobra 16\" 180Hz WQXGA Gaming Laptop Ryzen 9 8940HX 16GB 1TB RTX5060P W11H",
    "url": "https://www.mwave.com.au/products/infinity-cobra-16-180hz-wqxga-gaming-laptop-ryzen-9-8940hx-16gb-1tb-rtx5060p-w11h-ac87905",
-   "price": 2636.53,
+   "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/infinity_cobra_16_180hz_wqxga_gaming_laptop_ryzen_9_8940hx_16gb_1tb_rtx5060p_w11h_ac87905_78847.jpg?v=1787797056",
    "inStock": true,
    "brand": "Infinity"
@@ -4507,7 +4507,7 @@
    "sku": "AC87904",
    "title": "Infinity Cobra 16\" 180Hz WQXGA Gaming Laptop Ryzen 9 8940HX 16GB 1TB RTX5070P W11H",
    "url": "https://www.mwave.com.au/products/infinity-cobra-16-180hz-wqxga-gaming-laptop-ryzen-9-8940hx-16gb-1tb-rtx5070p-w11h-ac87904",
-   "price": 2898.21,
+   "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/infinity_cobra_16_180hz_wqxga_gaming_laptop_ryzen_9_8940hx_16gb_1tb_rtx5070p_w11h_ac87904_88350.jpg?v=1787797058",
    "inStock": false,
    "brand": "Infinity"
@@ -4517,7 +4517,7 @@
    "sku": "AC87907",
    "title": "Infinity Fox 16\" 180Hz WUXGA Gaming Laptop Ryzen 7 H255 16GB 1TB RTX5060P W11H",
    "url": "https://www.mwave.com.au/products/infinity-fox-16-180hz-wuxga-gaming-laptop-ryzen-7-h255-16gb-1tb-rtx5060p-w11h-ac87907",
-   "price": 2246.32,
+   "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/infinity_fox_16_180hz_wuxga_gaming_laptop_ryzen_7_h255_16gb_1tb_rtx5060p_w11h_ac87907_56743.jpg?v=1787797059",
    "inStock": true,
    "brand": "Infinity"
@@ -4527,7 +4527,7 @@
    "sku": "AC83263",
    "title": "Infinity W16 Series 16\" 300Hz QHD+ Gaming Laptop i9-13900HX 16GB 1TB RTX5070Ti W11H",
    "url": "https://www.mwave.com.au/products/infinity-w16-series-16-300hz-qhd-gaming-laptop-i913900hx-16gb-1tb-rtx5070ti-w11h-ac83263",
-   "price": 3863.89,
+   "price": 3999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/infinity_w16_series_16_300hz_qhd_gaming_laptop_i913900hx_16gb_1tb_rtx5070ti_w11h_ac83263_88092.jpg?v=1787785842",
    "inStock": true,
    "brand": "Infinity"
@@ -4919,7 +4919,7 @@
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-t14s-g6-14-wuxga-ai-laptop-ryzen-ai-7350-32gb-512gb-w11-pro-touch-ac92736",
    "price": 3618.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_t14s_g6_14_wuxga_laptop_ryzen_7_32gb_512gb_w11_pro_touch_ac92736_16850.jpg?v=1787786191",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -5229,7 +5229,7 @@
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-7-138-core-ultra-5-16gb-512gb-w11p-commercial-black-copilot-pc-ac84527",
    "price": 3029,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/surface_laptop_7_for_education_138_core_ultra_5_16gb_512gb_w11p_black_copilot_pc_ac84527_47415.jpg?v=1787797662",
-   "inStock": false,
+   "inStock": true,
    "brand": "Microsoft"
   },
   {
@@ -5259,7 +5259,7 @@
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-7-138-core-ultra-7-16gb-256gb-w11p-commercial-black-copilot-pc-ac84532",
    "price": 3209,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/surface_laptop_7_for_education_138_core_ultra_7_16gb_256gb_w11p_black_copilot_pc_ac84532_17300.jpg?v=1787797661",
-   "inStock": false,
+   "inStock": true,
    "brand": "Microsoft"
   },
   {
@@ -5717,7 +5717,7 @@
    "sku": "AC98178",
    "title": "MSI Cyborg 15 15.6\" 144Hz Gaming Laptop Intel Core i7-13620H 16GB 512GB RTX 5060 W11H Wi-Fi 6E",
    "url": "https://www.mwave.com.au/products/msi-cyborg-15-156-144hz-gaming-laptop-intel-core-i713620h-16gb-512gb-rtx-5060-w11h-wifi-6e-ac98178",
-   "price": 1799,
+   "price": 2202.32,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_cyborg_15_156_144hz_gaming_laptop_intel_core_i713620h_16gb_512gb_rtx_5060_w11h_wifi_6e_ac98178_5448.jpg?v=1787797735",
    "inStock": false,
    "brand": "MSI"
@@ -5727,7 +5727,7 @@
    "sku": "AC97554",
    "title": "MSI Cyborg 15 15.6\" FHD Gaming Laptop - i5-13420H 16GB 512GB RTX5050 W11H",
    "url": "https://www.mwave.com.au/products/msi-cyborg-15-156-fhd-gaming-laptop-i513420h-16gb-512gb-rtx5050-w11h-ac97554",
-   "price": 1499,
+   "price": 1915.16,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_cyborg_15_156_fhd_gaming_laptop_i513420h_16gb_512gb_rtx5050_w11h_ac97554_65220.jpg?v=1787797733",
    "inStock": false,
    "brand": "MSI"
@@ -5767,7 +5767,7 @@
    "sku": "AC95756",
    "title": "MSI Modern 14 F1MG 14\" FHD IPS Laptop - Core 7-150U 16GB 512GB W11H - Platinum Gray",
    "url": "https://www.mwave.com.au/products/msi-modern-14-f1mg-14-fhd-ips-laptop-core-7150u-16gb-512gb-w11h-platinum-gray-ac95756",
-   "price": 1049,
+   "price": 1174.11,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_modern_14_f1mg_14_fhd_ips_laptop_core_7150u_16gb_512gb_w11h_platinum_gray_ac95756_94325.jpg?v=1787797770",
    "inStock": false,
    "brand": "MSI"
@@ -5844,16 +5844,6 @@
   },
   {
    "retailer": "mwave",
-   "sku": "165573",
-   "title": "MSI Prestige 13 AI+ Evo 13.3\" 2.8K OLED AI Laptop - Core Ultra 7-258V 32GB 1TB W11H",
-   "url": "https://www.mwave.com.au/products/msi-prestige-13-ai-evo-133-28k-oled-ai-laptop-core-ultra-7258v-32gb-1tb-w11h-ac98411",
-   "price": 1861.05,
-   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_prestige_13_ai_evo_133_28k_oled_ai_laptop_core_ultra_7258v_32gb_1tb_w11h_ac98411_90372.jpg?v=1787748850",
-   "inStock": false,
-   "brand": "MSI"
-  },
-  {
-   "retailer": "mwave",
    "sku": "AC94953",
    "title": "MSI Prestige 14 AI+ 14\" FHD+ AI Laptop - Core Ultra 7-355 32GB 512GB W11H",
    "url": "https://www.mwave.com.au/products/msi-prestige-14-ai-14-fhd-ai-laptop-core-ultra-7355-32gb-512gb-w11h-ac94953",
@@ -5867,7 +5857,7 @@
    "sku": "AC98647",
    "title": "MSI Prestige 14 AI+ Evo 14\" 144hz FHD+ Laptop Intel Core Ultra 5 226V 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/msi-prestige-14-ai-evo-14-144hz-fhd-laptop-intel-core-ultra-5-226v-16gb-512gb-w11p-ac98647",
-   "price": 1549,
+   "price": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_prestige_14_ai_evo_14_144hz_fhd_laptop_intel_core_ultra_5_226v_16gb_512gb_w11p_ac98647_60653.jpg?v=1787797785",
    "inStock": true,
    "brand": "MSI"
@@ -5887,7 +5877,7 @@
    "sku": "AC98646",
    "title": "MSI Prestige 16 AI+ Evo 16\" UHD+ Laptop Intel Core Ultra 5 226V 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/msi-prestige-16-ai-evo-16-uhd-laptop-intel-core-ultra-5-226v-16gb-512gb-w11p-ac98646",
-   "price": 1899,
+   "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_prestige_16_ai_evo_16_uhd_laptop_intel_core_ultra_5_226v_16gb_512gb_w11p_ac98646_20346.jpg?v=1787746840",
    "inStock": false,
    "brand": "MSI"
@@ -5897,7 +5887,7 @@
    "sku": "AD00461",
    "title": "MSI Prestige 16 Flip AI+ 16\" 120Hz 2.8K Laptop Intel Core Ultra 9 386H 32GB 1TB Intel Graphics W11H TS",
    "url": "https://www.mwave.com.au/products/msi-prestige-16-flip-ai-16-120hz-28k-laptop-intel-core-ultra-9-386h-32gb-1tb-intel-graphics-w11h-ts-ad00461",
-   "price": 2899,
+   "price": 3349,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_prestige_16_flip_ai_16_120hz_28k_laptop_intel_core_ultra_9_386h_32gb_1tb_intel_graphics_w11h_ts_ad00461_67678.jpg?v=1790126477",
    "inStock": false,
    "brand": "MSI"
@@ -5907,7 +5897,7 @@
    "sku": "AC97552",
    "title": "MSI Raider 16 Max HX 16\" QHD+ OLED AI Laptop - Ultra 9-290HX Plus 32GB 2TB RTX5080 W11P",
    "url": "https://www.mwave.com.au/products/msi-raider-16-max-hx-16-qhd-oled-ai-laptop-ultra-9290hx-plus-32gb-2tb-rtx5080-w11p-ac97552",
-   "price": 5599,
+   "price": 6321.15,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_raider_16_max_hx_16_qhd_oled_ai_laptop_ultra_9290hx_plus_32gb_2tb_rtx5080_w11p_ac97552_13457.jpg?v=1787797806",
    "inStock": true,
    "brand": "MSI"
@@ -5927,7 +5917,7 @@
    "sku": "AC97553",
    "title": "MSI Stealth 16 AI+ 16\" QHD+ OLED AI Laptop - Ultra 9-386H 32GB 1TB RTX5080 W11P",
    "url": "https://www.mwave.com.au/products/msi-stealth-16-ai-16-qhd-oled-ai-laptop-ultra-9386h-32gb-1tb-rtx5080-w11p-ac97553",
-   "price": 5499,
+   "price": 6129.57,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_stealth_16_ai_16_qhd_oled_ai_laptop_ultra_9386h_32gb_1tb_rtx5080_w11p_ac97553_28252.jpg?v=1787797802",
    "inStock": true,
    "brand": "MSI"
@@ -5977,7 +5967,7 @@
    "sku": "169842",
    "title": "MSI Venture A16 AI+ A3HMG 16\" 2K OLED Laptop with AMD AI R7-350, 16GB, 512GB SSD",
    "url": "https://www.mwave.com.au/products/msi-venture-a16-16-120hz-2k-oled-ai-laptop-ryzen-7-350-16gb-512gb-w11h-ac82598",
-   "price": 1699,
+   "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_venture_a16_16_120hz_2k_oled_ai_laptop_ryzen_7_350_16gb_512gb_w11h_ac82598_23188.jpg?v=1787800588",
    "inStock": false,
    "brand": "MSI"

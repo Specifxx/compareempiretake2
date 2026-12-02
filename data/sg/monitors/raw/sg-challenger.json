@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:50:58.446Z",
+ "scrapedAt": "2026-12-02T16:33:04.013Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -18,7 +18,7 @@
    "url": "https://www.challenger.sg/products/e-asus-mb16fc-j-wuxga-16-portable-monitor-bk",
    "price": 209,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/MB16FC-J_0.jpg?v=1792463427",
-   "inStock": false,
+   "inStock": true,
    "brand": "ASUS"
   },
   {
@@ -728,7 +728,7 @@
   {
    "retailer": "sg-challenger",
    "sku": "0199291464605",
-   "title": "Asus TUF Gaming VG249QM5F 27\" FHD IPS Gaming Monitor",
+   "title": "Asus TUF Gaming VG249QM5F 24\" FHD IPS Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-vg249qm5f-fhd-27-gaming-monitor-bk",
    "price": 179,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/VG249QM5F_1.jpg?v=1787904026",
@@ -935,7 +935,7 @@
    "price": 139,
    "wasPrice": 169,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Lenovo_Legion_24-10_Front_Spec_Icons.png?v=1787216642",
-   "inStock": true,
+   "inStock": false,
    "brand": "LENOVO"
   },
   {
@@ -944,7 +944,7 @@
    "title": "Lenovo Legion 27-10 68C5GAC4MY - 27\" FHD IPS 240Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lenovo-legion-27-10-68c5gac4my-27-ips-fhd-240hz-monitor",
    "price": 179,
-   "wasPrice": 199,
+   "wasPrice": 209,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Lenovo_Legion_27-10_Front_Spec_Icons.jpg?v=1787216566",
    "inStock": true,
    "brand": "LENOVO"
@@ -954,7 +954,7 @@
    "sku": "0199273710874",
    "title": "Lenovo LOQ 27-10 68F2GACBMY - 27\" FHD IPS 200Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lenovo-68f2gacbmy-fhd-loq-27-10-27-monitor-gy",
-   "price": 159,
+   "price": 169,
    "wasPrice": 189,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/LenovoLOQ27-10_Monitor.jpg?v=1789527858",
    "inStock": true,
@@ -1025,7 +1025,7 @@
    "sku": "8806096867716",
    "title": "LG UltraGear 27G411B-B - 27\" FHD IPS 144Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lg-27g411b-b-27-fhd-gaming-monitor",
-   "price": 169,
+   "price": 179,
    "wasPrice": 209,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/monitor-ultragear-27g411b-infill-logo-2026-vpp-png-00.jpg?v=1780385038",
    "inStock": true
@@ -1275,8 +1275,7 @@
    "sku": "8721038005318",
    "title": "Philips Evnia 24M2N3200FQ 24\" FHD 200Hz Fast IPS Gaming Monitor",
    "url": "https://www.challenger.sg/products/philips-evnia-24m2n3200fq-24-fhd-200hz-fast-ips-gaming-monitor",
-   "price": 149,
-   "wasPrice": 179,
+   "price": 179,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8721038005318_uHLxRmN5s0nKG5eucXkgbrXvvqEXkd6DryMVdjgz.jpg?v=1757498478",
    "inStock": true,
    "brand": "PHILIPS"
@@ -1426,8 +1425,7 @@
    "sku": "8806095804958",
    "title": "Samsung 24\" Essential S3 Monitor",
    "url": "https://www.challenger.sg/products/samsung-ls24d300gaexxs-24-essential-s3-s30gd-monitor",
-   "price": 159,
-   "wasPrice": 168,
+   "price": 168,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806095804958_4D1BMeyZ8JbDriS4Ee6kKGEHx1XGBJ1wtxJql3hD.jpg?v=1754994287",
    "inStock": true,
    "brand": "SAMSUNG"
@@ -1437,7 +1435,7 @@
    "sku": "8806095804965",
    "title": "Samsung 27\" Essential S3 Monitor",
    "url": "https://www.challenger.sg/products/samsung-ls27d300gaexxs-27-essential-monitor",
-   "price": 219,
+   "price": 168,
    "wasPrice": 228,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/S30GD_001_Front_Black.jpg?v=1763951640",
    "inStock": true,
@@ -1451,7 +1449,7 @@
    "price": 328,
    "wasPrice": 528,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/G50F_016_Front2_Black.jpg?v=1763104261",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -1459,8 +1457,7 @@
    "sku": "8806095545363",
    "title": "Samsung 27\" Flat Viewfinity S6 Monitor",
    "url": "https://www.challenger.sg/products/samsung-27-inch-flat-viewfinity-s6-monitor",
-   "price": 348,
-   "wasPrice": 568,
+   "price": 568,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806095545363_fDe2vyYit1urTHeSslbEr7K5wbIFikv34lZTBzvp.jpg?v=1761113723",
    "inStock": true,
    "brand": "SAMSUNG"
@@ -1484,7 +1481,7 @@
    "price": 748,
    "wasPrice": 1688,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806097599432_C7FTQnqgOx2Ag6kQXPstS206wrbOWPSGjojQhhsm.jpg?v=1755896219",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -1503,10 +1500,9 @@
    "sku": "8806099174323",
    "title": "Samsung 27\" Viewfinity S8 UHD Monitor",
    "url": "https://www.challenger.sg/products/samsung-ls27h800uaexxs-s8-27-uhd-monitor",
-   "price": 388,
-   "wasPrice": 598,
+   "price": 598,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/S80UH_001.jpg?v=1782365400",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {

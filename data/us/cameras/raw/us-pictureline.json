@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:25:56.387Z",
+ "scrapedAt": "2026-12-02T16:07:28.206Z",
  "offers": [
   {
    "retailer": "us-pictureline",
@@ -313,7 +313,7 @@
    "url": "https://www.pictureline.com/products/canon-powershot-elph-360-hs-a-camera-black",
    "price": 379.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Canon-PowerShot-ELPH-360-HS-A-Camera-Black-1.jpg?v=1757365395",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "7280C001"
   },
@@ -777,6 +777,26 @@
   },
   {
    "retailer": "us-pictureline",
+   "sku": "16986866",
+   "title": "Fujifilm X-T6 Digital Camera Body (Black)",
+   "url": "https://www.pictureline.com/products/fujifilm-x-t6-digital-camera-body-black",
+   "price": 2099.95,
+   "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/fujifilm-x-t6-digital-camera-body-black-front.jpg?v=1796147973",
+   "inStock": true,
+   "brand": "Fujifilm"
+  },
+  {
+   "retailer": "us-pictureline",
+   "sku": "16986878",
+   "title": "Fujifilm X-T6 Digital Camera Body (Silver)",
+   "url": "https://www.pictureline.com/products/fujifilm-x-t6-digital-camera-body-silver",
+   "price": 2099.95,
+   "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/fujifilm-x-t6-digital-camera-body-silver-front.jpg?v=1796081300",
+   "inStock": true,
+   "brand": "Fujifilm"
+  },
+  {
+   "retailer": "us-pictureline",
    "sku": "16953924",
    "title": "Fujifilm X100VI Digital Camera (Black)",
    "url": "https://www.pictureline.com/products/fujifilm-x100vi-digital-camera-black-1",
@@ -1166,8 +1186,7 @@
    "sku": "LEICAHIST-DLX",
    "title": "Leica: An Illustrated History Volumes 1 & 2 (Deluxe Limited Edition)",
    "url": "https://www.pictureline.com/products/leica-an-illustrated-history-volumes-1-2-deluxe-limited-edition",
-   "price": 399.95,
-   "wasPrice": 599.95,
+   "price": 357.15,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Leica-An-Illustrated-History-Volumes-1-2-Deluxe-Limited-Edition-1.jpg?v=1757544245",
    "inStock": true,
    "brand": "Leica"
@@ -1412,8 +1431,7 @@
    "sku": "BCC-L-BK-3",
    "title": "Peak Design Camera Cube v2 Large",
    "url": "https://www.pictureline.com/products/peak-design-camera-cube-v2-large",
-   "price": 95.95,
-   "wasPrice": 119.95,
+   "price": 119.95,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Camera-Cube-v2-Large-1.jpg?v=1699549572",
    "inStock": true,
    "brand": "Peak Design",
@@ -1424,8 +1442,7 @@
    "sku": "BCC-M-BK-3",
    "title": "Peak Design Camera Cube v2 Medium",
    "url": "https://www.pictureline.com/products/peak-design-camera-cube-v2-medium",
-   "price": 79.95,
-   "wasPrice": 99.95,
+   "price": 99.95,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Camera-Cube-v2-Medium-1.jpg?v=1699550801",
    "inStock": true,
    "brand": "Peak Design",
@@ -1447,8 +1464,7 @@
    "sku": "BCC-XL-BK-3",
    "title": "Peak Design Camera Cube v2 X-Large",
    "url": "https://www.pictureline.com/products/peak-design-camera-cube-v2-x-large",
-   "price": 111.95,
-   "wasPrice": 139.95,
+   "price": 139.95,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Peak-Design-Camera-Cube-v2-X-Large-1.jpg?v=1750278318",
    "inStock": true,
    "brand": "Peak Design",
@@ -1527,7 +1543,7 @@
   },
   {
    "retailer": "us-pictureline",
-   "sku": "ILCE-7CM2/B",
+   "sku": "ILCE7CM2B",
    "title": "Sony a7C II Mirrorless Camera (Black)",
    "url": "https://www.pictureline.com/products/sony-a7c-ii-mirrorless-camera-black",
    "price": 2098,
@@ -1535,7 +1551,7 @@
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/a7C-II-Mirrorless-Camera-Black-1.jpg?v=1704236506",
    "inStock": true,
    "brand": "Sony",
-   "mpn": "ILCE-7CM2/B"
+   "mpn": "ILCE7CM2B"
   },
   {
    "retailer": "us-pictureline",

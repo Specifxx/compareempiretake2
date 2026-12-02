@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:37:42.006Z",
+ "scrapedAt": "2026-12-02T16:19:05.808Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
@@ -152,6 +152,18 @@
    "inStock": true,
    "brand": "D-LINK",
    "mpn": "DBR-600-P/B"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "V2767AX-K",
+   "title": "DrayTek 2767ax VDSL 2.5G + AX3000 wireless router Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) White",
+   "url": "https://directcomputers.co.uk/products/draytek-vigor2767ax-35b-router",
+   "price": 245.99,
+   "wasPrice": 251.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/6b3eac725ac33ed4e044d67234eeb8eb_b01d2781-6588-4c3a-8860-16c03e75125f.jpg?v=1781280940",
+   "inStock": true,
+   "brand": "DRAYTEK",
+   "mpn": "V2767AX-K"
   },
   {
    "retailer": "uk-directcomputers",
@@ -354,18 +366,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "PA10114",
-   "title": "eero 7 wireless router 2.5 Gigabit Ethernet Tri-band (2.4 GHz / 5 GHz / 6 GHz) White",
-   "url": "https://directcomputers.co.uk/products/eero-7-retail-series-1-pk-uk-ie",
-   "price": 194.99,
-   "wasPrice": 196.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/e884fe6af284b2538ce2ea009f593408.jpg?v=1781274194",
-   "inStock": true,
-   "brand": "EERO",
-   "mpn": "PA10114"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "V010114",
    "title": "eero Max 7 wireless router 10 Gigabit Ethernet Tri-band (2.4 GHz / 5 GHz / 6 GHz) White",
    "url": "https://directcomputers.co.uk/products/eero-max-7-1-pack-uk",
@@ -424,17 +424,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "Halo H50G(3-pack)",
-   "title": "Mercusys AC1900 Whole Home Mesh Wi-Fi System",
-   "url": "https://directcomputers.co.uk/products/tp-link-ac1900-whole-home-mesh-wi-fi-sys",
-   "price": 123.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/fb69eba1658959ff25385d893f1d4ca2.jpg?v=1782287803",
-   "inStock": true,
-   "brand": "TP-LINK",
-   "mpn": "Halo H50G(3-pack)"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "MB115-4G",
    "title": "Mercusys MB115-4G wireless router Fast Ethernet Single-band (2.4 GHz) Black",
    "url": "https://directcomputers.co.uk/products/mercusys-mb115-4g-n300-wi-fi-4g-lte-router",
@@ -471,7 +460,8 @@
    "sku": "PR460X-111EUS",
    "title": "NETGEAR PR460X wired router 10 Gigabit Ethernet Black",
    "url": "https://directcomputers.co.uk/products/6pt-10g-mg-pro-router-w-4y",
-   "price": 877.99,
+   "price": 876.99,
+   "wasPrice": 877.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9ec6ef5d9c458871d0a9dc5b42b7f952.jpg?v=1782090092",
    "inStock": true,
    "brand": "NETGEAR",
@@ -491,15 +481,26 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "ARCHER NX200",
-   "title": "TP-Link Archer 5G AX1800 Wireless Dual-Band Gigabit Router",
-   "url": "https://directcomputers.co.uk/products/tp-link-archer-nx200-5g-ax1800-wireless-dual-band-gigabit-router-easymesh-compatible-gb-wan-lan",
-   "price": 340.99,
-   "wasPrice": 342.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/5cdc4cbde315429376705af9e367b74a.jpg?v=1779587998",
+   "sku": "ARCHER AX12",
+   "title": "TP-Link Archer AX1500 Wi-Fi 6 Router",
+   "url": "https://directcomputers.co.uk/products/tp-link-archer-ax12-ax1500-ax1500-dual-band-wi-fi-6-router-ofdma-mu-mimo-3-lan-1-wan",
+   "price": 64.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/18e5df4a1c1410f59c91ac61ddd3c871.jpg?v=1770814381",
    "inStock": true,
    "brand": "TP-LINK",
-   "mpn": "ARCHER NX200"
+   "mpn": "ARCHER AX12"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "ARCHER AXE75",
+   "title": "TP-Link Archer AXE5400 Tri-Band Gigabit Wi-Fi 6E Router",
+   "url": "https://directcomputers.co.uk/products/tp-link-archer-axe75-axe5400-wi-fi-6e-tri-band-gb-router-onemesh-usb-ultra-low-latency-ofdma-homeshield-alexa-voice-control",
+   "price": 179.99,
+   "wasPrice": 180.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/1ce96d2249d44b9462a10d1ba3c36320.jpg?v=1780537163",
+   "inStock": true,
+   "brand": "TP-LINK",
+   "mpn": "ARCHER AXE75"
   },
   {
    "retailer": "uk-directcomputers",
@@ -512,6 +513,18 @@
    "inStock": true,
    "brand": "TP-LINK",
    "mpn": "ARCHER BE550"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "DECO X1500(3-PACK)",
+   "title": "TP-Link AX1500 Whole Home Mesh Wi-Fi 6 System",
+   "url": "https://directcomputers.co.uk/products/tp-link-deco-x1500-ax1500-whole-home-mesh-wi-fi-6-system-3-pack-dual-band-ofdma-mu-mimo",
+   "price": 213.99,
+   "wasPrice": 215.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/81ce405f7d0c3878ba080c8c56b08c5a_08f9171e-4620-4559-b764-de62bc949d8f.jpg?v=1776309270",
+   "inStock": true,
+   "brand": "TP-LINK",
+   "mpn": "DECO X1500(3-PACK)"
   },
   {
    "retailer": "uk-directcomputers",
@@ -581,17 +594,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "ER706WP-4G",
-   "title": "TP-Link Omada ER706WP-4G wireless router Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) Black",
-   "url": "https://directcomputers.co.uk/products/tp-link-er706wp-4g-omada-4g-cat6-ax3000-gigabit-vpn-gateway-with-4-port-poe-5x-gb-ports-omada-mesh-high-security-vpn",
-   "price": 291.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/acd1e760f20222e07ee59b2fac752159.jpg?v=1771987740",
-   "inStock": true,
-   "brand": "TP-LINK",
-   "mpn": "ER706WP-4G"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "ER7206",
    "title": "TP-Link Omada Gigabit VPN Router",
    "url": "https://directcomputers.co.uk/products/nptpl-er7206",
@@ -601,18 +603,6 @@
    "inStock": true,
    "brand": "TP-LINK",
    "mpn": "ER7206"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "ER707-M2",
-   "title": "TP-Link Omada Multi-Gigabit VPN Router",
-   "url": "https://directcomputers.co.uk/products/tp-link-er707-m2-omada-multi-gigabit-vpn-router-omada-sdn-2x-2-5g-ports-up-to-6x-wan-sfp-port-extensive-security-features",
-   "price": 181.99,
-   "wasPrice": 211.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/1dcf68918f270abb345bf711c175bcd17b634f31d47b33364ff6b9daa6268a4e.jpg?v=1793843897",
-   "inStock": true,
-   "brand": "TP-LINK",
-   "mpn": "ER707-M2"
   },
   {
    "retailer": "uk-directcomputers",

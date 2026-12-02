@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:20:29.189Z",
+ "scrapedAt": "2026-12-02T16:01:28.984Z",
  "offers": [
   {
    "retailer": "us-artscameras",
@@ -363,7 +363,7 @@
    "price": 3999,
    "wasPrice": 4399,
    "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/eueb4sulw9efxg5ykk8r.jpg?v=1738000286",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon"
   },
   {
@@ -482,7 +482,7 @@
    "price": 1549,
    "wasPrice": 1649,
    "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/mcdi3ceekhijchq3zbir.jpg?v=1738013522",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -876,6 +876,26 @@
    "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/jbixhxyzez7uzym8k4pr.jpg?v=1754005289",
    "inStock": true,
+   "brand": "FUJIFILM"
+  },
+  {
+   "retailer": "us-artscameras",
+   "sku": "210000054131",
+   "title": "FUJIFILM X-T6 Mirrorless Camera Body Black",
+   "url": "https://artscameras.com/products/fujifilm-x-t6-mirrorless-camera?variant=49286328680502",
+   "price": 2099,
+   "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/okctjwvjnxejmvb5nq7y.jpg?v=1796219768",
+   "inStock": false,
+   "brand": "FUJIFILM"
+  },
+  {
+   "retailer": "us-artscameras",
+   "sku": "210000054132",
+   "title": "FUJIFILM X-T6 Mirrorless Camera Body Silver",
+   "url": "https://artscameras.com/products/fujifilm-x-t6-mirrorless-camera?variant=49286328713270",
+   "price": 2099,
+   "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/bimik0qtnoq0ulvhzqce.jpg?v=1796219768",
+   "inStock": false,
    "brand": "FUJIFILM"
   },
   {
@@ -1385,8 +1405,7 @@
    "sku": "210000026904",
    "title": "Polaroid I-2 Instant Camera",
    "url": "https://artscameras.com/products/polaroid-i-2-instant-camera",
-   "price": 399.99,
-   "wasPrice": 599.99,
+   "price": 599.99,
    "image": "https://cdn.shopify.com/s/files/1/0650/7423/3398/files/opch3c6sqjkrtdngowmj.jpg?v=1738608365",
    "inStock": false,
    "brand": "Polaroid"

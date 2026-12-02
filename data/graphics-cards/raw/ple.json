@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:11:06.079Z",
+ "scrapedAt": "2026-12-02T15:48:04.370Z",
  "offers": [
   {
    "retailer": "ple",
@@ -168,18 +168,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "674699",
-   "title": "ASUS GeForce RTX 5060 Ti Prime 8GB GDDR7",
-   "brand": "ASUS",
-   "mpn": "PRIME-RTX5060TI-8G",
-   "url": "https://www.ple.com.au/products/674699/asus-geforce-rtx-5060-ti-prime-8gb-gddr7",
-   "price": 719,
-   "wasPrice": 864,
-   "image": "https://plecom.imgix.net/iil-427725-674699.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
    "sku": "674805",
    "title": "ASUS GeForce RTX 5060 Ti Prime OC 16GB GDDR7",
    "brand": "ASUS",
@@ -212,18 +200,6 @@
    "price": 1399,
    "image": "https://plecom.imgix.net/iil-427740-674703.jpg?w=600&h=600",
    "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "674701",
-   "title": "ASUS GeForce RTX 5060 Ti TUF Gaming OC 8GB GDDR7",
-   "brand": "ASUS",
-   "mpn": "TUF-RTX5060TI-O8G-GAMING",
-   "url": "https://www.ple.com.au/products/674701/asus-geforce-rtx-5060-ti-tuf-gaming-oc-8gb-gddr7",
-   "price": 899,
-   "wasPrice": 1034,
-   "image": "https://plecom.imgix.net/iil-427744-674701.jpg?w=600&h=600",
-   "inStock": true
   },
   {
    "retailer": "ple",
@@ -606,7 +582,7 @@
    "brand": "Gigabyte",
    "mpn": "GV-N5070WF3OC-12GD",
    "url": "https://www.ple.com.au/products/672387/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7",
-   "price": 1399,
+   "price": 1599,
    "image": "https://plecom.imgix.net/iil-418426-672387.jpg?w=600&h=600",
    "inStock": false
   },
@@ -664,7 +640,8 @@
    "brand": "Gigabyte",
    "mpn": "GV-N5080GAMING OC-16GD",
    "url": "https://www.ple.com.au/products/672372/gigabyte-geforce-rtx-5080-gaming-oc-16gb-gddr7",
-   "price": 3599,
+   "price": 3499,
+   "wasPrice": 3599,
    "image": "https://plecom.imgix.net/iil-416525-672372.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1016,7 +993,8 @@
    "brand": "NVIDIA",
    "mpn": "900-2G147-0000-000",
    "url": "https://www.ple.com.au/products/685151/nvidia-rtx-pro-4500-32gb-gddr7-blackwell-server-edition-oem-packaging",
-   "price": 9999,
+   "price": 8999,
+   "wasPrice": 9999,
    "image": "https://plecom.imgix.net/iil-471740-685151.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1396,7 +1374,7 @@
    "url": "https://www.ple.com.au/products/678054/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16gb-gddr6-",
    "price": 1659,
    "image": "https://plecom.imgix.net/iil-441703-678054.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",

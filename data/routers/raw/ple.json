@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:11:22.894Z",
+ "scrapedAt": "2026-12-02T15:48:20.816Z",
  "offers": [
   {
    "retailer": "ple",
@@ -314,7 +314,7 @@
    "price": 399,
    "wasPrice": 438.9,
    "image": "https://plecom.imgix.net/iil-473263-668883.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -454,7 +454,7 @@
    "brand": "TP-Link",
    "mpn": "Archer AX55",
    "url": "https://www.ple.com.au/products/647794/tp-link-archer-ax55-ax3000-dual-band-wi-fi-6-router",
-   "price": 119,
+   "price": 159,
    "wasPrice": 249,
    "image": "https://plecom.imgix.net/iil-263569-647794.jpg?w=600&h=600",
    "inStock": true
@@ -478,7 +478,7 @@
    "brand": "TP-Link",
    "mpn": "Archer AX72",
    "url": "https://www.ple.com.au/products/647156/tp-link-archer-ax72-ax5400-dual-band-wi-fi-6-router",
-   "price": 199,
+   "price": 249,
    "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-260914-647156.jpg?w=600&h=600",
    "inStock": true
@@ -490,7 +490,7 @@
    "brand": "TP-Link",
    "mpn": "Archer BE220",
    "url": "https://www.ple.com.au/products/673719/tp-link-archer-be220-be3600-dual-band-wi-fi-7-router-",
-   "price": 129,
+   "price": 199,
    "wasPrice": 229,
    "image": "https://plecom.imgix.net/iil-421087-673719.jpg?w=600&h=600",
    "inStock": true
@@ -514,7 +514,7 @@
    "brand": "TP-Link",
    "mpn": "Archer BE3600",
    "url": "https://www.ple.com.au/products/668212/tp-link-archer-be3600-be3600-dual-band-wi-fi-7-router",
-   "price": 134,
+   "price": 229,
    "wasPrice": 249,
    "image": "https://plecom.imgix.net/iil-393947-668212.jpg?w=600&h=600",
    "inStock": true
@@ -526,7 +526,7 @@
    "brand": "TP-Link",
    "mpn": "Archer BE550",
    "url": "https://www.ple.com.au/products/664306/tp-link-archer-be550-be9300-tri-band-wi-fi-7-router",
-   "price": 449,
+   "price": 499,
    "wasPrice": 549,
    "image": "https://plecom.imgix.net/iil-369094-664306.jpg?w=600&h=600",
    "inStock": true
@@ -583,8 +583,7 @@
    "brand": "TP-Link",
    "mpn": "Archer GE400",
    "url": "https://www.ple.com.au/products/678731/tp-link-archer-ge400-be6500-wi-fi-7-gaming-router",
-   "price": 299,
-   "wasPrice": 399,
+   "price": 399,
    "image": "https://plecom.imgix.net/iil-446105-678731.jpg?w=600&h=600",
    "inStock": true
   },
@@ -595,7 +594,7 @@
    "brand": "TP-Link",
    "mpn": "Archer GE550",
    "url": "https://www.ple.com.au/products/687538/tp-link-archer-ge550-wi-fi-7-gaming-router",
-   "price": 449,
+   "price": 599,
    "wasPrice": 649,
    "image": "https://plecom.imgix.net/iil-483783-687538.jpg?w=600&h=600",
    "inStock": true
@@ -633,18 +632,6 @@
    "url": "https://www.ple.com.au/products/679722/tp-link-archer-mr402-ac1200-wireless-dual-band-4g-lte-router",
    "price": 159,
    "image": "https://plecom.imgix.net/iil-449708-679722.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "636537",
-   "title": "TP-Link Archer MR600 - AC1200 Dual-Band 4G+ CAT6 Wi-Fi 5 Router",
-   "brand": "TP-Link",
-   "mpn": "Archer MR600",
-   "url": "https://www.ple.com.au/products/636537/tp-link-archer-mr600-ac1200-dual-band-4g-cat6-wi-fi-5-router",
-   "price": 229,
-   "wasPrice": 249,
-   "image": "https://plecom.imgix.net/iil-329143-636537.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -700,7 +687,7 @@
    "brand": "TP-Link",
    "mpn": "Deco BE65(3-pack)",
    "url": "https://www.ple.com.au/products/664305/tp-link-deco-be65-be11000-wi-fi-7-tri-band-mesh-system-3-pack",
-   "price": 849,
+   "price": 1099,
    "wasPrice": 1499,
    "image": "https://plecom.imgix.net/iil-369087-664305.jpg?w=600&h=600",
    "inStock": true
@@ -712,7 +699,7 @@
    "brand": "TP-Link",
    "mpn": "Deco BE65(1-pack)",
    "url": "https://www.ple.com.au/products/665982/tp-link-deco-be65-be11000-wi-fi-7-tri-band-mesh-unit-1-pack",
-   "price": 349,
+   "price": 449,
    "wasPrice": 599,
    "image": "https://plecom.imgix.net/iil-381753-665982.jpg?w=600&h=600",
    "inStock": true
@@ -842,7 +829,7 @@
    "brand": "TP-Link",
    "mpn": "Deco X20(2-pack)",
    "url": "https://www.ple.com.au/products/642688/tp-link-deco-x20-ax1800-wi-fi-6-mesh-system-2-pack",
-   "price": 209,
+   "price": 249,
    "wasPrice": 269,
    "image": "https://plecom.imgix.net/iil-337485-642688.jpg?w=600&h=600",
    "inStock": true
@@ -902,8 +889,7 @@
    "brand": "TP-Link",
    "mpn": "Deco X55(2-pack)",
    "url": "https://www.ple.com.au/products/667729/tp-link-deco-x55-ax3000-wi-fi-6-mesh-system-2-pack",
-   "price": 279,
-   "wasPrice": 319,
+   "price": 319,
    "image": "https://plecom.imgix.net/iil-392270-667729.jpg?w=600&h=600",
    "inStock": true
   },
@@ -914,7 +900,7 @@
    "brand": "TP-Link",
    "mpn": "Deco X55(3-pack)",
    "url": "https://www.ple.com.au/products/667730/tp-link-deco-x55-ax3000-wi-fi-6-mesh-system-3-pack",
-   "price": 349,
+   "price": 429,
    "wasPrice": 449,
    "image": "https://plecom.imgix.net/iil-392268-667730.jpg?w=600&h=600",
    "inStock": true
@@ -1101,7 +1087,7 @@
    "brand": "TP-Link",
    "mpn": "TL-WR3002X",
    "url": "https://www.ple.com.au/products/674343/tp-link-tl-wr3002x-ax3000-gigabit-wi-fi-6-portable-travel-router",
-   "price": 109,
+   "price": 129,
    "wasPrice": 179,
    "image": "https://plecom.imgix.net/iil-423966-674343.jpg?w=600&h=600",
    "inStock": true

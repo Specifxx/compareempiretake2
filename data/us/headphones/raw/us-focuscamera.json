@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:23:12.397Z",
+ "scrapedAt": "2026-12-02T16:04:24.044Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -237,7 +237,7 @@
    "price": 199.99,
    "wasPrice": 229.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3406907.jpg?v=1752236564",
-   "inStock": false,
+   "inStock": true,
    "brand": "BEYER DYNAMICS",
    "mpn": "DT770PROX"
   },
@@ -493,7 +493,7 @@
    "price": 129,
    "wasPrice": 179,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3656511.jpg?v=1786370720",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bose",
    "mpn": "888507-0110"
   },
@@ -756,7 +756,7 @@
    "price": 229,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3650676.jpg?v=1784901578",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bose",
    "mpn": "896637-0030"
   },
@@ -2655,7 +2655,7 @@
    "price": 14.99,
    "wasPrice": 28,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3660142.jpg?v=1786626381",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "IEREX15CP"
   },
@@ -2724,7 +2724,7 @@
    "price": 108,
    "wasPrice": 148,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3685505.jpg?v=1793738855",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "IERG900V"
   },
@@ -2733,7 +2733,8 @@
    "sku": "42776362713136",
    "title": "Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds (Black)",
    "url": "https://www.focuscamera.com/products/sony-wflc900b-audio-electronics-headphones-earbuds",
-   "price": 228,
+   "price": 198,
+   "wasPrice": 228,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3594041.jpg?v=1770929640",
    "inStock": false,
    "brand": "TD Synnex - Sony",
@@ -2744,7 +2745,8 @@
    "sku": "42776363073584",
    "title": "Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds (Greige)",
    "url": "https://www.focuscamera.com/products/sony-wflc900c-audio-electronics-headphones-earbuds",
-   "price": 228,
+   "price": 198,
+   "wasPrice": 228,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3594050.jpg?v=1770929654",
    "inStock": true,
    "brand": "TD Synnex - Sony",
@@ -2929,7 +2931,7 @@
    "price": 198,
    "wasPrice": 268,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3432406.jpg?v=1751620027",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "MDRM1"
   },

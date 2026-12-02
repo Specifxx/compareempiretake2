@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:30:54.460Z",
+ "scrapedAt": "2026-12-02T16:12:36.719Z",
  "offers": [
   {
    "retailer": "uk-bellabarista",
@@ -107,7 +107,7 @@
    "url": "https://www.bellabarista.co.uk/products/gemilai-g3028a-semi-automatic-coffee-machine-with-pid-1?variant=56658308399490",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0617/5893/1117/files/Creammachine1_2e63dbef-771a-43cf-96f0-d5cf40d16f83.jpg?v=1779186371",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gemilai",
    "mpn": "ESP-HYB-GEM-G3028AEL-CRM"
   },
@@ -118,7 +118,7 @@
    "url": "https://www.bellabarista.co.uk/products/gemilai-g3028a-semi-automatic-coffee-machine-with-pid-1?variant=56658308366722",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0617/5893/1117/files/greymachine1_5e3b3042-79ff-475f-abc5-04543a092551.jpg?v=1779186372",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gemilai",
    "mpn": "ESP-HYB-GEM-G3028AEL-DGRY"
   },
@@ -598,7 +598,8 @@
    "sku": "ESP-DB-PRF-RIDE",
    "title": "Profitec Ride Dual Boiler Espresso Machine Black and Wood",
    "url": "https://www.bellabarista.co.uk/products/new-profitec-ride-espresso-machine?variant=56446265655682",
-   "price": 2195,
+   "price": 2095,
+   "wasPrice": 2195,
    "image": "https://cdn.shopify.com/s/files/1/0617/5893/1117/files/ProfitecRideBlack2.jpg?v=1772640455",
    "inStock": true,
    "brand": "Profitec"
@@ -682,7 +683,7 @@
    "price": 2595,
    "wasPrice": 2975,
    "image": "https://cdn.shopify.com/s/files/1/0617/5893/1117/files/LTypeBlackStainless3.jpg?v=1773066431",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nurri"
   },
   {

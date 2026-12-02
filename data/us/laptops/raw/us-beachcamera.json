@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:21:50.955Z",
+ "scrapedAt": "2026-12-02T16:02:52.548Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -32,7 +32,7 @@
    "price": 691.36,
    "wasPrice": 829.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1160214_1.jpg?v=1793612002",
-   "inStock": true,
+   "inStock": false,
    "brand": "Acer",
    "mpn": "ACENXJKCAA001"
   },
@@ -875,7 +875,7 @@
    "sku": "HP14HZ0588NR",
    "title": "Hewlett Packard OmniBook 3 14\" 2K OLED Snapdragon X 16GB/256GB Next Gen AI PC Laptop",
    "url": "https://www.beachcamera.com/products/hewlett-packard-14-qc-sd-x-16g-256gb-nt-1",
-   "price": 489.99,
+   "price": 549.99,
    "wasPrice": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1225880_1.jpg?v=1793690143",
    "inStock": false,
@@ -1633,6 +1633,17 @@
   },
   {
    "retailer": "us-beachcamera",
+   "sku": "LG15Z90THAAB4U1",
+   "title": "LG gram 15.6\" Intel Ultra 7 255H 16GB, 1TB Touch Laptop with Intel Evo AI",
+   "url": "https://www.beachcamera.com/products/lg-gram-15-6-intel-ultra-7-255h-16gb-1tb-touch-laptop-with-intel-evo-ai",
+   "price": 1299.99,
+   "wasPrice": 1599.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1158634_1.jpg?v=1772470998",
+   "inStock": false,
+   "mpn": "LG15Z90THAAB4U1"
+  },
+  {
+   "retailer": "us-beachcamera",
    "sku": "LG17Z90TLGAUB5U1",
    "title": "LG gram 17-inch Lightweight Laptop Computer Windows 11 Home",
    "url": "https://www.beachcamera.com/products/lg-gram-17-inch-lightweight-laptop-computer-windows-11-home",
@@ -1908,7 +1919,7 @@
    "url": "https://www.beachcamera.com/products/samsung-mobile-15-6-galaxy-chromebook-256gb-laptop-in-neptune-blue-xe550xga-kc1us",
    "price": 986.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1140161_1.jpg?v=1793627752",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung Mobile",
    "mpn": "SAMXE550XGAKC1US"
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:10:43.355Z",
+ "scrapedAt": "2026-12-02T15:47:44.549Z",
  "offers": [
   {
    "retailer": "hp",
@@ -10,7 +10,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-all-in-one-24-cr0009a-pc-94a65pa.html",
    "price": 999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08630601-touch.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -190,6 +190,17 @@
   },
   {
    "retailer": "hp",
+   "sku": "BP0G1PT",
+   "mpn": "BP0G1PT",
+   "brand": "HP",
+   "title": "HP EliteDesk 8 Mini G1i Desktop AI PC",
+   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0g1pt-4.html",
+   "price": 3299,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitedesk-8-mini-g1i-desktop-ai-pc-front_1.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
    "sku": "BP0F8PT",
    "mpn": "BP0F8PT",
    "brand": "HP",
@@ -197,17 +208,6 @@
    "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0f8pt.html",
    "price": 2399,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitedesk-8-mini-g1i-desktop-ai-pc-front_2.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "BP0G1PT",
-   "mpn": "BP0G1PT",
-   "brand": "HP",
-   "title": "HP EliteDesk 8 Mini G1i Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0g1pt.html",
-   "price": 3299,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitedesk-8-mini-g1i-desktop-ai-pc-front_1.png",
    "inStock": true
   },
   {
@@ -326,7 +326,7 @@
    "mpn": "C0YD2PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 23.8 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0yd2pt-4.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0yd2pt.html",
    "price": 3299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-8-aio-g1i-23.8-pc-front_2.png",
    "inStock": false

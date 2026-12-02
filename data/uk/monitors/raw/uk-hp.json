@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:39:55.715Z",
+ "scrapedAt": "2026-12-02T16:21:51.665Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -208,7 +208,7 @@
    "price": 169,
    "wasPrice": 273.47,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/e/c/eccf4e62-659b-4502-a046-db33bd87ef29.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -244,7 +244,7 @@
    "price": 199,
    "wasPrice": 339.98,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/6/9/695f301a-9de8-4bff-99da-b87f7b4f639e.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -380,7 +380,7 @@
    "url": "https://www.hp.com/gb-en/shop/products/monitors/hp-series-3-pro-27-inch-fhd-monitor-327pf-b0cg3ut-abu",
    "price": 149.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-series-3-pro-27-fhd-monitor-327pf-jetblack-front_cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -550,17 +550,6 @@
    "price": 289.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-series-7-pro-724pu-cholula-front_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "8K135AA#ABU",
-   "mpn": "8K135AA#ABU",
-   "brand": "HP",
-   "title": "HP Series 7 Pro 27\" 4K Conferencing Monitor – 727pm",
-   "url": "https://www.hp.com/gb-en/shop/products/monitors/hp-series-7-pro-27-inch-4k-conferencing-monitor-727pm-8k135aa-abu",
-   "price": 730,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-series-7-pro-727pm-kasabian-front_cus.png?store=gb-en&image-type=small_image",
-   "inStock": false
   },
   {
    "retailer": "uk-hp",

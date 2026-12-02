@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:21:50.953Z",
+ "scrapedAt": "2026-12-02T16:02:52.546Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -452,7 +452,7 @@
    "price": 159.99,
    "wasPrice": 191.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1168231_1.jpg?v=1773941478",
-   "inStock": false,
+   "inStock": true,
    "brand": "Deco Gear",
    "mpn": "DGJET27"
   },
@@ -1157,6 +1157,17 @@
   },
   {
    "retailer": "us-beachcamera",
+   "sku": "LG27GS75QXB",
+   "title": "LG 27\" UltraGear QHD 1440P 180Hz 1ms G-Sync Compatible IPS Gaming Monitor",
+   "url": "https://www.beachcamera.com/products/lg-27-ultragear-qhd-1440p-180hz-1ms-g-sync-compatible-ips-gaming-monitor",
+   "price": 189.99,
+   "wasPrice": 349.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1099133_1.jpg?v=1774930428",
+   "inStock": false,
+   "mpn": "LG27GS75QXB"
+  },
+  {
+   "retailer": "us-beachcamera",
    "sku": "LG27GL850B",
    "title": "LG 27GL850-B 27\" Ultragear QHD Nano IPS 1ms NVIDIA G-SYNC Compatible Gaming Monitor none",
    "url": "https://www.beachcamera.com/products/lg-27gl850-b-27-ultragear-qhd-nano-ips-1ms-nvidia-g-sync-compatible-gaming-monitor",
@@ -1214,7 +1225,7 @@
    "sku": "LG27GR83QB",
    "title": "LG 27GR83Q-B 27\" UltraGear QHD 1ms 240Hz Gaming Monitor none",
    "url": "https://www.beachcamera.com/products/lg-27gr83q-b-27-ultragear-qhd-1ms-240hz-gaming-monitor",
-   "price": 269.99,
+   "price": 349.99,
    "wasPrice": 499.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/945941_1.jpg?v=1795619959",
    "inStock": true,
@@ -1634,7 +1645,7 @@
    "sku": "LG34WR55QKB",
    "title": "LG 34WR55QK B 34\" Curved UltraWide WQHD HDR 10 100Hz Monitor with USB Type-C",
    "url": "https://www.beachcamera.com/products/lg-34wr55qk-b-34-curved-ultrawide-wqhd-hdr-10-100hz-monitor-with-usb-type-c",
-   "price": 299.99,
+   "price": 329.99,
    "wasPrice": 499.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1042658_1.jpg?v=1752980725",
    "inStock": true,
@@ -1988,7 +1999,7 @@
    "sku": "SAMLS27FG502E",
    "title": "Samsung 27\" Odyssey G5 G50F QHD Gaming Monitor",
    "url": "https://www.beachcamera.com/products/samsung-27-odyssey-g5-g50f-qhd-gaming-monitor",
-   "price": 169.99,
+   "price": 199.99,
    "wasPrice": 279.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1169711_1.jpg?v=1774886669",
    "inStock": true,
@@ -2038,18 +2049,6 @@
    "inStock": true,
    "brand": "Samsung",
    "mpn": "SAMLS27DG602SNXZA"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "SAMLS27H804EFAXZA",
-   "title": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Gaming Monitor",
-   "url": "https://www.beachcamera.com/products/samsung-27-odyssey-oled-g6-g61sh-qd-oled-qhd-1440p-gaming-monitor",
-   "price": 549.99,
-   "wasPrice": 699.99,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1224430_1.jpg?v=1793305977",
-   "inStock": false,
-   "brand": "Samsung",
-   "mpn": "SAMLS27H804EFAXZA"
   },
   {
    "retailer": "us-beachcamera",
@@ -2154,6 +2153,17 @@
    "inStock": true,
    "brand": "Samsung",
    "mpn": "SAMLS32FG502ENXZA"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "SAMLS32DG502E",
+   "title": "Samsung 32\" Odyssey G50D QHD Fast IPS 180Hz 1ms DisplayHDR 400 G-Sync Gaming Monitor",
+   "url": "https://www.beachcamera.com/products/samsung-32-odyssey-g50d-qhd-fast-ips-180hz-1ms-displayhdr-400-g-sync-gaming-monitor",
+   "price": 429.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1117606_1.jpg?v=1757732847",
+   "inStock": false,
+   "brand": "Samsung",
+   "mpn": "SAMLS32DG502E"
   },
   {
    "retailer": "us-beachcamera",
@@ -2302,7 +2312,7 @@
    "price": 549.99,
    "wasPrice": 1079.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1171621_1.jpg?v=1775205189",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung",
    "mpn": "SAMLS37FG75DENXZA"
   },
@@ -2348,7 +2358,7 @@
    "price": 795.99,
    "wasPrice": 1299.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1109206_1_af1f7955-bb28-4ab6-8106-c636045e049f.jpg?v=1790126556",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "SAMLS49DG910SNXZA"
   },
@@ -2359,7 +2369,7 @@
    "url": "https://www.beachcamera.com/products/samsung-49-odyssey-g9-g91f-dqhd-144hz-gaming-monitor-ls49fg910enxza-2025",
    "price": 999.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1085050_1_99e2d5ad-90f3-445b-91f1-cc124ea7779d.jpg?v=1795749587",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "SAMLS49FG910ENXZA"
   },
@@ -2444,6 +2454,18 @@
    "inStock": false,
    "brand": "Samsung",
    "mpn": "SAMLS32AG552ENX"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "SAMLS32CG552ENXZA",
+   "title": "Samsung Odyssey G55C 32\" QHD 1440p 165Hz 1ms 1000R Curved Gaming Monitor, Black",
+   "url": "https://www.beachcamera.com/products/samsung-odyssey-g55c-32-qhd-1440p-165hz-1ms-1000r-curved-gaming-monitor-black",
+   "price": 236.99,
+   "wasPrice": 349.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1159879_1_9ab93d6c-2bb5-4a1f-bfa9-3720190887af.jpg?v=1795817939",
+   "inStock": false,
+   "brand": "Samsung",
+   "mpn": "SAMLS32CG552ENXZA"
   },
   {
    "retailer": "us-beachcamera",

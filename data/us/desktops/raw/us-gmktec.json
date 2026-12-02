@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:23:25.775Z",
+ "scrapedAt": "2026-12-02T16:04:33.761Z",
  "offers": [
   {
    "retailer": "us-gmktec",
@@ -624,7 +624,7 @@
    "price": 599.99,
    "wasPrice": 719.99,
    "image": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/5d499d963d17e440078ba47dc0380d04.webp?v=1784801675",
-   "inStock": true,
+   "inStock": false,
    "brand": "GMKtec",
    "mpn": "K15-7-34S"
   },
@@ -732,7 +732,7 @@
    "price": 699.99,
    "wasPrice": 799.99,
    "image": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/ba5bb54c3f567be1fb779fca54612caf.webp?v=1784801637",
-   "inStock": false,
+   "inStock": true,
    "brand": "GMKtec",
    "mpn": "K7 PLUS-0-44S"
   },
@@ -957,7 +957,7 @@
    "price": 679.99,
    "wasPrice": 799.99,
    "image": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/86857ca727a81d7232ece35702e29fa4.webp?v=1784801582",
-   "inStock": true,
+   "inStock": false,
    "brand": "GMKtec",
    "mpn": "M6 ULTRA-0-44S"
   },
@@ -1309,13 +1309,24 @@
   {
    "retailer": "us-gmktec",
    "sku": "47520888127642",
-   "title": "GMKtec NucBox M3 Mini PC Intel® 12th Core™ i5 12450H 16GB DDR4 3200 MT s +  512GB M.2 PCIe 3.0 M.2 2280 US",
+   "title": "GMKtec NucBox M3 Mini PC Intel® 12th Core™ i5 12450H 16GB RAM +512GB SSD US",
    "url": "https://www.gmktec.com/products/intel-12th-core-i5-12450h-mini-pc-nucbox-m3?variant=47520888127642",
    "price": 419.99,
    "image": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/214bbc90e4769324a4c987f84a43c6a5.webp?v=1784801714",
    "inStock": false,
    "brand": "GMKtec",
    "mpn": "M3 16+512 US/JP 黑"
+  },
+  {
+   "retailer": "us-gmktec",
+   "sku": "68491836227738",
+   "title": "GMKtec NucBox M3 Mini PC Intel® 12th Core™ i5 12450H 32GB RAM +1TB SSD US",
+   "url": "https://www.gmktec.com/products/intel-12th-core-i5-12450h-mini-pc-nucbox-m3?variant=68491836227738",
+   "price": 509.99,
+   "image": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/214bbc90e4769324a4c987f84a43c6a5.webp?v=1784801714",
+   "inStock": false,
+   "brand": "GMKtec",
+   "mpn": "M3-2-44S"
   },
   {
    "retailer": "us-gmktec",

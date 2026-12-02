@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T09:39:54.829Z",
+ "scrapedAt": "2026-12-02T16:21:50.718Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -377,7 +377,7 @@
    "price": 1307.99,
    "wasPrice": 1930.22,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/d/5/d5fadc1e-91d1-4aad-87fb-3980247e9b54.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -521,7 +521,7 @@
    "price": 1919.99,
    "wasPrice": 2298.68,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/s/p/splendor_r_27_naturalsilver_nt_ircam_nonodd_win11_halleykbm_coreset_whitebg_front_m1630288_cus.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -687,7 +687,7 @@
    "price": 1199,
    "wasPrice": 1399,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/3/a382011e-e84f-4977-b506-7d217f53b445.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -978,7 +978,7 @@
    "price": 2699,
    "wasPrice": 2799,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/5/25c2_omen_snowball_stealth_35l_shadowblack_coreset_frontright_4385852_cus_5.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1849,7 +1849,7 @@
    "price": 1499.99,
    "wasPrice": 1794.77,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08176828_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1997,18 +1997,6 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "D4PS8EA#ABU",
-   "mpn": "D4PS8EA#ABU",
-   "brand": "HP",
-   "title": "HP Z2 Mini G1i Workstation Desktop PC, Intel Core Ultra 7, 32GB, 1TB, NVIDIA RTX A1000 8GB",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-mini-g1i-workstation-desktop-pc-wolf-pro-security-edition-d4ps8ea-abu",
-   "price": 2879.99,
-   "wasPrice": 3222.72,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/7/070444f3-da6d-4f96-afcf-891d0dacab91.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
    "sku": "E66P9EA#ABU",
    "mpn": "E66P9EA#ABU",
    "brand": "HP",
@@ -2018,6 +2006,18 @@
    "wasPrice": 2503.31,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_z2_mini_g1i_shadowblack_horizontal_catalog_whitebg_front_m2953396_cus_4.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "E66PCEA#ABU",
+   "mpn": "E66PCEA#ABU",
+   "brand": "HP",
+   "title": "HP Z2 Mini G1i Workstation Desktop PC, Intel Core Ultra 7, 32GB, 1TB, NVIDIA RTX PRO 2000 Blackwell 16GB",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-mini-g1i-workstation-desktop-pc-wolf-pro-security-edition-e66pcea-abu",
+   "price": 2849.99,
+   "wasPrice": 3190.08,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_z2_mini_g1i_shadowblack_horizontal_catalog_whitebg_front_m2953396_cus_1_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2053,7 +2053,7 @@
    "price": 4199.99,
    "wasPrice": 4701.02,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/5/756cd43f-b557-4754-ba7c-58a86e48d5d6.jpg?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2065,7 +2065,7 @@
    "price": 4403.99,
    "wasPrice": 4929.91,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/7/070444f3-da6d-4f96-afcf-891d0dacab91.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2117,6 +2117,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "E66PKEA#ABU",
+   "mpn": "E66PKEA#ABU",
+   "brand": "HP",
+   "title": "HP Z2 SFF G1i Workstation Desktop PC, Intel Core Ultra 7, 32GB, 1TB, NVIDIA RTX A1000 8GB",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-sff-g1i-workstation-desktop-pc-wolf-pro-security-edition-e66pkea-abu",
+   "price": 2369.99,
+   "wasPrice": 2652.46,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "DE9S5EA#ABU",
    "mpn": "DE9S5EA#ABU",
    "brand": "HP",
@@ -2161,7 +2173,7 @@
    "price": 4079.99,
    "wasPrice": 4567.27,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2209,7 +2221,7 @@
    "price": 7199.99,
    "wasPrice": 8061.07,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2221,7 +2233,7 @@
    "price": 6011.99,
    "wasPrice": 6730.75,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2234,18 +2246,6 @@
    "wasPrice": 2820.08,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "E66PLEA#ABU",
-   "mpn": "E66PLEA#ABU",
-   "brand": "HP",
-   "title": "HP Z2 Tower G1i Workstation Desktop PC, Intel Core Ultra 7, 32GB, 1TB, NVIDIA RTX A400 4GB",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-tower-g1i-workstation-desktop-pc-wolf-pro-security-edition-e66plea-abu",
-   "price": 2195.99,
-   "wasPrice": 2457.64,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/5/7/579cddad-110c-4f2a-a47a-7c29298444bb.png?store=gb-en&image-type=small_image",
-   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2305,7 +2305,7 @@
    "price": 2255.99,
    "wasPrice": 2524.22,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/c/bc714ab1-932d-434f-aae2-51d527d513e8.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2369,6 +2369,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "CP8Y6EA#ABU",
+   "mpn": "CP8Y6EA#ABU",
+   "brand": "HP",
+   "title": "HP Z4 G5 Workstation Desktop PC, Intel Xeon w5, 128GB, 4TB",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z4-g5-workstation-pc-wolf-pro-security-edition-cp8y6ea-abu",
+   "price": 14759.99,
+   "wasPrice": 16528.73,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/d/0/d09c5327-630b-4712-8da9-c40412f392a7.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "5E8Q7EA#ABU",
    "mpn": "5E8Q7EA#ABU",
    "brand": "HP",
@@ -2401,7 +2413,7 @@
    "price": 6359.99,
    "wasPrice": 7101.58,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/a/cabefe0e-d874-4614-b325-a2eb7d41ce50.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2429,18 +2441,6 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "E53JFEA#ABU",
-   "mpn": "E53JFEA#ABU",
-   "brand": "HP",
-   "title": "HP Z4 G6i Workstation Desktop PC, Intel Xeon, 128GB, 1TB, NVIDIA RTX PRO 4000 Blackwell",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z4-g6i-workstation-desktop-pc-wolf-pro-security-edition-e53jfea-abu",
-   "price": 11654.39,
-   "wasPrice": 13038.73,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/1/01_pagosa_z4_g6i_vertical_fio_entry_jackblack_catalog_front_6024306_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
    "sku": "E53JNEA#ABU",
    "mpn": "E53JNEA#ABU",
    "brand": "HP",
@@ -2450,18 +2450,6 @@
    "wasPrice": 14347.74,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/3/03_pagosa_z4_g6i_vertical_fio_entry_jackblack_catalog_frontright_6024308_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "E0MQ9EA#ABU",
-   "mpn": "E0MQ9EA#ABU",
-   "brand": "HP",
-   "title": "HP Z4 G6i Workstation Desktop PC, Intel Xeon, 32GB, 1TB",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z4-g6i-workstation-desktop-pc-wolf-pro-security-edition-e0mq9ea-abu",
-   "price": 4499.99,
-   "wasPrice": 7420.7,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/6/16479998-c40a-4a89-a283-0c249569a130.png?store=gb-en&image-type=small_image",
-   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2557,7 +2545,7 @@
    "price": 8927.99,
    "wasPrice": 9996.89,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/v/avalanche_z6_entryfrontio_sparklingblack_coreset_blackbg_frontright_m1657588_4470808_cus_5.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",

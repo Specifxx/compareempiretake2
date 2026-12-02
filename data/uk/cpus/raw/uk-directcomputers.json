@@ -1,6 +1,17 @@
 {
- "scrapedAt": "2026-12-01T09:37:42.006Z",
+ "scrapedAt": "2026-12-02T16:19:05.807Z",
  "offers": [
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "YD3200C5M4MFH",
+   "title": "AMD Ryzen 3 3200G processor 3.6 GHz 4 MB L3 Tray",
+   "url": "https://directcomputers.co.uk/products/amd-ryzen-3-3200g-am4-tray",
+   "price": 52.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/111fc97c30e9ec9a1e9a66c2de10d0ebc1ea9908b50e26d505f6415952b4cb7c.jpg?v=1795312526",
+   "inStock": true,
+   "brand": "AMD BOXED",
+   "mpn": "YD3200C5M4MFH"
+  },
   {
    "retailer": "uk-directcomputers",
    "sku": "100-100001905BOX",
@@ -17,8 +28,7 @@
    "sku": "100-000001905",
    "title": "AMD Ryzen 5 5500F processor 3 GHz 19 MB L2 & L3 Tray",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-5-5500f-am4-tray",
-   "price": 93.99,
-   "wasPrice": 101.99,
+   "price": 103.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/928cca1c7a67bbd7c7e345b2e8eb05301910d72a9391c89640011f47bc280763.jpg?v=1791076819",
    "inStock": true,
    "brand": "AMD BOXED"
@@ -57,11 +67,22 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "100-100001585BOX",
+   "title": "AMD Ryzen 5 5600XT processor 3.7 GHz 32 MB L3 Box",
+   "url": "https://directcomputers.co.uk/products/amd-ryzen-5-5600xt-am4-retail",
+   "price": 148.99,
+   "wasPrice": 150.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/85eaac94fdc12a07f88fa5e08b70bd47.jpg?v=1782301883",
+   "inStock": true,
+   "brand": "AMD RETAIL",
+   "mpn": "100-100001585BOX"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "100-100001900BOX",
    "title": "AMD Ryzen 5 7400 processor 3.3 GHz 16 MB L3 Box",
    "url": "https://directcomputers.co.uk/products/7400-ryzen-5box",
-   "price": 143.99,
-   "wasPrice": 148.99,
+   "price": 148.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/605c11f19ecccf36a92eef4b3aee6bd6.jpg?v=1781434992",
    "inStock": true,
    "mpn": "100-100001900BOX"
@@ -80,8 +101,7 @@
    "sku": "100-000000597",
    "title": "AMD Ryzen 5 7500F processor 3.7 GHz 32 MB L3 Tray",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-5-7500f-am5-tray",
-   "price": 148.99,
-   "wasPrice": 149.99,
+   "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9982ddeb9bc46a110f8675123cd281dd.jpg?v=1782296280",
    "inStock": true,
    "brand": "AMD BOXED"
@@ -103,6 +123,16 @@
    "url": "https://directcomputers.co.uk/products/8500g-ryzen-5-tray",
    "price": 185.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/4cc666432e5cd0aea92afaa7716cc7d9.jpg?v=1781283098",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "100-000001405",
+   "title": "AMD Ryzen 5 9600X processor 3.9 GHz 38 MB L2 & L3 Tray",
+   "url": "https://directcomputers.co.uk/products/9600x-ryzen-5-tray",
+   "price": 285.99,
+   "wasPrice": 286.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/16a400c90300fe841f039c95ca38d526.jpg?v=1781283170",
    "inStock": true
   },
   {
@@ -163,8 +193,7 @@
    "sku": "100-000000589",
    "title": "AMD Ryzen 9 7900X processor 4.7 GHz 64 MB L3 Tray",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-9-7900x-am5-tray",
-   "price": 332.99,
-   "wasPrice": 336.99,
+   "price": 336.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/4cc666432e5cd0aea92afaa7716cc7d9_f1e83cd9-d76f-4b1c-8268-65901e9d5529.jpg?v=1782336500",
    "inStock": true,
    "brand": "AMD BOXED"
@@ -179,6 +208,15 @@
    "inStock": true,
    "brand": "AMD RETAIL",
    "mpn": "100-100001978WOF"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "100-000001978",
+   "title": "AMD Ryzen 9 9950X3D2 Dual Edition processor 4.3 GHz 192 MB L3 Tray",
+   "url": "https://directcomputers.co.uk/products/ryzen-9-9950x3d2-tray",
+   "price": 919.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/b83c52e68a614c2fae805487e561c688.jpg?v=1782610944",
+   "inStock": true
   },
   {
    "retailer": "uk-directcomputers",
@@ -239,11 +277,22 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "100-100000724WOF",
+   "title": "AMD Ryzen Threadripper PRO 9965WX processor 4.2 GHz 128 MB L3 Box",
+   "url": "https://directcomputers.co.uk/products/amd-ryzen-threadripper-pro-9965wx-wof",
+   "price": 3006.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9f0844e5586abb09a4614fb321646b0a_159fbd14-284d-420e-86c5-64d588ba5e08.jpg?v=1782351617",
+   "inStock": true,
+   "brand": "AMD RETAIL",
+   "mpn": "100-100000724WOF"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "100-000000724",
    "title": "AMD Ryzen Threadripper PRO 9965WX processor 4.2 GHz 128 MB L3 Tray",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-threadripper-pro-9965wx-tray",
-   "price": 2831.99,
-   "wasPrice": 2853.99,
+   "price": 2788.99,
+   "wasPrice": 2831.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/78b498fd7417e92693b8c9bf76dcf4b5_7f5d07ba-0a99-41c1-8bb2-97f45df80e70.jpg?v=1782336118",
    "inStock": true,
    "brand": "AMD BOXED"
@@ -324,8 +373,7 @@
    "sku": "BX8071514600KF",
    "title": "Intel Core i5-14600KF processor 24 MB Smart Cache Box",
    "url": "https://directcomputers.co.uk/products/print-i5-14600kf",
-   "price": 250.99,
-   "wasPrice": 254.99,
+   "price": 254.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/49ab0985d03827daa945b43c330b18066473b78ca56fff05698d985c761178cd_0de5f9e4-2eb8-4304-9c26-bb1d5be78243.jpg?v=1795052548",
    "inStock": true,
    "brand": "INTEL",
@@ -348,8 +396,7 @@
    "sku": "BX8071514700",
    "title": "Intel Core i7-14700 processor 33 MB Smart Cache Box",
    "url": "https://directcomputers.co.uk/products/intel-core-i7-14700-cpu-1700-up-to-5-4ghz-20-core-65w-219w-turbo-10nm-33mb-cache-raptor-lake-refresh",
-   "price": 373.99,
-   "wasPrice": 383.99,
+   "price": 394.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/18514c8acfd95758714e64b839aa8863aff2d43329a33f0539b24b5d98be8517.jpg?v=1790903241",
    "inStock": true,
    "brand": "INTEL",
