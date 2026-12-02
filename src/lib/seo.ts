@@ -33,12 +33,12 @@ export function sitemapSections(): { id: string; entries: () => SitemapEntry[] }
   const au = getCatalog();
   // Pages built from today's prices change with every import; the rest carry no lastmod.
   const lastmod = new Date(au.updatedAt).toISOString();
-  const priced = new Set([HOME_PATH.au, "/deals", "/launches", "/gta-6", "/lego-pokemon", "/hot-toys", "/black-friday", "/cyber-monday", "/boxing-day", "/january-sales", "/lunar-new-year", "/price-report"]);
+  const priced = new Set([HOME_PATH.au, "/deals", "/launches", "/gta-6", "/lego-pokemon", "/hot-toys", "/black-friday", "/cyber-monday", "/boxing-day", "/january-sales", "/lunar-new-year", "/price-report", "/compare-prices"]);
   const sections: { id: string; entries: () => SitemapEntry[] }[] = [
     {
       id: "pages",
       entries: () =>
-        [HOME_PATH.au, "/deals", "/launches", "/gta-6", ...(legoPokemonIndexable(legoPokemonSets(getSummaries("lego", "au"))) ? ["/lego-pokemon"] : []), ...(hotToysIndexable(getSummaries("lego", "au")) ? ["/hot-toys"] : []), "/black-friday", "/cyber-monday", ...withoutOffSeasonSales(["/boxing-day", "/january-sales"], new Date().toISOString().slice(0, 10)), "/embed", "/price-report", "/is-this-a-good-price", "/categories", "/browse", "/guides", "/brands", "/compare", "/about", "/creators", "/network", "/contact", "/how-we-pick-stores", "/stores", "/list-your-store", "/reviews", "/disclosure", "/affiliate-disclosure", "/privacy"].map((p) => ({ loc: abs(p), ...(priced.has(p) ? { lastmod } : {}), priority: p === HOME_PATH.au ? 1 : 0.6 })),
+        [HOME_PATH.au, "/deals", "/launches", "/gta-6", ...(legoPokemonIndexable(legoPokemonSets(getSummaries("lego", "au"))) ? ["/lego-pokemon"] : []), ...(hotToysIndexable(getSummaries("lego", "au")) ? ["/hot-toys"] : []), "/black-friday", "/cyber-monday", ...withoutOffSeasonSales(["/boxing-day", "/january-sales"], new Date().toISOString().slice(0, 10)), "/embed", "/price-report", "/is-this-a-good-price", "/categories", "/browse", "/guides", "/brands", "/compare", "/compare-prices", "/about", "/creators", "/network", "/contact", "/how-we-pick-stores", "/stores", "/list-your-store", "/reviews", "/disclosure", "/affiliate-disclosure", "/privacy"].map((p) => ({ loc: abs(p), ...(priced.has(p) ? { lastmod } : {}), priority: p === HOME_PATH.au ? 1 : 0.6 })),
     },
     {
       id: "categories",

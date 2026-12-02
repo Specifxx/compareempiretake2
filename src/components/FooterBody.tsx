@@ -35,7 +35,7 @@ export function FooterBody({ data }: { data: Partial<Record<RegionId, FooterData
         <FooterCol title="Categories" links={d.categories} />
         <FooterCol
           title="Compare Empire"
-          links={[["Who runs it & how it works", "/about"], ["Retailers we check", `${R.prefix}/stores`], ["How we pick stores", "/how-we-pick-stores"], ["How we make money", "/disclosure"], ["Contact us", "/contact"], ["Privacy", "/privacy"]]}
+          links={[["Who runs it & how it works", "/about"], ["Compare prices across our sites", "/compare-prices"], ["Retailers we check", `${R.prefix}/stores`], ["How we pick stores", "/how-we-pick-stores"], ["How we make money", "/disclosure"], ["Contact us", "/contact"], ["Privacy", "/privacy"]]}
         />
       </div>
       {/* One short line (owner, 2026-11-02: the old list was "convoluted"): our tech sister, then the page that lists every site
