@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T05:31:42.678Z",
+ "scrapedAt": "2026-12-02T13:11:37.857Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -53,31 +53,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10033378",
-   "title": "Aftershock Cloud | RTX 5060 | Ryzen 5 7500F | Desktop Gaming PC",
-   "url": "https://www.jbhifi.com.au/products/aftershock-cloud-rtx-5060-ryzen-5-7500f-desktop-gaming-pc-1",
-   "price": 1995,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/95b75c7a79364cd9b9c077d178242003.jpg?v=1783989917",
-   "inStock": true,
-   "brand": "Aftershock Pc"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "10103361",
    "title": "Aftershock Core | RTX 5060 | Ryzen 5 7500F | 32GB RAM | Desktop Gaming PC",
    "url": "https://www.jbhifi.com.au/products/aftershock-core-rtx-5060-ryzen-5-7500f-32gb-ram-desktop-gaming-pc",
    "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/7f09555f8d6b4c528aaf6d29574ad6dd.webp?v=1794437538",
-   "inStock": true,
-   "brand": "Aftershock Pc"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10103760",
-   "title": "Aftershock Creator | RTX 5070 Ti OC 16GB | Ryzen 7 9700X | 32GB RAM | Workstation",
-   "url": "https://www.jbhifi.com.au/products/aftershock-creator-rtx-5070-ti-oc-16gb-ryzen-7-9700x-32gb-ram-workstation-1",
-   "price": 4895,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/5cefdf6c44ec4df3a8e064104ba8e5c4_5685e88a-8d7e-4994-b8c1-3f43c190ddef.png?v=1794459956",
    "inStock": true,
    "brand": "Aftershock Pc"
   },
@@ -238,16 +218,6 @@
    "url": "https://www.jbhifi.com.au/products/aftershock-zeal-mini-rtx-5060ti-ryzen-5-7500f-desktop-gaming-pc",
    "price": 2795,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/5472c4a50ff8462d82af6b463c86e6dc.webp?v=1781656207",
-   "inStock": true,
-   "brand": "Aftershock Pc"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10105341",
-   "title": "Aftershock Zeal Mini | RTX 5070 12GB | Ryzen 7 7700 | 32GB RAM | Desktop Gaming PC",
-   "url": "https://www.jbhifi.com.au/products/aftershock-zeal-mini-rtx-5070-12gb-ryzen-7-7700-32gb-ram-desktop-gaming-pc",
-   "price": 3495,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/6ecc8e0019dc4683829e88a299d9e611.webp?v=1795582993",
    "inStock": true,
    "brand": "Aftershock Pc"
   },
@@ -671,7 +641,7 @@
    "price": 1319,
    "wasPrice": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890878-Product-0-I-639105997209394687.jpg?v=1775016714",
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -682,7 +652,7 @@
    "price": 2589,
    "wasPrice": 3699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/900354-Product-0-I-639250430405490695.jpg?v=1789446341",
-   "inStock": false,
+   "inStock": true,
    "brand": "Asus"
   },
   {
@@ -910,6 +880,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "10106685",
+   "title": "G7 Ryzen 7 7800X3D GeForce RTX 5070 Ti Gaming PC 59908",
+   "url": "https://www.jbhifi.com.au/products/g7-ryzen-7-7800x3d-geforce-rtx-5070-ti-gaming-pc-59908",
+   "price": 5172,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/e05364ab415c42b1b679cb2671a53ce3.png?v=1795795557",
+   "inStock": true,
+   "brand": "Umart"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "10106687",
    "title": "G7 Ryzen 7 7800X3D GeForce RTX 5080 Gaming PC 60565",
    "url": "https://www.jbhifi.com.au/products/g7-ryzen-7-7800x3d-geforce-rtx-5080-gaming-pc-60565",
@@ -1004,7 +984,8 @@
    "sku": "833030",
    "title": "Lenovo IdeaCentre Mini Desktop PC (Intel Core 5)[512GB/16GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/lenovo-ideacentre-mini-desktop-pc-intel-core-5512gb-16gb-16gb",
-   "price": 1499,
+   "price": 1299,
+   "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/833030-Product-0-I-639144204003631311.jpg?v=1778823665",
    "inStock": true,
    "brand": "Lenovo"
@@ -1017,6 +998,17 @@
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920283-Product-3-I-639306502803332872.jpg?v=1795062905",
    "inStock": false,
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "833031",
+   "title": "Lenovo IdeaCentre Mini Desktop PC (Intel Core 7)[1TB]",
+   "url": "https://www.jbhifi.com.au/products/lenovo-ideacentre-mini-desktop-pc-intel-core-71tb",
+   "price": 1799,
+   "wasPrice": 1999,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/833031-Product-0-I-638990431802920791.jpg?v=1763446883",
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -1161,7 +1153,7 @@
    "sku": "10063106",
    "title": "Nebula PC - Violet Gaming PC: RYZEN 7 7700 | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-violet-gaming-pc-ryzen-7-7700-rx-9070-xt",
-   "price": 3520,
+   "price": 3575,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/c2c40c3cf912495db79c6460b3b7f972.jpg?v=1794303006",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1311,7 +1303,7 @@
    "sku": "10103390",
    "title": "Nebula PC AZURITE BOLT Gaming PC - Ryzen 5 7500F | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-azurite-bolt-gaming-pc-ryzen-5-7500f-rx-9070-xt",
-   "price": 3355,
+   "price": 3410,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/2fddab6da1664e338d62fb1a4c4b47e4.jpg?v=1794371512",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1401,7 +1393,7 @@
    "sku": "10103318",
    "title": "Nebula PC CYRON Gaming PC - Ryzen 5 7500F | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-cyron-gaming-pc-ryzen-5-7500f-rx-9070-xt",
-   "price": 3465,
+   "price": 3520,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/62fb152babb54da285d24590ced95f7b.jpg?v=1795744804",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1538,26 +1530,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10103293",
-   "title": "Nebula PC FLORAL ROSE Gaming PC - Ryzen 5 7500F | RTX 5060",
-   "url": "https://www.jbhifi.com.au/products/nebula-pc-floral-rose-gaming-pc-ryzen-5-7500f-rtx-5060",
-   "price": 2310,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/fd4ca7baec78484d9ea81fc3ecb0e630.jpg?v=1794371513",
-   "inStock": true,
-   "brand": "Nebula Pc"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10103395",
-   "title": "Nebula PC FLORAL THORN Gaming PC - Ryzen 5 7500F | RTX 5060",
-   "url": "https://www.jbhifi.com.au/products/nebula-pc-floral-thorn-gaming-pc-ryzen-5-7500f-rtx-5060",
-   "price": 2200,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660ece0b854340df8f08397a36e6f870.jpg?v=1794371508",
-   "inStock": true,
-   "brand": "Nebula Pc"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "10103286",
    "title": "Nebula PC FROST ANGEL Gaming PC - Ryzen 7 7700 | RTX 5070 Ti",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-frost-angel-gaming-pc-ryzen-7-7700-rtx-5070-ti",
@@ -1671,7 +1643,7 @@
    "sku": "10103319",
    "title": "Nebula PC IRON FALL Gaming PC - Ryzen 7 9800X3D | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-iron-fall-gaming-pc-ryzen-7-9800x3d-rx-9070-xt",
-   "price": 3960,
+   "price": 4015,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/fc76e8735cb24c9f8be1d2dcddc219a9.jpg?v=1794371504",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1741,7 +1713,7 @@
    "sku": "10103317",
    "title": "Nebula PC NIGHTBLADE Gaming PC - Ryzen 7 7800X3D | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-nightblade-gaming-pc-ryzen-7-7800x3d-rx-9070-xt",
-   "price": 3685,
+   "price": 3740,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/c04c058f1aaf4ef696eecb1aac976ccf.jpg?v=1795744804",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1841,7 +1813,7 @@
    "sku": "10103414",
    "title": "Nebula PC PEARL Gaming PC - Ryzen 7 7800X3D | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-pearl-gaming-pc-ryzen-7-7800x3d-rx-9070-xt",
-   "price": 3740,
+   "price": 3795,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/2b1dd1261e0a4a7796224725641062a6.jpg?v=1794371507",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -1851,7 +1823,7 @@
    "sku": "10103274",
    "title": "Nebula PC PHANTOM ICE Gaming PC - Ryzen 7 9800X3D | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-phantom-ice-gaming-pc-ryzen-7-9800x3d-rx-9070-xt",
-   "price": 4015,
+   "price": 4070,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/0f8f90fb68a2410fbdc13f1bcd2c552b.jpg?v=1794371514",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -2031,7 +2003,7 @@
    "sku": "10103386",
    "title": "Nebula PC THORN BLADE Gaming PC - Ryzen 7 7800X3D | RX 9070 XT",
    "url": "https://www.jbhifi.com.au/products/nebula-pc-thorn-blade-gaming-pc-ryzen-7-7800x3d-rx-9070-xt",
-   "price": 3630,
+   "price": 3685,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/ba8b61aa296646c68ff60e35b8b93bdc.jpg?v=1794371522",
    "inStock": true,
    "brand": "Nebula Pc"
@@ -2178,21 +2150,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10077519",
-   "title": "Thermaltake Citadel 300 Xtreme Gaming Desktop PC (AMD 7800X3D / RTX 5080 / 32GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-citadel-300-xtreme-gaming-desktop-pc-amd-7800x3d-rtx-5080-32gb-ram",
-   "price": 5999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/a8b3f0b18ea041388b4b80fd54d61660.jpg?v=1795760104",
-   "inStock": true,
-   "brand": "Thermaltake"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10028906",
-   "title": "Thermaltake Genesis Ultimate V5 Gaming Desktop PC (AMD 5600 / RTX 5060 / 16GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-genesis-ultimate-v5-gaming-desktop-pc-amd-5600-rtx-5060-16gb-ram",
-   "price": 1899,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/9e19f92de63343a488624a29e3892b09.png?v=1778479213",
+   "sku": "10013495",
+   "title": "Thermaltake Genesis PRO V4 Snow Gaming Desktop PC ( Intel 12400F / RTX 3050 / 16GB RAM)",
+   "url": "https://www.jbhifi.com.au/products/thermaltake-genesis-pro-v4-snow-gaming-desktop-pc-intel-12400f-rtx-3050-16gb-ram",
+   "price": 1599,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/e95f0c0cd50341aca112ae17edc6ebe5.jpg?v=1745290229",
    "inStock": true,
    "brand": "Thermaltake"
   },
@@ -2213,46 +2175,6 @@
    "url": "https://www.jbhifi.com.au/products/thermaltake-genesis-v6-snow-gaming-desktop-pc-amd-5500-rtx-3050-16gb-ram",
    "price": 1699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/0c3587bf0052424c90ce8285796a09b0.jpg?v=1794465912",
-   "inStock": true,
-   "brand": "Thermaltake"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10021441",
-   "title": "Thermaltake Horizon Xtreme V2 Gaming Desktop PC (AMD 7800X3D / RTX 5080 / 32GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-horizon-xtreme-v2-gaming-desktop-pc-amd-7800x3d-rtx-5080-32gb-ram",
-   "price": 5189,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/3a5198e4f2274e109793987fc293d78d.png?v=1778828405",
-   "inStock": true,
-   "brand": "Thermaltake"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10030602",
-   "title": "Thermaltake Horizon Xtreme V2 Snow Gaming Desktop PC (AMD 7800X3D / RTX 5080 / 32GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-horizon-xtreme-v2-snow-gaming-desktop-pc-amd-7800x3d-rtx-5080-32gb-ram",
-   "price": 5389,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/a5ba24e11cae4dc3950962218acc1640.png?v=1778137219",
-   "inStock": true,
-   "brand": "Thermaltake"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10077508",
-   "title": "Thermaltake Infinity Pro V7 Gaming Desktop PC (Intel 14600KF / RTX 5070 / 32GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-infinity-pro-v7-gaming-desktop-pc-intel-14600kf-rtx-5070-32gb-ram",
-   "price": 3199,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/543c03803cf3405e9cd745dff3567a01.jpg?v=1783312515",
-   "inStock": true,
-   "brand": "Thermaltake"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10079050",
-   "title": "Thermaltake Infinity Xtreme V7 Gaming Desktop PC (Intel 14700F / RTX 5080 / 32GB RAM)",
-   "url": "https://www.jbhifi.com.au/products/thermaltake-infinity-xtreme-v7-gaming-desktop-pc-intel-14700f-rtx-5080-32gb-ram",
-   "price": 5199,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/c7a6a90e61fb48db8fb16815a3317881.jpg?v=1784070315",
    "inStock": true,
    "brand": "Thermaltake"
   },

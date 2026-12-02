@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T05:40:43.304Z",
+ "scrapedAt": "2026-12-02T13:20:03.880Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -68,7 +68,7 @@
    "url": "https://www.jbhifi.com.au/products/amazon-eero-max-7-truemesh-wi-fi-7-tri-band-router",
    "price": 824,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678188-Product-0-I-638936883602431669.jpg?v=1758091635",
-   "inStock": true,
+   "inStock": false,
    "brand": "Eero"
   },
   {
@@ -173,6 +173,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "10051684",
+   "title": "ASUS RT-BE86U WiFi 7 Dual-band Extendable Gaming Router",
+   "url": "https://www.jbhifi.com.au/products/asus-rt-be86u-wifi-7-dual-band-extendable-gaming-router",
+   "price": 387,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/b7df055aff5944ad804dbf9b2f16ec0f.jpg?v=1770592956",
+   "inStock": true,
+   "mpn": "RT-BE86U",
+   "brand": "Asus"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "795215",
    "title": "ASUS RT-BE92U BE9700 Wi-Fi 7 Router",
    "url": "https://www.jbhifi.com.au/products/asus-rt-be92u-be9700-wi-fi-7-router",
@@ -180,6 +191,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/795215-Product-0-I-638815619405601319.jpg?v=1745965212",
    "inStock": true,
    "mpn": "RT-BE92U",
+   "brand": "Asus"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10089447",
+   "title": "ASUS TUF Gaming BE6500 Dual-Band Wi-Fi 7 Router",
+   "url": "https://www.jbhifi.com.au/products/asus-tuf-gaming-be6500-dual-band-wi-fi-7-router",
+   "price": 243,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/d768406db3044a48afa2150f41d76808.jpg?v=1789008653",
+   "inStock": true,
    "brand": "Asus"
   },
   {
@@ -416,8 +437,7 @@
    "sku": "790883",
    "title": "Netgear Nighthawk® Wi-Fi 6 AX1800 Router RAX9",
    "url": "https://www.jbhifi.com.au/products/netgear-nighthawk-wi-fi-6-ax1800-router-rax9",
-   "price": 99,
-   "wasPrice": 119,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/790883-Product-0-I-638656668603301497_d06a3665-938b-415c-a871-30842e82dbe7.jpg?v=1730071386",
    "inStock": true,
    "brand": "Netgear"
@@ -478,8 +498,7 @@
    "sku": "816670",
    "title": "Netgear Orbi 870 Series Tri-Band Mesh Wi-Fi 7 System (2 Pack)",
    "url": "https://www.jbhifi.com.au/products/netgear-orbi-870-series-tri-band-mesh-wi-fi-7-system-2-pack",
-   "price": 1099,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816670-Product-0-I-638908198202597082.jpg?v=1755223272",
    "inStock": false,
    "brand": "Netgear"
@@ -489,8 +508,7 @@
    "sku": "816669",
    "title": "Netgear Orbi 870 Series Tri-Band Mesh Wi-Fi 7 System (3 Pack)",
    "url": "https://www.jbhifi.com.au/products/netgear-orbi-870-series-tri-band-mesh-wi-fi-7-system-3-pack",
-   "price": 1499,
-   "wasPrice": 1999,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816669-Product-0-I-638908197604416014.jpg?v=1755223033",
    "inStock": false,
    "brand": "Netgear"
@@ -510,7 +528,7 @@
    "sku": "678172",
    "title": "Netgear Orbi® BE11000 Tri-band Mesh Wi-Fi 7 System [2 pack] (White)",
    "url": "https://www.jbhifi.com.au/products/netgear-orbi-be11000-tri-band-mesh-wi-fi-7-system-2-pack-white",
-   "price": 699,
+   "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678172-Product-0-I-638638673404785857_e225b888-6b0d-4721-a2c9-4905af2f77ae.jpg?v=1728271341",
    "inStock": true,
    "brand": "Netgear"
@@ -531,8 +549,7 @@
    "sku": "678204",
    "title": "Netgear Orbi® BE27000 Quad-band Mesh Wi-Fi 7 Add-on Satellite [1 Pack]",
    "url": "https://www.jbhifi.com.au/products/netgear-orbi-be27000-quad-band-mesh-wi-fi-7-add-on-satellite-1-pack",
-   "price": 1299,
-   "wasPrice": 1599,
+   "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678204-Product-0-I-638500459204158208.jpg?v=1714449195",
    "inStock": false,
    "brand": "Netgear"
@@ -552,8 +569,7 @@
    "sku": "678208",
    "title": "Netgear Orbi® BE27000 Quad-band Mesh Wi-Fi 7 System [3 Pack]",
    "url": "https://www.jbhifi.com.au/products/netgear-orbi-be27000-quad-band-mesh-wi-fi-7-system-3-pack",
-   "price": 3299,
-   "wasPrice": 4299,
+   "price": 4299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678208-Product-0-I-638500486805236771.jpg?v=1714465877",
    "inStock": true,
    "brand": "Netgear"
@@ -563,8 +579,7 @@
    "sku": "678202",
    "title": "Netgear RS200 Nighthawk Wi-Fi 7 Router",
    "url": "https://www.jbhifi.com.au/products/netgear-rs200-nighthawk-wi-fi-7-router",
-   "price": 299,
-   "wasPrice": 449,
+   "price": 449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678202-Product-0-I-638638718402905930.jpg?v=1728343448",
    "inStock": true,
    "brand": "Netgear"
@@ -617,6 +632,36 @@
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/671617-Product-0-I-638373420005058898.jpg?v=1791256343",
    "inStock": false,
+   "brand": "Tp-Link"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10001556",
+   "title": "TP-Link Archer AX1800 Dual Band Wi-Fi 6 Router",
+   "url": "https://www.jbhifi.com.au/products/tp-link-archer-ax1800-dual-band-wi-fi-6-router",
+   "price": 148.35,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/c55acf063e8b4788b54b3fe456d06f8a.jpg?v=1724829039",
+   "inStock": true,
+   "brand": "Tp-Link"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10001544",
+   "title": "TP-Link Archer AX55 AX3000 Dual Band Gigabit Wi-Fi 6 Router",
+   "url": "https://www.jbhifi.com.au/products/tp-link-archer-ax55-ax3000-dual-band-gigabit-wi-fi-6-router",
+   "price": 182.85,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/e69a429de09b4925af5d5127a3f9691a.png?v=1732147208",
+   "inStock": true,
+   "brand": "Tp-Link"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10001540",
+   "title": "TP-Link Archer AX72 AX5400 Dual Band Gigabit Wi-Fi 6 Router",
+   "url": "https://www.jbhifi.com.au/products/tp-link-archer-ax72-ax5400-dual-band-gigabit-wi-fi-6-router",
+   "price": 265.35,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/62d6d82f22794b458008bfaf9e47baff.png?v=1732157109",
+   "inStock": true,
    "brand": "Tp-Link"
   },
   {
@@ -971,6 +1016,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/653487-Product-0-I-638378657405062452.jpg?v=1791256259",
    "inStock": false,
    "mpn": "DECO-X50-4G-1PK",
+   "brand": "Tp-Link"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10001562",
+   "title": "TP-Link ER605 Omada Gigabit VPN Router",
+   "url": "https://www.jbhifi.com.au/products/tp-link-er605-omada-gigabit-vpn-router",
+   "price": 113.85,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/b15e87aa76dd4bf793484c5a589dbbea.jpg?v=1724829280",
+   "inStock": true,
    "brand": "Tp-Link"
   },
   {

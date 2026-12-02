@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-01T05:24:51.217Z",
+ "scrapedAt": "2026-12-02T13:08:45.668Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -21,7 +21,7 @@
    "price": 1399,
    "wasPrice": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678223-Product-0-I-638484777607436301.jpg?v=1747900934",
-   "inStock": true,
+   "inStock": false,
    "mpn": "AW3225QF",
    "brand": "Alienware"
   },
@@ -285,7 +285,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-q27g41zdp-27-qhd-240hz-oled-gaming-monitor",
    "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807740-Product-0-I-639112030214732672.jpg?v=1775606286",
-   "inStock": true,
+   "inStock": false,
    "mpn": "Q27G41ZDP",
    "brand": "Aoc"
   },
@@ -421,18 +421,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890954-Product-0-I-639185640010533769.jpg?v=1782967266",
    "inStock": true,
    "mpn": "XG27UQDMS",
-   "brand": "Asus"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "807609",
-   "title": "ASUS ROG Strix XG32UCWMG 32\" 4K 240Hz OLED Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/asus-rog-strix-xg32ucwmg-32-4k-240hz-oled-gaming-monitor",
-   "price": 1399,
-   "wasPrice": 1999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807609-Product-0-I-638947063847740410_b2f6d6ab-d614-4ed0-b306-b8eb1e548566.jpg?v=1759198866",
-   "inStock": true,
-   "mpn": "XG32UCWMG",
    "brand": "Asus"
   },
   {
@@ -921,7 +909,7 @@
    "price": 349,
    "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907054-Product-0-I-639226978215363334.jpg?v=1787101092",
-   "inStock": true,
+   "inStock": false,
    "mpn": "34W-2C",
    "brand": "Lenovo"
   },
@@ -1032,6 +1020,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907050-Product-0-I-639226952408479960.jpg?v=1787098507",
    "inStock": true,
    "mpn": "32Q-10",
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "652403",
+   "title": "Lenovo ThinkVision M15 15.6\" Full HD Portable Monitor",
+   "url": "https://www.jbhifi.com.au/products/lenovo-thinkvision-m15-15-6-full-hd-portable-monitor",
+   "price": 299,
+   "wasPrice": 399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/652403-Product-0-I-638719840202576126.jpg?v=1736821358",
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -1158,7 +1157,7 @@
    "price": 2169,
    "wasPrice": 3099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899040-Product-0-I-639152770207861833.jpg?v=1779680290",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lg"
   },
   {
@@ -1251,7 +1250,7 @@
    "price": 149,
    "wasPrice": 239,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896084-Product-0-I-639123331203052636.jpg?v=1776736386",
-   "inStock": true,
+   "inStock": false,
    "brand": "Msi"
   },
   {
@@ -1312,18 +1311,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896085-Product-0-I-639123340204280339.jpg?v=1776737285",
    "inStock": false,
    "mpn": "321UP",
-   "brand": "Msi"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "831441",
-   "title": "MSI MAG 322URDF E16 31.5\" 4K UHD 160Hz Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/msi-mag-322urdf-e16-31-5-4k-uhd-160hz-gaming-monitor",
-   "price": 689,
-   "wasPrice": 999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831441-Product-0-I-638912512804384687.jpg?v=1755654549",
-   "inStock": false,
-   "mpn": "322URDF",
    "brand": "Msi"
   },
   {
@@ -1504,7 +1491,7 @@
    "url": "https://www.jbhifi.com.au/products/philips-34b2u3600c-34-wqhd-120hz-monitor-with-usb-c",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807578-Product-0-I-638938615811793553.jpg?v=1758264847",
-   "inStock": true,
+   "inStock": false,
    "mpn": "34B2U3600C",
    "brand": "Philips"
   },
@@ -1672,7 +1659,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-ls32fm700uexxy-m70f-32-4k-uhd-smart-monitor",
    "price": 489,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815053-Product-0-I-638880611445952219.jpg?v=1752464413",
-   "inStock": true,
+   "inStock": false,
    "mpn": "LS32FM700UEXXY",
    "brand": "Samsung"
   },
@@ -1694,7 +1681,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-m90sf-32-4k-ultra-hd-165hz-smart-monitor",
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815055-Product-0-I-638905630216794669.jpg?v=1754966293",
-   "inStock": false,
+   "inStock": true,
    "mpn": "M90SF",
    "brand": "Samsung"
   },
