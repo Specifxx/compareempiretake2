@@ -58,7 +58,15 @@ const BOTH_H = "min-h-[716px] sm:min-h-[668px]";
  * The ad rows. `only` draws one partner's row; without it both rows sit in one block, eBay first.
  * `pos` names where the page placed it, sent with every click (data-buy-kind inline-<pos>).
  */
-export function InlineAds({ only, pos = "page", className = "mt-10" }: { only?: Only; pos?: string; className?: string }) {
+/** OFF since 2026-12-03 (owner: "remove any of the other ads that aren't getting clicks"): under the bar of 2 clicks per 100 viewers or A$20 a week outside a sale. DECISIONS.md, 2026-12-03. */
+export const INLINE_ADS_ON = false;
+
+export function InlineAds(props: { only?: Only; pos?: string; className?: string }) {
+  if (!INLINE_ADS_ON) return null;
+  return <InlineAdsOn {...props} />;
+}
+
+function InlineAdsOn({ only, pos = "page", className = "mt-10" }: { only?: Only; pos?: string; className?: string }) {
   const rails = useAdFeed(true);
   if (rails === null) return null;
   const sources: Only[] = only ? [only] : ["ebay", "amazon"];
