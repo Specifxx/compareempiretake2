@@ -191,7 +191,10 @@ export async function ProductView({ params, region }: { params: ProductParams; r
   const inStock = outright.filter((o) => o.inStock);
   const pool = inStock.length ? inStock : outright;
   const cheapest = pool.reduce((a, b) => (b.price < a.price ? b : a), pool[0]);
-  const dearest = pool.reduce((a, b) => (b.price > a.price ? b : a), pool[0]);
+  // The summary and the store line compare ONE option (the cheapest's storage size): mixing a 256GB and a 1TB price in one
+  // "gap" made the About text disagree with the table (2026-12-01 audit).
+  const sameOption = cheapest ? pool.filter((o) => o.v.id === cheapest.v.id) : pool;
+  const dearest = sameOption.reduce((a, b) => (b.price > a.price ? b : a), sameOption[0]);
   const lowestEver = Math.min(...phone.variants.map((v) => v.lowestEver ?? v.bestPrice));
   // The RRP of the variant the summary leads with (the cheapest one's), when the stores state one.
   const rrpOf = (cheapest && phone.variants.find((v) => v.id === cheapest.v.id)?.rrp) || undefined;
@@ -210,10 +213,10 @@ export async function ProductView({ params, region }: { params: ProductParams; r
       ]
     : [];
   // Store by store, cheapest first: the one paragraph no two product pages share (Search Console, 2026-11-05).
-  const byStore = [...new Map(inStock.sort((a, b) => a.price - b.price).map((o) => [o.retailer, o])).values()];
+  const byStore = [...new Map(inStock.filter((o) => !cheapest || o.v.id === cheapest.v.id).sort((a, b) => a.price - b.price).map((o) => [o.retailer, o])).values()];
   const storeLine =
     byStore.length >= 2
-      ? `Cheapest in stock today is ${RETAILERS[byStore[0].retailer].name} at ${$(byStore[0].price)}, then ${byStore
+      ? `Cheapest in stock today${cheapest && phone.variants.length > 1 && cheapest.v.label ? ` (${cheapest.v.label})` : ""} is ${RETAILERS[byStore[0].retailer].name} at ${$(byStore[0].price)}, then ${byStore
           .slice(1, 5)
           .map((o) => `${RETAILERS[o.retailer].name} (${$(o.price)})`)
           .join(", ")}${byStore.length > 5 ? ` and ${byStore.length - 5} more` : ""}${dearest && dearest.price > byStore[0].price ? `: a ${$(dearest.price - byStore[0].price)} gap between the cheapest and dearest store` : ""}.`
