@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:02:16.989Z",
+ "scrapedAt": "2026-12-03T20:31:21.950Z",
  "offers": [
   {
    "retailer": "us-bandccamera",
@@ -385,7 +385,7 @@
    "price": 599.99,
    "wasPrice": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/canon-eos-rebel-t7-dslr-camera-with-18-55mm-and-75-300mm-lenses-352256.png?v=1645731892",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "2727C021"
   },
@@ -453,7 +453,7 @@
    "url": "https://bandccamera.com/products/canon-powershot-elph-360-hs-a-digital-camera-silver",
    "price": 379,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/ultdkbl5d1buzybdi5kp.jpg?v=1760634813",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "7283C001"
   },
@@ -598,7 +598,8 @@
    "sku": "CP.OS.00000442.02",
    "title": "DJI Osmo 360 Action Camera Adventure Combo",
    "url": "https://bandccamera.com/products/dji-osmo-360-action-camera-adventure-combo",
-   "price": 699.99,
+   "price": 531.99,
+   "wasPrice": 699.99,
    "inStock": true,
    "mpn": "CP.OS.00000442.02"
   },
@@ -607,7 +608,8 @@
    "sku": "CP.OS.00000441.02",
    "title": "DJI Osmo 360 Action Camera Standard Combo",
    "url": "https://bandccamera.com/products/dji-osmo-360-action-camera-standard-combo",
-   "price": 549.99,
+   "price": 417.99,
+   "wasPrice": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/bt1uwqtm2txitnthkoiy.png?v=1756920174",
    "inStock": true,
    "mpn": "CP.OS.00000441.02"
@@ -617,7 +619,8 @@
    "sku": "CP.OS.00000506.02",
    "title": "DJI Osmo Action 6 Adventure Combo",
    "url": "https://bandccamera.com/products/dji-osmo-action-6-adventure-combo",
-   "price": 536,
+   "price": 479,
+   "wasPrice": 536,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/wcgr3mwepej0hn9b07tu.jpg?v=1763495449",
    "inStock": false,
    "mpn": "CP.OS.00000506.02"
@@ -637,7 +640,8 @@
    "sku": "CP.OS.00000302.01",
    "title": "DJI Osmo Pocket 3 Creator Combo",
    "url": "https://bandccamera.com/products/dji-osmo-pocket-3-creator-combo",
-   "price": 549,
+   "price": 466,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/dji-osmo-pocket-3-creator-combo-313820.jpg?v=1700008033",
    "inStock": true,
    "mpn": "CP.OS.00000302.01"
@@ -1503,6 +1507,26 @@
   },
   {
    "retailer": "us-bandccamera",
+   "sku": "19203",
+   "title": "Leica Q3 43 Monochrom",
+   "url": "https://bandccamera.com/products/leica-q3-43-monochrom",
+   "price": 8500,
+   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/jov0hq3igbi40pbshysf.png?v=1796311005",
+   "inStock": true,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-bandccamera",
+   "sku": "19095",
+   "title": "Leica Q3 43 Monochrom (Daniel Arsham Edition)",
+   "url": "https://bandccamera.com/products/leica-q3-43-monochrom-daniel-arsham-edition",
+   "price": 9900,
+   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/jivbo3e98ac0jdujjqgl.png?v=1796311001",
+   "inStock": false,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-bandccamera",
    "sku": "19080",
    "title": "Leica Q3 Digital Camera",
    "url": "https://bandccamera.com/products/leica-q3-digital-camera",
@@ -1731,7 +1755,7 @@
    "url": "https://bandccamera.com/products/lomography-fisheye-no-2-la-mer-35-mm-camera",
    "price": 69,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/xtjsed767fphvblloipf.jpg?v=1792458313",
-   "inStock": true,
+   "inStock": false,
    "brand": "lomography",
    "mpn": "fcp200mer"
   },
@@ -2097,6 +2121,16 @@
   },
   {
    "retailer": "us-bandccamera",
+   "sku": "2029",
+   "title": "Nikon Z70 Digital Camera Body Only",
+   "url": "https://bandccamera.com/products/nikon-z70-digital-camera?variant=50384400285767",
+   "price": 2199.95,
+   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/vccc64euo2vyk2z4bn3e.jpg?v=1796270849",
+   "inStock": true,
+   "brand": "Nikon"
+  },
+  {
+   "retailer": "us-bandccamera",
    "sku": "1695",
    "title": "Nikon Z8 Mirrorless Camera",
    "url": "https://bandccamera.com/products/nikon-z8-mirrorless-camera",
@@ -2321,7 +2355,7 @@
    "url": "https://bandccamera.com/products/panasonic-lumix-l10-digital-camera?variant=42767877275719",
    "price": 1499.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/jopnaa0tsqoq1pdezfo1.jpg?v=1778606072",
-   "inStock": false,
+   "inStock": true,
    "brand": "Panasonic",
    "mpn": "DC-L10S"
   },
@@ -2991,7 +3025,7 @@
    "price": 2198,
    "wasPrice": 2498,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/sony-zv-e1-mirrorless-camera-black-body-only-633724.png?v=1683702571",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony",
    "mpn": "ILCZVE1/B"
   },
@@ -3070,7 +3104,7 @@
    "url": "https://bandccamera.com/products/wandrd-camera-cube-essential-21-liter-prvke",
    "price": 74,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/haobtyanhqv4gmicqpsc.jpg?v=1759770624",
-   "inStock": true,
+   "inStock": false,
    "brand": "WANDRD",
    "mpn": "CCE-BK-2"
   },

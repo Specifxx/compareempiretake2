@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:05:16.664Z",
+ "scrapedAt": "2026-12-03T20:34:11.466Z",
  "offers": [
   {
    "retailer": "us-glazers",
@@ -369,7 +369,7 @@
    "url": "https://www.glazerscamera.com/products/canon-powershot-g7x-mkiii-blk",
    "price": 929.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/icag7xm3b_3.jpg?v=1614038579",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -379,7 +379,7 @@
    "url": "https://www.glazerscamera.com/products/canon-powershot-g7-x-mkiii-slv",
    "price": 929.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/48677_01_Hero.png?v=1667594320",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -690,7 +690,7 @@
    "url": "https://www.glazerscamera.com/products/fuji-instax-mini-evo-black",
    "price": 234.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/780631681249301Hero.png?v=1776365095",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1466,6 +1466,26 @@
   },
   {
    "retailer": "us-glazers",
+   "sku": "46932",
+   "title": "Leica Q3 43 Monochrom Daniel Arsham Edition Digital Camera",
+   "url": "https://www.glazerscamera.com/products/leica-q3-43mm-mono-arsham-ed",
+   "price": 9900,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/469321909501Hero.png?v=1795917846",
+   "inStock": true,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-glazers",
+   "sku": "46925",
+   "title": "Leica Q3 43 Monochrom Digital Camera",
+   "url": "https://www.glazerscamera.com/products/leica-q3-43mm-monochrom",
+   "price": 8550,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/469251920301Hero.png?v=1795916398",
+   "inStock": true,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-glazers",
    "sku": "92902",
    "title": "Leica Q3 Digital Compact Camera",
    "url": "https://www.glazerscamera.com/products/leica-q3",
@@ -2073,6 +2093,16 @@
   },
   {
    "retailer": "us-glazers",
+   "sku": "46981",
+   "title": "Nikon Z70 Mirrorless Camera",
+   "url": "https://www.glazerscamera.com/products/nikon-z70-mirrorless-camera",
+   "price": 2199.95,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/46981202901Hero.png?v=1796107370",
+   "inStock": true,
+   "brand": "Nikon"
+  },
+  {
+   "retailer": "us-glazers",
    "sku": "92252",
    "title": "Nikon Z8 Mirrorless Camera",
    "url": "https://www.glazerscamera.com/products/nikon-z8-body",
@@ -2175,8 +2205,7 @@
    "sku": "18939",
    "title": "NiSi Black Mist 1/4 for Fujifilm X100 Series - Silver",
    "url": "https://www.glazerscamera.com/products/nisi-blk-mist-1-4-for-x100-slv",
-   "price": 60.79,
-   "wasPrice": 75.99,
+   "price": 75.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/18939_NIP-X100-SIL-BLKMIST25_01_Hero.png?v=1737648597",
    "inStock": true,
    "brand": "NiSi"
@@ -2928,7 +2957,7 @@
    "price": 67.2,
    "wasPrice": 84,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/25564_CCEP-BK-2_01_Hero.png?v=1753209268",
-   "inStock": true,
+   "inStock": false,
    "brand": "Wandrd"
   },
   {

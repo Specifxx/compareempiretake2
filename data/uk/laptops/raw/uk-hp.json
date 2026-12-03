@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:21:45.484Z",
+ "scrapedAt": "2026-12-03T20:50:41.861Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -20,7 +20,7 @@
    "brand": "HP",
    "title": "HP Chromebook 14\" Chromebook, Intel Processor N100, 4GB, 128GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-chromebook-14a-nf0007nax-d77g0ea-abu",
-   "price": 249,
+   "price": 199,
    "wasPrice": 250,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08897767_cus_1_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -104,7 +104,7 @@
    "brand": "HP",
    "title": "HP Chromebook x360 14\" Chromebook, Intel Processor N150, 4GB, 128GB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-chromebook-x360-14b-ce0004nax-e6ej8ea-abu",
-   "price": 399,
+   "price": 499,
    "wasPrice": 499.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/e/9/e9565ff3-0e94-4b55-92d7-0958003351fc.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -116,7 +116,7 @@
    "brand": "HP",
    "title": "HP Chromebook x360 14\" Chromebook, Intel Processor N150, 8GB, 128GB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-chromebook-x360-14b-ce0002nax-e6ej6ea-abu",
-   "price": 429,
+   "price": 529,
    "wasPrice": 599.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/6/c/6c56e6b0-4842-42b6-a7a2-3240c5b1d1e7.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -323,7 +323,7 @@
    "price": 1428.38,
    "wasPrice": 1709.02,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/g/o/gouda_14_naturalsilver_wlan_t_ircam_fpr_catalog_win11_front_6478654_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -875,7 +875,7 @@
    "price": 1619.15,
    "wasPrice": 1903.91,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merino_14_hp_elitebook_8_g2i_glaciersilver_wwan_nonrj45_fpr_catalog_front_6488586_cus_2_1.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -924,6 +924,18 @@
    "wasPrice": 2515.39,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merino_14_hp_elitebook_8_g2i_glaciersilver_wlan_nonrj45_fpr_catalog_front_8720508_cus.jpg?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DM4K8EA#ABU",
+   "mpn": "DM4K8EA#ABU",
+   "brand": "HP",
+   "title": "HP EliteBook 8 G2i 16\" 2.5K Display Business Laptop Next Gen AI PC, Intel Core Ultra 7, 32GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-elitebook-8-g2i-16-inch-notebook-next-gen-ai-pc-wolf-pro-security-edition-dm4k8ea-abu",
+   "price": 2237.15,
+   "wasPrice": 2645.09,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/b/ab85d1e4-64be-4585-8700-21eda208fb35.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1566,7 +1578,8 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 15\" Gaming Laptop, Intel Core i7, 24GB, 1TB, NVIDIA GeForce RTX 5060 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-15-inch-gaming-laptop-pc-15-ga0003na-d2ya8ea-abu",
-   "price": 1999,
+   "price": 1599,
+   "wasPrice": 1999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/x/hx_omen_15_70w_iridblack_nonir_ips_4zone_win11_coreset_set_front_7044407_cus.jpg?store=gb-en&image-type=small_image",
    "inStock": false
   },
@@ -1580,7 +1593,7 @@
    "price": 1799,
    "wasPrice": 2399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/8/78e40fdf-0c9a-4631-b520-d0056642b2dd.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1601,7 +1614,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 15\" Gaming Laptop, Intel Core Ultra 7, 16GB, 512GB, NVIDIA GeForce RTX 5060 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-15-inch-gaming-laptop-pc-15-ga0402na-e41t2ea-abu",
-   "price": 1349,
+   "price": 1429,
    "wasPrice": 1699.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/9/7/97f366c0-2b85-4d8a-b663-7e4da4570e70.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1637,7 +1650,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 16\" Gaming Laptop, Intel Core Ultra 7, 24GB, 1TB, NVIDIA GeForce RTX 5070 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-16-inch-gaming-laptop-pc-16-am2501na-d8qf0ea-abu",
-   "price": 2199,
+   "price": 1799,
    "wasPrice": 2399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/4/74f76d6c-8f13-4f67-acfa-9b778755ac22.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1673,7 +1686,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 16\"Limited Edition Valorant Gaming Laptop, AMD Ryzen 9, 16GB, 1TB, NVIDIA GeForce RTX 5060 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-16-inch-gaming-laptop-pc-16-ap1301na-e0vu3ea-abu",
-   "price": 1699,
+   "price": 1499,
    "wasPrice": 2200,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/x/hx_omen_16_amd_valorant_non_oled_fhd_4rgb_coreset_front_7437650_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1685,7 +1698,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN MAX 16\" Gaming Laptop, Intel Core Ultra 7, 32GB, 1TB, NVIDIA GeForce RTX 5070 Ti 12GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ah1401na-e41t8ea-abu",
-   "price": 2879,
+   "price": 2399,
    "wasPrice": 3299.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/d/ad2f6d07-d8ae-4539-bf43-bdd9d0de75d1.png?store=gb-en&image-type=small_image",
    "inStock": false
@@ -1709,7 +1722,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN MAX 16\" Gaming Laptop, Intel Core Ultra 9, 64GB, 2TB, NVIDIA GeForce RTX 5080 16GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ah1403na-e41u9ea-abu",
-   "price": 4599,
+   "price": 3999,
    "wasPrice": 4999.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/d/ad2f6d07-d8ae-4539-bf43-bdd9d0de75d1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1755,7 +1768,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep1011nax-d83jfea-abu",
-   "price": 379,
+   "price": 409,
    "wasPrice": 799.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08482846_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1767,7 +1780,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Core 5, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep1015nax-d83jhea-abu",
-   "price": 659,
+   "price": 549,
    "wasPrice": 699,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/3/b/3b693c2c-b7c7-4597-8c54-57c877dae317.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1779,7 +1792,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Core 5, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep1013nax-d77fjea-abu",
-   "price": 399,
+   "price": 449,
    "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08482846_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1791,7 +1804,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Core 7, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep1014nax-d77srea-abu",
-   "price": 559,
+   "price": 599,
    "wasPrice": 899,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08482846_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1803,7 +1816,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Processor N150, 4GB, 128GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep2001na-d60f9ea-abu",
-   "price": 199,
+   "price": 229,
    "wasPrice": 430,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08454443_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1815,7 +1828,7 @@
    "brand": "HP",
    "title": "HP Laptop 14\" Laptop, Intel Processor N150, 8GB, 128GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-14-ep2000na-d68g4ea-abu",
-   "price": 259,
+   "price": 329,
    "wasPrice": 499.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08454443_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1858,6 +1871,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "DV4G4ET#ABU",
+   "mpn": "DV4G4ET#ABU",
+   "brand": "HP",
+   "title": "HP Limited Edition Scuderia Ferrari 14\" Touchscreen Business Laptop Next Gen AI PC, Intel Core Ultra X7, 64GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-limited-edition-scuderia-ferrari-notebook-next-gen-ai-pc-dv4g4et-abu",
+   "price": 5195.99,
+   "wasPrice": 6202.31,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/f/2/f20d5388-cd8b-45f2-a432-cf33dce9c01e.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "C53N3EA#ABU",
    "mpn": "C53N3EA#ABU",
    "brand": "HP",
@@ -1875,7 +1900,7 @@
    "brand": "HP",
    "title": "HP OMEN Transcend 14\" Gaming Laptop, Intel Core Ultra 7, 16GB, 1TB, NVIDIA GeForce RTX 5050 8GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-transcend-laptop-14-fb1401na-e41u3ea-abu",
-   "price": 1749,
+   "price": 1699,
    "wasPrice": 2399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/4/24c1_omen_voco_14_shadow-black_nt_ir-cam_nonfpr_4-zone_sot_core-set_front_4164337_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1910,7 +1935,7 @@
    "brand": "HP",
    "title": "HP OMEN Transcend 14\" Gaming Laptop, Intel Core Ultra 9, 32GB, 2TB, NVIDIA GeForce RTX 5070 8GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-transcend-laptop-14-fb1405na-e41u7ea-abu",
-   "price": 2349,
+   "price": 2499,
    "wasPrice": 3499.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/4/24c1_omen_voco_14_shadow-black_nt_ir-cam_nonfpr_4-zone_sot_core-set_front_4164337_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1946,8 +1971,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 14\" Next Gen AI Laptop, Snapdragon X, 8GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-14-hz0007nax-dx8m1ea-abu",
-   "price": 499,
-   "wasPrice": 799,
+   "price": 799,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-14-inch-laptop-next-gen-ai-pc-abeq-nouvellesilver-front_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1961,7 +1985,7 @@
    "price": 649,
    "wasPrice": 1099,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-16-inch-laptop-pc-bantiea-glacier-silver-front_1__cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1970,7 +1994,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 16\" Laptop, Snapdragon C1-10-100, 8GB, 256GB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-ai-16-ct0000nax-e5hq7ea-abu",
-   "price": 399,
+   "price": 549,
    "wasPrice": 599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_omnibook_3_16_inch_inch_laptop_ai_pc_16-ct0000_product_glacier_silver_product_only_center_facing_2c1bae16-2df5-4196-9506-81735950e937.png_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1982,8 +2006,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 16\" Next Gen AI Laptop, AMD Ryzen AI 7, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-16-bv0002nax-d8xd3ea-abu",
-   "price": 779,
-   "wasPrice": 1000,
+   "price": 1079,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-16-inch-laptop-next-gen-ai-pc-bantiea-glacier-silver-front_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1994,7 +2017,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17\" Laptop, AMD Ryzen 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-17-dp0012nax-dw8n3ea-abu",
-   "price": 459,
+   "price": 689,
    "wasPrice": 799,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-17.3-inch-laptop-pc-costaa-glacier-silver-front_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2006,7 +2029,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17\" Laptop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-17-dk0006nax-d82s0ea-abu",
-   "price": 499,
+   "price": 599,
    "wasPrice": 850,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-17.3-inch-laptop-pc-costaa-glacier-silver-front_cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2030,7 +2053,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17\" Next Gen AI Laptop, Intel Core 5, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-ai-17-dg0014nax-dq9k0ea-abu",
-   "price": 579,
+   "price": 589,
    "wasPrice": 929,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/o/costa_17_dfplus_ob3_cs_micasilver_ngai_wlan_t_nt_fhd_ir_nonbacklit_win11_nonoled_catalog_front_5970105_cus.jpg?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2042,7 +2065,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17\" Next Gen AI Laptop, Intel Core 7, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-ai-17-dg0012nax-dq8p2ea-abu",
-   "price": 609,
+   "price": 639,
    "wasPrice": 999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/o/costa_17_ngai_dfplus_ob3_cs_micasilver_dfplus_wlan_t_nt_fhd_ircam_backlit_nonoled_catalog_front_5994800_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2054,7 +2077,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0043nax-e7pe4ea-abu",
-   "price": 1150,
+   "price": 949,
+   "wasPrice": 1150,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_smokesilver_tnt_bl_win11_catalog_front_8099554_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2065,7 +2089,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0042nax-e7pe3ea-abu",
-   "price": 1150,
+   "price": 949,
+   "wasPrice": 1150,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2076,7 +2101,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0041nax-e7pe2ea-abu",
-   "price": 1150,
+   "price": 949,
+   "wasPrice": 1150,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_softhoneydew_tnt_bl_win11_catalog_front_8103362_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2087,7 +2113,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0040nax-e7pe1ea-abu",
-   "price": 1150,
+   "price": 949,
+   "wasPrice": 1150,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_starlitblue_tnt_bl_win11_catalog_front_8099355_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2098,7 +2125,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0039nax-e7pe0ea-abu",
-   "price": 1199.99,
+   "price": 999,
+   "wasPrice": 1199.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_smokesilver_tnt_bl_win11_catalog_front_8099554_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2109,7 +2137,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0038nax-e7pd9ea-abu",
-   "price": 1199.99,
+   "price": 999,
+   "wasPrice": 1199.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2120,7 +2149,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0037nax-e7pd8ea-abu",
-   "price": 1199.99,
+   "price": 999,
+   "wasPrice": 1199.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_starlitblue_tnt_bl_win11_catalog_front_8099355_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2131,7 +2161,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 16GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0036nax-e81v0ea-abu",
-   "price": 1199.99,
+   "price": 999,
+   "wasPrice": 1199.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_softhoneydew_tnt_bl_win11_catalog_front_8103362_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2142,7 +2173,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0067nax-e7pr7ea-abu",
-   "price": 880,
+   "price": 679,
+   "wasPrice": 880,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_smokesilver_tnt_bl_win11_catalog_front_8099554_cus_1_3.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2153,7 +2185,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0066nax-e7pr6ea-abu",
-   "price": 880,
+   "price": 679,
+   "wasPrice": 880,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus_4.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2164,7 +2197,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0065nax-e7pr5ea-abu",
-   "price": 880,
+   "price": 679,
+   "wasPrice": 880,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_starlitblue_tnt_bl_win11_catalog_front_8099355_cus_4.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2175,7 +2209,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0064nax-e7pr4ea-abu",
-   "price": 880,
+   "price": 679,
+   "wasPrice": 880,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_softhoneydew_tnt_bl_win11_catalog_front_8103362_cus_4.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2186,7 +2221,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0063nax-e7pr3ea-abu",
-   "price": 899.99,
+   "price": 699,
+   "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_smokesilver_tnt_bl_win11_catalog_front_8099554_cus_1_2.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2197,7 +2233,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0062nax-e7pr2ea-abu",
-   "price": 899.99,
+   "price": 699,
+   "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_softhoneydew_tnt_bl_win11_catalog_front_8103362_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2208,7 +2245,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0061nax-e7pr1ea-abu",
-   "price": 899.99,
+   "price": 699,
+   "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2219,7 +2257,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 256GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0060nax-e7pr0ea-abu",
-   "price": 899.99,
+   "price": 699,
+   "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_starlitblue_tnt_bl_win11_catalog_front_8099355_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2230,7 +2269,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0054nax-e7pl0ea-abu",
-   "price": 1000,
+   "price": 799,
+   "wasPrice": 1000,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_softhoneydew_tnt_bl_win11_catalog_front_8103362_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2241,7 +2281,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0053nax-e7pk9ea-abu",
-   "price": 1000,
+   "price": 799,
+   "wasPrice": 1000,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2252,7 +2293,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0052nax-e7pk8ea-abu",
-   "price": 1000,
+   "price": 799,
+   "wasPrice": 1000,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_starlitblue_tnt_bl_win11_catalog_front_8099355_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2263,7 +2305,8 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14\" AI Laptop, Intel Core 5, 8GB, 512GB, OLED Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-14-mh0055nax-e7pl1ea-abu",
-   "price": 1000,
+   "price": 799,
+   "wasPrice": 1000,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_smokesilver_tnt_bl_win11_catalog_front_8099554_cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2356,7 +2399,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 16\" Next Gen AI Laptop, AMD Ryzen AI 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bp0005nax-dq8n9ea-abu",
-   "price": 779,
+   "price": 849,
    "wasPrice": 1199,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-esa-glacier-silver-front_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2391,7 +2434,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 16\" Next Gen AI Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptopai-16-cn0004nax-dq8w4ea-abu",
-   "price": 799,
+   "price": 679,
    "wasPrice": 1150,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-pc-esa-glacier-silver-front_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2415,8 +2458,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 16\" Next Gen AI Laptop, Snapdragon X, 16GB, 512GB, OLED Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bf0002nax-d77gcea-abu",
-   "price": 649,
-   "wasPrice": 1229,
+   "price": 1249,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-coda-glacier-silver-front_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2566,7 +2608,7 @@
    "brand": "HP",
    "title": "HP OmniBook Ultra 14\" Next Gen AI Laptop, Snapdragon X2 Plus, 16GB, 1TB, OLED, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-ultra-laptop-next-gen-ai-14-kg0001nax-d8vz8ea-abu",
-   "price": 1199,
+   "price": 1499,
    "wasPrice": 1999.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-ultra-14-ngai-grahamq-stone-blue-front_cus_4.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2612,7 +2654,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14\" Next Gen AI Laptop, AMD Ryzen AI 5, 16GB, 512GB, OLED, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kc0008nax-dq9f8ea-abu",
-   "price": 799,
+   "price": 899,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoa-atmospheric-blue-tent-pen_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2624,7 +2666,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14\" Next Gen AI Laptop, AMD Ryzen AI 5, 16GB, 512GB, OLED, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kc0009nax-dq9f9ea-abu",
-   "price": 799,
+   "price": 899,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoa-deep-espresso-tent-pen_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2694,7 +2736,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 512GB, OLED, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0010nax-dq9f7ea-abu",
-   "price": 979,
+   "price": 1079,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent-pen_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2706,7 +2748,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 512GB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0017nax-dv3f2ea-abu",
-   "price": 819,
+   "price": 1049,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-atmospheric-blue-tent_1__cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2741,7 +2783,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14\" Next Gen AI Laptop, Intel Core Ultra 7, 32GB, 1TB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0012nax-dv3e7ea-abu",
-   "price": 1649,
+   "price": 1699,
    "wasPrice": 1899,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent_1__cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2755,7 +2797,7 @@
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cc0006nax-dq9h0ea-abu",
    "price": 1699,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokia-meteor-silver-tent-pen_cus_1_1.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2764,7 +2806,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, AMD Ryzen AI 7, 16GB, 1TB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cc0007nax-dq9h1ea-abu",
-   "price": 1499,
+   "price": 1569,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokia-meteor-silver-tent-pen_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -2799,7 +2841,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, Intel Core Ultra 7, 16GB, 1TB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cb0013nax-dw8n2ea-abu",
-   "price": 1319,
+   "price": 1349,
    "wasPrice": 2399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokii-eclipse-gray-tent-pen_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2811,7 +2853,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 17\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 1TB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-laptop-next-gen-ai-17-de0004nax-dq9h8ea-abu",
-   "price": 1049,
+   "price": 1099,
    "wasPrice": 1499,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-17.3-inch-laptop-next-gen-ai-pc-viktor-glacier-silver-front_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2823,7 +2865,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 17\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 512GB, Touchscreen Display",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-laptop-next-gen-ai-17-de0003nax-dq9h7ea-abu",
-   "price": 999,
+   "price": 1049,
    "wasPrice": 1499,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-17.3-inch-laptop-next-gen-ai-pc-viktor-glacier-silver-front_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2859,7 +2901,7 @@
    "brand": "HP",
    "title": "HP OmniBook X Flip 2-in-1 Laptop Next Gen AI 14-kb0018nax",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0018nax-dv3f3ea-abu",
-   "price": 819,
+   "price": 1049,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent_1__cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -2910,7 +2952,7 @@
    "price": 1077.11,
    "wasPrice": 1287.64,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-probook-4-g1a-16-naturalsilver-frontopen_cus_6.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -3150,7 +3192,7 @@
    "price": 1682.03,
    "wasPrice": 2018.44,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/h/cheddar14_hp_probook_4_g2i_ngai_naturalsilver_wlan_fpr_catalog_front_6479800_cus_4.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -3385,7 +3427,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, AMD Ryzen 5, 16GB, 1TB, NVIDIA GeForce RTX 5050 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fb3004na-c17wjea-abu",
-   "price": 1329,
+   "price": 1299,
    "wasPrice": 1499,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/8/b8a7e1a0-c060-4aa7-99b4-e0be05de5698.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3443,7 +3485,8 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, AMD Ryzen 7, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fb3007na-c0se9ea-abu",
-   "price": 1200,
+   "price": 1049,
+   "wasPrice": 1200,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/8/b8a7e1a0-c060-4aa7-99b4-e0be05de5698.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -3490,7 +3533,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 3050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2401na-e41ssea-abu",
-   "price": 999,
+   "price": 1079,
    "wasPrice": 1300,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3502,7 +3545,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2102na-e2zr2ea-abu",
-   "price": 1249,
+   "price": 1149,
    "wasPrice": 1400,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3525,7 +3568,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2402na-e41stea-abu",
-   "price": 1049,
+   "price": 1149,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3815,7 +3858,7 @@
    "price": 2903.99,
    "wasPrice": 3930.7,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/9/e/9e8739f8-ece5-4320-a79e-47d29f942325.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -4267,7 +4310,7 @@
    "brand": "HP",
    "title": "OMEN MAX Gaming Laptop 16-ah0008na",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-max-gaming-laptop-16-ah0008na-bg9d5ea-abu",
-   "price": 3999,
+   "price": 4199,
    "wasPrice": 4399,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omen-16-dojo-front_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true

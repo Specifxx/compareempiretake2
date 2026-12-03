@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:19:05.807Z",
+ "scrapedAt": "2026-12-03T20:47:54.451Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
@@ -45,6 +45,16 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "100-100001489BOX",
+   "title": "AMD Ryzen 5 5500GT processor 3.6 GHz 16 MB L3 Box",
+   "url": "https://directcomputers.co.uk/products/pramd-5500gt",
+   "price": 202.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/f1362a93662ddd5abdbea1bc07a65922.jpg?v=1781182767",
+   "inStock": true,
+   "mpn": "100-100001489BOX"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "100-000000927",
    "title": "AMD Ryzen 5 5600 processor 3.5 GHz 32 MB L3 Tray",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-5-5600-am4-tray",
@@ -82,7 +92,8 @@
    "sku": "100-100001900BOX",
    "title": "AMD Ryzen 5 7400 processor 3.3 GHz 16 MB L3 Box",
    "url": "https://directcomputers.co.uk/products/7400-ryzen-5box",
-   "price": 148.99,
+   "price": 138.99,
+   "wasPrice": 148.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/605c11f19ecccf36a92eef4b3aee6bd6.jpg?v=1781434992",
    "inStock": true,
    "mpn": "100-100001900BOX"
@@ -134,6 +145,17 @@
    "wasPrice": 286.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/16a400c90300fe841f039c95ca38d526.jpg?v=1781283170",
    "inStock": true
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "100-100000651POF",
+   "title": "AMD Ryzen 7 5800X3D processor 3.4 GHz 96 MB L3 Box",
+   "url": "https://directcomputers.co.uk/products/amd-ryzen-7-5800x3d-am4-ret-wof",
+   "price": 359.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/86748ba0e953c03afd34f53e0126494d.jpg?v=1785029841",
+   "inStock": true,
+   "brand": "AMD RETAIL",
+   "mpn": "100-100000651POF"
   },
   {
    "retailer": "uk-directcomputers",
@@ -214,7 +236,8 @@
    "sku": "100-000001978",
    "title": "AMD Ryzen 9 9950X3D2 Dual Edition processor 4.3 GHz 192 MB L3 Tray",
    "url": "https://directcomputers.co.uk/products/ryzen-9-9950x3d2-tray",
-   "price": 919.99,
+   "price": 896.99,
+   "wasPrice": 919.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/b83c52e68a614c2fae805487e561c688.jpg?v=1782610944",
    "inStock": true
   },
@@ -280,7 +303,8 @@
    "sku": "100-100000724WOF",
    "title": "AMD Ryzen Threadripper PRO 9965WX processor 4.2 GHz 128 MB L3 Box",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-threadripper-pro-9965wx-wof",
-   "price": 3006.99,
+   "price": 2844.99,
+   "wasPrice": 3006.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9f0844e5586abb09a4614fb321646b0a_159fbd14-284d-420e-86c5-64d588ba5e08.jpg?v=1782351617",
    "inStock": true,
    "brand": "AMD RETAIL",
@@ -396,11 +420,24 @@
    "sku": "BX8071514700",
    "title": "Intel Core i7-14700 processor 33 MB Smart Cache Box",
    "url": "https://directcomputers.co.uk/products/intel-core-i7-14700-cpu-1700-up-to-5-4ghz-20-core-65w-219w-turbo-10nm-33mb-cache-raptor-lake-refresh",
-   "price": 394.99,
+   "price": 373.99,
+   "wasPrice": 394.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/18514c8acfd95758714e64b839aa8863aff2d43329a33f0539b24b5d98be8517.jpg?v=1790903241",
    "inStock": true,
    "brand": "INTEL",
    "mpn": "BX8071514700"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "CM8071504820721",
+   "title": "Intel Core i7-14700K processor 33 MB Smart Cache Tray",
+   "url": "https://directcomputers.co.uk/products/core-i7-cpu-14700k-fc-lga16a-tray",
+   "price": 391.99,
+   "wasPrice": 392.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/58c60870798939c1feb0e06f3b5045f72e89e87af56fa625e594dfd237814ca8_25524198-9528-4479-b58b-601a639139d3.jpg?v=1795052622",
+   "inStock": true,
+   "brand": "INTEL",
+   "mpn": "CM8071504820721"
   },
   {
    "retailer": "uk-directcomputers",

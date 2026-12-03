@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:07:28.206Z",
+ "scrapedAt": "2026-12-03T20:36:02.546Z",
  "offers": [
   {
    "retailer": "us-pictureline",
@@ -389,7 +389,8 @@
    "sku": "CP.OS.00000442.02",
    "title": "DJI Osmo 360 Adventure Combo",
    "url": "https://www.pictureline.com/products/dji-osmo-360-adventure-combo",
-   "price": 699.99,
+   "price": 531.99,
+   "wasPrice": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/DJI-Osmo-360-Standard-Combo-1.jpg?v=1753891760",
    "inStock": true,
    "mpn": "CP.OS.00000442.02"
@@ -399,7 +400,8 @@
    "sku": "CP.OS.00000441.02",
    "title": "DJI Osmo 360 Standard Combo",
    "url": "https://www.pictureline.com/products/dji-osmo-360-standard-combo",
-   "price": 549.99,
+   "price": 417.99,
+   "wasPrice": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/DJI-Osmo-360-Standard-Combo-1.jpg?v=1753891760",
    "inStock": true,
    "mpn": "CP.OS.00000441.02"
@@ -460,7 +462,8 @@
    "sku": "CP.OS.00000301.01",
    "title": "DJI Osmo Pocket 3",
    "url": "https://www.pictureline.com/products/dji-osmo-pocket-3",
-   "price": 439,
+   "price": 373,
+   "wasPrice": 439,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Osmo-Pocket-3-1.jpg?v=1698335532",
    "inStock": true,
    "mpn": "CP.OS.00000301.01"
@@ -470,7 +473,8 @@
    "sku": "CP.OS.00000302.01",
    "title": "DJI Osmo Pocket 3 Creator Combo",
    "url": "https://www.pictureline.com/products/dji-osmo-pocket-3-creator-combo",
-   "price": 549,
+   "price": 466,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Osmo-Pocket-3-Creator-Combo-1.jpg?v=1698335721",
    "inStock": true,
    "mpn": "CP.OS.00000302.01"
@@ -1083,6 +1087,26 @@
   },
   {
    "retailer": "us-pictureline",
+   "sku": "19203",
+   "title": "Leica Q3 43 Monochrom Camera",
+   "url": "https://www.pictureline.com/products/leica-q3-43-monochrom-camera",
+   "price": 8500,
+   "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/leica-q3-43-monochrom-camera-front.jpg?v=1796080355",
+   "inStock": true,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-pictureline",
+   "sku": "19095",
+   "title": "Leica Q3 43 Monochrom Daniel Arsham Edition",
+   "url": "https://www.pictureline.com/products/leica-q3-43-monochrom-daniel-arsham-edition",
+   "price": 9500,
+   "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/leica-q3-43-monochrom-daniel-arsham-edition-front_222fba30-a52e-4e67-9913-cfc062be1ebd.jpg?v=1796151697",
+   "inStock": false,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-pictureline",
    "sku": "19080",
    "title": "Leica Q3 Camera",
    "url": "https://www.pictureline.com/products/leica-q3-digital-camera",
@@ -1263,6 +1287,16 @@
    "price": 1696.95,
    "wasPrice": 2096.95,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/products/Z7-II-Mirrorless-Camera-Body-1.jpg?v=1704235239",
+   "inStock": true,
+   "brand": "Nikon"
+  },
+  {
+   "retailer": "us-pictureline",
+   "sku": "2029",
+   "title": "Nikon Z70 Mirrorless Camera",
+   "url": "https://www.pictureline.com/products/nikon-z70-mirrorless-camera",
+   "price": 2196.95,
+   "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/nikon-z70-mirrorless-camera-with-18-140mm-lens-front_b051c390-c42a-4349-9e20-2b6ad24937a3.jpg?v=1796163148",
    "inStock": true,
    "brand": "Nikon"
   },

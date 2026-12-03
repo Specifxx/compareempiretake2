@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:04:21.718Z",
+ "scrapedAt": "2026-12-03T20:33:10.805Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -331,7 +331,7 @@
    "price": 679,
    "wasPrice": 779,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3115067.jpg?v=1755698840",
-   "inStock": true,
+   "inStock": false,
    "brand": "CANON USA, INC.",
    "mpn": "5812C002"
   },
@@ -721,7 +721,7 @@
    "price": 1439.1,
    "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3676235.jpg?v=1791381318",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "3638C006"
   },
@@ -778,7 +778,7 @@
    "url": "https://www.focuscamera.com/products/canon-2955c001-cameras-point-shoot-cameras",
    "price": 795,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2320112.jpg?v=1751933136",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "2955C001"
   },
@@ -1588,6 +1588,50 @@
   },
   {
    "retailer": "us-focuscamera",
+   "sku": "51251165495344",
+   "title": "FUJIFILM X-T6 40.2MP APS-C Mirrorless Camera Body (Black)",
+   "url": "https://www.focuscamera.com/products/fujifilm-16986866-cameras-mirrorless-cameras",
+   "price": 2099.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698066.jpg?v=1796246286",
+   "inStock": true,
+   "brand": "FUJIFILM North America Corp.",
+   "mpn": "16986866"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51251165462576",
+   "title": "FUJIFILM X-T6 40.2MP APS-C Mirrorless Camera Body (Silver)",
+   "url": "https://www.focuscamera.com/products/fujifilm-16986878-cameras-mirrorless-cameras",
+   "price": 2099.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698080.jpg?v=1796246281",
+   "inStock": true,
+   "brand": "FUJIFILM North America Corp.",
+   "mpn": "16986878"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51251342999600",
+   "title": "Fujifilm X-T6 40.2MP Mirrorless Camera with 16-50mm f/2.8-4.8 R LM WR Lens (Black)",
+   "url": "https://www.focuscamera.com/products/fujifilm-16986880-cameras-mirrorless-cameras",
+   "price": 2499.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698104.jpg?v=1796248062",
+   "inStock": true,
+   "brand": "FUJIFILM North America Corp.",
+   "mpn": "16986880"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51251343032368",
+   "title": "Fujifilm X-T6 40.2MP Mirrorless Camera with 16-50mm f/2.8-4.8 R LM WR Lens (Silver)",
+   "url": "https://www.focuscamera.com/products/fujifilm-16986892-cameras-mirrorless-cameras",
+   "price": 2499.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698119.jpg?v=1796248062",
+   "inStock": true,
+   "brand": "FUJIFILM North America Corp.",
+   "mpn": "16986892"
+  },
+  {
+   "retailer": "us-focuscamera",
    "sku": "42377725509680",
    "title": "Fujifilm X100VI Mirrorless Digital Camera with 23mm f/2 Fixed Lens (Black)",
    "url": "https://www.focuscamera.com/products/fujifilm-16953924-cameras-mirrorless-cameras",
@@ -1885,7 +1929,7 @@
    "url": "https://www.focuscamera.com/products/kodak-az528bk-cameras-point-shoot-cameras",
    "price": 289.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3259361.jpg?v=1751968128",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "AZ528BK"
   },
@@ -1917,7 +1961,7 @@
    "sku": "42534777487408",
    "title": "KODAK PIXPRO C1 Friendly Zoom 13MP 1080p Digital Camera - 26mm F/2.0 (Brown)",
    "url": "https://www.focuscamera.com/products/kodak-c1-brown-cameras-point-shoot-cameras",
-   "price": 69.99,
+   "price": 99.99,
    "wasPrice": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3564462.jpg?v=1762209893",
    "inStock": true,
@@ -1929,7 +1973,7 @@
    "sku": "42534777684016",
    "title": "KODAK PIXPRO C1 Friendly Zoom 13MP 1080p Digital Camera - 26mm F/2.0 (Tan)",
    "url": "https://www.focuscamera.com/products/kodak-c1-tan-cameras-point-shoot-cameras",
-   "price": 69.99,
+   "price": 99.99,
    "wasPrice": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3564468.jpg?v=1762209922",
    "inStock": true,
@@ -2414,7 +2458,7 @@
    "price": 796.95,
    "wasPrice": 1446.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2656710.jpg?v=1751928289",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1649-NIKON"
   },
@@ -2546,7 +2590,7 @@
    "price": 896.95,
    "wasPrice": 1196.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3472032.jpg?v=1752118507",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1757-NIKON"
   },
@@ -2558,7 +2602,7 @@
    "price": 996.95,
    "wasPrice": 1296.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3198226.jpg?v=1751928845",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1673-NIKON"
   },
@@ -2582,7 +2626,7 @@
    "price": 896.95,
    "wasPrice": 1196.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2834001.jpg?v=1752115440",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1675-NIKON"
   },
@@ -2690,7 +2734,7 @@
    "price": 956.95,
    "wasPrice": 1006.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3446517.jpg?v=1751589618",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1784-NIKON"
   },
@@ -2770,7 +2814,7 @@
    "price": 1996.95,
    "wasPrice": 2696.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3396471.jpg?v=1751929925",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1890-NIKON"
   },
@@ -2785,6 +2829,39 @@
    "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "1892-NIKON"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51238831554608",
+   "title": "Nikon Z70 41MP 8K Mirrorless Digital Camera with 18-140mm f/3.5-6.3 VR Lens and Accessories",
+   "url": "https://www.focuscamera.com/products/nikon-2033-nikon-cameras-mirrorless-cameras",
+   "price": 2626.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3697087.jpg?v=1796141160",
+   "inStock": true,
+   "brand": "Nikon Inc.",
+   "mpn": "2033-NIKON"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51238831620144",
+   "title": "Nikon Z70 41MP APS-C Mirrorless Camera Body",
+   "url": "https://www.focuscamera.com/products/nikon-2029-nikon-cameras-mirrorless-cameras",
+   "price": 2196.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3697074.jpg?v=1796141162",
+   "inStock": true,
+   "brand": "Nikon Inc.",
+   "mpn": "2029-NIKON"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51238831521840",
+   "title": "Nikon Z70 Mirrorless Camera with NIKKOR Z DX 16-50mm f/2.8 VR Lens",
+   "url": "https://www.focuscamera.com/products/nikon-2032-nikon-cameras-mirrorless-cameras",
+   "price": 2796.95,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3697078.jpg?v=1796141160",
+   "inStock": true,
+   "brand": "Nikon Inc.",
+   "mpn": "2032-NIKON"
   },
   {
    "retailer": "us-focuscamera",
@@ -2998,7 +3075,7 @@
    "price": 1143.9,
    "wasPrice": 1593.9,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3249036.jpg?v=1751957538",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "ANIKZFC28FTZ"
   },
@@ -3322,7 +3399,7 @@
    "price": 449.99,
    "wasPrice": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3435470.jpg?v=1752232632",
-   "inStock": false,
+   "inStock": true,
    "brand": "PANASONIC CORPORATION OF N.A.",
    "mpn": "DCFZ80DK-64GB"
   },
@@ -3334,7 +3411,7 @@
    "price": 447.99,
    "wasPrice": 547.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3400792.jpg?v=1752232606",
-   "inStock": false,
+   "inStock": true,
    "brand": "PANASONIC CORPORATION OF N.A.",
    "mpn": "DCFZ80DK"
   },
@@ -4255,7 +4332,7 @@
    "price": 798,
    "wasPrice": 948,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3466207.jpg?v=1751618226",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "ILCE6100KB"
   },

@@ -1,12 +1,13 @@
 {
- "scrapedAt": "2026-12-02T16:31:43.684Z",
+ "scrapedAt": "2026-12-03T21:00:54.903Z",
  "offers": [
   {
    "retailer": "ca-espressoplanet",
    "sku": "BellucciBISTROCASA",
    "title": "Bellucci - Bistro Casa Super Automatic Espresso Machine - BISTROCASA",
    "url": "https://www.espressoplanet.com/products/bellucci-bistro-casa",
-   "price": 2095,
+   "price": 1895,
+   "wasPrice": 2095,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/bellucci-bistro-casa.png?v=1782476370",
    "inStock": true,
    "brand": "Bellucci"
@@ -16,7 +17,8 @@
    "sku": "Bellucci BISTROCASA W",
    "title": "Bellucci - Bistro Casa Super Automatic Espresso Machine White - BISTROCASA W",
    "url": "https://www.espressoplanet.com/products/bellucci-bistro-casa-super-automatic-espresso-machine-white-bistrocasa-w",
-   "price": 2095,
+   "price": 1895,
+   "wasPrice": 2095,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/BISTRO-CASA-WHITE-6.jpg?v=1795067826",
    "inStock": true,
    "brand": "Bellucci"
@@ -36,7 +38,8 @@
    "sku": "BellucciBISTRO",
    "title": "Bellucci - Bistro Super Automatic Espresso Machine - BISTRO",
    "url": "https://www.espressoplanet.com/products/bellucci-bistro-super-automatic-espresso-machine-bistro",
-   "price": 2350,
+   "price": 2150,
+   "wasPrice": 2350,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/bellucci-bistro.jpg?v=1782476717",
    "inStock": true,
    "brand": "Bellucci"
@@ -46,7 +49,7 @@
    "sku": "BellucciEspressoBar",
    "title": "Bellucci - Espresso Bar Semi Automatic Espresso Machine - ESPRESSO BAR",
    "url": "https://www.espressoplanet.com/products/bellucci-espresso-bar-semi-automatic-espresso-machine-espresso-bar",
-   "price": 529.99,
+   "price": 449.99,
    "wasPrice": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/1733633843-Espresso-Bar-Cups.jpg?v=1782452346",
    "inStock": true,
@@ -69,7 +72,8 @@
    "sku": "BellucciLATTETOUCH",
    "title": "Bellucci - Latte Touch Black Super Automatic Espresso Machine",
    "url": "https://www.espressoplanet.com/products/bellucci-latte-touch-black",
-   "price": 1595,
+   "price": 1295,
+   "wasPrice": 1595,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/bel-latte-touch-01_6d3139ef-a362-4ac6-86d4-b3178496e198.png?v=1782479377",
    "inStock": true,
    "brand": "Bellucci"
@@ -385,7 +389,7 @@
    "sku": "CaffitalyS36-001",
    "title": "Caffitaly S36-001 Ecaffe Single Serve Capsule Machine - Black",
    "url": "https://www.espressoplanet.com/products/caffitaly-s36-001-ecaffe-single-serve-capsule-machine-black",
-   "price": 169.99,
+   "price": 99.99,
    "wasPrice": 179.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/Volta-s36-Bianca-Caffitaly.jpg?v=1782475174",
    "inStock": true,
@@ -397,7 +401,7 @@
    "sku": "CaffitalyS36W",
    "title": "Caffitaly S36-001 Ecaffe Single Serve Capsule Machine - White",
    "url": "https://www.espressoplanet.com/products/caffitaly-s36-001-ecaffe-single-serve-capsule-machine-white",
-   "price": 169.99,
+   "price": 99.99,
    "wasPrice": 179.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/s36w2.jpg?v=1782477198",
    "inStock": true,
@@ -435,7 +439,7 @@
    "price": 269.99,
    "wasPrice": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/oxo-brew-eight-cup-coffee-maker-202043-0065.jpg?v=1782469633",
-   "inStock": false,
+   "inStock": true,
    "brand": "Danesco",
    "mpn": "OXOBrew8cup8718800ON"
   },
@@ -1204,17 +1208,6 @@
   },
   {
    "retailer": "ca-espressoplanet",
-   "sku": "JuraEna4Black15374/15518",
-   "title": "Jura - ENA 4 2021 Superautomatic Espresso Machine Full Metropolitan Black - 15374 / 15518 FMB",
-   "url": "https://www.espressoplanet.com/products/jura-ena-4-2021-superautomatic-espresso-machine-full-metropolitan-black-15374-15518-fmb",
-   "price": 1495,
-   "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/ENA_4_FMB_EA_15344_image2.jpg?v=1782469742",
-   "inStock": true,
-   "brand": "Jura",
-   "mpn": "JuraEna4Black15374/15518"
-  },
-  {
-   "retailer": "ca-espressoplanet",
    "sku": "JuraEna4White15351/15519",
    "title": "Jura - ENA 4 2021 Superautomatic Espresso Machine Full Nordic White - 15351 / 15519 FNW",
    "url": "https://www.espressoplanet.com/products/jura-ena-4-2021-superautomatic-espresso-machine-full-nordic-white-15351-15519-fnw",
@@ -1782,18 +1775,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/Victoria-500x500.jpg?v=1782460394",
    "inStock": true,
    "brand": "Lelit"
-  },
-  {
-   "retailer": "ca-espressoplanet",
-   "sku": "29531020CDN",
-   "title": "Miele - CM5310 Silence Superautomatic CounterTop Espresso Machine - Obsidian Black 29531020CDN",
-   "url": "https://www.espressoplanet.com/products/miele-cm5310-silence-superautomatic-countertop-espresso-machine-obsidian-black-29531020cdn",
-   "price": 1449.99,
-   "wasPrice": 1849.99,
-   "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/20000170100-000-00_20000170100.jpg?v=1782472766",
-   "inStock": true,
-   "brand": "Miele",
-   "mpn": "29531020CDN"
   },
   {
    "retailer": "ca-espressoplanet",

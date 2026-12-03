@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:06:08.387Z",
+ "scrapedAt": "2026-12-03T20:35:01.773Z",
  "offers": [
   {
    "retailer": "us-kmcamera",
@@ -939,7 +939,7 @@
    "url": "https://kmcamera.com/products/fuj16986866",
    "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/0c399417-7ba8-4436-84c8-4a4407d3d14f.jpg?v=1796226393",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm",
    "mpn": "FUJ16986866-MAIN"
   },
@@ -950,7 +950,7 @@
    "url": "https://kmcamera.com/products/fuj16986878",
    "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/c0c74864-72e2-47a5-887b-5a92eec6ebb4.jpg?v=1796226350",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm",
    "mpn": "FUJ16986878-MAIN"
   },
@@ -1698,6 +1698,17 @@
   },
   {
    "retailer": "us-kmcamera",
+   "sku": "NIK2029-MAIN",
+   "title": "Nikon Z70 Mirrorless Camera",
+   "url": "https://kmcamera.com/products/nik2029",
+   "price": 2196.95,
+   "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/57aa36e1-0a5a-453e-8271-444681d2ba4b.jpg?v=1796308821",
+   "inStock": true,
+   "brand": "Nikon",
+   "mpn": "NIK2029-MAIN"
+  },
+  {
+   "retailer": "us-kmcamera",
    "sku": "NIK1695-MAIN",
    "title": "Nikon Z8 Mirrorless Camera",
    "url": "https://kmcamera.com/products/nik1695",
@@ -1907,7 +1918,7 @@
    "url": "https://kmcamera.com/products/pandcl10s",
    "price": 1497.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/96ac58a3-9e50-4163-a911-0a912548e061.jpg?v=1778706386",
-   "inStock": false,
+   "inStock": true,
    "brand": "Panasonic",
    "mpn": "PANDCL10S-MAIN"
   },

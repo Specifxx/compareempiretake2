@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T16:08:04.571Z",
+ "scrapedAt": "2026-12-03T20:36:51.877Z",
  "offers": [
   {
    "retailer": "us-rockbrookcamera",
@@ -398,7 +398,7 @@
    "url": "https://rockbrookcamera.com/products/fuji-instax-mini-11-sky-blue",
    "price": 89.99,
    "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/FujifilmINSTAXMini13ClayWhite-FrontSide-210619.jpg?v=1795202075",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -542,7 +542,7 @@
    "url": "https://rockbrookcamera.com/products/fuji-x-t30-ii-15-45-slv",
    "price": 1149.99,
    "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/Fujifilm-X-T30-III-13-33mm-Kit-Silver-FrontSide-212436.jpg?v=1761229735",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm"
   },
   {
@@ -645,7 +645,8 @@
    "url": "https://rockbrookcamera.com/products/fuji-x-t6-body-silver",
    "price": 2099.99,
    "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/FujifilmX-T6MirrorlessCameraBodySilver-FrontSide-214192.jpg?v=1796223547",
-   "inStock": false
+   "inStock": false,
+   "brand": "Fujifilm"
   },
   {
    "retailer": "us-rockbrookcamera",
@@ -888,6 +889,26 @@
   },
   {
    "retailer": "us-rockbrookcamera",
+   "sku": "214199",
+   "title": "Nikon Z70 Mirrorless Camera 18-140mm Lens Kit",
+   "url": "https://rockbrookcamera.com/products/nikon-z70-18-140-vr-kit",
+   "price": 2626.99,
+   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/nikon-z70-18-140mm2.jpg?v=1796320201",
+   "inStock": false,
+   "brand": "Nikon"
+  },
+  {
+   "retailer": "us-rockbrookcamera",
+   "sku": "214197",
+   "title": "Nikon Z70 Mirrorless Camera Body",
+   "url": "https://rockbrookcamera.com/products/nikon-z70-body",
+   "price": 2196.99,
+   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/NikonZ70MirrorlessCameraBody-FrontSide-214197_a8e2a09a-766c-43e4-a488-6c76a88c0865.jpg?v=1796311872",
+   "inStock": false,
+   "brand": "Nikon"
+  },
+  {
+   "retailer": "us-rockbrookcamera",
    "sku": "212012",
    "title": "Nikon Z8 Mirrorless Camera Body",
    "url": "https://rockbrookcamera.com/products/nikon-z8-body",
@@ -1019,8 +1040,8 @@
    "title": "OM SYSTEM Pen Mirrorless Camera Body Black",
    "url": "https://rockbrookcamera.com/products/om-pen-body-black",
    "price": 999.99,
-   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/bf-om-pen-black-body.jpg?v=1795626835",
-   "inStock": false,
+   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/OM-System-Pen-Body-Black-FrontSide-214037.jpg?v=1790171732",
+   "inStock": true,
    "brand": "OM System"
   },
   {
@@ -1029,7 +1050,7 @@
    "title": "OM SYSTEM Pen Mirrorless Camera Body Silver",
    "url": "https://rockbrookcamera.com/products/om-pen-body-silver",
    "price": 999.99,
-   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/bf-om-pen-silver-body.jpg?v=1795626861",
+   "image": "https://cdn.shopify.com/s/files/1/0253/6459/4751/files/OM-System-Pen-Body-Silver-FrontSide-214038.jpg?v=1790170564",
    "inStock": true,
    "brand": "OM System"
   },
