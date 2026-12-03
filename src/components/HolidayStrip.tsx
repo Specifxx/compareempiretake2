@@ -32,7 +32,7 @@ export function HolidayStrip({ sale, now }: { sale: { path: string; name: string
   // Never Amazon here (its 2 Nov Associates rule: no deals or category links); Amazon's channel is its row's own deal badge.
   const ebayAd = (
     <a href={ebayDeals("offer-bar", region)} rel={SPONSORED_REL} target="_blank" style={{ color: "#d4d4d8" }} className="underline-offset-2 hover:underline">
-      eBay Daily Deals · Ad
+      eBay Daily Deals
     </a>
   );
   return (
