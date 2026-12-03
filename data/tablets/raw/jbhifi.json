@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-02T13:06:35.966Z",
+ "scrapedAt": "2026-12-03T17:18:12.919Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -28,7 +28,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-silver",
    "price": 747,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791808-Product-0-I-638767373420955290.jpg?v=1741140610",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -68,7 +68,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-cellular-silver",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791809-Product-0-I-638767375221077977.jpg?v=1741140823",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -347,7 +347,7 @@
    "price": 2049,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807690-Product-0-I-639080821679969803.jpg?v=1772485447",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1767,6 +1767,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "10107769",
+   "title": "Laser 13-inch Android 16 Tablet with Wi-Fi and 128GB",
+   "url": "https://www.jbhifi.com.au/products/laser-13-inch-android-16-tablet-with-wi-fi-and-128gb",
+   "price": 339.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/babc557c9c9847a98a3ab7605bf173ad.jpg?v=1796279715",
+   "inStock": true,
+   "brand": "Laser"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "920740",
    "title": "Legion Tab Gen 5 QC SD 8Elite 16GB 512GB 8.8\" 3K Gaming Tablet",
    "url": "https://www.jbhifi.com.au/products/legion-tab-gen-5-qc-sd-8elite-16gb-512gb-8-8-3k-gaming-tablet",
@@ -1790,8 +1800,7 @@
    "sku": "910960",
    "title": "Lenovo Idea Tab 11\" 2.5K 128GB Paper-Like Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-idea-tab-11-2-5k-128gb-paper-like-tablet-1",
-   "price": 299,
-   "wasPrice": 349,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910960-Product-0-I-639253132805549802.jpg?v=1789716546",
    "inStock": true,
    "brand": "Lenovo"
@@ -1801,8 +1810,7 @@
    "sku": "918282",
    "title": "Lenovo Idea Tab 11\" 2.5K Paper-Like 64GB Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-idea-tab-11-2-5k-paper-like-64gb-tablet",
-   "price": 249,
-   "wasPrice": 279,
+   "price": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918282-Product-0-I-639287491805759586.jpg?v=1793152449",
    "inStock": true,
    "brand": "Lenovo"
@@ -1832,8 +1840,7 @@
    "sku": "910959",
    "title": "Lenovo Tab 10.1\" Full HD 4G 128GB Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-tab-10-1-full-hd-4g-128gb-tablet",
-   "price": 299,
-   "wasPrice": 399,
+   "price": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910959-Product-0-I-639253108802815103.jpg?v=1789714145",
    "inStock": true,
    "brand": "Lenovo"
@@ -1854,10 +1861,9 @@
    "sku": "918353",
    "title": "Lenovo Tab Pro 12.7\" 3K 128GB Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-tab-pro-12-7-3k-128gb-tablet",
-   "price": 399,
-   "wasPrice": 799,
+   "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918353-Product-0-I-639287578803162392.jpg?v=1793161145",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -1876,7 +1882,7 @@
    "sku": "914058",
    "title": "Microsoft Surface Pro 12-Inch Snapdragon X2 Plus 256GB/16GB Black (2nd Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-snapdragon-x2-plus-256gb-16gb-black-2nd-edition",
-   "price": 1647,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914058-Product-0-I-639258001807089464.jpg?v=1790203447",
    "inStock": true,
    "brand": "Microsoft"
@@ -1886,7 +1892,7 @@
    "sku": "914059",
    "title": "Microsoft Surface Pro 12-Inch Snapdragon X2 Plus 256GB/16GB Platinum (2nd Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-snapdragon-x2-plus-256gb-16gb-platinum-2nd-edition",
-   "price": 1647,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914059-Product-0-I-639258007804533745.jpg?v=1790204048",
    "inStock": true,
    "brand": "Microsoft"
@@ -1896,8 +1902,7 @@
    "sku": "914060",
    "title": "Microsoft Surface Pro 12-Inch Snapdragon X2 Plus 256GB/16GB Violet (2nd Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-snapdragon-x2-plus-256gb-16gb-violet-2nd-edition",
-   "price": 1647,
-   "wasPrice": 1999,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914060-Product-0-I-639258012008262424.jpg?v=1790204510",
    "inStock": false,
    "brand": "Microsoft"
@@ -1907,8 +1912,7 @@
    "sku": "914061",
    "title": "Microsoft Surface Pro 12-Inch Snapdragon X2 Plus 512GB/16GB Black (2nd Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-snapdragon-x2-plus-512gb-16gb-black-2nd-edition",
-   "price": 1797,
-   "wasPrice": 2199,
+   "price": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914061-Product-0-I-639258015008410788.jpg?v=1790204767",
    "inStock": true,
    "brand": "Microsoft"
@@ -1918,8 +1922,7 @@
    "sku": "914063",
    "title": "Microsoft Surface Pro 12-Inch Snapdragon X2 Plus 512GB/24GB Black (2nd Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-inch-snapdragon-x2-plus-512gb-24gb-black-2nd-edition",
-   "price": 2199,
-   "wasPrice": 2499,
+   "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914063-Product-0-I-639258015012028472.jpg?v=1790204767",
    "inStock": true,
    "brand": "Microsoft"
@@ -1929,8 +1932,7 @@
    "sku": "914044",
    "title": "Microsoft Surface Pro 12\" Snapdragon X Plus 8 Core/12GB/256GB Platinum (1st Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-snapdragon-x-plus-8-core-12gb-256gb-platinum-1st-edition",
-   "price": 1349,
-   "wasPrice": 1649,
+   "price": 1649,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914044-Product-0-I-639268443010761357.jpg?v=1791247567",
    "inStock": true,
    "brand": "Microsoft"
@@ -1940,8 +1942,7 @@
    "sku": "906678",
    "title": "Microsoft Surface Pro 12\" Snapdragon X Plus 8 Core/8GB/256GB Platinum (1st Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-12-snapdragon-x-plus-8-core-8gb-256gb-platinum-1st-edition",
-   "price": 1199,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906678-Product-0-I-639239064003690620_1cf9c9eb-ac77-4375-9807-f713afc070e2.jpg?v=1788311407",
    "inStock": true,
    "brand": "Microsoft"
@@ -1951,8 +1952,7 @@
    "sku": "841092",
    "title": "Microsoft Surface Pro 13-inch Snapdragon X2 Plus 512GB/16GB Black (12th Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-13-inch-snapdragon-x2-plus-512gb-16gb-black-12th-edition",
-   "price": 2099,
-   "wasPrice": 2799,
+   "price": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841092-Product-0-I-639172533006653490.jpg?v=1781656567",
    "inStock": true,
    "brand": "Microsoft"
@@ -1962,8 +1962,7 @@
    "sku": "897350",
    "title": "Microsoft Surface Pro 13-inch Snapdragon X2 Plus 512GB/16GB Platinum (12th Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-13-inch-snapdragon-x2-plus-512gb-16gb-platinum-12th-edition",
-   "price": 2099,
-   "wasPrice": 2799,
+   "price": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/897350-Product-0-I-639172584499191819.jpg?v=1781661727",
    "inStock": true,
    "brand": "Microsoft"
@@ -1993,8 +1992,7 @@
    "sku": "806076",
    "title": "Microsoft Surface Pro OLED 13-inch Snapdragon X2 Elite 1TB/16GB Black (12th Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-oled-13-inch-snapdragon-x2-elite-1tb-16gb-black-12th-edition",
-   "price": 2599,
-   "wasPrice": 3499,
+   "price": 3499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/806076-Product-0-I-639172541403239529.jpg?v=1781657406",
    "inStock": false,
    "brand": "Microsoft"
@@ -2004,8 +2002,7 @@
    "sku": "841093",
    "title": "Microsoft Surface Pro OLED 13-inch Snapdragon X2 Elite 512GB/16GB Black (12th Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-oled-13-inch-snapdragon-x2-elite-512gb-16gb-black-12th-edition",
-   "price": 2347,
-   "wasPrice": 2999,
+   "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841093-Product-0-I-639172584602978113.jpg?v=1781661726",
    "inStock": true,
    "brand": "Microsoft"
@@ -2015,8 +2012,7 @@
    "sku": "806075",
    "title": "Microsoft Surface Pro OLED 13-inch Snapdragon X2 Elite 512GB/24GB Black (12th Edition)",
    "url": "https://www.jbhifi.com.au/products/microsoft-surface-pro-oled-13-inch-snapdragon-x2-elite-512gb-24gb-black-12th-edition",
-   "price": 2999,
-   "wasPrice": 3799,
+   "price": 3799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/806075-Product-0-I-639172584603636088.jpg?v=1781661726",
    "inStock": false,
    "brand": "Microsoft"
@@ -2026,8 +2022,7 @@
    "sku": "848959",
    "title": "Samsung Galaxy Tab A11+ 11\" 5G 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-128gb-grey",
-   "price": 369,
-   "wasPrice": 549,
+   "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848959-Product-0-I-638995504210314868.jpg?v=1763955605",
    "inStock": true,
    "brand": "Samsung"
@@ -2037,8 +2032,7 @@
    "sku": "848960",
    "title": "Samsung Galaxy Tab A11+ 11\" 5G 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-5g-256gb-grey",
-   "price": 519,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848960-Product-0-I-638995504210206562.jpg?v=1763955605",
    "inStock": true,
    "brand": "Samsung"
@@ -2048,8 +2042,7 @@
    "sku": "848957",
    "title": "Samsung Galaxy Tab A11+ 11\" Wi-Fi 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-wi-fi-128gb-grey",
-   "price": 299,
-   "wasPrice": 479,
+   "price": 479,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848957-Product-0-I-638995498209159155.jpg?v=1763953085",
    "inStock": true,
    "brand": "Samsung"
@@ -2059,8 +2052,7 @@
    "sku": "848958",
    "title": "Samsung Galaxy Tab A11+ 11\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-a11-11-wi-fi-256gb-grey",
-   "price": 419,
-   "wasPrice": 599,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/848958-Product-0-I-638995504209350516.jpg?v=1763955604",
    "inStock": true,
    "brand": "Samsung"
@@ -2102,7 +2094,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-10-9-wi-fi-128gb-light-blue",
    "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804628-Product-0-I-639232152602432036.jpg?v=1787618528",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung"
   },
   {
@@ -2130,8 +2122,7 @@
    "sku": "804639",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" 5G 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-128gb-grey",
-   "price": 779,
-   "wasPrice": 1299,
+   "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804639-Product-0-I-638791488034646082.jpg?v=1743552072",
    "inStock": false,
    "brand": "Samsung"
@@ -2141,8 +2132,7 @@
    "sku": "804640",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" 5G 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-256gb-grey",
-   "price": 899,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804640-Product-0-I-638791488137092400.jpg?v=1743552072",
    "inStock": false,
    "brand": "Samsung"
@@ -2152,8 +2142,7 @@
    "sku": "804636",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-grey",
-   "price": 659,
-   "wasPrice": 1099,
+   "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804636-Product-0-I-638791477268706206.jpg?v=1743550992",
    "inStock": true,
    "brand": "Samsung"
@@ -2163,8 +2152,7 @@
    "sku": "804635",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Light Blue)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-light-blue",
-   "price": 659,
-   "wasPrice": 1099,
+   "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804635-Product-0-I-638789904601880947.jpg?v=1743393731",
    "inStock": true,
    "brand": "Samsung"
@@ -2174,8 +2162,7 @@
    "sku": "804638",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Silver)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-silver",
-   "price": 659,
-   "wasPrice": 1099,
+   "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804638-Product-0-I-638791485002508025.jpg?v=1743551770",
    "inStock": true,
    "brand": "Samsung"
@@ -2185,8 +2172,7 @@
    "sku": "804637",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-256gb-grey",
-   "price": 779,
-   "wasPrice": 1299,
+   "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804637-Product-0-I-638791484430315978.jpg?v=1743551716",
    "inStock": true,
    "brand": "Samsung"
@@ -2226,7 +2212,8 @@
    "sku": "784336",
    "title": "Samsung Galaxy Tab S10 Ultra 14.6\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-ultra-14-6-wi-fi-256gb-grey",
-   "price": 1599,
+   "price": 1199,
+   "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/784336-Product-0-I-638640420002272919_031846ae-4551-4e5b-9145-ca494ec4acae.jpg?v=1728511998",
    "inStock": true,
    "brand": "Samsung S10"
@@ -2280,7 +2267,8 @@
    "sku": "831597",
    "title": "Samsung Galaxy Tab S11 11.0\" 5G 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-5g-128gb-grey",
-   "price": 1799,
+   "price": 1249,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831597-Product-0-I-638922939006210688.jpg?v=1756697165",
    "inStock": true,
    "brand": "Samsung"
@@ -2290,7 +2278,8 @@
    "sku": "831598",
    "title": "Samsung Galaxy Tab S11 11.0\" 5G 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-5g-256gb-grey",
-   "price": 2099,
+   "price": 1549,
+   "wasPrice": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831598-Product-0-I-638922939608017939.jpg?v=1756697225",
    "inStock": true,
    "brand": "Samsung"
@@ -2300,7 +2289,8 @@
    "sku": "831599",
    "title": "Samsung Galaxy Tab S11 11.0\" 5G 512GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-5g-512gb-grey",
-   "price": 2449,
+   "price": 1899,
+   "wasPrice": 2449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831599-Product-0-I-638922939607393595.jpg?v=1756697226",
    "inStock": true,
    "brand": "Samsung"
@@ -2310,7 +2300,8 @@
    "sku": "831594",
    "title": "Samsung Galaxy Tab S11 11.0\" Wi-Fi 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-wi-fi-128gb-grey",
-   "price": 1549,
+   "price": 999,
+   "wasPrice": 1549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831594-Product-0-I-638922939608295597.jpg?v=1756697225",
    "inStock": true,
    "brand": "Samsung"
@@ -2320,7 +2311,8 @@
    "sku": "831595",
    "title": "Samsung Galaxy Tab S11 11.0\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-wi-fi-256gb-grey",
-   "price": 1849,
+   "price": 1299,
+   "wasPrice": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831595-Product-0-I-638922939644828597.jpg?v=1756697225",
    "inStock": true,
    "brand": "Samsung"
@@ -2330,7 +2322,8 @@
    "sku": "831596",
    "title": "Samsung Galaxy Tab S11 11.0\" Wi-Fi 512GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-11-0-wi-fi-512gb-grey",
-   "price": 2199,
+   "price": 1649,
+   "wasPrice": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831596-Product-0-I-638922940202356015.jpg?v=1756697285",
    "inStock": true,
    "brand": "Samsung"
@@ -2504,7 +2497,8 @@
    "sku": "831649",
    "title": "Samsung Tab S10 Lite Wi-Fi 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-tab-s10-lite-wi-fi-128gb-grey",
-   "price": 629,
+   "price": 529,
+   "wasPrice": 629,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831649-Product-0-I-638937511804197592.jpg?v=1758154446",
    "inStock": true,
    "brand": "Samsung"
@@ -2514,7 +2508,8 @@
    "sku": "831650",
    "title": "Samsung Tab S10 Lite Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-tab-s10-lite-wi-fi-256gb-grey",
-   "price": 799,
+   "price": 699,
+   "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831650-Product-0-I-638937513002651413.jpg?v=1758154567",
    "inStock": true,
    "brand": "Samsung"
