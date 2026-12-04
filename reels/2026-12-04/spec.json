@@ -1,0 +1,118 @@
+{
+ "account": "empire",
+ "day": "2026-12-04",
+ "format": "insight",
+ "lookKey": "poster.2|headline|hbars|plate",
+ "look": {
+  "skin": "poster",
+  "palette": 2,
+  "cover": "headline",
+  "chart": "hbars",
+  "scene": "plate",
+  "chartScene": false,
+  "tilt": 2,
+  "shape": 0,
+  "key": "poster.2|headline|hbars|plate"
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "InterV",
+  "num": "Anton"
+ },
+ "palette": {
+  "bg": "#9fe7ff",
+  "ink": "#06141c",
+  "soft": "#183644",
+  "line": "#06141c",
+  "card": "#e9f9ff",
+  "hi": "#e2362f"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "4 Dec 2026",
+ "seed": 83304,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#5b3df5",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "compareempire.com",
+ "story": {
+  "format": "insight",
+  "site": null,
+  "hook": "266 store deals worth a look today",
+  "big": "266",
+  "head": "deals worth a look today",
+  "sub": "Store prices 15% or more under the median, across 13 of our sites",
+  "stats": [
+   {
+    "k": "Most deals",
+    "v": "Magic"
+   },
+   {
+    "k": "Biggest saving",
+    "v": "60%"
+   },
+   {
+    "k": "Sites",
+    "v": "13"
+   }
+  ],
+  "chart": {
+   "kind": "insight",
+   "unit": "count",
+   "items": [
+    {
+     "label": "Magic",
+     "value": 42
+    },
+    {
+     "label": "Pokémon",
+     "value": 41
+    },
+    {
+     "label": "Tech",
+     "value": 33
+    },
+    {
+     "label": "Riftbound",
+     "value": 31
+    },
+    {
+     "label": "Wargames",
+     "value": 30
+    },
+    {
+     "label": "Others",
+     "value": 89
+    }
+   ]
+  },
+  "captionLines": [
+   "Magic (MTG Compare): 42 deals, up to 50% under the median store price",
+   "Pokémon (DexCompare): 41 deals, up to 50% under the median store price",
+   "Tech (Compare Empire): 33 deals, up to 43% under the median store price",
+   "Riftbound (RiftCompare): 31 deals, up to 50% under the median store price",
+   "Wargames (WargameCompare): 30 deals, up to 50% under the median store price",
+   "Gundam (Gundam Compare): 30 deals, up to 47% under the median store price",
+   "Anime figures (FigureCompare): 27 deals, up to 60% under the median store price",
+   "Cameras (CamCompare): 11 deals, up to 57% under the median store price",
+   "One Piece (OP Compare): 6 deals, up to 48% under the median store price",
+   "Yu-Gi-Oh! (YGO Compare): 5 deals, up to 46% under the median store price",
+   "Sealed TCG (TCG Prices): 5 deals, up to 37% under the median store price",
+   "Disney Lorcana (Lorcana Compare): 3 deals, up to 49% under the median store price",
+   "Cyberpunk TCG (Cyberpunk Compare): 2 deals, up to 28% under the median store price"
+  ],
+  "basis": "each site's own store prices",
+  "host": "compareempire.com",
+  "tags": "#deals #pricecomparison #tcgdeals #techdeals"
+ },
+ "endHead": "Compare Empire",
+ "endLine": "compareempire.com: every store, compared daily.",
+ "fine": "each site's own store prices, 4 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
