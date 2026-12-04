@@ -1,6 +1,16 @@
 {
- "scrapedAt": "2026-12-03T17:24:41.746Z",
+ "scrapedAt": "2026-12-04T22:34:08.026Z",
  "offers": [
+  {
+   "retailer": "jbhifi",
+   "sku": "839355",
+   "title": "Blaupunkt 55\" 4K UHD LED Tizen Smart TV [2026]",
+   "url": "https://www.jbhifi.com.au/products/blaupunkt-55-4k-uhd-led-tizen-smart-tv-2026",
+   "price": 399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/839355-Product-0-I-639214137006290314.jpg?v=1785816965",
+   "inStock": true,
+   "brand": "Blaupunkt"
+  },
   {
    "retailer": "jbhifi",
    "sku": "839356",
@@ -381,7 +391,7 @@
    "url": "https://www.jbhifi.com.au/products/hisense-75-ur8sau-uled-4k-uhd-rgb-mini-led-smart-tv-2026",
    "price": 3995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896077-Product-0-I-639268399206407638.jpg?v=1791243187",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hisense"
   },
   {
@@ -972,16 +982,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "803240",
-   "title": "Philips 65\" QLED 4K UHD Google TV [2025]",
-   "url": "https://www.jbhifi.com.au/products/philips-65-qled-4k-uhd-google-tv-2025",
-   "price": 877,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803240-Product-0-I-638772502804656722.jpg?v=1742433617",
-   "inStock": true,
-   "brand": "Philips"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "916152",
    "title": "Philips 75\" 4K UHD QLED Smart TV with Google TV [2026]",
    "url": "https://www.jbhifi.com.au/products/philips-75-4k-uhd-qled-smart-tv-with-google-tv-2026",
@@ -1077,7 +1077,7 @@
    "sku": "902800",
    "title": "Samsung 40\" Q5F QLED Full HD Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-40-q5f-qled-full-hd-smart-tv-2026",
-   "price": 395,
+   "price": 388,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902800-Product-0-I-639137293204037426.jpg?v=1778132586",
    "inStock": true,
    "brand": "Samsung"
@@ -1108,8 +1108,8 @@
    "sku": "902814",
    "title": "Samsung 43\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-43-the-frame-qled-4k-smart-tv-2026",
-   "price": 1177,
-   "wasPrice": 1295,
+   "price": 1095,
+   "wasPrice": 1177,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902814-Product-0-I-639316669805489825.jpg?v=1796070305",
    "inStock": true,
    "brand": "Samsung"
@@ -1211,8 +1211,8 @@
    "sku": "902815",
    "title": "Samsung 55\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-55-the-frame-qled-4k-smart-tv-2026",
-   "price": 1461,
-   "wasPrice": 1795,
+   "price": 1345,
+   "wasPrice": 1461,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902815-Product-0-I-639316671004810089.jpg?v=1796070365",
    "inStock": true,
    "brand": "Samsung"
@@ -1324,8 +1324,8 @@
    "sku": "902816",
    "title": "Samsung 65\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-65-the-frame-qled-4k-smart-tv-2026",
-   "price": 1995,
-   "wasPrice": 2195,
+   "price": 1595,
+   "wasPrice": 1995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902816-Product-0-I-639316672212060116.jpg?v=1796070485",
    "inStock": true,
    "brand": "Samsung"
@@ -1385,8 +1385,8 @@
    "sku": "902817",
    "title": "Samsung 75\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-75-the-frame-qled-4k-smart-tv-2026",
-   "price": 2477,
-   "wasPrice": 2995,
+   "price": 2295,
+   "wasPrice": 2477,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902817-Product-0-I-639316672209272958.jpg?v=1796070545",
    "inStock": true,
    "brand": "Samsung"
@@ -1540,8 +1540,8 @@
    "sku": "902818",
    "title": "Samsung 85\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-85-the-frame-qled-4k-smart-tv-2026",
-   "price": 2995,
-   "wasPrice": 3995,
+   "price": 2795,
+   "wasPrice": 2995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902818-Product-0-I-639316672804721881.jpg?v=1796070545",
    "inStock": true,
    "brand": "Samsung"
@@ -1572,8 +1572,7 @@
    "sku": "902819",
    "title": "Samsung 98\" The Frame QLED 4K Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-98-the-frame-qled-4k-smart-tv-2026",
-   "price": 4988,
-   "wasPrice": 6995,
+   "price": 4795,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902819-Product-0-I-639316673405347811.jpg?v=1796070606",
    "inStock": true,
    "brand": "Samsung"

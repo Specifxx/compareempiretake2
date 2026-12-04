@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T17:04:46.056Z",
+ "scrapedAt": "2026-12-04T22:29:23.451Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -224,7 +224,7 @@
    "url": "https://www.jbhifi.com.au/products/audioengine-b2-bluetooth-speaker-walnut",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/473382-Product-0-I_2e4f0b3c-cc24-4ff5-afab-a4719d3a03af.jpg?v=1572287747",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audioengine"
   },
   {
@@ -264,6 +264,16 @@
    "url": "https://www.jbhifi.com.au/products/audioengine-hd5-wireless-speakers-white",
    "price": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847053-Product-0-I-638973066028983538.jpg?v=1761709865",
+   "inStock": true,
+   "brand": "Audioengine"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "495791",
+   "title": "Audioengine HD6 Wireless Speakers (Black)",
+   "url": "https://www.jbhifi.com.au/products/audioengine-hd6-wireless-speakers-black",
+   "price": 999,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/495791-Product-0-I-637686209885577268.jpg?v=1632988258",
    "inStock": true,
    "brand": "Audioengine"
   },
@@ -905,7 +915,7 @@
    "url": "https://www.jbhifi.com.au/products/edifier-s360db-2-1-powered-bluetooth-speaker-system-brown",
    "price": 789,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904556-Product-0-I-639184626004307798.jpg?v=1782865866",
-   "inStock": false,
+   "inStock": true,
    "brand": "Edifier"
   },
   {
@@ -945,7 +955,7 @@
    "url": "https://www.jbhifi.com.au/products/jbl-authentics-200-smart-home-speaker",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/664083-Product-0-I-638339668205927899.jpg?v=1791256344",
-   "inStock": true,
+   "inStock": false,
    "brand": "Jbl"
   },
   {
@@ -1316,7 +1326,6 @@
    "title": "JBL PartyBox 130 Portable Party Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-130-portable-party-speaker-black",
    "price": 419,
-   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895997-Product-0-I-639166463409291126.jpg?v=1781049615",
    "inStock": true,
    "brand": "Jbl"
@@ -1327,7 +1336,6 @@
    "title": "JBL PartyBox 130 Portable Party Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-130-portable-party-speaker-white",
    "price": 419,
-   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899238-Product-0-I-639166464002739119.jpg?v=1781049666",
    "inStock": true,
    "brand": "Jbl"
@@ -1369,7 +1377,7 @@
    "sku": "787868",
    "title": "JBL PartyBox Stage 320 Portable Party Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-stage-320-portable-party-speaker-black",
-   "price": 749,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/787868-Product-0-I-638654220602324772.jpg?v=1730432599",
    "inStock": true,
    "brand": "Jbl"
@@ -1645,8 +1653,7 @@
    "sku": "544098",
    "title": "Logitech Z150 Multimedia PC Speakers (Midnight Black)",
    "url": "https://www.jbhifi.com.au/products/logitech-z150-multimedia-pc-speakers-midnight-black",
-   "price": 29,
-   "wasPrice": 49,
+   "price": 49,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/544098-Product-0-I_2683aa9b-44ff-43ca-bdfc-5ccedcb3c4a8.png?v=1571712811",
    "inStock": true,
    "brand": "Logitech"
@@ -1686,8 +1693,7 @@
    "sku": "66521",
    "title": "Logitech Z623 2.1CH PC Speaker System",
    "url": "https://www.jbhifi.com.au/products/logitech-z623-2-1ch-pc-speaker-system",
-   "price": 149,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/66521-Product-0-I.png?v=1571709074",
    "inStock": true,
    "brand": "Logitech"
@@ -1926,6 +1932,16 @@
    "price": 119,
    "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/784349-Product-0-I-638599675204808108.jpg?v=1724370793",
+   "inStock": true,
+   "brand": "Marshall"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "656625",
+   "title": "Marshall Woburn III Wireless Bluetooth Speaker (Cream)",
+   "url": "https://www.jbhifi.com.au/products/marshall-woburn-iii-wireless-bluetooth-speaker-cream",
+   "price": 1069,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/656625-Product-0-I-638259377412398275.jpg?v=1690341439",
    "inStock": true,
    "brand": "Marshall"
   },
