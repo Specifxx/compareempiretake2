@@ -12,6 +12,8 @@ import {
   OFFER_PHASE_SHORT,
   activeEvent,
   offerCalendarOn,
+  offerBarDue,
+  offerBarPaid,
   offerPhase,
   type OfferEvent,
   type OfferPhase,
@@ -38,7 +40,12 @@ type Shown = { kind: "bf"; phase: BfPhase } | { kind: "offer"; phase: OfferPhase
 
 function read(now: number, evergreen: EvergreenBar | undefined): Shown {
   if (bfModeOn(now)) return { kind: "bf", phase: bfPhase(now) };
-  if (evergreen && offerCalendarOn(now)) return { kind: "offer", phase: offerPhase(now), event: activeEvent(evergreen.events, now) };
+  if (evergreen && offerCalendarOn(now)) {
+    // Only while something dated is true (offerBarDue, owner 2026-12-04); any other day, no bar.
+    const phase = offerPhase(now);
+    const event = activeEvent(evergreen.events, now);
+    return offerBarDue(phase, Boolean(event), false, now) ? { kind: "offer", phase, event } : { kind: "none" };
+  }
   return { kind: "none" };
 }
 
@@ -76,8 +83,11 @@ export function BfModeBar({
     on ? { kind: "bf", phase: serverPhase } : read(serverNow ?? Date.now(), evergreen),
   );
   const [closed, setClosed] = useState(false);
+  // The clock the paid button is judged by (offerBarPaid): the server's, then the browser's once mounted.
+  const [clock, setClock] = useState<number>(() => serverNow ?? Date.now());
   useEffect(() => {
     const now = Date.now();
+    setClock(now);
     const s = read(now, evergreen);
     setShown(s);
     try {
@@ -99,7 +109,7 @@ export function BfModeBar({
   const words = offer ? offer.event?.title ?? evergreen!.title : title;
   const sub = offer ? (offer.event ? undefined : evergreen!.line) : line;
   const button = offer ? evergreen!.cta ?? "See the deals" : cta;
-  const paid = offer ? evergreen!.ad : ad;
+  const paid = offer ? (offerBarPaid(offer.phase, Boolean(offer.event), false, clock) ? evergreen!.ad : null) : ad;
   return (
     <div
       data-bf-mode={offer ? undefined : "on"}
