@@ -1,0 +1,133 @@
+{
+ "account": "empire",
+ "day": "2026-12-05",
+ "format": "deals",
+ "lookKey": "terminal.2|stack|pairs|bleed",
+ "look": {
+  "skin": "terminal",
+  "palette": 2,
+  "cover": "stack",
+  "chart": "pairs",
+  "scene": "bleed",
+  "chartScene": true,
+  "tilt": -4,
+  "shape": 3,
+  "key": "terminal.2|stack|pairs|bleed"
+ },
+ "fonts": {
+  "head": "Mono",
+  "body": "Mono",
+  "num": "Mono"
+ },
+ "palette": {
+  "bg": "#071019",
+  "ink": "#e8f3ff",
+  "soft": "#7d93aa",
+  "line": "#1a2a3a",
+  "card": "#0d1824",
+  "hi": "#4fc3ff"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "5 Dec 2026",
+ "seed": 94604,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#d65c5c",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "wargamecompare.com",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "wargame",
+   "name": "WargameCompare",
+   "topic": "Wargames",
+   "host": "wargamecompare.com",
+   "accent": "#d65c5c",
+   "feed": "https://raw.githubusercontent.com/Specifxx/wargamecompare/main/data/family/family-feed.json",
+   "tags": "#miniatures #tabletopgaming #wargaming #hobbydeals",
+   "thing": "Same kit."
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Broken Realms: Kragnos",
+    "cents": 2000,
+    "refCents": 4000,
+    "currency": "USD",
+    "store": "Game Realm",
+    "savingPct": 50,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0133/7039/2634/products/KragnosBattletome01_1.jpg?v=1622276079&width=200",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Orruk Warclans: Marshcrawla Sloggoth",
+    "cents": 3000,
+    "refCents": 6000,
+    "currency": "USD",
+    "store": "ProSoul Games",
+    "savingPct": 50,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0635/4812/9501/products/14708.jpg?v=1723827226&width=200",
+    "refLabel": "RRP",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Arks of Omen: Vashtorr",
+    "cents": 3000,
+    "refCents": 6000,
+    "currency": "USD",
+    "store": "The Guardtower",
+    "savingPct": 50,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0586/8099/9959/products/60030102029_EngAoOVashtorrCodex01.jpg?v=1679003979&width=200",
+    "refLabel": "RRP",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "50% off",
+  "head": "Same kit.",
+  "sub": "3 real Wargames deals in today's US stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Broken Realms: ",
+     "value": 2000,
+     "ref": 4000,
+     "pct": 50
+    },
+    {
+     "label": "Orruk Warclans:",
+     "value": 3000,
+     "ref": 6000,
+     "pct": 50
+    },
+    {
+     "label": "Arks of Omen: V",
+     "value": 3000,
+     "ref": 6000,
+     "pct": 50
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Broken Realms: Kragnos: $20 at Game Realm (median store price $40)",
+   "2. Orruk Warclans: Marshcrawla Sloggoth: $30 at ProSoul Games (RRP $60)",
+   "3. Arks of Omen: Vashtorr: $30 at The Guardtower (RRP $60)"
+  ],
+  "basis": "US store prices",
+  "host": "wargamecompare.com",
+  "tags": "#miniatures #tabletopgaming #wargaming #hobbydeals"
+ },
+ "endHead": "WargameCompare",
+ "endLine": "wargamecompare.com: every store, compared daily.",
+ "fine": "US store prices, 5 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
