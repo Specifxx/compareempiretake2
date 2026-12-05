@@ -75,7 +75,7 @@ function InlineAdsOn({ only, pos = "page", className = "mt-10" }: { only?: Only;
   const tall = !rails ? sources.length > 1 && !only : rows.length > 1;
   return (
     // The reserved height before the tiles arrive: one row, or two.
-    <section data-ad={rails ? `inline-${pos}` : undefined} aria-label="Sponsored" aria-hidden={rails ? undefined : true} className={`${className} ${tall ? BOTH_H : ROW_H}`}>
+    <section data-ad={rails ? `inline-${pos}` : undefined} aria-label="Ad" aria-hidden={rails ? undefined : true} className={`${className} ${tall ? BOTH_H : ROW_H}`}>
       {rails && (
         <div className="ad-rows card overflow-hidden">
           {rows.map(({ s, tiles }, i) => (
