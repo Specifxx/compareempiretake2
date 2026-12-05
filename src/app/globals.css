@@ -54,8 +54,8 @@ body { @apply bg-bg text-ink antialiased; font-feature-settings: "ss01", "cv11";
   /* Amazon's own action (owner, 2026-11-18, reversing the 2026-11-02 no-Amazon-orange line): a calm amber with DARK ink in both
      themes (fixed hexes), so the Amazon row is never mistaken for the brand-blue button. Colour only: the element sets its own
      size. Hover darkens on the button itself or on the row link around it. */
-  .btn-amazon { @apply border border-[#B7791F] bg-[#F5A524] text-[#111111] hover:bg-[#DC8A0B]; }
-  a:hover > .btn-amazon { background-color: #DC8A0B; }
+  /* Owner, 2026-12-05: a paid button is an ordinary store button, never Amazon's amber. */
+  .btn-amazon { @apply rounded-xl border border-line bg-bg-card text-ink hover:border-brand/40; }
   .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.08em] text-ink-mute; }
   .price { @apply font-bold tabular-nums tracking-tight; }
   /* One page header on every page type (2026-11-14): a quiet breadcrumb, the h1, one line under it. The home page's
@@ -460,10 +460,8 @@ html[data-bottomnav] [data-dock-stack] { translate: 0 calc(-1 * var(--bn-space) 
 
 /* The eBay and Amazon rows (components/InlineAds.tsx): the partner's colour on a 3px top edge and its name on each tile; nothing
    else coloured, nothing moving. */
-.ad-edge-ebay { box-shadow: inset 0 3px 0 #3665f3; }
-.ad-edge-amazon { box-shadow: inset 0 3px 0 #f5a524; }
-.ad-mark-ebay { background: #3665f3; color: #fff; }
-.ad-mark-amazon { background: #f5a524; color: #111; }
+.ad-edge-ebay, .ad-edge-amazon { box-shadow: none; }
+.ad-mark-ebay, .ad-mark-amazon { background: transparent; color: rgb(var(--ink-soft)); box-shadow: inset 0 0 0 1px rgb(var(--ink-soft) / 0.3); }
 .ad-arrow { place-items: center; height: 2rem; width: 2rem; border: 1px solid rgb(var(--line)); border-radius: 8px; background: rgb(var(--card)); font-size: 1.125rem; line-height: 1; color: rgb(var(--ink-soft)); }
 .ad-arrow:hover { border-color: rgb(var(--ink) / 0.4); color: rgb(var(--ink)); }
 .ad-scroll { scrollbar-width: thin; }

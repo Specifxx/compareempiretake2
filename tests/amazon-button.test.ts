@@ -7,8 +7,9 @@ import path from "node:path";
 const ROOT = path.resolve(__dirname, "..");
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), "utf8");
 
-test(".btn-amazon is amber with dark ink in both themes", () => {
-  assert.match(read("src/app/globals.css"), /\.btn-amazon \{ @apply border border-\[#B7791F\] bg-\[#F5A524\] text-\[#111111\] hover:bg-\[#DC8A0B\]; \}/);
+test(".btn-amazon is the store button look, never amber (owner, 2026-12-05)", () => {
+  assert.match(read("src/app/globals.css"), /\.btn-amazon \{ @apply rounded-xl border border-line bg-bg-card/);
+  assert.doesNotMatch(read("src/app/globals.css"), /\.btn-amazon[^}]*#F5A524|\.ad-mark-ebay[^}]*#3665f3/);
 });
 
 test("the Amazon row's button (priced and Check Amazon) is the store row's own button (owner, 2026-12-05); the compact button keeps .btn-amazon; rel unchanged", () => {
