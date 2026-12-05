@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-04T22:31:12.291Z",
+ "scrapedAt": "2026-12-05T22:32:05.492Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -58,7 +58,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-cellular-pink",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803409-Product-0-I-638767381223075236.jpg?v=1741141388",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1212,7 +1212,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-5-inch-wi-fi-256gb-starlight-a20-pro",
    "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/448193-Product-0-I-639286419004221951.jpg?v=1793045165",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1868,6 +1868,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "796718",
+   "title": "Lenovo Tab Pro 12.7\" 3K 256GB Tablet",
+   "url": "https://www.jbhifi.com.au/products/lenovo-tab-pro-12-7-3k-256gb-tablet",
+   "price": 699,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796718-Product-0-I-639143993403230000.jpg?v=1778802609",
+   "inStock": true,
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "894706",
    "title": "Lenovo Tab TB311FU 10\" WUXGA 64GB Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-tab-tb311fu-10-wuxga-64gb-tablet",
@@ -2114,7 +2124,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-128gb-grey",
    "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804639-Product-0-I-638791488034646082.jpg?v=1743552072",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung"
   },
   {
