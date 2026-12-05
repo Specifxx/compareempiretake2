@@ -39,7 +39,7 @@ export function EbayListingRow({ listing, product, money, cheapest, locale, time
       data-buy-kind="ebay-listing"
       data-buy-product={product}
       data-buy-price={listing.price}
-      className={`card flex items-center gap-3 p-4 transition hover:border-brand/40 hover:shadow-lift sm:gap-4 ${PIN_OUTLINE.ebay}`}
+      className={`card flex items-center gap-3 p-3.5 transition hover:border-brand/50 sm:gap-4 sm:p-4 ${PIN_OUTLINE.ebay}`}
     >
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2 font-semibold">
@@ -63,7 +63,7 @@ export function EbayListingRow({ listing, product, money, cheapest, locale, time
         <div className="text-[11px] text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</div>
       </div>
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-[#3665f3] px-3 py-2 text-sm font-semibold text-[#ffffff] group-hover:bg-[#2a50c8]">
+      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
         Buy on eBay <ExternalIcon className="h-3.5 w-3.5" />
       </span>
     </a>
@@ -73,7 +73,7 @@ export function EbayListingRow({ listing, product, money, cheapest, locale, time
 /** When the daily job has no listing for a product: a pinned, labelled search of new eBay listings in the region. */
 export function EbaySearchRow({ href, product, sellers }: { href: string; product: string; sellers: string }) {
   return (
-    <a href={href} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind="ebay-pinned-search" data-buy-product={product} className={`card flex items-center gap-3 p-4 transition hover:border-brand/40 hover:shadow-lift sm:gap-4 ${PIN_OUTLINE.ebay}`}>
+    <a href={href} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind="ebay-pinned-search" data-buy-product={product} className={`card flex items-center gap-3 p-3.5 transition hover:border-brand/50 sm:gap-4 sm:p-4 ${PIN_OUTLINE.ebay}`}>
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-center gap-2 font-semibold">
           <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-[#E53238] ring-1 ring-black/10" /> eBay
@@ -82,7 +82,7 @@ export function EbaySearchRow({ href, product, sellers }: { href: string; produc
         </div>
         <div className="mt-1 text-xs text-ink-soft">New, Buy It Now listings {sellers}, cheapest first</div>
       </div>
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-[#3665f3] px-3 py-2 text-sm font-semibold text-[#ffffff] group-hover:bg-[#2a50c8]">
+      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
         Search eBay <ExternalIcon className="h-3.5 w-3.5" />
       </span>
     </a>

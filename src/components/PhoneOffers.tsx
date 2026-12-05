@@ -411,7 +411,7 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
 /** A search link drawn as an ordinary price row (no price): the marketplace searches and the big-chain links at the top of the list. */
 function PaidSearchRow({ kind, href, rel = SPONSORED_REL, product, name, note, tag, cart }: { kind: string; href: string; rel?: string; product: string; name: string; note: string; tag?: string; cart: { title: string; image: string | null; currency: string } }) {
   return (
-    <div className="card p-4">
+    <div className="card p-3.5 sm:p-4">
       <a href={href} target="_blank" rel={rel} data-buy={kind.startsWith("bigchain") ? "bigchain" : "ebay"} data-buy-kind={kind} data-buy-product={product} className="flex items-center gap-3 transition hover:opacity-90">
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2 font-semibold">
