@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:20:12.994Z",
+ "scrapedAt": "2026-12-05T01:56:25.319Z",
  "offers": [
   {
    "retailer": "hp",
@@ -10,7 +10,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-all-in-one-24-cr0009a-pc-94a65pa.html",
    "price": 999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08630601-touch.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -194,7 +194,7 @@
    "mpn": "BP0G1PT",
    "brand": "HP",
    "title": "HP EliteDesk 8 Mini G1i Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0g1pt-4.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0g1pt.html",
    "price": 3299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitedesk-8-mini-g1i-desktop-ai-pc-front_1.png",
    "inStock": true
@@ -216,7 +216,7 @@
    "mpn": "BP0F9PT",
    "brand": "HP",
    "title": "HP EliteDesk 8 Mini G1i Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0f9pt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitedesk-8-mini-g1i-desktop-ai-pc-bp0f9pt-4.html",
    "price": 2799,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitedesk-8-mini-g1i-desktop-ai-pc-front.png",
    "inStock": false
@@ -293,7 +293,7 @@
    "mpn": "A41JHPT",
    "brand": "HP",
    "title": "HP EliteOne 840 G9 23.8 inch All-in-One PC Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-eliteone-840-g9-all-in-one-pc-a41jhpt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-eliteone-840-g9-all-in-one-pc-a41jhpt-5.html",
    "price": 2459,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08174810_9.png",
    "inStock": false
@@ -509,6 +509,17 @@
   },
   {
    "retailer": "hp",
+   "sku": "B29XLPT",
+   "mpn": "B29XLPT",
+   "brand": "HP",
+   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
+   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-b29xlpt.html",
+   "price": 2149,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/B/2/B29XLPT-1_T1748419835.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
    "sku": "D88BNPT",
    "mpn": "D88BNPT",
    "brand": "HP",
@@ -528,17 +539,6 @@
    "price": 2294,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BMPT-1_T1777948840.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "B29XLPT",
-   "mpn": "B29XLPT",
-   "brand": "HP",
-   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-b29xlpt.html",
-   "price": 2149,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/B/2/B29XLPT-1_T1748419835.png",
-   "inStock": false
   },
   {
    "retailer": "hp",
@@ -564,6 +564,17 @@
   },
   {
    "retailer": "hp",
+   "sku": "C3QQ7PT",
+   "mpn": "C3QQ7PT",
+   "brand": "HP",
+   "title": "HP ProStudio 4 All-in-One G1i 23.8 inch Desktop AI PC",
+   "url": "https://www.hp.com/au-en/shop/hp-prostudio-4-all-in-one-g1i-23-8-inch-desktop-ai-pc-c3qq7pt.html",
+   "price": 2832,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-4-aio-g1i-23.8-pc-front.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
    "sku": "C3QQ6PT",
    "mpn": "C3QQ6PT",
    "brand": "HP",
@@ -572,17 +583,6 @@
    "price": 2654,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-4-aio-g1i-23.8-pc-front-touch.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "C3QQ7PT",
-   "mpn": "C3QQ7PT",
-   "brand": "HP",
-   "title": "HP ProStudio 4 All-in-One G1i 23.8 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-prostudio-4-all-in-one-g1i-23-8-inch-desktop-ai-pc-c3qq7pt.html",
-   "price": 2832,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-4-aio-g1i-23.8-pc-front.png",
-   "inStock": false
   },
   {
    "retailer": "hp",

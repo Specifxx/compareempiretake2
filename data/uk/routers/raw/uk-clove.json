@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:46:09.338Z",
+ "scrapedAt": "2026-12-05T02:24:22.056Z",
  "offers": [
   {
    "retailer": "uk-clove",
@@ -181,7 +181,7 @@
    "url": "https://www.clove.co.uk/products/asus-90ig0a30-mo9c00-wireless-router-2-5-gigabit-ethernet-tri-band-2-4-ghz-5-ghz-6-ghz-black",
    "price": 183,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/fbbc357f-0f4c-4e68-8161-7cdb0f8becd0.jpg?v=1793787704",
-   "inStock": true,
+   "inStock": false,
    "mpn": "90IG0A30-MO9C00",
    "brand": "ASUS"
   },
@@ -915,7 +915,7 @@
    "sku": "81463624",
    "title": "D-Link EAGLE PRO AI N300 4G Smart Router G403",
    "url": "https://www.clove.co.uk/products/d-link-eagle-pro-ai-n300-4g-smart-router-g403",
-   "price": 37,
+   "price": 36,
    "inStock": true,
    "brand": "D-Link"
   },
@@ -957,7 +957,7 @@
    "sku": "63176162",
    "title": "DrayTek V2865LAC wireless router Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) 4G Grey",
    "url": "https://www.clove.co.uk/products/draytek-v2865lac-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-4g-grey",
-   "price": 510,
+   "price": 452,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/39fa336cd26a3ecb38f9943dedb2324f.jpg?v=1720104524",
    "inStock": false,
    "mpn": "V2865LAC",
@@ -1085,7 +1085,7 @@
    "url": "https://www.clove.co.uk/products/draytek-vigor-2927lac-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-4g-black",
    "price": 524,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/b768ced69be6c235528256e481edd96d_fc631eb8-6419-4f31-bbd4-e0ffbeb7aaf0.jpg?v=1719327258",
-   "inStock": true,
+   "inStock": false,
    "brand": "Draytek"
   },
   {
@@ -1681,7 +1681,7 @@
    "sku": "82694465",
    "title": "NETGEAR RBKE963B - 10 Gigabit Ethernet Quad-band (2.4 GHz / 5 GHz-1 / 5 GHz-2 / 6 GHz) Wi-Fi 6E Wireless Router",
    "url": "https://www.clove.co.uk/products/netgear-rbke963b-wireless-router-10-gigabit-ethernet-quad-band-2-4-ghz-5-ghz-1-5-ghz-2-6-ghz-black",
-   "price": 1775,
+   "price": 1773,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/3a2c6899-e829-4a20-b4dd-cb3c0b6a83ee.jpg?v=1742225061",
    "inStock": true,
    "mpn": "RBKE963B",
@@ -1799,7 +1799,7 @@
    "sku": "48291615",
    "title": "Synology MR2200AC - Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) wireless router in Black",
    "url": "https://www.clove.co.uk/products/synology-mr2200ac-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-black",
-   "price": 121,
+   "price": 120,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/8d4effc6025e7e1a75de95003f0f8b61.jpg?v=1719326289",
    "inStock": true,
    "mpn": "MR2200AC",
@@ -1831,7 +1831,7 @@
    "sku": "81240427",
    "title": "Synology WRX560 - Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) wireless router in Black",
    "url": "https://www.clove.co.uk/products/synology-wrx560-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-black",
-   "price": 203,
+   "price": 202,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/9c48c0c9a12d1c7435a784a78c5e389d.jpg?v=1719326232",
    "inStock": false,
    "mpn": "WRX560",
@@ -1975,7 +1975,7 @@
    "url": "https://www.clove.co.uk/products/tp-link-ac1200-wireless-vdsl-adsl-modem-router",
    "price": 78.41,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/3e5ae68d-899f-4306-ad91-b8a26aa068ee.jpg?v=1793787699",
-   "inStock": false,
+   "inStock": true,
    "mpn": "AC1200",
    "brand": "TP-LINK"
   },
@@ -1997,7 +1997,7 @@
    "url": "https://www.clove.co.uk/products/tp-link-ac1200-wireless-vdsl-adsl-modem-router-1",
    "price": 68.78,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/42a72f07-233e-4b73-b657-710a2006d58c.jpg?v=1793787991",
-   "inStock": false,
+   "inStock": true,
    "mpn": "AC1200",
    "brand": "TP-LINK"
   },
@@ -2502,9 +2502,9 @@
    "sku": "99188315",
    "title": "TP-Link Archer NX500 wireless router Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) 5G White",
    "url": "https://www.clove.co.uk/products/tp-link-archer-nx500-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-5g-white",
-   "price": 336,
+   "price": 332,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/053ee86c-2007-4823-9fa4-35770009c64a.jpg?v=1793787996",
-   "inStock": false,
+   "inStock": true,
    "mpn": "NX500",
    "brand": "TP-LINK"
   },
@@ -2566,9 +2566,9 @@
    "sku": "103694611",
    "title": "TP-Link AX3000 Dual-Band WiFi 6 XPON Router wireless router Gigabit Ethernet Dual-band (2.4 GHz / 5 GHz) Black",
    "url": "https://www.clove.co.uk/products/tp-link-ax3000-dual-band-wifi-6-xpon-router-wireless-router-gigabit-ethernet-dual-band-2-4-ghz-5-ghz-black",
-   "price": 77.3,
+   "price": 90,
    "image": "https://cdn.shopify.com/s/files/1/0077/5513/7083/files/c938336b-d689-4c08-93b3-69a7a7009e9f.jpg?v=1793787687",
-   "inStock": false,
+   "inStock": true,
    "mpn": "AX3000",
    "brand": "TP-LINK"
   },

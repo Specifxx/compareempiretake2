@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:19:49.359Z",
+ "scrapedAt": "2026-12-05T01:56:48.876Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -322,7 +322,7 @@
    "sku": "AC95181",
    "title": "AOC CS25G 24.5\" 310Hz 0.3ms FHD Fast IPS Gaming Monitor - Counter Strike 2 Edition",
    "url": "https://www.mwave.com.au/products/aoc-cs25g-245-310hz-03ms-fhd-fast-ips-gaming-monitor-counter-strike-2-edition-ac95181",
-   "price": 305.68,
+   "price": 302.02,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/aoc_cs25g_245_310hz_03ms_fhd_fast_ips_gaming_monitor_counter_strike_2_edition_ac95181_86774.jpg?v=1787795213",
    "inStock": true,
    "mpn": "CS25G",
@@ -335,7 +335,7 @@
    "url": "https://www.mwave.com.au/products/aoc-cu34g4-34-180hz-wqhd-1ms-hdr10-adaptive-sync-va-curved-gaming-monitor-ac87282",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/aoc_cu34g4_34_180hz_wqhd_1ms_hdr10_adaptive_sync_va_curved_gaming_monitor_ac87282_53827.jpg?v=1787748433",
-   "inStock": false,
+   "inStock": true,
    "mpn": "CU34G4",
    "brand": "AOC"
   },
@@ -346,7 +346,7 @@
    "url": "https://www.mwave.com.au/products/aoc-cu34g4z-34-240hz-ultrawideqhd-03ms-adaptive-sync-gaming-fast-va-monitor-ac88154",
    "price": 565.29,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/aoc_cu34g4z_34_240hz_ultrawideqhd_03ms_adaptive_sync_gaming_monitor_ac88154_74436.jpg?v=1787795210",
-   "inStock": true,
+   "inStock": false,
    "mpn": "CU34G4Z",
    "brand": "AOC"
   },
@@ -357,7 +357,7 @@
    "url": "https://www.mwave.com.au/products/aoc-q27g40e-27-180hz-qhd-05ms-hdr10-gsync-compatible-ips-gaming-monitor-ac91082",
    "price": 164.42,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/aoc_q27g40e_27_180hz_qhd_05ms_hdr10_gsync_compatible_ips_gaming_monitor_ac91082_62155.jpg?v=1787799896",
-   "inStock": true,
+   "inStock": false,
    "mpn": "Q27G40E",
    "brand": "AOC"
   },
@@ -508,7 +508,7 @@
    "sku": "AC94825",
    "title": "ASUS ROG Strix XG27ACMES 27\" 255Hz QHD 15W USB-C Fast IPS Gaming Monitor - Black",
    "url": "https://www.mwave.com.au/products/asus-rog-strix-xg27acmes-27-255hz-qhd-15w-usbc-fast-ips-gaming-monitor-black-ac94825",
-   "price": 360.05,
+   "price": 369,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_rog_strix_xg27acmes_27_180hz_qhd_15w_usbc_fast_ips_gaming_monitor_black_ac94825_80697.jpg?v=1787795465",
    "inStock": true,
    "mpn": "XG27ACMES",
@@ -719,7 +719,7 @@
    "url": "https://www.mwave.com.au/products/asus-rog-swift-pg34wcdn-34-360hz-3440x1440-003ms-qdoled-gaming-monitor-w-90w-usbc-ac96619",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_rog_swift_pg34wcdn_34_360hz_3440x1440_003ms_qdoled_gaming_monitor_w_90w_usbc_ac96619_51863.jpg?v=1787744861",
-   "inStock": true,
+   "inStock": false,
    "mpn": "PG34WCDN",
    "brand": "Asus"
   },
@@ -885,6 +885,18 @@
   },
   {
    "retailer": "mwave",
+   "sku": "AC88934",
+   "title": "ASUS VU34WCIP-W 34\" 100Hz Ultra-Wide QHD 1ms Adaptive Sync HDR10 USB-C 65W Curved Monitor",
+   "url": "https://www.mwave.com.au/products/asus-vu34wcipw-34-100hz-ultrawide-qhd-1ms-adaptive-sync-hdr10-usbc-65w-curved-monitor-ac88934",
+   "price": 550,
+   "wasPrice": 634.95,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_vu34wcipw_34_100hz_ultrawide_qhd_1ms_adaptive_sync_hdr10_usbc_65w_curved_monitor_ac88934_18444.jpg?v=1793160054",
+   "inStock": true,
+   "mpn": "VU34WCIP-W",
+   "brand": "Asus"
+  },
+  {
+   "retailer": "mwave",
    "sku": "AC99918",
    "title": "ASUS ZenScreen Duo MB14FCD Dual 14\" WUXGA IPS Portable Monitor w/ USB-C",
    "url": "https://www.mwave.com.au/products/asus-zenscreen-duo-mb14fcd-dual-14-wuxga-ips-portable-monitor-w-usbc-ac99918",
@@ -1011,7 +1023,7 @@
    "url": "https://www.mwave.com.au/products/dell-pro-plus-p1425-14-wuxga-portable-ips-monitor-ac84893",
    "price": 429,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_plus_p1425_14_wuxga_portable_ips_monitor_ac84893_12281.jpg?v=1787745492",
-   "inStock": true,
+   "inStock": false,
    "mpn": "P1425",
    "brand": "Dell"
   },
@@ -1444,7 +1456,7 @@
    "sku": "AC88501",
    "title": "HP Series 3 Pro 322PF 21.5\" 100Hz Full HD IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-3-pro-322pf-215-100hz-full-hd-ips-monitor-ac88501",
-   "price": 169,
+   "price": 159,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_3_pro_322pf_215_full_hd_ips_monitor_ac88501_37869.jpg?v=1787796954",
    "inStock": true,
    "mpn": "322PF",
@@ -1477,7 +1489,7 @@
    "sku": "AC88505",
    "title": "HP Series 3 Pro 327PF 27\" 100Hz Full HD IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-3-pro-327pf-27-100hz-full-hd-ips-monitor-ac88505",
-   "price": 219,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_3_pro_327pf_27_100hz_full_hd_ips_monitor_ac88505_30256.jpg?v=1787796957",
    "inStock": true,
    "mpn": "327PF",
@@ -1488,7 +1500,7 @@
    "sku": "AC86594",
    "title": "HP Series 5 27\" Full HD Anti-Glare IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-5-27-full-hd-antiglare-ips-monitor-ac86594",
-   "price": 219,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_5_27_full_hd_antiglare_ips_monitor_ac86594_49699.jpg?v=1787796957",
    "inStock": true,
    "brand": "Hp"
@@ -1571,7 +1583,7 @@
    "sku": "AC88507",
    "title": "HP Series 5 Pro 527PF 27\" 120Hz Full HD 100% sRGB IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-5-pro-527pf-27-120hz-full-hd-100-srgb-ips-monitor-ac88507",
-   "price": 299,
+   "price": 279,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_5_pro_527pf_27_120hz_full_hd_100_srgb_ips_monitor_ac88507_8767.jpg?v=1787796961",
    "inStock": true,
    "mpn": "527PF",
@@ -1582,7 +1594,7 @@
    "sku": "AC88512",
    "title": "HP Series 5 Pro 527PM 27\" QHD IR Webcam USB-C 100W PD IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-5-pro-527pm-27-qhd-ir-webcam-usbc-100w-pd-ips-monitor-ac88512",
-   "price": 673.95,
+   "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/x_ac88512_61176.jpg?v=1787785724",
    "inStock": true,
    "mpn": "527PM",
@@ -1604,7 +1616,7 @@
    "sku": "AC88509",
    "title": "HP Series 5 Pro 527PU 27\" 100Hz QHD USB-C 100W PD IPS Monitor",
    "url": "https://www.mwave.com.au/products/hp-series-5-pro-527pu-27-100hz-qhd-usbc-100w-pd-ips-monitor-ac88509",
-   "price": 519,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_5_pro_527pu_27_100hz_qhd_usbc_100w_pd_ips_monitor_ac88509_7609.jpg?v=1787796962",
    "inStock": true,
    "mpn": "527PU",
@@ -1720,17 +1732,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/x_ac88511_21946.jpg?v=1787796963",
    "inStock": true,
    "mpn": "727PQ",
-   "brand": "Hp"
-  },
-  {
-   "retailer": "mwave",
-   "sku": "AC88513",
-   "title": "HP Series 7 Pro 727PU 27\" 100Hz QHD Thunderbolt 4 100W PD IPS Monitor",
-   "url": "https://www.mwave.com.au/products/hp-series-7-pro-727pu-27-100hz-qhd-thunderbolt-4-100w-pd-ips-monitor-ac88513",
-   "price": 693.95,
-   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_series_7_pro_727pu_27_100hz_qhd_thunderbolt_4_100w_pd_ips_monitor_ac88513_36221.jpg?v=1787796966",
-   "inStock": true,
-   "mpn": "727PU",
    "brand": "Hp"
   },
   {
@@ -1914,7 +1915,7 @@
    "url": "https://www.mwave.com.au/products/lenovo-thinkvision-s24i30-238-100hz-fhd-ips-business-monitor-ac73515",
    "price": 169,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkvision_s24i30_238_100hz_fhd_ips_monitor_ac73515_84518.jpg?v=1787797397",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -1987,7 +1988,7 @@
    "sku": "AC89440",
    "title": "LG 24U411A-B 23.8\" 120Hz Full HD 1ms HDR10 99% sRGB IPS Monitor",
    "url": "https://www.mwave.com.au/products/lg-24u411ab-238-120hz-full-hd-1ms-hdr10-99-srgb-ips-monitor-ac89440",
-   "price": 149,
+   "price": 144.74,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_24u411ab_24_fhd_ips_5ms_hdmi_vga_vesa_monitor_black_ac89440_82615.jpg?v=1787797470",
    "inStock": false,
    "mpn": "24U411A-B",
@@ -2053,7 +2054,7 @@
    "sku": "AC97841",
    "title": "LG 27BF410B-B 27\" 120Hz FHD 1ms HDR10 IPS Monitor",
    "url": "https://www.mwave.com.au/products/lg-27bf410bb-27-120hz-fhd-1ms-hdr10-ips-monitor-ac97841",
-   "price": 132.05,
+   "price": 128,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_27bf410bb_27_120hz_fhd_1ms_hdr10_ips_monitor_ac97841_96457.jpg?v=1787746591",
    "inStock": true,
    "mpn": "27BF410B-B",
@@ -2141,7 +2142,7 @@
    "sku": "AC86201",
    "title": "LG 34BA85QE-B 34\" WQHD IPS Curved Business Monitor with 90W USB-C, LAN & Webcam",
    "url": "https://www.mwave.com.au/products/lg-34ba85qeb-34-wqhd-ips-curved-business-monitor-with-90w-usbc-lan-webcam-ac86201",
-   "price": 677.37,
+   "price": 691.96,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_34ba85qeb_34_wqhd_hdr10_ips_curved_monitor_with_90w_usbc_ac86201_62602.jpg?v=1787746595",
    "inStock": true,
    "mpn": "34BA85QE-B",
@@ -2154,7 +2155,7 @@
    "url": "https://www.mwave.com.au/products/lg-34u511ab-34-100hz-ultrawide-full-hd-hdr400-99-srgb-ips-monitor-ac89446",
    "price": 462,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_34u511ab_34_100hz_ultrawide_full_hd_hdr400_99_srgb_freesync_ips_monitor_ac89446_87664.jpg?v=1787797481",
-   "inStock": true,
+   "inStock": false,
    "mpn": "34U511A-B",
    "brand": "LG"
   },
@@ -2303,7 +2304,7 @@
    "sku": "AC91714",
    "title": "LG UltraFine Evo 32U990A-S 31.5\" 6K Nano IPS Professional Monitor",
    "url": "https://www.mwave.com.au/products/lg-ultrafine-evo-32u990as-315-6k-nano-ips-professional-monitor-ac91714",
-   "price": 2725.34,
+   "price": 2894.74,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_ultrafine_evo_32u990as_315_6k_nano_ips_professional_monitor_ac91714_81519.jpg?v=1787797481",
    "inStock": true,
    "mpn": "32U990A-S",
@@ -2516,7 +2517,7 @@
    "sku": "AC91994",
    "title": "LG UltraWide Dual 49\" 144Hz DQHD G-Sync Compatible Curved Nano IPS Display Monitor",
    "url": "https://www.mwave.com.au/products/lg-ultrawide-dual-49-144hz-dqhd-gsync-compatible-curved-nano-ips-display-monitor-ac91994",
-   "price": 2174.53,
+   "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_ultrawide_dual_49_144hz_dqhd_gsync_compatible_hdr10_curved_nano_ips_display_monitor_ac91994_14695.jpg?v=1787797489",
    "inStock": true,
    "brand": "LG"
@@ -2548,7 +2549,7 @@
    "sku": "AC95886",
    "title": "MSI MAG 274QPF X32 27\" 320Hz WQHD 0.5ms HDR Adaptive-Sync Rapid IPS Gaming Monitor - Black",
    "url": "https://www.mwave.com.au/products/msi-mag-274qpf-x32-27-320hz-wqhd-05ms-hdr-adaptivesync-rapid-ips-gaming-monitor-black-ac95886",
-   "price": 327.68,
+   "price": 348.53,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_mag_274qpf_x32_27_320hz_wqhd_05ms_hdr_adaptivesync_rapid_ips_gaming_monitor_black_ac95886_43575.jpg?v=1787797754",
    "inStock": true,
    "mpn": "274QPF",
@@ -2559,7 +2560,7 @@
    "sku": "AC96639",
    "title": "MSI MAG 275CF X24 27\" 240Hz FHD 0.5ms Rapid VA Curved Gaming Monitor",
    "url": "https://www.mwave.com.au/products/msi-mag-275cf-x24-27-240hz-fhd-05ms-rapid-va-curved-gaming-monitor-ac96639",
-   "price": 167,
+   "price": 180.24,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/msi_mag_275cf_x24_27_240hz_fhd_05ms_rapid_va_curved_gaming_monitor_ac96639_67982.jpg?v=1787797760",
    "inStock": true,
    "mpn": "275CF",
@@ -2687,6 +2688,28 @@
   },
   {
    "retailer": "mwave",
+   "sku": "183305",
+   "title": "MSI PRO MP341CQ E12 34\" UWQHD 120Hz VA Curved Monitors - Black",
+   "url": "https://www.mwave.com.au/products/msi-pro-mp341cqw-e12-34-uwqhd-120hz-va-curved-monitors-black",
+   "price": 295,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/product_17645563291bd97a33fac6e8.jpg?v=1794287461",
+   "inStock": true,
+   "mpn": "MP341CQ",
+   "brand": "MSI"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183306",
+   "title": "MSI PRO MP341CQW E12 34\" UWQHD 120Hz VA Curved Monitors - White",
+   "url": "https://www.mwave.com.au/products/msi-pro-mp341cqw-e12-34-uwqhd-120hz-va-curved-monitors-white",
+   "price": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/product_17664570335b72a7962b0a76.jpg?v=1794281311",
+   "inStock": true,
+   "mpn": "MP341CQW",
+   "brand": "MSI"
+  },
+  {
+   "retailer": "mwave",
    "sku": "AC88925",
    "title": "Philips 23.8\" 120Hz Full HD Ergonomic USB-C 90W IPS Docking Monitor",
    "url": "https://www.mwave.com.au/products/philips-238-120hz-full-hd-ergonomic-usbc-90w-ips-docking-monitor-ac88925",
@@ -2715,6 +2738,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_24b2n2200gw_238_144hz_fhd_4ms_ips_business_monitor_white_ac97219_7849.jpg?v=1787798054",
    "inStock": true,
    "mpn": "24B2N2200GW",
+   "brand": "Philips"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "AC97220",
+   "title": "Philips 24B2N3200A 23.8\" 120Hz FHD 4ms IPS Business Monitor",
+   "url": "https://www.mwave.com.au/products/philips-24b2n3200a-238-120hz-fhd-4ms-ips-business-monitor-ac97220",
+   "price": 179,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_24b2n3200a_238_120hz_fhd_4ms_ips_business_monitor_ac97220_38239.jpg?v=1787798058",
+   "inStock": true,
+   "mpn": "24B2N3200A",
    "brand": "Philips"
   },
   {
@@ -2748,6 +2782,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_27b2n3200a_27_120hz_fhd_4ms_ips_has_business_monitor_ac97224_18153.jpg?v=1787798056",
    "inStock": true,
    "mpn": "27B2N3200A",
+   "brand": "Philips"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "AC97225",
+   "title": "Philips 27B2N3500G 27\" 144Hz QHD 4ms IPS USB Hub HAS Business Monitor",
+   "url": "https://www.mwave.com.au/products/philips-27b2n3500g-27-144hz-qhd-4ms-ips-usb-hub-has-business-monitor-ac97225",
+   "price": 289,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_27b2n3500g_27_144hz_qhd_4ms_ips_usb_hub_has_business_monitor_ac97225_47257.jpg?v=1787798061",
+   "inStock": true,
+   "mpn": "27B2N3500G",
    "brand": "Philips"
   },
   {
@@ -2798,7 +2843,7 @@
    "sku": "AC92106",
    "title": "Philips 34\" WQHD 120Hz Curved KVM Flicker-Free USB-C Docking Business Monitor",
    "url": "https://www.mwave.com.au/products/philips-34-wqhd-120hz-curved-kvm-flickerfree-usbc-docking-business-monitor-ac92106",
-   "price": 529,
+   "price": 545.37,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_office_34_wqhd_curved_smartkvm_flickerfree_usbc_docking_monitor_ac92106_60883.jpg?v=1787798062",
    "inStock": true,
    "brand": "Philips"
@@ -2818,7 +2863,7 @@
    "sku": "AC88920",
    "title": "Philips E1 Series 31.5\" 100Hz QHD 1ms HDR Adaptive Sync IPS Monitor",
    "url": "https://www.mwave.com.au/products/philips-e1-series-315-100hz-qhd-1ms-hdr-adaptive-sync-ips-monitor-ac88920",
-   "price": 324.21,
+   "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_e1_series_315_100hz_qhd_1ms_hdr_adaptive_sync_ips_monitor_ac88920_6963.jpg?v=1787786840",
    "inStock": true,
    "brand": "Philips"
@@ -3032,7 +3077,7 @@
    "sku": "AC92110",
    "title": "Philips Office Pro QHD 27\" 120Hz USB-C Docking Adaptive Sync IPS Monitor",
    "url": "https://www.mwave.com.au/products/philips-office-pro-qhd-27-120hz-usbc-docking-adaptive-sync-ips-monitor-ac92110",
-   "price": 358.95,
+   "price": 364.74,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/philips_office_pro_qhd_27_120hz_usbc_docking_adaptive_sync_ips_monitor_ac92110_15168.jpg?v=1787798075",
    "inStock": true,
    "brand": "Philips"
@@ -3134,7 +3179,7 @@
    "sku": "AC98362",
    "title": "QSM Q49CHQB 49\" 120Hz 5K DQHD Ultra-Wide FreeSync Curved VA Gaming Monitor",
    "url": "https://www.mwave.com.au/products/qsm-q49chqb-49-120hz-5k-dqhd-ultrawide-freesync-curved-va-gaming-monitor-ac98362",
-   "price": 999,
+   "price": 729,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/qsm_q49chqb_49_120hz_5k_dqhd_ultrawide_freesync_curved_va_gaming_monitor_ac98362_38094.jpg?v=1787798179",
    "inStock": false,
    "mpn": "Q49CHQB",
@@ -3157,6 +3202,26 @@
    "url": "https://www.mwave.com.au/products/samsung-g3-g32h-27-fhd-144hz-ips-monitor",
    "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/image_69b8d284-faea-48bf-8884-431e0d571cff.jpg?v=1794462620",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183324",
+   "title": "Samsung M5 M50F 27\" FHD IPS Smart Monitor",
+   "url": "https://www.mwave.com.au/products/samsung-m5-m50f-27-fhd-ips-smart-monitor",
+   "price": 219,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/au-smart-m5-m50f-black-ls32fm500.jpg?v=1794291920",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183325",
+   "title": "Samsung M5 M50F 32\" FHD IPS Smart Monitor",
+   "url": "https://www.mwave.com.au/products/samsung-m5-m50f-32-fhd-ips-smart-monitor",
+   "price": 259,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/au-smart-m5-m50f-black-ls32fm500_64123cf3-f653-4ef3-be56-cd9937e9c54a.jpg?v=1794292737",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -3363,7 +3428,7 @@
    "sku": "AC77550",
    "title": "Samsung Odyssey OLED G8 34\" 175Hz UWQHD 0.03ms Ultra-Wide Curved Gaming Monitor",
    "url": "https://www.mwave.com.au/products/samsung-odyssey-oled-g8-34-175hz-uwqhd-003ms-ultrawide-curved-gaming-monitor-ac77550",
-   "price": 999,
+   "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_odyssey_oled_g8_34_175hz_uwqhd_003ms_ultrawide_curved_gaming_monitor_ac77550_46112.jpg?v=1787798291",
    "inStock": true,
    "brand": "Samsung"
@@ -3394,7 +3459,7 @@
    "sku": "AD00710",
    "title": "Samsung ViewFinity S5 S55GH 34\" 120Hz UWQHD VA Curved FreeSync Monitor",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s5-s55gh-34-120hz-uwqhd-va-curved-freesync-monitor-ad00710",
-   "price": 299,
+   "price": 335.79,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s5_s55gh_ultra_34_120hz_wqhd_curved_freesync_monitor_ad00710_6412.jpg?v=1789706532",
    "inStock": true,
    "mpn": "S55GH",
@@ -3415,7 +3480,7 @@
    "sku": "AC87114",
    "title": "Samsung ViewFinity S60UD 27\" 100Hz QHD HDR10 USB-C IPS Monitor",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s60ud-27-100hz-qhd-hdr10-usbc-ips-monitor-ac87114",
-   "price": 380.95,
+   "price": 346.21,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s60ud_27_100hz_qhd_hdr10_usbc_ips_monitor_ac87114_53152.jpg?v=1787747217",
    "inStock": true,
    "mpn": "S60UD",
@@ -3470,7 +3535,7 @@
    "sku": "AC99779",
    "title": "Samsung ViewFinity S7 S70H 27\" 4K UHD HDR10 IPS Monitor",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s7-s70h-27-4k-uhd-hdr10-ips-monitor-ac99779",
-   "price": 269,
+   "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s7_s70h_27_4k_uhd_hdr10_ips_monitor_ac99779_35529.jpg?v=1787787083",
    "inStock": true,
    "brand": "Samsung"
@@ -3480,7 +3545,7 @@
    "sku": "AC99778",
    "title": "Samsung ViewFinity S7 S70H 32\" 4K UHD HDR10 VA Monitor",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s7-s70h-32-4k-uhd-hdr10-va-monitor-ac99778",
-   "price": 334.63,
+   "price": 358.97,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s7_s70h_32_4k_uhd_hdr10_va_monitor_ac99778_49115.jpg?v=1787798296",
    "inStock": true,
    "brand": "Samsung"
@@ -3591,7 +3656,7 @@
    "url": "https://www.mwave.com.au/products/viewsonic-vp27885k-27-5k-uhd-hdr-400-ips-monitor-ac86869",
    "price": 1579,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/viewsonic_vp27885k_27_5k_uhd_hdr_400_ips_monitor_ac86869_46605.jpg?v=1787799734",
-   "inStock": true,
+   "inStock": false,
    "mpn": "VP2788-5K",
    "brand": "Viewsonic"
   },

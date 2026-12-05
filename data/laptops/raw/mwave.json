@@ -1,12 +1,12 @@
 {
- "scrapedAt": "2026-12-03T20:19:46.547Z",
+ "scrapedAt": "2026-12-05T01:56:45.970Z",
  "offers": [
   {
    "retailer": "mwave",
    "sku": "AD00483",
    "title": "Acer TravelMate P6 14 AI 14\" WQXGA+ Laptop - Core Ultra 7-258V, 32GB RAM, 1TB SSD, Windows 11 Pro - 3 YR ONSITE",
    "url": "https://www.mwave.com.au/products/acer-travelmate-p6-14-ai-14-wqxga-laptop-core-ultra-7258v-32gb-ram-1tb-ssd-windows-11-pro-3-yr-onsite-ad00483",
-   "price": 2719.89,
+   "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/acer_travelmate_tmp614_14_wqxga_ai_laptop_core_ultra_7258v_32gb_ram_1tb_ssd_windows_11_pro_3_yr_onsite_ad00483_92756.jpg?v=1790126438",
    "inStock": false,
    "brand": "Acer"
@@ -186,7 +186,7 @@
    "title": "ASUS ExpertBook B3 16\" WUXGA Laptop - Intel Core Ultra 5 225H 16GB 512GB PCIe Gen4 M.2 W11 Pro",
    "url": "https://www.mwave.com.au/products/asus-expertbook-b3-16-wuxga-laptop-intel-core-ultra-5-225h-16gb-512gb-pcie-gen4-m2-w11-pro-ad00440",
    "price": 2699,
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -195,7 +195,7 @@
    "title": "ASUS ExpertBook B3 16\" WUXGA Laptop - Intel Core Ultra 5 225H 16GB 512GB PCIe Gen4 W11 Pro",
    "url": "https://www.mwave.com.au/products/asus-expertbook-b3-16-wuxga-laptop-intel-core-ultra-5-225h-16gb-512gb-pcie-gen4-w11-pro-ad00439",
    "price": 2699,
-   "inStock": true,
+   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -667,6 +667,16 @@
   },
   {
    "retailer": "mwave",
+   "sku": "183110",
+   "title": "ASUS Vivobook 14 Flip 14\" FHD OLED Laptop - U7-355, 16GB, 512GB, W11 - Touch",
+   "url": "https://www.mwave.com.au/products/asus-vivobook-14-flip-14-fhd-oled-laptop-u7-355-16gb-512gb-w11-touch",
+   "price": 2499,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/tp3407aa-sg719w_1.jpg?v=1794463485",
+   "inStock": true,
+   "brand": "Asus"
+  },
+  {
+   "retailer": "mwave",
    "sku": "AC99440",
    "title": "ASUS Vivobook 15 15.6\" AI Laptop - Core 5 315 16GB 512GB SSD W11H (Cool Silver)",
    "url": "https://www.mwave.com.au/products/asus-vivobook-15-156-ai-laptop-core-5-315-16gb-512gb-ssd-w11h-cool-silver-ac99440",
@@ -977,6 +987,16 @@
   },
   {
    "retailer": "mwave",
+   "sku": "183111",
+   "title": "ASUS Zenbook Duo 14\" FHD OLED Laptop - U9-285H, 32GB, 1TB, W11 - Touch",
+   "url": "https://www.mwave.com.au/products/asus-zenbook-duo-14-fhd-oled-laptop-u9-285h-32gb-1tb-w11-touch",
+   "price": 3999,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/wuoxxs9lz6vkilv3.jpg?v=1794890983",
+   "inStock": true,
+   "brand": "Asus"
+  },
+  {
+   "retailer": "mwave",
    "sku": "AC94019",
    "title": "Asus ZenBook Duo UX8406 14\" 3K OLED 120Hz 2-in-1 Laptop - Intel Core Ultra 9-285H, 32GB, 1TB, W11 Home",
    "url": "https://www.mwave.com.au/products/asus-zenbook-duo-ux8406-14-3k-oled-120hz-2in1-laptop-intel-core-ultra-9285h-32gb-1tb-w11-home-ac94019",
@@ -1100,7 +1120,7 @@
    "sku": "AD00618",
    "title": "Dell Pro 14 Essential 14\" FHD+ AI Laptop - Core Ultra 7-255U 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-14-essential-14-fhd-ai-laptop-core-ultra-7255u-16gb-512gb-w11p-ad00618",
-   "price": 2059.95,
+   "price": 2059,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/fbf0de54-0820-4a47-a9a2-f5e74d49d74d.jpg?v=1790647294",
    "inStock": true,
    "brand": "Dell"
@@ -1180,7 +1200,7 @@
    "sku": "AC99874",
    "title": "Dell Pro 14 PC14250 14\" FHD+ AI Laptop - Core Ultra 7 255U 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-14-pc14250-14-fhd-ai-laptop-core-ultra-7-255u-16gb-512gb-w11p-ac99874",
-   "price": 2599,
+   "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_14_pc14250_14_fhd_ai_laptop_core_ultra_7_255u_16gb_512gb_w11p_ac99874_93997.jpg?v=1787796228",
    "inStock": true,
    "brand": "Dell"
@@ -1240,7 +1260,7 @@
    "sku": "AC85090",
    "title": "Dell Pro 14 Plus PB14250  14\" FHD+ AI CoPilot+ Laptop - Intel Ultra 7-268V vPro 32GB",
    "url": "https://www.mwave.com.au/products/dell-pro-14-plus-pb14250-14-fhd-ai-copilot-laptop-intel-ultra-7268v-vpro-32gb-512gb-w11-pro-ac85090",
-   "price": 3392.95,
+   "price": 3392,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_14_plus_pb14250_14_fhd_ai_copilot_laptop_intel_ultra_7268v_vpro_32gb_512gb_w11_pro_ac85090_65294.jpg?v=1787784866",
    "inStock": false,
    "brand": "Dell"
@@ -1250,7 +1270,7 @@
    "sku": "AC93353",
    "title": "Dell Pro 14 Plus PB14250 14\" FHD+ AI CoPilot+ Laptop Intel Ultra 7 266V vPro 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/dell-pro-14-plus-pb14250-14-fhd-ai-copilot-laptop-intel-ultra-7-266v-vpro-16gb-512gb-w11-pro-ac93353",
-   "price": 2809.95,
+   "price": 2809,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_14_plus_pb14250_14_fhd_ai_copilot_laptop_intel_ultra_5238v_vpro_32gb_512gb_w11_pro_ac93353_61177.jpg?v=1787745481",
    "inStock": true,
    "brand": "Dell"
@@ -1280,7 +1300,7 @@
    "sku": "AC85091",
    "title": "Dell Pro 14 Premium PA14250  14\" FHD+ AI CoPilot+ Laptop - Intel Ultra 5-236V vPro 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/dell-pro-14-premium-pa14250-14-fhd-ai-copilot-laptop-intel-ultra-5236v-vpro-16gb-512gb-w11-pro-ac85091",
-   "price": 2807.95,
+   "price": 2807,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_14_premium_pa14250_14_fhd_ai_copilot_laptop_intel_ultra_5236v_vpro_16gb_512gb_w11_pro_ac85091_55715.jpg?v=1787796224",
    "inStock": true,
    "brand": "Dell"
@@ -1290,7 +1310,7 @@
    "sku": "AD00631",
    "title": "Dell Pro 14\" FHD+ AI Laptop - Core Ultra 5-235U 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-14-fhd-ai-laptop-core-ultra-5235u-16gb-512gb-w11p-ad00631",
-   "price": 2083.05,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/120626035312-notebook-dell-pro-p.jpg?v=1794802526",
    "inStock": true,
    "brand": "Dell"
@@ -1339,7 +1359,7 @@
    "sku": "AC93254",
    "title": "Dell Pro 15 Essentials PV15250 15.6\" FHD Laptop i5-1334U 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/dell-pro-15-essentials-pv15250-156-fhd-laptop-i51334u-16gb-512gb-w11-pro-ac93254",
-   "price": 1851.47,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_15_essentials_pv15250_156_fhd_laptop_i71355u_16gb_512gb_w11_pro_ac93254_31726.jpg?v=1787796222",
    "inStock": true,
    "brand": "Dell"
@@ -1349,7 +1369,7 @@
    "sku": "AC92948",
    "title": "Dell Pro 15 Essentials PV15250 15.6\" FHD Laptop i7-1355U 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/dell-pro-15-essentials-pv15250-156-fhd-laptop-i71355u-16gb-512gb-w11-pro-ac92948",
-   "price": 1967.26,
+   "price": 1589,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_15_essentials_pv15250_156_fhd_laptop_i71355u_16gb_512gb_w11_pro_ac92948_31726.jpg?v=1787796217",
    "inStock": false,
    "brand": "Dell"
@@ -1369,7 +1389,7 @@
    "sku": "AC99877",
    "title": "Dell Pro 16 PC16250 16\" FHD+ AI Laptop - Core Ultra 5 235U 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-16-pc16250-16-fhd-ai-laptop-core-ultra-5-235u-16gb-512gb-w11p-ac99877",
-   "price": 2499,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_16_pc16250_16_fhd_ai_laptop_core_ultra_5_235u_16gb_512gb_w11p_ac99877_43966.jpg?v=1787796219",
    "inStock": true,
    "brand": "Dell"
@@ -1379,7 +1399,7 @@
    "sku": "AC99876",
    "title": "Dell Pro 16 PC16250 16\" FHD+ AI Laptop - Core Ultra 7 255U 32GB 1TB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-16-pc16250-16-fhd-ai-laptop-core-ultra-7-255u-32gb-1tb-w11p-ac99876",
-   "price": 3239.79,
+   "price": 3199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_16_pc16250_16_fhd_ai_laptop_core_ultra_7_255u_32gb_1tb_w11p_ac99876_83204.jpg?v=1787796231",
    "inStock": true,
    "brand": "Dell"
@@ -1401,7 +1421,7 @@
    "url": "https://www.mwave.com.au/products/dell-pro-16-pc16255-16-fhd-ai-copilot-laptop-ryzen-ai-5-pro-340-16gb-512gb-w11p-ac93347",
    "price": 2281.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_16_pc16255_16_fhd_ai_copilot_laptop_ryzen_ai_5_pro_340_16gb_512gb_w11p_ac93347_14220.jpg?v=1787745493",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dell"
   },
   {
@@ -1439,7 +1459,7 @@
    "sku": "AC93361",
    "title": "Dell Pro 16 Plus PB16250 16\" FHD+ AI CoPilot+ Laptop - Intel Ultra 5 236V vPro 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/dell-pro-16-plus-pb16250-16-fhd-ai-copilot-laptop-intel-ultra-5-236v-vpro-16gb-512gb-w11-pro-ac93361",
-   "price": 2197.95,
+   "price": 2197,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_16_plus_pb16250_16_fhd_ai_copilot_laptop_intel_ultra_7266v_vpro_16gb_512gb_w11_pro_ac93361_56898.jpg?v=1787796227",
    "inStock": false,
    "brand": "Dell"
@@ -1459,7 +1479,7 @@
    "sku": "AD00632",
    "title": "Dell Pro 16\" FHD+ AI Laptop - Core Ultra 5-235U 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-16-fhd-ai-laptop-core-ultra-5235u-16gb-512gb-w11p-ad00632",
-   "price": 2197.67,
+   "price": 2049,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/120626035445-laptop-dell-pro-pc1.jpg?v=1794801879",
    "inStock": true,
    "brand": "Dell"
@@ -1479,7 +1499,7 @@
    "sku": "AD00593",
    "title": "Dell Pro 3 14\" FHD+ IR AI Laptop - Core 7-350 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-3-14-fhd-ir-ai-laptop-core-7350-16gb-512gb-w11p-ad00593",
-   "price": 2604.95,
+   "price": 2604,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/CTO715_P314260_AU.jpg?v=1792450758",
    "inStock": true,
    "brand": "Dell"
@@ -1489,7 +1509,7 @@
    "sku": "AD00621",
    "title": "Dell Pro 3 14\" FHD+ IR AI Laptop - Core 7-350 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-3-14-fhd-ir-ai-laptop-core-7350-32gb-512gb-w11p-ad00621",
-   "price": 3320.95,
+   "price": 3320,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/1-Photoroom_9bcddddb-3b25-4051-a70e-589a6f79d38c.jpg?v=1794791458",
    "inStock": true,
    "brand": "Dell"
@@ -1539,7 +1559,7 @@
    "sku": "AD00587",
    "title": "Dell Pro 3 16\" FHD+ IR AI Laptop - Core 7-350 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-3-16-fhd-ir-ai-laptop-core-7350-16gb-512gb-w11p-ad00587",
-   "price": 2604.95,
+   "price": 2604,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AD00587_2.png?v=1791505704",
    "inStock": true,
    "brand": "Dell"
@@ -1549,7 +1569,7 @@
    "sku": "AD00619",
    "title": "Dell Pro 3 16\" FHD+ IR AI Laptop - Core 7-350 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-3-16-fhd-ir-ai-laptop-core-7350-32gb-512gb-w11p-ad00619",
-   "price": 3183.95,
+   "price": 3183,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/7e1de2bf-5d92-47a2-ae49-3577fdc04a4a.jpg?v=1790554013",
    "inStock": true,
    "brand": "Dell"
@@ -1989,7 +2009,7 @@
    "sku": "AC93393",
    "title": "Dell Pro16 Max 16\" FHD+ IR Touch AI Laptop U9-285H 32GB 1TB RTX2000 (8GB) W11PAI",
    "url": "https://www.mwave.com.au/products/dell-pro16-max-16-fhd-ir-touch-ai-laptop-u9285h-32gb-1tb-rtx2000-8gb-w11pai-ac93393",
-   "price": 6134.52,
+   "price": 5999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro16_max_16_fhd_ir_touch_ai_laptop_u9285h_32gb_1tb_rtx2000_8gb_w11pai_ac93393_1212.jpg?v=1787796240",
    "inStock": false,
    "brand": "Dell"
@@ -2079,7 +2099,7 @@
    "sku": "AC93355",
    "title": "Dynabook TECRA A45-M 14\" WUXGA AI Laptop AMD R7-250 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/dynabook-tecra-a45m-14-wuxga-ai-laptop-amd-r7250-16gb-512gb-w11p-ac93355",
-   "price": 2036.74,
+   "price": 2020,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dynabook_tecra_a45m_14_wuxga_ai_laptop_amd_r7250_16gb_512gb_w11p_ac93355_2517.jpg?v=1787784966",
    "inStock": true,
    "brand": "Dynabook"
@@ -2089,7 +2109,7 @@
    "sku": "AC93356",
    "title": "Dynabook TECRA A45-M 14\" WUXGA AI Laptop AMD R7-250 32GB 1TB W11P",
    "url": "https://www.mwave.com.au/products/dynabook-tecra-a45m-14-wuxga-ai-laptop-amd-r7250-32gb-1tb-w11p-ac93356",
-   "price": 2883.95,
+   "price": 2883,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dynabook_tecra_a45m_14_wuxga_ai_laptop_amd_r7250_32gb_1tb_w11p_ac93356_18890.jpg?v=1787796295",
    "inStock": true,
    "brand": "Dynabook"
@@ -2119,7 +2139,7 @@
    "sku": "AC93359",
    "title": "Dynabook TECRA A65-M 16\" WUXGA AI Laptop AMD R7-250 32GB 1TB W11P",
    "url": "https://www.mwave.com.au/products/dynabook-tecra-a65m-16-wuxga-ai-laptop-amd-r7250-32gb-1tb-w11p-ac93359",
-   "price": 2812.95,
+   "price": 2812,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dynabook_tecra_a65m_16_wuxga_ai_laptop_amd_r7250_32gb_1tb_w11p_ac93359_81555.jpg?v=1787796299",
    "inStock": true,
    "brand": "Dynabook"
@@ -2321,7 +2341,7 @@
    "url": "https://www.mwave.com.au/products/gigabyte-gaming-a16-16-165hz-wuxga-gaming-laptop-ryzen-7-260-16gb-512gb-rtx5060-w11h-ad00128",
    "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/gigabyte_gaming_a16_16_165hz_wuxga_gaming_laptop_ryzen_7_260_16gb_512gb_rtx5060_w11h_ad00128_48095.jpg?v=1790126470",
-   "inStock": false,
+   "inStock": true,
    "brand": "Gigabyte"
   },
   {
@@ -2459,7 +2479,7 @@
    "sku": "AC85271",
    "title": "HP EliteBook 6 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-w11-pro-ac85271",
-   "price": 2994.95,
+   "price": 2994,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_w11_pro_ac85271_75293.jpg?v=1787796862",
    "inStock": true,
    "brand": "Hp"
@@ -2469,7 +2489,7 @@
    "sku": "AC85274",
    "title": "HP EliteBook 6 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85274",
-   "price": 2947.95,
+   "price": 2947,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85274_67462.jpg?v=1787785619",
    "inStock": false,
    "brand": "Hp"
@@ -2489,7 +2509,7 @@
    "sku": "AC85278",
    "title": "HP EliteBook 6 G1i 16\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-16-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-touch-w11-pro-ac85278",
-   "price": 2631.95,
+   "price": 2631,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g1i_16_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_touch_w11_pro_ac85278_24849.jpg?v=1787796866",
    "inStock": false,
    "brand": "Hp"
@@ -2499,7 +2519,7 @@
    "sku": "AC85283",
    "title": "HP EliteBook 6 G1i 16\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB LTE 4G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g1i-16-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-lte-4g-w11-pro-ac85283",
-   "price": 2699,
+   "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g1i_16_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_lte_4g_w11_pro_ac85283_34024.jpg?v=1787796856",
    "inStock": true,
    "brand": "Hp"
@@ -2539,7 +2559,7 @@
    "sku": "AC99748",
    "title": "HP EliteBook 6 G2a 14\" WUXGA AI Laptop - Ryzen 5 430 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2a-14-wuxga-ai-laptop-ryzen-5-430-16gb-512gb-w11p-ac99748",
-   "price": 2807.95,
+   "price": 2807,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/6_c0d4fde6-67ba-4b27-b0fc-909a64515e31.jpg?v=1790119186",
    "inStock": true,
    "brand": "Hp"
@@ -2549,7 +2569,7 @@
    "sku": "AC99749",
    "title": "HP EliteBook 6 G2a 14\" WUXGA AI Laptop - Ryzen 7 445 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2a-14-wuxga-ai-laptop-ryzen-7-445-16gb-512gb-w11p-ac99749",
-   "price": 3009.37,
+   "price": 2759,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99749.png?v=1790062067",
    "inStock": true,
    "brand": "Hp"
@@ -2559,7 +2579,7 @@
    "sku": "AC98399",
    "title": "HP EliteBook 6 G2a 16\" WUXGA AI Laptop AMD Ryzen 5 430 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2a-16-wuxga-ai-laptop-amd-ryzen-5-430-16gb-512gb-w11p-ac98399",
-   "price": 2777.79,
+   "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g2a_16_wuxga_ai_laptop_amd_ryzen_5_430_16gb_512gb_w11p_ac98399_29841.jpg?v=1787796856",
    "inStock": true,
    "brand": "Hp"
@@ -2578,7 +2598,7 @@
    "sku": "AC99747",
    "title": "HP EliteBook 6 G2i 14\" WUXGA AI Laptop - Core Ultra 7-355 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2i-14-wuxga-ai-laptop-core-ultra-7355-32gb-512gb-w11p-ac99747",
-   "price": 3743.95,
+   "price": 3743,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99747.png?v=1790125880",
    "inStock": true,
    "brand": "Hp"
@@ -2598,7 +2618,7 @@
    "sku": "AC98396",
    "title": "HP EliteBook 6 G2i 14\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2i-14-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-ac98396",
-   "price": 3076.95,
+   "price": 3076,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g2i_14_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_ac98396_80432.jpg?v=1787746065",
    "inStock": true,
    "brand": "Hp"
@@ -2608,7 +2628,7 @@
    "sku": "AC98397",
    "title": "HP EliteBook 6 G2i 16\" WUXGA AI Laptop Intel Core Ultra 5 325 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-6-g2i-16-wuxga-ai-laptop-intel-core-ultra-5-325-16gb-512gb-w11p-ac98397",
-   "price": 2783.95,
+   "price": 2783,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_6_g2i_16_wuxga_ai_laptop_intel_core_ultra_5_325_16gb_512gb_w11p_ac98397_24735.jpg?v=1787796860",
    "inStock": true,
    "brand": "Hp"
@@ -2648,7 +2668,7 @@
    "sku": "AC85220",
    "title": "HP EliteBook 8 Flip G1i 13\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g1i-13-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-touch-w11-pro-ac85220",
-   "price": 3379.95,
+   "price": 3379,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_flip_g1i_13_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_touch_w11_pro_ac85220_41765.jpg?v=1787746064",
    "inStock": true,
    "brand": "Hp"
@@ -2668,7 +2688,7 @@
    "sku": "AC85214",
    "title": "HP EliteBook 8 Flip G1i 13\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g1i-13-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-lte-5g-w11-pro-ac85214",
-   "price": 3977.95,
+   "price": 3977,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_flip_g1i_13_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_lte_5g_w11_pro_ac85214_95715.jpg?v=1787796862",
    "inStock": true,
    "brand": "Hp"
@@ -2678,7 +2698,7 @@
    "sku": "AC85222",
    "title": "HP EliteBook 8 Flip G1i 13\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g1i-13-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-lte-5g-w11-pro-ac85222",
-   "price": 4082.95,
+   "price": 4082,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC85222.png?v=1790209314",
    "inStock": true,
    "brand": "Hp"
@@ -2698,7 +2718,7 @@
    "sku": "AC98384",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Laptop Intel Core Ultra 5 325 16GB 512GB W11P TS LTE 5G",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-laptop-intel-core-ultra-5-325-16gb-512gb-w11p-ts-lte-5g-ac98384",
-   "price": 3883.95,
+   "price": 3883,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_flip_g2i_13_wuxga_ai_laptop_intel_core_ultra_5_325_16gb_512gb_w11p_ts_lte_5g_ac98384_57198.jpg?v=1787796866",
    "inStock": true,
    "brand": "Hp"
@@ -2708,7 +2728,7 @@
    "sku": "AC98386",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P TS",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-ts-ac98386",
-   "price": 3965.95,
+   "price": 3965,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_flip_g2i_13_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_ts_ac98386_40148.jpg?v=1787796868",
    "inStock": true,
    "brand": "Hp"
@@ -2718,7 +2738,7 @@
    "sku": "AC98385",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P TS LTE 5G",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-ts-lte-5g-ac98385",
-   "price": 4211.95,
+   "price": 4211,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_flip_g2i_13_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_ts_lte_5g_ac98385_45587.jpg?v=1787796866",
    "inStock": true,
    "brand": "Hp"
@@ -2728,7 +2748,7 @@
    "sku": "AC99732",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Touch Laptop - Core Ultra 5-325 16GB 512GB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-touch-laptop-core-ultra-5325-16gb-512gb-lte-5g-w11p-ac99732",
-   "price": 4094.95,
+   "price": 4094,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/54241312.jpg?v=1790127193",
    "inStock": true,
    "brand": "Hp"
@@ -2738,7 +2758,7 @@
    "sku": "AC99734",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Touch Laptop - Core Ultra 5-325 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-touch-laptop-core-ultra-5325-16gb-512gb-w11p-ac99734",
-   "price": 3626.95,
+   "price": 3626,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/6.jpg?v=1790060355",
    "inStock": true,
    "brand": "Hp"
@@ -2758,7 +2778,7 @@
    "sku": "AC99736",
    "title": "HP EliteBook 8 Flip G2i 13\" WUXGA AI Touch Laptop - Core Ultra 7-355 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-flip-g2i-13-wuxga-ai-touch-laptop-core-ultra-7355-32gb-512gb-w11p-ac99736",
-   "price": 4632.95,
+   "price": 4632,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/5-Photoroom_7343e0db-85ff-4555-8ce6-63dcd4f31e13.jpg?v=1790126320",
    "inStock": true,
    "brand": "Hp"
@@ -2808,7 +2828,7 @@
    "sku": "AC85155",
    "title": "HP EliteBook 8 G1i 13\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-13-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-w11-pro-ac85155",
-   "price": 2690.95,
+   "price": 2690,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_13_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_w11_pro_ac85155_53519.jpg?v=1787796866",
    "inStock": true,
    "brand": "Hp"
@@ -2858,7 +2878,7 @@
    "sku": "AC85165",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-touch-w11-pro-ac85165",
-   "price": 2807.95,
+   "price": 2807,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_touch_w11_pro_ac85165_67491.jpg?v=1787796869",
    "inStock": true,
    "brand": "Hp"
@@ -2878,7 +2898,7 @@
    "sku": "AC94529",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 5-228V 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-5228v-32gb-512gb-w11p-ac94529",
-   "price": 4028.32,
+   "price": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_5228v_32gb_512gb_w11p_ac94529_42315.jpg?v=1787796859",
    "inStock": true,
    "brand": "Hp"
@@ -2888,7 +2908,7 @@
    "sku": "AC85176",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-lte-5g-w11-pro-ac85176",
-   "price": 3275.95,
+   "price": 3275,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_lte_5g_w11_pro_ac85176_76109.jpg?v=1787785647",
    "inStock": true,
    "brand": "Hp"
@@ -2898,7 +2918,7 @@
    "sku": "AC85170",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-lte-5g-w11-pro-ac85170",
-   "price": 3149,
+   "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_lte_5g_w11_pro_ac85170_11065.jpg?v=1787796866",
    "inStock": true,
    "brand": "Hp"
@@ -2918,7 +2938,7 @@
    "sku": "AC85175",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85175",
-   "price": 2879,
+   "price": 2849,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85175_70065.jpg?v=1787796869",
    "inStock": true,
    "brand": "Hp"
@@ -2928,7 +2948,7 @@
    "sku": "AC85161",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 32GB 1TB LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255u-32gb-1tb-lte-5g-w11-pro-ac85161",
-   "price": 4099.95,
+   "price": 4099,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255u_32gb_1tb_lte_5g_w11_pro_ac85161_91970.jpg?v=1787785642",
    "inStock": true,
    "brand": "Hp"
@@ -2948,7 +2968,7 @@
    "sku": "AC85162",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 64GB 2TB LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255u-64gb-2tb-lte-5g-w11-pro-ac85162",
-   "price": 7687.95,
+   "price": 7687,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255u_64gb_2tb_lte_5g_w11_pro_ac85162_5966.jpg?v=1787796865",
    "inStock": true,
    "brand": "Hp"
@@ -2958,7 +2978,7 @@
    "sku": "AC85177",
    "title": "HP EliteBook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-256V 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-14-wuxga-ai-laptop-core-ultra-7256v-16gb-512gb-w11-pro-ac85177",
-   "price": 2788.21,
+   "price": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_14_wuxga_ai_laptop_core_ultra_7256v_16gb_512gb_w11_pro_ac85177_24478.jpg?v=1787746081",
    "inStock": true,
    "brand": "Hp"
@@ -2998,7 +3018,7 @@
    "sku": "AC85186",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 5-226V 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-5226v-16gb-512gb-touch-w11-pro-ac85186",
-   "price": 2488.32,
+   "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_5226v_16gb_512gb_touch_w11_pro_ac85186_97705.jpg?v=1787785650",
    "inStock": true,
    "brand": "Hp"
@@ -3008,7 +3028,7 @@
    "sku": "AC85193",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 5-226V 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-5226v-16gb-512gb-w11-pro-ac85193",
-   "price": 2398,
+   "price": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_5226v_16gb_512gb_w11_pro_ac85193_25693.jpg?v=1787746081",
    "inStock": true,
    "brand": "Hp"
@@ -3028,7 +3048,7 @@
    "sku": "AC85188",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-w11-pro-ac85188",
-   "price": 2799,
+   "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_w11_pro_ac85188_54330.jpg?v=1787796868",
    "inStock": true,
    "brand": "Hp"
@@ -3038,7 +3058,7 @@
    "sku": "AC85194",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85194",
-   "price": 2408,
+   "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85194_75354.jpg?v=1787796872",
    "inStock": true,
    "brand": "Hp"
@@ -3078,7 +3098,7 @@
    "sku": "AC85196",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 7-256V 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-7256v-16gb-512gb-w11-pro-ac85196",
-   "price": 2499,
+   "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_7256v_16gb_512gb_w11_pro_ac85196_76804.jpg?v=1787746078",
    "inStock": true,
    "brand": "Hp"
@@ -3098,7 +3118,7 @@
    "sku": "AC94556",
    "title": "HP EliteBook 8 G1i 16\" WUXGA AI Laptop - Core Ultra 7-258V 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g1i-16-wuxga-ai-laptop-core-ultra-7258v-32gb-512gb-w11p-ac94556",
-   "price": 3929,
+   "price": 3339,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g1i_16_wuxga_ai_laptop_core_ultra_7258v_32gb_512gb_w11p_ac94556_51942.jpg?v=1787796869",
    "inStock": true,
    "brand": "Hp"
@@ -3108,7 +3128,7 @@
    "sku": "AC99724",
    "title": "HP EliteBook 8 G2a 14\" WUXGA AI Laptop - Ryzen 5 435 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2a-14-wuxga-ai-laptop-ryzen-5-435-16gb-512gb-w11p-ac99724",
-   "price": 3237.95,
+   "price": 3237,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/HPEliteBook8G2a14inchNotebookNextGenAIPC_Product__ProductOnly_Centerfacing_598928e6-4fd4-4753-89dc-610119ddfad9.jpg?v=1790061316",
    "inStock": true,
    "brand": "Hp"
@@ -3118,7 +3138,7 @@
    "sku": "AC99725",
    "title": "HP EliteBook 8 G2a 14\" WUXGA AI Laptop - Ryzen 7 450 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2a-14-wuxga-ai-laptop-ryzen-7-450-16gb-512gb-w11p-ac99725",
-   "price": 3493.95,
+   "price": 3493,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/BorderTemplate-Jul06_2026_0000s_0004_Lampas_14_HP_EliteBook_8_G2i_GlacierSilver_WLAN_NonRJ45_FPR_Catalog_Front_6477.jpg?v=1790060216",
    "inStock": true,
    "brand": "Hp"
@@ -3148,7 +3168,7 @@
    "sku": "AC99717",
    "title": "HP EliteBook 8 G2i 13\" WUXGA AI Laptop - Core Ultra 5-325 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-13-wuxga-ai-laptop-core-ultra-5325-16gb-512gb-w11p-ac99717",
-   "price": 3268.95,
+   "price": 3268,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g2i_13_wuxga_ai_laptop_core_ultra_5325_16gb_512gb_w11p_ac99717_24162.jpg?v=1787746072",
    "inStock": false,
    "brand": "Hp"
@@ -3158,7 +3178,7 @@
    "sku": "AC99719",
    "title": "HP EliteBook 8 G2i 13\" WUXGA AI Laptop - Core Ultra 5-325 32GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-13-wuxga-ai-laptop-core-ultra-5325-32gb-512gb-w11p-ac99719",
-   "price": 3949.95,
+   "price": 3949,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99719_5.png?v=1790129232",
    "inStock": false,
    "brand": "Hp"
@@ -3168,7 +3188,7 @@
    "sku": "AC99720",
    "title": "HP EliteBook 8 G2i 13\" WUXGA AI Laptop - Core Ultra 7-355 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-13-wuxga-ai-laptop-core-ultra-7355-16gb-512gb-w11p-ac99720",
-   "price": 3511.95,
+   "price": 3511,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/2-Photoroom_216ddecf-61ee-47c1-bcdd-7142cefc558c.jpg?v=1790130169",
    "inStock": false,
    "brand": "Hp"
@@ -3198,7 +3218,7 @@
    "sku": "AC99722",
    "title": "HP EliteBook 8 G2i 14\" WUXGA AI Laptop - Core Ultra 7-355 32GB 512GB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-14-wuxga-ai-laptop-core-ultra-7355-32gb-512gb-lte-5g-w11p-ac99722",
-   "price": 4811.95,
+   "price": 4811,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99722_5.png?v=1790062402",
    "inStock": true,
    "brand": "Hp"
@@ -3228,7 +3248,7 @@
    "sku": "AC98381",
    "title": "HP EliteBook 8 G2i 14\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-14-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-ac98381",
-   "price": 3619.95,
+   "price": 3619,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g2i_14_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_ac98381_47472.jpg?v=1787796868",
    "inStock": true,
    "brand": "Hp"
@@ -3238,7 +3258,7 @@
    "sku": "AC98382",
    "title": "HP EliteBook 8 G2i 14\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P LTE 5G",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-14-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-lte-5g-ac98382",
-   "price": 3909.95,
+   "price": 3909,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_8_g2i_14_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_lte_5g_ac98382_95898.jpg?v=1787785658",
    "inStock": true,
    "brand": "Hp"
@@ -3258,7 +3278,7 @@
    "sku": "AC99727",
    "title": "HP EliteBook 8 G2i 16\" WUXGA AI Laptop - Core Ultra 5-325 16GB 512GB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-8-g2i-16-wuxga-ai-laptop-core-ultra-5325-16gb-512gb-lte-5g-w11p-ac99727",
-   "price": 3656.95,
+   "price": 3656,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99727.jpg?v=1790126831",
    "inStock": true,
    "brand": "Hp"
@@ -3308,7 +3328,7 @@
    "sku": "AC94585",
    "title": "HP EliteBook X Flip G1i 14\" WUXGA AI Laptop - Core Ultra 7-258V 32GB 512GB W11P Touch",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-7258v-32gb-512gb-w11p-touch-ac94585",
-   "price": 4493.95,
+   "price": 4493,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_7258v_32gb_512gb_w11p_touch_ac94585_16154.jpg?v=1787796866",
    "inStock": true,
    "brand": "Hp"
@@ -3318,7 +3338,7 @@
    "sku": "AC85232",
    "title": "HP Elitebook X Flip G1i 14\" WUXGA AI Laptop- Core Ultra 5-226V 16GB 512GB Touch W11 PRO SILVER",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-5226v-16gb-512gb-touch-w11-pro-silver-ac85232",
-   "price": 3934.53,
+   "price": 3799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_5226v_16gb_512gb_touch_w11_pro_silver_ac85232_82288.jpg?v=1787796872",
    "inStock": true,
    "brand": "Hp"
@@ -3328,7 +3348,7 @@
    "sku": "AC85226",
    "title": "HP Elitebook X Flip G1i 14\" WUXGA AI Laptop- Core Ultra 5-226V 16GB 512GB Touch W11 PRO SILVER",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-5226v-16gb-512gb-touch-w11-pro-silver-ac85226",
-   "price": 3626.95,
+   "price": 3626,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_5226v_16gb_512gb_touch_w11_pro_silver_ac85226_12851.jpg?v=1787796873",
    "inStock": true,
    "brand": "Hp"
@@ -3338,7 +3358,7 @@
    "sku": "AC85228",
    "title": "HP Elitebook X Flip G1i 14\" WUXGA AI Laptop- Core Ultra 7-256V 16GB 512GB Touch LTE 5G W11 PRO SILVER",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-7256v-16gb-512gb-touch-lte-5g-w11-pro-silver-ac85228",
-   "price": 4630.42,
+   "price": 4599,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_7256v_16gb_512gb_touch_lte_5g_w11_pro_silver_ac85228_86788.jpg?v=1787796868",
    "inStock": true,
    "brand": "Hp"
@@ -3348,7 +3368,7 @@
    "sku": "AC85229",
    "title": "HP Elitebook X Flip G1i 14\" WUXGA AI Laptop- Core Ultra 7-256V 16GB 512GB Touch W11 PRO SILVER",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-7256v-16gb-512gb-touch-w11-pro-silver-ac85229",
-   "price": 3999.01,
+   "price": 3899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_7256v_16gb_512gb_touch_w11_pro_silver_ac85229_30873.jpg?v=1787785631",
    "inStock": true,
    "brand": "Hp"
@@ -3358,7 +3378,7 @@
    "sku": "AC85233",
    "title": "HP Elitebook X Flip G1i 14\" WUXGA AI Laptop- Core Ultra 7-256V 16GB 512GB Touch W11 PRO SILVER",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g1i-14-wuxga-ai-laptop-core-ultra-7256v-16gb-512gb-touch-w11-pro-silver-ac85233",
-   "price": 3930.95,
+   "price": 3930,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitebook_x_flip_g1i_14_wuxga_ai_laptop_core_ultra_7256v_16gb_512gb_touch_w11_pro_silver_ac85233_97918.jpg?v=1787796867",
    "inStock": true,
    "brand": "Hp"
@@ -3398,7 +3418,7 @@
    "sku": "AC99739",
    "title": "HP EliteBook X Flip G2i 14\" WUXGA AI Touch Laptop - Core Ultra 7-356H 32GB 512GB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-flip-g2i-14-wuxga-ai-touch-laptop-core-ultra-7356h-32gb-512gb-lte-5g-w11p-ac99739",
-   "price": 5533.95,
+   "price": 5533,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99739_7.png?v=1790140853",
    "inStock": false,
    "brand": "Hp"
@@ -3477,7 +3497,7 @@
    "sku": "AC99729",
    "title": "HP EliteBook X G2i 14\" WUXGA AI Laptop - Core Ultra X7-358H 32GB 1TB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-g2i-14-wuxga-ai-laptop-core-ultra-x7358h-32gb-1tb-lte-5g-w11p-ac99729",
-   "price": 6897.95,
+   "price": 6897,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99729.png?v=1790137670",
    "inStock": true,
    "brand": "Hp"
@@ -3487,7 +3507,7 @@
    "sku": "AC99730",
    "title": "HP EliteBook X G2i 14\" WUXGA AI Laptop - Core Ultra X7-358H 64GB 2TB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-elitebook-x-g2i-14-wuxga-ai-laptop-core-ultra-x7358h-64gb-2tb-lte-5g-w11p-ac99730",
-   "price": 9922.95,
+   "price": 9922,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99730.png?v=1790124270",
    "inStock": true,
    "brand": "Hp"
@@ -3727,7 +3747,7 @@
    "sku": "AC94619",
    "title": "HP ProBook 4 G1a 16\" WUXGA Laptop - Ryzen 5 220 16GB 256GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1a-16-wuxga-laptop-ryzen-5-220-16gb-256gb-w11p-ac94619",
-   "price": 2164.11,
+   "price": 1489,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1a_16_wuxga_laptop_ryzen_5_220_16gb_256gb_w11p_ac94619_36315.jpg?v=1787796947",
    "inStock": false,
    "brand": "Hp"
@@ -3737,7 +3757,7 @@
    "sku": "AC85243",
    "title": "HP ProBook 4 G1i 14\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB LTE 4G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-14-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-lte-4g-w11-pro-ac85243",
-   "price": 2314.63,
+   "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_14_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_lte_4g_w11_pro_ac85243_50765.jpg?v=1787785725",
    "inStock": true,
    "brand": "Hp"
@@ -3789,7 +3809,7 @@
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-lte-4g-w11-pro-ac85238",
    "price": 2529,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_lte_4g_w11_pro_ac85238_78726.jpg?v=1787796948",
-   "inStock": true,
+   "inStock": false,
    "brand": "Hp"
   },
   {
@@ -3797,7 +3817,7 @@
    "sku": "AC85245",
    "title": "HP ProBook 4 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-14-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85245",
-   "price": 2099,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_14_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85245_44649.jpg?v=1787796941",
    "inStock": true,
    "brand": "Hp"
@@ -3807,7 +3827,7 @@
    "sku": "AC85256",
    "title": "HP ProBook 4 G1i 16\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB LTE 4G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-16-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-lte-4g-w11-pro-ac85256",
-   "price": 1999,
+   "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_16_wuxga_ai_laptop_core_ultra_5225u_16gb_512gb_lte_4g_w11_pro_a-Photoroom.png?v=1795759269",
    "inStock": true,
    "brand": "Hp"
@@ -3817,7 +3837,7 @@
    "sku": "AC85250",
    "title": "HP ProBook 4 G1i 16\" WUXGA AI Laptop - Core Ultra 5-225U 16GB 512GB Touch LTE 4G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-16-wuxga-ai-laptop-core-ultra-5225u-16gb-512gb-touch-lte-4g-w11-pro-ac85250",
-   "price": 2194.21,
+   "price": 1949,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_16_wuxga_ai_laptop_core_ultra_7225u_16gb_512gb_touch_lte_4g_w11_pro_ac85250_62502.jpg?v=1787796945",
    "inStock": true,
    "brand": "Hp"
@@ -3857,7 +3877,7 @@
    "sku": "AC85251",
    "title": "HP ProBook 4 G1i 16\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB Touch LTE 4G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-16-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-touch-lte-4g-w11-pro-ac85251",
-   "price": 2372.53,
+   "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_16_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_touch_lte_4g_w11_pro_ac85251_27753.jpg?v=1787785720",
    "inStock": true,
    "brand": "Hp"
@@ -3867,7 +3887,7 @@
    "sku": "AC85258",
    "title": "HP ProBook 4 G1i 16\" WUXGA AI Laptop - Core Ultra 7-255U 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g1i-16-wuxga-ai-laptop-core-ultra-7255u-16gb-512gb-w11-pro-ac85258",
-   "price": 2314.63,
+   "price": 1980,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g1i_16_wuxga_ai_laptop_core_ultra_7255u_16gb_512gb_w11_pro_ac85258_19560.jpg?v=1787746147",
    "inStock": true,
    "brand": "Hp"
@@ -3897,7 +3917,7 @@
    "sku": "AC99740",
    "title": "HP ProBook 4 G2a 14\" WUXGA AI Laptop - Ryzen 7 445 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2a-14-wuxga-ai-laptop-ryzen-7-445-16gb-512gb-w11p-ac99740",
-   "price": 2301.62,
+   "price": 2285,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99740_6.png?v=1790125142",
    "inStock": true,
    "brand": "Hp"
@@ -3917,7 +3937,7 @@
    "sku": "AC99745",
    "title": "HP ProBook 4 G2a 16\" WUXGA AI Laptop - Ryzen 7 445 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2a-16-wuxga-ai-laptop-ryzen-7-445-16gb-512gb-w11p-ac99745",
-   "price": 2222.95,
+   "price": 2222,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99745.png?v=1790128891",
    "inStock": true,
    "brand": "Hp"
@@ -3927,7 +3947,7 @@
    "sku": "AC99744",
    "title": "HP ProBook 4 G2a 16\" WUXGA Laptop - Ryzen 5 220 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2a-16-wuxga-laptop-ryzen-5-220-16gb-512gb-w11p-ac99744",
-   "price": 2229.95,
+   "price": 2229,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99744.png?v=1790127600",
    "inStock": true,
    "brand": "Hp"
@@ -3947,7 +3967,7 @@
    "sku": "AC98390",
    "title": "HP ProBook 4 G2i 14\" WUXGA AI Laptop Intel Core Ultra 5 325 16GB 512GB W11P LTE 5G",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-14-wuxga-ai-laptop-intel-core-ultra-5-325-16gb-512gb-w11p-lte-5g-ac98390",
-   "price": 2455.95,
+   "price": 2455,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g2i_14_wuxga_ai_laptop_intel_core_ultra_5_325_16gb_512gb_w11p_lte_5g_ac98390_29743.jpg?v=1787785746",
    "inStock": true,
    "brand": "Hp"
@@ -3967,7 +3987,7 @@
    "sku": "AC98392",
    "title": "HP ProBook 4 G2i 14\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-14-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-ac98392",
-   "price": 2620.95,
+   "price": 2620,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g2i_14_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_ac98392_94664.jpg?v=1787785727",
    "inStock": true,
    "brand": "Hp"
@@ -3977,7 +3997,7 @@
    "sku": "AC98393",
    "title": "HP ProBook 4 G2i 14\" WUXGA AI Laptop Intel Core Ultra 7 355 16GB 512GB W11P LTE 5G",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-14-wuxga-ai-laptop-intel-core-ultra-7-355-16gb-512gb-w11p-lte-5g-ac98393",
-   "price": 2690.95,
+   "price": 2690,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_probook_4_g2i_14_wuxga_ai_laptop_intel_core_ultra_7_355_16gb_512gb_w11p_lte_5g_ac98393_64870.jpg?v=1787796955",
    "inStock": true,
    "brand": "Hp"
@@ -3987,7 +4007,7 @@
    "sku": "AC99741",
    "title": "HP ProBook 4 G2i 16\" WUXGA AI Laptop - Core Ultra 5-325 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-16-wuxga-ai-laptop-core-ultra-5325-16gb-512gb-w11p-ac99741",
-   "price": 2287.95,
+   "price": 2287,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99741.png?v=1790124769",
    "inStock": true,
    "brand": "Hp"
@@ -3997,7 +4017,7 @@
    "sku": "AC99743",
    "title": "HP ProBook 4 G2i 16\" WUXGA AI Laptop - Core Ultra 7-355 16GB 512GB LTE 5G W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-16-wuxga-ai-laptop-core-ultra-7355-16gb-512gb-lte-5g-w11p-ac99743",
-   "price": 2713.95,
+   "price": 2713,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/1-Photoroom_2155e63f-aa65-4ddd-b61d-24efd2c2dee9.jpg?v=1790128738",
    "inStock": true,
    "brand": "Hp"
@@ -4007,7 +4027,7 @@
    "sku": "AC99742",
    "title": "HP ProBook 4 G2i 16\" WUXGA AI Laptop - Core Ultra 7-355 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/hp-probook-4-g2i-16-wuxga-ai-laptop-core-ultra-7355-16gb-512gb-w11p-ac99742",
-   "price": 2470.95,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC99742.png?v=1790123857",
    "inStock": true,
    "brand": "Hp"
@@ -4077,7 +4097,7 @@
    "sku": "AC85295",
    "title": "HP Zbook 8 G1i 14\" WQXGA AI Laptop - Core Ultra 9-285H 32GB 1TB RTX500 Touch LTE 5G W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wqxga-ai-laptop-core-ultra-9285h-32gb-1tb-rtx500-touch-lte-5g-w11-pro-ac85295",
-   "price": 5709.95,
+   "price": 5709,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC85295_5.png?v=1790125156",
    "inStock": true,
    "brand": "Hp"
@@ -4087,7 +4107,7 @@
    "sku": "AC85297",
    "title": "HP Zbook 8 G1i 14\" WUXGA AI Laptop - Core Ultra -255H 16GB 512GB RTX500 Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wuxga-ai-laptop-core-ultra-255h-16gb-512gb-rtx500-touch-w11-pro-ac85297",
-   "price": 3685.95,
+   "price": 3099,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC85297_10.png?v=1790146621",
    "inStock": true,
    "brand": "Hp"
@@ -4097,7 +4117,7 @@
    "sku": "AC85296",
    "title": "HP Zbook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 5-225H 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wuxga-ai-laptop-core-ultra-5225h-16gb-512gb-touch-w11-pro-ac85296",
-   "price": 2777.79,
+   "price": 2749,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_14_wuxga_ai_laptop_core_ultra_5225h_16gb_512gb_touch_w11_pro_ac85296_81226.jpg?v=1787796989",
    "inStock": true,
    "brand": "Hp"
@@ -4117,7 +4137,7 @@
    "sku": "AC85299",
    "title": "HP Zbook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255H 32GB 1TB RTX500 Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255h-32gb-1tb-rtx500-touch-w11-pro-ac85299",
-   "price": 4539.95,
+   "price": 4499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_14_wuxga_ai_laptop_core_ultra_7255h_32gb_1tb_rtx500_touch_w11_pro_ac85299_13004.jpg?v=1787796983",
    "inStock": true,
    "brand": "Hp"
@@ -4127,7 +4147,7 @@
    "sku": "AC85300",
    "title": "HP Zbook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 7-255H 32GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wuxga-ai-laptop-core-ultra-7255h-32gb-512gb-touch-w11-pro-ac85300",
-   "price": 3977.95,
+   "price": 3977,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC85300_6.png?v=1790145528",
    "inStock": true,
    "brand": "Hp"
@@ -4147,7 +4167,7 @@
    "sku": "AC85302",
    "title": "HP Zbook 8 G1i 14\" WUXGA AI Laptop - Core Ultra 9-285H 32GB 512GB LTE 5G Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-14-wuxga-ai-laptop-core-ultra-9285h-32gb-512gb-lte-5g-touch-w11-pro-ac85302",
-   "price": 4913.95,
+   "price": 4899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_14_wuxga_ai_laptop_core_ultra_9285h_32gb_512gb_lte_5g_touch_w11_pro_ac85302_15775.jpg?v=1787796987",
    "inStock": true,
    "brand": "Hp"
@@ -4157,7 +4177,7 @@
    "sku": "171655",
    "title": "HP ZBook 8 G1i 16\" FireFly Laptop with U7-255H, 32GB, 1TB SSD",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-16-wuxga-ai-laptop-core-ultra-7255h-32gb-1tb-w11-pro-ac85306",
-   "price": 4211.95,
+   "price": 4099,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_16_wuxga_ai_laptop_core_ultra_7255h_32gb_1tb_w11_pro_ac85306_84144.jpg?v=1787800328",
    "inStock": true,
    "brand": "Hp"
@@ -4167,7 +4187,7 @@
    "sku": "AC85303",
    "title": "HP Zbook 8 G1i 16\" WQXGA AI Laptop - Core Ultra 9-285H 32GB 1TB RTX500 Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-16-wqxga-ai-laptop-core-ultra-9285h-32gb-1tb-rtx500-touch-w11-pro-ac85303",
-   "price": 3799.05,
+   "price": 3699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_16_wqxga_ai_laptop_core_ultra_9285h_32gb_1tb_rtx500_touch_w11_pro_ac85303_3278.jpg?v=1787796984",
    "inStock": true,
    "brand": "Hp"
@@ -4177,7 +4197,7 @@
    "sku": "AC85304",
    "title": "HP Zbook 8 G1i 16\" WUXGA AI Laptop  - Core Ultra 5-225H 16GB 512GB Touch W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-zbook-8-g1i-16-wuxga-ai-laptop-core-ultra-5225h-16gb-512gb-touch-w11-pro-ac85304",
-   "price": 2546.21,
+   "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_8_g1i_16_wuxga_ai_laptop_core_ultra_5225h_16gb_512gb_touch_w11_pro_ac85304_61948.jpg?v=1787796992",
    "inStock": true,
    "brand": "Hp"
@@ -4257,7 +4277,7 @@
    "sku": "AC94471",
    "title": "HP ZBook Fury G1i 16\" WUXGA AI Laptop Ultra 7-265HX 32GB 1TB RTX 3000 W11P Touch",
    "url": "https://www.mwave.com.au/products/hp-zbook-fury-g1i-16-wuxga-ai-laptop-ultra-7265hx-32gb-1tb-rtx-3000-w11p-touch-ac94471",
-   "price": 8208.32,
+   "price": 7999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_fury_g1i_16_wuxga_ai_laptop_ultra_7265hx_32gb_1tb_rtx_3000_w11p_touch_ac94471_14760.jpg?v=1787746176",
    "inStock": true,
    "brand": "Hp"
@@ -4407,7 +4427,7 @@
    "sku": "AC94476",
    "title": "HP ZBook X G1i 16\" WUXGA AI Laptop Ultra 7-255H 32GB 1TB RTX 1000 W11P Touch",
    "url": "https://www.mwave.com.au/products/hp-zbook-x-g1i-16-wuxga-ai-laptop-ultra-7255h-32gb-1tb-rtx-1000-w11p-touch-ac94476",
-   "price": 5617.95,
+   "price": 5617,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_zbook_x_g1i_16_wuxga_ai_laptop_ultra_7255h_32gb_1tb_rtx_1000_w11p_touch_ac94476_34028.jpg?v=1787796992",
    "inStock": true,
    "brand": "Hp"
@@ -4567,7 +4587,7 @@
    "sku": "AC92707",
    "title": "Lenovo Thinkbook 14 G5 14\" WUXGA 2-in-1 Laptop - Core Ultra 5 16GB 512GB W11 Pro - Touch",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g5-14-wuxga-2in1-laptop-core-ultra-5-16gb-512gb-w11-pro-touch-ac92707",
-   "price": 2268.32,
+   "price": 1597,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g5_14_wuxga_2in1_laptop_core_ultra_5_16gb_512gb_w11_pro_touch_ac92707_65824.jpg?v=1787797362",
    "inStock": false,
    "brand": "Lenovo"
@@ -4577,7 +4597,7 @@
    "sku": "AC92708",
    "title": "Lenovo Thinkbook 14 G5 14\" WUXGA 2-in-1 Laptop - Core Ultra 5 32GB 512GB W11 Pro - Touch",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g5-14-wuxga-2in1-laptop-core-ultra-5-32gb-512gb-w11-pro-touch-ac92708",
-   "price": 2117.79,
+   "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g5_14_wuxga_2in1_laptop_core_ultra_5_32gb_512gb_w11_pro_touch_ac92708_27083.jpg?v=1787746504",
    "inStock": false,
    "brand": "Lenovo"
@@ -4597,7 +4617,7 @@
    "sku": "AC85012",
    "title": "Lenovo Thinkbook 14 G8 14\" WUXGA AI Ready Laptop - Intel Ultra 5-225U 32GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g8-14-wuxga-ai-ready-laptop-intel-ultra-5225u-32gb-512gb-w11-pro-ac85012",
-   "price": 1929.95,
+   "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g8_14_wuxga_ai_ready_laptop_intel_ultra_5225u_32gb_512gb_w11_pro_ac85012_35482.jpg?v=1787797372",
    "inStock": true,
    "brand": "Lenovo"
@@ -4607,7 +4627,7 @@
    "sku": "AC85013",
    "title": "Lenovo Thinkbook 14 G8 14\" WUXGA AI Ready Laptop - Intel Ultra 7 255H 32GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g8-14-wuxga-ai-ready-laptop-intel-ultra-7-255h-32gb-512gb-w11-pro-ac85013",
-   "price": 2430.42,
+   "price": 2195,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g8_14_wuxga_ai_ready_laptop_intel_ultra_7_255h_32gb_512gb_w11_pro_ac85013_79920.jpg?v=1787746522",
    "inStock": true,
    "brand": "Lenovo"
@@ -4617,7 +4637,7 @@
    "sku": "AC92604",
    "title": "Lenovo ThinkBook 14 G8 14\" WUXGA Laptop - Core Ultra 5 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g8-14-wuxga-laptop-core-ultra-5-16gb-512gb-w11-pro-ac92604",
-   "price": 1851.47,
+   "price": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g8_14_wuxga_laptop_core_ultra_5_16gb_512gb_w11_pro_ac92604_18877.jpg?v=1787786168",
    "inStock": true,
    "brand": "Lenovo"
@@ -4637,7 +4657,7 @@
    "sku": "AC82378",
    "title": "Lenovo ThinkBook 14 G8 WUXGA 14\" Laptop - Core 5-210H, 16GB, 512GB, W11P",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-14-g8-wuxga-14-laptop-core-5210h-16gb-512gb-w11p-ac82378",
-   "price": 1376.74,
+   "price": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_14_g8_irl_14_wuxga_laptop_core_5_210h_16gb_512gb_w11p_ac82378_41996.jpg?v=1787797366",
    "inStock": false,
    "brand": "Lenovo"
@@ -4657,7 +4677,7 @@
    "sku": "AC92710",
    "title": "Lenovo Thinkbook 16 G8 16\" WUXGA AI Ready Laptop - Core Ultra 5 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-16-g8-16-wuxga-ai-ready-laptop-core-ultra-5-16gb-512gb-w11-pro-ac92710",
-   "price": 1562,
+   "price": 1439,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_16_g8_16_wuxga_ai_ready_laptop_core_ultra_5_16gb_512gb_w11_pro_ac92710_84624.jpg?v=1787797364",
    "inStock": true,
    "brand": "Lenovo"
@@ -4677,7 +4697,7 @@
    "sku": "AC85019",
    "title": "Lenovo Thinkbook 16 G8 16\" WUXGA AI Ready Laptop - Intel Ultra 7-255H 32GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-16-g8-16-wuxga-ai-ready-laptop-intel-ultra-7255h-32gb-512gb-w11-pro-ac85019",
-   "price": 2245.95,
+   "price": 2245,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_16_g8_16_wuxga_ai_ready_laptop_intel_ultra_7255h_32gb_512gb_w11_pro_ac85019_43508.jpg?v=1787797372",
    "inStock": true,
    "brand": "Lenovo"
@@ -4707,7 +4727,7 @@
    "sku": "AC97236",
    "title": "Lenovo Thinkbook G9 14\" WUXGA Business Laptop - Core 5-210H 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/lenovo-thinkbook-g9-14-wuxga-business-laptop-core-5210h-16gb-512gb-w11p-ac97236",
-   "price": 1469.37,
+   "price": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkbook_g9_14_wuxga_business_laptop_intel_core_5210h_16gb_ram_512gb_ssd_windows_11_pro_ac97236_58680.jpg?v=1787797374",
    "inStock": true,
    "brand": "Lenovo"
@@ -4749,7 +4769,7 @@
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-l13-g6-133-wuxga-2in1-laptop-core-ultra-7-16gb-512gb-w11-pro-touch-ac92713",
    "price": 3275.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_l13_g6_133_wuxga_2in1_laptop_core_ultra_7_16gb_512gb_w11_pro_touch_ac92713_87903.jpg?v=1787797370",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -4897,7 +4917,7 @@
    "sku": "AC92732",
    "title": "Lenovo ThinkPad T14S G1 14\" WUXGA 2-in-1 Laptop - Core Ultra 5 16GB 512GB W11 Pro - Touch",
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-t14s-g1-14-wuxga-2in1-laptop-core-ultra-5-16gb-512gb-w11-pro-touch-ac92732",
-   "price": 2631.95,
+   "price": 2631,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_t14s_g1_14_wuxga_2in1_laptop_core_ultra_5_16gb_512gb_w11_pro_touch_ac92732_73295.jpg?v=1787797379",
    "inStock": true,
    "brand": "Lenovo"
@@ -4959,7 +4979,7 @@
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-t14s-g6-14-wuxga-laptop-core-ultra-7-16gb-512gb-w11-pro-ac92729",
    "price": 3603.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_t14s_g6_14_wuxga_laptop_core_ultra_7_16gb_512gb_w11_pro_ac92729_72634.jpg?v=1787797377",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -4987,7 +5007,7 @@
    "sku": "AC92670",
    "title": "Lenovo Thinkpad T14S G6 14\" WUXGA Laptop - Ultra 5-228V 32GB 512GB W11 Pro  - Touch",
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-t14s-g6-14-wuxga-laptop-ultra-5228v-32gb-512gb-w11-pro-touch-ac92670",
-   "price": 2999,
+   "price": 2899,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_t14s_g6_14_wuxga_copilot_laptop_snapdragon_x1e78100_32gb_512gb_w11_pro_touch_5g_ac92670_14376.jpg?v=1787786186",
    "inStock": true,
    "brand": "Lenovo"
@@ -5007,7 +5027,7 @@
    "sku": "AC92744",
    "title": "Lenovo ThinkPad X1 Carbon G13 Aura 14\" 2.8K OLED Laptop - Core Ultra 7 32GB 1TB W11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-x1-carbon-g13-aura-14-28k-oled-laptop-core-ultra-7-32gb-1tb-w11-pro-ac92744",
-   "price": 4703.95,
+   "price": 4649,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_x1_carbon_g13_aura_14_28k_oled_laptop_core_ultra_7_32gb_1tb_w11_pro_ac92744_40712.jpg?v=1787797378",
    "inStock": true,
    "brand": "Lenovo"
@@ -5077,7 +5097,7 @@
    "sku": "AC95684",
    "title": "Lenovo Thinkpad X13 G6 13.3\" WUXGA Laptop - Core Ultra 5-225U, 32GB, 512GB, Windows 11 Pro",
    "url": "https://www.mwave.com.au/products/lenovo-thinkpad-x13-g6-133-wuxga-laptop-core-ultra-5225u-32gb-512gb-windows-11-pro-ac95684",
-   "price": 3107.95,
+   "price": 3107,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lenovo_thinkpad_x13_g6_133_wuxga_laptop_core_ultra_5225u_32gb_512gb_windows_11_pro_ac95684_42426.jpg?v=1787797377",
    "inStock": true,
    "brand": "Lenovo"
@@ -5097,7 +5117,7 @@
    "sku": "AD00741",
    "title": "LG Gram Book 15.6\" FHD Laptop - Intel i5-1334U, 8GB RAM, 512GB, Windows 11",
    "url": "https://www.mwave.com.au/products/lg-gram-book-156-fhd-laptop-intel-i51334u-8gb-ram-512gb-windows-11-ad00741",
-   "price": 1156.84,
+   "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_gram_book_156_fhd_laptop_intel_i51334u_8gb_ram_512gb_windows_11_ad00741_3352.jpg?v=1790126471",
    "inStock": true,
    "brand": "LG"
@@ -5147,7 +5167,7 @@
    "sku": "161469",
    "title": "Microsoft Surface Laptop 13.8\" 120Hz Snapdragon X Elite 16GB 512GB W11P TS - Graphite",
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-138-120hz-snapdragon-x-elite-16gb-512gb-w11p-ts-graphite-ac94154",
-   "price": 1894.32,
+   "price": 779,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/microsoft_surface_laptop_138_120hz_snapdragon_x_elite_16gb_512gb_w11p_ts_graphite_ac94154_46110.jpg?v=1787800574",
    "inStock": false,
    "brand": "Microsoft"
@@ -5209,7 +5229,7 @@
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-7-138-core-ultra-5-16gb-256gb-w11p-commercial-black-copilot-pc-ac84525",
    "price": 2849,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/surface_laptop_7_for_education_138_core_ultra_5_16gb_256gb_w11p_black_copilot_pc_ac84525_4027.jpg?v=1787797660",
-   "inStock": true,
+   "inStock": false,
    "brand": "Microsoft"
   },
   {
@@ -5477,7 +5497,7 @@
    "sku": "166619",
    "title": "Microsoft Surface Laptop 7th Copilot+ 13.8\" 120Hz Snapdragon X Elite 16GB 512GB W11 TS - Sapphire",
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-7th-copilot-138-120hz-snapdragon-x-elite-16gb-512gb-w11-ts-sapphire-ac94163",
-   "price": 2499,
+   "price": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/microsoft_surface_laptop_7th_copilot_138_120hz_snapdragon_x_elite_16gb_512gb_w11_ts_sapphire_ac94163_10938.jpg?v=1787800571",
    "inStock": true,
    "brand": "Microsoft"
@@ -5509,7 +5529,7 @@
    "url": "https://www.mwave.com.au/products/microsoft-surface-laptop-8-138-core-ultra-5-335-16gb-512gb-w11p-commercial-platinum-copilot-pc-ac99333",
    "price": 3598.69,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/microsoft_surface_laptop_8_138_core_ultra_5_335_16gb_512gb_w11p_commercial_platinum_copilot_pc_ac99333_63590.jpg?v=1787746736",
-   "inStock": true,
+   "inStock": false,
    "brand": "Microsoft"
   },
   {
@@ -5657,7 +5677,7 @@
    "sku": "AC84567",
    "title": "Microsoft Surface Pro 11 13\" Core Ultra 7 16GB 256GB W11P - Commercial - Black (Copilot+ PC)",
    "url": "https://www.mwave.com.au/products/microsoft-surface-pro-11-13-core-ultra-7-16gb-256gb-w11p-commercial-black-copilot-pc-ac84567",
-   "price": 3150.86,
+   "price": 3049,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/surface_pro_11_for_education_copilot_pc_13_core_ultra_7_16gb_256gb_w11p_black_ac84567_53886.jpg?v=1787797664",
    "inStock": false,
    "brand": "Microsoft"
@@ -6017,7 +6037,7 @@
    "sku": "169190",
    "title": "Panasonic Toughbook 55 Mk3 14\" FHD Laptop with i7-1370P, 16GB, 512GB SSD (4G)",
    "url": "https://www.mwave.com.au/products/panasonic-toughbook-55-mk3-14-fhd-laptop-i71370p-16gb-512gb-w11p-4g-lte-ts-ac97728",
-   "price": 6040.74,
+   "price": 5699,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/panasonic_toughbook_55_mk3_14_fhd_laptop_i71370p_16gb_512gb_w11p_4g_lte_ts_ac97728_1112.jpg?v=1787800614",
    "inStock": false,
    "brand": "Panasonic"
@@ -6057,7 +6077,7 @@
    "sku": "169185",
    "title": "Panasonic Toughbook 55 Mk3 14\" HD Laptop with i7-1370P, 16GB, 512GB SSD (4G)",
    "url": "https://www.mwave.com.au/products/panasonic-toughbook-55-mk3-14-hd-laptop-i71370p-16gb-512gb-w11p-4g-lte-ac80175",
-   "price": 5523.16,
+   "price": 5299,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/panasonic_toughbook_55_mk3_14_hd_laptop_i71370p_16gb_512gb_w11p_4g_lte_ac80175_37870.jpg?v=1787800574",
    "inStock": false,
    "brand": "Panasonic"

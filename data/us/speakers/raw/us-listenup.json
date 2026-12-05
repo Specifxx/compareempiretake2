@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:35:08.540Z",
+ "scrapedAt": "2026-12-05T02:13:13.124Z",
  "offers": [
   {
    "retailer": "us-listenup",
@@ -2046,7 +2046,7 @@
    "price": 348,
    "wasPrice": 438,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/e57d24ce-4fba-40e2-884c-9b720104fd00.jpg?v=1770667814",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sonos",
    "mpn": "SSN-ERA100PR-BLK"
   },
@@ -2082,7 +2082,7 @@
    "price": 348,
    "wasPrice": 438,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/f0289a01-a511-4451-aa4a-5b5aa1640885.jpg?v=1770667814",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sonos",
    "mpn": "SSN-ERA100PR-WHI"
   },
@@ -2135,9 +2135,10 @@
    "sku": "SSN-ERA100-BLK",
    "title": "Sonos Era 100 Wireless Home Speaker Black",
    "url": "https://www.listenup.com/products/era100?variant=43003318829215",
-   "price": 219,
+   "price": 179,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/3ad9d4b4-9fa5-429d-b86a-7cca8ce27187.jpg?v=1748621719",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sonos",
    "mpn": "SSN-ERA100-BLK"
   },
@@ -2146,9 +2147,10 @@
    "sku": "SSN-ERA100-WHI",
    "title": "Sonos Era 100 Wireless Home Speaker White",
    "url": "https://www.listenup.com/products/era100?variant=43003318796447",
-   "price": 219,
+   "price": 179,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/e81ed33d-6c6e-4c3d-a7a2-a6752544d5eb.jpg?v=1748621719",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sonos",
    "mpn": "SSN-ERA100-WHI"
   },
@@ -2157,7 +2159,8 @@
    "sku": "SSN-ERA300-BLK",
    "title": "Sonos Era 300 Voice Controlled Wireless Speaker Black",
    "url": "https://www.listenup.com/products/sonos-era-300?variant=43004139372703",
-   "price": 499,
+   "price": 399,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/57e583b0-77b6-469a-86f8-43165c6578fb.jpg?v=1748622846",
    "inStock": true,
    "brand": "Sonos",
@@ -2168,7 +2171,8 @@
    "sku": "SSN-ERA300-WHI",
    "title": "Sonos Era 300 Voice Controlled Wireless Speaker White",
    "url": "https://www.listenup.com/products/sonos-era-300?variant=43004139405471",
-   "price": 499,
+   "price": 399,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/283168c2-feaa-4ec8-add8-2dd69b94b56a.jpg?v=1748622846",
    "inStock": true,
    "brand": "Sonos",
@@ -2281,7 +2285,8 @@
    "sku": "SSN-SONOSPLAY-BLK",
    "title": "Sonos Play Portable Smart Speaker with WiFi and Bluetooth Black",
    "url": "https://www.listenup.com/products/sonos-play-portable-smart-speaker-with-wifi-and-bluetooth?variant=62714238206111",
-   "price": 299,
+   "price": 239,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/5dd7fd81-310c-43eb-ace4-b19bf501708e.jpg?v=1773149929",
    "inStock": true,
    "brand": "Sonos"
@@ -2291,7 +2296,8 @@
    "sku": "SSN-SONOSPLAY-WHI",
    "title": "Sonos Play Portable Smart Speaker with WiFi and Bluetooth White",
    "url": "https://www.listenup.com/products/sonos-play-portable-smart-speaker-with-wifi-and-bluetooth?variant=62714238238879",
-   "price": 299,
+   "price": 239,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/4ed6a701-33ba-4f42-b0bb-d8b4f9c67534.jpg?v=1773149929",
    "inStock": true,
    "brand": "Sonos"

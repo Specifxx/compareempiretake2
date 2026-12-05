@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:19:55.625Z",
+ "scrapedAt": "2026-12-05T01:56:55.499Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -38,7 +38,7 @@
    "url": "https://www.mwave.com.au/products/apple-airpods-5",
    "price": 201.59,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/911473-Product-0-I-6392458225113.jpg?v=1796084680",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -435,9 +435,9 @@
    "sku": "AC25855",
    "title": "Beyerdynamic DT 770 Pro Closed Back Studio Headphones - 32 Ohm",
    "url": "https://www.mwave.com.au/products/beyerdynamic-dt-770-pro-closed-back-studio-headphones-32-ohm-ac25855",
-   "price": 265.05,
+   "price": 279,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/AC25855_3.jpg?v=1787795679",
-   "inStock": true,
+   "inStock": false,
    "brand": "Beyerdynamic"
   },
   {
@@ -875,7 +875,7 @@
    "sku": "152898",
    "title": "HyperX Cloud Alpha Wireless Gaming Headset (Black/Red)",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-alpha-wireless-gaming-headset-blackred-ac55389",
-   "price": 169,
+   "price": 204.58,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_alpha_wireless_gaming_headset_blackred_ac55389.jpg?v=1787791462",
    "inStock": false,
    "brand": "HyperX"
@@ -885,7 +885,7 @@
    "sku": "152906",
    "title": "HyperX Cloud III Gaming Headset (Black/Red)",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-iii-wired-gaming-headset-blackred-ac62838",
-   "price": 105,
+   "price": 110,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_iii_wired_gaming_headset_blackred_ac62838_26179.jpg?v=1787791457",
    "inStock": false,
    "brand": "HyperX"
@@ -895,9 +895,9 @@
    "sku": "152905",
    "title": "HyperX Cloud III Wired Gaming Headset (Black)",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-iii-wired-gaming-headset-black-ac62839",
-   "price": 104,
+   "price": 110,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_iii_wired_gaming_headset_black_ac62839_33280.jpg?v=1787748680",
-   "inStock": false,
+   "inStock": true,
    "brand": "HyperX"
   },
   {
@@ -933,7 +933,7 @@
    "sku": "161721",
    "title": "HyperX Cloud Mini Wireless Gaming Headset (White)",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-mini-wireless-gaming-headset-white-ac76491",
-   "price": 55,
+   "price": 69,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_mini_wireless_gaming_headset_white_ac76491_95016.jpg?v=1787800342",
    "inStock": false,
    "brand": "HyperX"
@@ -953,7 +953,7 @@
    "sku": "165958",
    "title": "HyperX Cloud Stinger 2 Core Gaming Headsets for PlayStation (White)",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-stinger-2-core-gaming-headset-for-playstation-white-ac61065",
-   "price": 55,
+   "price": 59,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_2_core_gaming_headset_for_playstation_white_ac61065_745.jpg?v=1787791448",
    "inStock": false,
    "brand": "HyperX"
@@ -963,7 +963,7 @@
    "sku": "152900",
    "title": "HyperX Cloud Stinger 2 Lightweight Over-Ear Headset",
    "url": "https://www.mwave.com.au/products/hyperx-cloud-stinger-2-wired-gaming-headset-ac58562",
-   "price": 54,
+   "price": 64,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_stinger_2_wired_gaming_headset_with_dts_headphonex_ac58562.jpg?v=1787791459",
    "inStock": false,
    "brand": "HyperX"
@@ -980,20 +980,10 @@
   },
   {
    "retailer": "mwave",
-   "sku": "165935",
-   "title": "HyperX Cloud Stinger Core Wireless Gaming Headset (White)",
-   "url": "https://www.mwave.com.au/products/hyperx-cloud-stinger-core-wireless-gaming-headset-white-ac61050",
-   "price": 99,
-   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloud_stinger_core_wireless_gaming_headset_white_ac61050_80255.jpg?v=1787800332",
-   "inStock": false,
-   "brand": "HyperX"
-  },
-  {
-   "retailer": "mwave",
    "sku": "165965",
    "title": "HyperX Cloud Stinger Wired Gaming Headset for PlayStation",
    "url": "https://www.mwave.com.au/products/hyperx-cloudx-stinger-ii-playstation-wired-gaming-headset-white-ac89572",
-   "price": 64,
+   "price": 89,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hyperx_cloudx_stinger_ii_playstation_wired_gaming_headset_white_ac89572_35877.jpg?v=1787800328",
    "inStock": false,
    "brand": "HyperX"
@@ -1067,6 +1057,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/sony_inzone_h9_ii_wireless_noise_cancelling_gaming_headset_white_ac88622_77734.jpg?v=1787800771",
    "inStock": false,
    "brand": "INZONE"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "182044",
+   "title": "JBL Tune 670 BLK Wireless Adaptive Noise Cancelling On Ear Headphones",
+   "url": "https://www.mwave.com.au/products/jbl-tune-670-blk-wireless-adaptive-noise-cancelling-on-ear-headphones",
+   "price": 79,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/01.JBL_Tune_670NC_ProductImage.jpg?v=1793155790",
+   "inStock": true,
+   "brand": "JBL"
   },
   {
    "retailer": "mwave",
@@ -1553,7 +1553,7 @@
    "sku": "178876",
    "title": "MCHOSE V9 Turbo+ Wireless RGB Gaming Headset with Charging Station (Berry Red)",
    "url": "https://www.mwave.com.au/products/mchose-v9-turbo-wireless-rgb-headset-berry-red-ac97493",
-   "price": 179,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/mchose_v9_turbo_wireless_rgb_headset_berry_red_ac97493_26292.jpg?v=1787800547",
    "inStock": true,
    "brand": "MCHOSE"
@@ -2482,7 +2482,7 @@
    "sku": "169103",
    "title": "SteelSeries Arctis Nova 3P Wireless Multi-Platform Gaming Headset (Black)",
    "url": "https://www.mwave.com.au/products/steelseries-arctis-nova-3p-wireless-gaming-headset-black-ac93082",
-   "price": 158,
+   "price": 147.19,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/arctis_nova_3p_wireless_gaming_headset_black_ac93082_60669.jpg?v=1787748965",
    "inStock": true,
    "brand": "SteelSeries"
@@ -2492,7 +2492,7 @@
    "sku": "169104",
    "title": "SteelSeries Arctis Nova 3P Wireless Multi-Platform Gaming Headset (White)",
    "url": "https://www.mwave.com.au/products/steelseries-arctis-nova-3p-wireless-gaming-headset-white-ac93083",
-   "price": 158,
+   "price": 162,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/arctis_nova_3p_wireless_gaming_headset_white_ac93083_45551.jpg?v=1787800675",
    "inStock": false,
    "brand": "SteelSeries"
@@ -2572,7 +2572,7 @@
    "sku": "169076",
    "title": "SteelSeries Arctis Nova Pro Wired Gaming Headset",
    "url": "https://www.mwave.com.au/products/steelseries-arctis-nova-pro-wired-gaming-headset-ac54364",
-   "price": 379.05,
+   "price": 379,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/steelseries_arctis_nova_pro_gaming_headset_ac54364.jpg?v=1787800796",
    "inStock": true,
    "brand": "SteelSeries"
@@ -2582,9 +2582,9 @@
    "sku": "169077",
    "title": "SteelSeries Arctis Nova Pro X Wired Gaming Headset",
    "url": "https://www.mwave.com.au/products/steelseries-arctis-nova-pro-x-wired-gaming-headset-ac54365",
-   "price": 342.15,
+   "price": 445.79,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/steelseries_arctis_nova_pro_x_gaming_headset_ac54365.jpg?v=1787800802",
-   "inStock": true,
+   "inStock": false,
    "brand": "SteelSeries"
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:44:44.214Z",
+ "scrapedAt": "2026-12-05T02:23:26.054Z",
  "offers": [
   {
    "retailer": "uk-carmarthencameras",
@@ -645,7 +645,7 @@
    "price": 69,
    "wasPrice": 79,
    "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/files/1677725157_IMG_1945261.jpg?v=1695803531",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1351,7 +1351,7 @@
    "price": 89,
    "wasPrice": 112,
    "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/products/s-l1600_12.jpg?v=1676132501",
-   "inStock": true,
+   "inStock": false,
    "brand": "Kodak"
   },
   {
@@ -2253,7 +2253,8 @@
    "sku": "5025232948253",
    "title": "Panasonic Lumix DC-G9 II Camera Body Only",
    "url": "https://carmarthencameras.com/products/panasonic-lumix-dc-g9-ii-body-only-dc-g9m2e",
-   "price": 1399,
+   "price": 1199,
+   "wasPrice": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/files/Panasonic-Lumix-DC-G9-II-Camera-product-photo-10.webp?v=1729335561",
    "inStock": true,
    "brand": "Panasonic"
@@ -2304,7 +2305,8 @@
    "sku": "5025232921331",
    "title": "Panasonic Lumix GH5 Mark II Camera Body Only",
    "url": "https://carmarthencameras.com/products/panasonic-lumix-gh5-mark-ii-camera-body-only",
-   "price": 1049,
+   "price": 699,
+   "wasPrice": 1049,
    "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/files/Panasonic-Lumix-GH5-Mark-II-Camera-Body-Only-product-photo-5.webp?v=1729600232",
    "inStock": true,
    "brand": "Panasonic"
@@ -3014,6 +3016,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/files/Sony-Alpha-ZV-E10-II-Body-Only-Black-product-photo-1.webp?v=1748602939",
    "inStock": true,
    "brand": "Sony"
+  },
+  {
+   "retailer": "uk-carmarthencameras",
+   "sku": "655257730608",
+   "title": "Spider Camera Holster SpiderPro Dual Camera System v2",
+   "url": "https://carmarthencameras.com/products/spider-camera-holster-spiderpro-dual-camera-system-v2",
+   "price": 249,
+   "image": "https://cdn.shopify.com/s/files/1/0554/9657/3025/products/1_136_29.jpg?v=1654864544",
+   "inStock": true,
+   "brand": "Spider"
   },
   {
    "retailer": "uk-carmarthencameras",

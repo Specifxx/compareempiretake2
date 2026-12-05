@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:20:41.160Z",
+ "scrapedAt": "2026-12-05T01:57:06.789Z",
  "offers": [
   {
    "retailer": "ple",
@@ -117,7 +117,7 @@
    "url": "https://www.ple.com.au/products/685133/asus-gaming-v16-v3607-16-144hz-ultra-7-240h-rtx-5060-32gb1tb-win-11-notebook",
    "price": 2999,
    "image": "https://plecom.imgix.net/iil-471894-685133.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -261,8 +261,7 @@
    "brand": "ASUS",
    "mpn": "G614PR-RV107W",
    "url": "https://www.ple.com.au/products/686058/asus-rog-strix-g16-g614-16-165hz-ryzen-9-890hx-rtx-5070-ti-16gb512gb-win-11-gaming-notebook",
-   "price": 3499,
-   "wasPrice": 3999,
+   "price": 3999,
    "image": "https://plecom.imgix.net/iil-479446-686058.jpg?w=600&h=600",
    "inStock": false
   },
@@ -559,10 +558,9 @@
    "brand": "ASUS",
    "mpn": "D3607GA-SH766W",
    "url": "https://www.ple.com.au/products/688840/asus-vivobook-s16-d3607-16-oled-ryzen-ai-7-445-16gb512gb-win-11-copilot-notebook",
-   "price": 1499,
-   "wasPrice": 1899,
+   "price": 1899,
    "image": "https://plecom.imgix.net/iil-488400-688840.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1065,17 +1063,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "688174",
-   "title": "MSI Cyborg 15 MAX (C2WG) - 15.6\" 144Hz, Core 7 240H, RTX 5070, 16GB/512GB - Win 11 Gaming Notebook",
-   "brand": "MSI",
-   "mpn": "Cyborg 15 MAX C2WG-244AU",
-   "url": "https://www.ple.com.au/products/688174/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook",
-   "price": 2899,
-   "image": "https://plecom.imgix.net/iil-487086-688174.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "688177",
    "title": "MSI Cyborg 15 MAX (C2WG) - 15.6\" 144Hz, Core 7 240H, RTX 5070, 16GB/512GB - Win 11 Gaming Notebook",
    "brand": "MSI",
@@ -1083,6 +1070,17 @@
    "url": "https://www.ple.com.au/products/688177/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook",
    "price": 2999,
    "image": "https://plecom.imgix.net/iil-487953-688177.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "688174",
+   "title": "MSI Cyborg 15 MAX (C2WG) - 15.6\" 144Hz, Core 7 240H, RTX 5070, 16GB/512GB - Win 11 Gaming Notebook",
+   "brand": "MSI",
+   "mpn": "Cyborg 15 MAX C2WG-244AU",
+   "url": "https://www.ple.com.au/products/688174/msi-cyborg-15-max-c2wg-156-144hz-core-7-240h-rtx-5070-16gb512gb-win-11-gaming-notebook",
+   "price": 2899,
+   "image": "https://plecom.imgix.net/iil-487086-688174.jpg?w=600&h=600",
    "inStock": true
   },
   {

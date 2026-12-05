@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T21:02:11.310Z",
+ "scrapedAt": "2026-12-05T02:39:02.685Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -8,7 +8,7 @@
    "url": "https://www.challenger.sg/products/mj674zp-a-ipad-mini-wi-fi-cell-128gb-std-midnight",
    "price": 1229,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPad_mini_A20_Pro_Cellular_Midnight_PDP_Image_Position_1__SG-EN.jpg?v=1793154962",
-   "inStock": true,
+   "inStock": false,
    "brand": "APPLE"
   },
   {
@@ -271,7 +271,7 @@
    "url": "https://www.challenger.sg/products/huawei-matepad-mini-spruce-green-12-256gb-wifi-hw-mclaren",
    "price": 748,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/HUAWEI_MatePad_Mini_Product_Image_Spruce_Green_1.jpg?v=1776671864",
-   "inStock": false,
+   "inStock": true,
    "brand": "HUAWEI"
   },
   {
@@ -1553,17 +1553,6 @@
   },
   {
    "retailer": "sg-challenger",
-   "sku": "8000000164124",
-   "title": "Samsung Galaxy Tab A11+ 5G 6+128GB Gray (SM-X236BZAAXSP)",
-   "url": "https://www.challenger.sg/products/samsung-galaxy-tab-a11-6-128gb-5g-gray-sm-x236bzaaxsp-1",
-   "price": 408,
-   "wasPrice": 488,
-   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/GalaxyTabA11Plus_Gray_ProductImage_Combo.png?v=1776145828",
-   "inStock": false,
-   "brand": "SAMSUNG"
-  },
-  {
-   "retailer": "sg-challenger",
    "sku": "8000000164131",
    "title": "Samsung Galaxy Tab A11+ 5G 6+128GB Silver (SM-X236BZSAXSP)",
    "url": "https://www.challenger.sg/products/samsung-galaxy-tab-a11-6-128gb-5g-silver-sm-x236bzsaxsp-1",
@@ -1571,6 +1560,17 @@
    "wasPrice": 488,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/SilverGalaxyTabA11Plus_Silver_ProductImage_Combo.png?v=1776145728",
    "inStock": false,
+   "brand": "SAMSUNG"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "8806097875123",
+   "title": "Samsung Galaxy Tab A11+ 6+128GB 5G Gray (SM-X236BZAAXSP)",
+   "url": "https://www.challenger.sg/products/samsung-galaxy-tab-a11-6-128gb-5g-gray-sm-x236bzaaxsp",
+   "price": 408,
+   "wasPrice": 488,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/GalaxyTabA11Plus_Gray_ProductImage_Combo.png?v=1776145828",
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -1592,7 +1592,7 @@
    "price": 338,
    "wasPrice": 418,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/SilverGalaxyTabA11Plus_Silver_ProductImage_Combo.png?v=1776145728",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
@@ -1932,7 +1932,7 @@
    "price": 1178,
    "wasPrice": 1478,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/slv_01_298f3878-fc6d-48fd-84a8-d7f66fa6a374.jpg?v=1758766658",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
@@ -1976,7 +1976,7 @@
    "price": 649,
    "wasPrice": 749,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/P81_P82_Grey_Front.jpg?v=1772769221",
-   "inStock": true,
+   "inStock": false,
    "brand": "XIAOMI"
   },
   {
@@ -2007,7 +2007,7 @@
    "url": "https://www.challenger.sg/products/xiaomi-redmi-pad-2-9-7-silver-4-128gb-lte",
    "price": 289,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/P85X-Silver-Back.jpg?v=1776824586",
-   "inStock": false,
+   "inStock": true,
    "brand": "XIAOMI"
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:20:38.280Z",
+ "scrapedAt": "2026-12-05T01:57:04.907Z",
  "offers": [
   {
    "retailer": "ple",
@@ -71,7 +71,7 @@
    "price": 1199,
    "wasPrice": 1499,
    "image": "https://plecom.imgix.net/iil-466899-679463.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -2659,7 +2659,7 @@
    "price": 429,
    "wasPrice": 449,
    "image": "https://plecom.imgix.net/iil-440647-677775.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -2729,7 +2729,7 @@
    "url": "https://www.ple.com.au/products/688490/msi-mag-oled-271qpx32-27-1440p-320hz-003ms-gaming-monitor",
    "price": 899,
    "image": "https://plecom.imgix.net/iil-486745-688490.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -3112,6 +3112,18 @@
   },
   {
    "retailer": "ple",
+   "sku": "667709",
+   "title": "Samsung Odyssey G30D - 32\" 1080p 180Hz VA Gaming Monitor",
+   "brand": "Samsung",
+   "mpn": "LS32DG302EEXXY",
+   "url": "https://www.ple.com.au/products/667709/samsung-odyssey-g30d-32-1080p-180hz-va-gaming-monitor",
+   "price": 259,
+   "wasPrice": 349,
+   "image": "https://plecom.imgix.net/iil-396115-667709.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "683277",
    "title": "Samsung Odyssey G5 G50F - 27\" 1440p 180Hz 1ms Fast IPS Gaming Monitor",
    "brand": "Samsung",
@@ -3178,7 +3190,7 @@
    "url": "https://www.ple.com.au/products/688778/samsung-odyssey-g55h-32-curved-1440p-180hz-va-gaming-monitor",
    "price": 299,
    "image": "https://plecom.imgix.net/iil-487915-688778.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -3303,8 +3315,7 @@
    "brand": "Samsung",
    "mpn": "LS34H550GAEXXY",
    "url": "https://www.ple.com.au/products/687437/samsung-viewfinity-s5-s55gh-34-curved-1440p-ultrawide-120hz-va-monitor",
-   "price": 299,
-   "wasPrice": 399,
+   "price": 399,
    "image": "https://plecom.imgix.net/iil-481500-687437.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3375,8 +3386,7 @@
    "brand": "Samsung",
    "mpn": "LS27H700EAEXXY",
    "url": "https://www.ple.com.au/products/686437/samsung-viewfinity-s7-s70h-27-4k-2160p-60hz-va-monitor",
-   "price": 269,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://plecom.imgix.net/iil-476423-686437.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3387,7 +3397,7 @@
    "brand": "Samsung",
    "mpn": "LS32H700EAEXXY",
    "url": "https://www.ple.com.au/products/686438/samsung-viewfinity-s7-s70h-32-4k-2160p-60hz-va-monitor",
-   "price": 319,
+   "price": 369,
    "wasPrice": 379,
    "image": "https://plecom.imgix.net/iil-476496-686438.jpg?w=600&h=600",
    "inStock": true

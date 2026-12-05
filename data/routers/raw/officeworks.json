@@ -1,6 +1,39 @@
 {
- "scrapedAt": "2026-12-03T20:26:57.312Z",
+ "scrapedAt": "2026-12-05T02:03:46.854Z",
  "offers": [
+  {
+   "retailer": "officeworks",
+   "sku": "ASBE3600",
+   "title": "ASUS BE3600 Dual Band WiFi 7 Router",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/asus-be3600-dual-band-wifi-7-router-asbe3600",
+   "price": 287,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/ASBE3600_asus_be3600_dual_band_wifi_7_router.jpg",
+   "inStock": true,
+   "brand": "ASUS",
+   "mpn": "RT-BE3600"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "ASBE6500",
+   "title": "ASUS BE6500 Dual Band WiFi 7 Router",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/asus-be6500-dual-band-wifi-7-router-asbe6500",
+   "price": 397,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/ASBE6500_asus_be6500_dual_band_wifi_7_router.jpg",
+   "inStock": true,
+   "brand": "ASUS",
+   "mpn": "RT-BE82U"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "TPARCBE550",
+   "title": "TP Link Archer BE9300 Tri-Band Wi-Fi 7 Router",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/tp-link-archer-be9300-tri-band-wi-fi-7-router-tparcbe550",
+   "price": 547,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/TPARCBE550_tp_link_archer_be9300_tri_band_wi_fi_7_router.jpg",
+   "inStock": true,
+   "brand": "TP-Link",
+   "mpn": "ARCHER-BE550"
+  },
   {
    "retailer": "officeworks",
    "sku": "TPMDVR400",
@@ -55,6 +88,17 @@
    "inStock": true,
    "brand": "TP-Link",
    "mpn": "ARCHER AX53"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "TPBE230RT7",
+   "title": "TP-Link Archer BE230 BE3600 Dual-Band WiFi 7 Router",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/tp-link-archer-be230-be3600-dual-band-wifi-7-router-tpbe230rt7",
+   "price": 247,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/TPBE230RT7_tp_link_archer_be230_be3600_dual_band_wifi_7_router.jpg",
+   "inStock": true,
+   "brand": "TP-Link",
+   "mpn": "ARCHER-BE230"
   }
  ]
 }

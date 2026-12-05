@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-03T20:12:08.331Z",
+ "scrapedAt": "2026-12-05T01:49:23.387Z",
  "offers": [
   {
    "retailer": "baristawarehouse",
@@ -382,7 +382,7 @@
    "url": "https://www.baristawarehouse.com.au/products/asobu-cold-brew-coffee-maker?variant=34926364917894",
    "price": 174.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Asobu-Cold-Brew-Brewer-White.jpg?v=1751860787",
-   "inStock": true,
+   "inStock": false,
    "mpn": "AKB900WHITE"
   },
   {
@@ -1130,7 +1130,7 @@
    "url": "https://www.baristawarehouse.com.au/products/cilio-electric-turkish-coffee-maker",
    "price": 108.95,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Electric-Turkish-Pot.jpg?v=1751861091",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cilio",
    "mpn": "CIL-273915"
   },
@@ -2476,7 +2476,7 @@
    "url": "https://www.baristawarehouse.com.au/products/lelit-marax-pl62x-coffee-machine?variant=40369482432646",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Lelit-Mara-Black-with-Maple-Handles_1f46c3f8-be5f-4145-956e-455147e4353a.jpg?v=1705383753",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lelit Coffee Machines",
    "mpn": "PESMX02BLK4IXX1"
   },
@@ -2487,7 +2487,7 @@
    "url": "https://www.baristawarehouse.com.au/products/lelit-marax-pl62x-coffee-machine?variant=40369482236038",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Lelit-Mara-X-V2-Coffee-Machine_17c759d4-b0f4-43ff-8946-2ad895929bb5.jpg?v=1705383753",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lelit Coffee Machines",
    "mpn": "PESMX02BSS3IXX1"
   },
@@ -2498,7 +2498,7 @@
    "url": "https://www.baristawarehouse.com.au/products/lelit-marax-pl62x-coffee-machine?variant=40369482465414",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Lelit-Mara-White-with-Maple-Handles_4ca39eed-4922-4a19-ba86-9769fcdf682e.jpg?v=1705383753",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lelit Coffee Machines",
    "mpn": "PESMX02WHT4IXX1"
   },
@@ -3124,56 +3124,6 @@
    "inStock": true,
    "brand": "Profitec",
    "mpn": "Profitec-Go2-BLU"
-  },
-  {
-   "retailer": "baristawarehouse",
-   "sku": "Profitec-Go-BLK",
-   "title": "Profitec GO Coffee Machine Black",
-   "url": "https://www.baristawarehouse.com.au/products/profitec-go-coffee-machine?variant=40207567945862",
-   "price": 2299,
-   "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Profitec-GO-Black-Coffee-Machine.jpg?v=1690871008",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "baristawarehouse",
-   "sku": "Profitec-Go-BSS",
-   "title": "Profitec GO Coffee Machine Brushed Stainless Steel",
-   "url": "https://www.baristawarehouse.com.au/products/profitec-go-coffee-machine?variant=41257971056774",
-   "price": 2499,
-   "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Profitec-Go-Brushed-Stainless-Steel-Coffee-Machine.jpg?v=1721804388",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "baristawarehouse",
-   "sku": "Profitec-Go-RED",
-   "title": "Profitec GO Coffee Machine Coral Red",
-   "url": "https://www.baristawarehouse.com.au/products/profitec-go-coffee-machine?variant=40207567978630",
-   "price": 2399,
-   "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Profitec-GO-Coral-Red-Coffee-Machine.jpg?v=1690871008",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "baristawarehouse",
-   "sku": "Profitec-Go-YEL",
-   "title": "Profitec GO Coffee Machine Mustard Yellow",
-   "url": "https://www.baristawarehouse.com.au/products/profitec-go-coffee-machine?variant=40207568011398",
-   "price": 2399,
-   "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Profitec-GO-Mustard-Yellow-Coffee-Machine.jpg?v=1690871008",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "baristawarehouse",
-   "sku": "Profitec-Go-BLU",
-   "title": "Profitec GO Coffee Machine Sky Blue",
-   "url": "https://www.baristawarehouse.com.au/products/profitec-go-coffee-machine?variant=40207568044166",
-   "price": 2399,
-   "image": "https://cdn.shopify.com/s/files/1/2085/2179/products/Profitec-GO-Sky-Blue-Coffee-Machine.jpg?v=1690871008",
-   "inStock": false,
-   "brand": "Profitec"
   },
   {
    "retailer": "baristawarehouse",
@@ -3873,7 +3823,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698111873158",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-Black.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3883,7 +3833,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698111971462",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-Green.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3893,7 +3843,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112004230",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-Ruby.jpg?v=1792115433",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3903,7 +3853,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112036998",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-Sand.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3913,7 +3863,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698111938694",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-Silver.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3923,7 +3873,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698111905926",
    "price": 599.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Portable-Coffee-Maker-White.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3933,7 +3883,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112069766",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-Black.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3943,7 +3893,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112168070",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-Green.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3953,7 +3903,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112200838",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-Ruby.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3963,7 +3913,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112233606",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-Sand.jpg?v=1792115432",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3973,7 +3923,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112135302",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-Silver.jpg?v=1792115433",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
@@ -3983,7 +3933,7 @@
    "url": "https://www.baristawarehouse.com.au/products/varia-orbi-coffee-maker?variant=67698112102534",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/2085/2179/files/Varia-Orbi-Pro-Coffee-Maker-White.jpg?v=1792115433",
-   "inStock": false,
+   "inStock": true,
    "brand": "Varia"
   },
   {
