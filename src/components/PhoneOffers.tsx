@@ -232,7 +232,6 @@ export function PhoneOffers({
             ))}
             {!rows.length && <li><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="rows" /></li>}
           </ol>
-          <PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="more" />
           {checkedWas(checks[variant.id]?.was).length > 0 && (
             <div className="mt-4 rounded-lg bg-bg-sunk p-4">
               <div className="text-sm font-semibold">Are these &ldquo;was&rdquo; prices real?</div>
@@ -250,6 +249,7 @@ export function PhoneOffers({
           ) : (
           <>
           <ol className="space-y-2.5">
+            <li><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="rows" /></li>
             {[...planRows].sort((a, b) => (a.best.monthly ?? 0) - (b.best.monthly ?? 0)).map(({ best: o }) => (
               <li key={o.retailer}>
                 <a href={storeLink(o.url, "plan").href} target="_blank" rel={storeLink(o.url, "plan").rel} data-buy={o.retailer} data-buy-product={href} data-buy-price={o.monthly} data-buy-kind="plan" className="card flex items-center gap-3 p-4 transition hover:border-brand/40 hover:shadow-lift sm:gap-4">
@@ -269,7 +269,6 @@ export function PhoneOffers({
               </li>
             ))}
           </ol>
-          <div className="mt-2.5"><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} /></div>
           <p className="mt-3 text-xs text-ink-mute">
             Repayments are for the phone only; you also pay for a mobile plan from that carrier. Leaving early usually means paying off the rest of the phone.
             {rows.length > 0 && best && <> Buying outright from {RETAILERS[best.retailer].name} at {$(best.price)} and adding any SIM-only plan is often cheaper.</>}
@@ -300,10 +299,9 @@ export function PhoneOffers({
 }
 
 /**
- * Amazon and eBay ad rows, drawn like the store rows. Since 2026-11-06 (a US shopper's review: an eBay ad sat above
- * the store tagged "Cheapest" in a "cheapest first" list) they go UNDER the cheapest store, never above it: `part="rows"`
- * is placed after the first store row and `part="more"` (the marketplace searches) after the list. eBay before Amazon,
- * as on every sister site. None is ranked among the stores, counted as one or given the "Cheapest" badge.
+ * Amazon and eBay ad rows, drawn like the store rows, at the TOP of the list (owner, 2026-12-05: the paid rows blend in above the
+ * stores; no box below them). `part="rows"` is the top block: eBay, then Amazon, then the marketplace searches and big-chain links
+ * as ordinary rows. None is ranked among the stores, counted as one or given the "Cheapest" badge.
  */
 export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product, cheapest, compact = false, part = "all" }: { phone: Phone; variantId?: string; variantQuery: string; product: string; cheapest?: number; compact?: boolean; part?: "rows" | "more" | "all" }) {
   const { $, R, region } = useRegionKit();
@@ -342,9 +340,27 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
     <AmazonRow query={mq} product={product} placement={compact ? "quickview" : "check"} href={unpricedHref} name={amazonName} cart={{ title: phone.name, priceCents: 0, currency: R.currency, image: phone.image ?? null }} />
   ) : null;
   const paidRows = [ebayNode, amazonNode]; // owner, 2026-11-17 (final): eBay first, then Amazon (priced or Check), above the stores
+  // Owner, 2026-12-05: the marketplace searches and the big-chain search links are ordinary rows at the TOP too, with the same "Ad" or
+  // "Paid link" tag, never a box below the stores. The quick view keeps its short list (compact).
+  const cartFor = { title: phone.name, image: phone.image ?? null, currency: R.currency };
+  const topSearches = part === "rows" && !compact ? [
+    ...more.map((m) => <PaidSearchRow key={m.kind} kind={m.kind} href={m.href} product={product} name={m.title} note={m.note} tag="Ad · Paid link" cart={cartFor} />),
+    ...bigStores.map((s) => {
+      const l = storeLink(s.url, `bigchain-${phone.category}`);
+      return <PaidSearchRow key={`big-${s.name}`} kind={`bigchain-${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "")}`} href={l.href} rel={l.rel} product={product} name={`Search ${s.name}`} note="This store does not let us read its prices, so its search for this product opens in a new tab" tag={l.paid ? "Paid link" : undefined} cart={cartFor} />;
+    }),
+  ] : [];
   return (
     <div className={part === "rows" ? "space-y-2.5" : part === "more" ? "mt-2.5" : "mb-2.5 space-y-2.5"} aria-label="Amazon and eBay">
-      {part !== "more" && paidRows.map((n, i) => n && <Fragment key={i}>{n}</Fragment>)}
+      {part !== "more" && [...paidRows, ...topSearches].map((n, i) => n && <Fragment key={i}>{n}</Fragment>)}
+      {part === "rows" && !compact && (
+        <div className="px-1 text-[11px] text-ink-soft">
+          {(amazonHref || unpricedHref) && <AmazonNote className="mb-1" />}
+          {live?.price && <p className="mb-1 text-[11px] text-ink-mute">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
+          Amazon and eBay links are ads and affiliate links: we may earn a commission. They are never counted as a store, never ranked among the stores and never change the store order.{" "}
+          <Link prefetch={false} href="/disclosure" className="underline">Learn more about how we make money</Link>
+        </div>
+      )}
       {compact || part === "rows" ? null : (
       <div className="rounded-lg border border-brand/50 bg-brand-soft p-3 sm:p-4">
         <div className="text-sm font-bold text-brand">Also check the marketplaces</div>
@@ -388,6 +404,27 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+/** A search link drawn as an ordinary price row (no price): the marketplace searches and the big-chain links at the top of the list. */
+function PaidSearchRow({ kind, href, rel = SPONSORED_REL, product, name, note, tag, cart }: { kind: string; href: string; rel?: string; product: string; name: string; note: string; tag?: string; cart: { title: string; image: string | null; currency: string } }) {
+  return (
+    <div className="card p-4">
+      <a href={href} target="_blank" rel={rel} data-buy={kind.startsWith("bigchain") ? "bigchain" : "ebay"} data-buy-kind={kind} data-buy-product={product} className="flex items-center gap-3 transition hover:opacity-90">
+        <div className="min-w-0 flex-1">
+          <div className="flex flex-wrap items-center gap-2 font-semibold">
+            {name}
+            {tag && <span className="rounded-full bg-bg-sunk px-2 py-0.5 text-[10px] font-semibold text-ink-soft">{tag}</span>}
+          </div>
+          <div className="mt-1 text-xs text-ink-soft">{note}</div>
+        </div>
+        <span className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-line px-3 py-2 text-sm font-semibold">
+          Search <ExternalIcon className="h-3.5 w-3.5" />
+        </span>
+      </a>
+      <CartAddButton href={href} productUrl={href} storeName={name} title={cart.title} detail="Search results" priceCents={0} currency={cart.currency} image={cart.image} inline className="mt-1 text-xs text-ink-mute" />
     </div>
   );
 }
