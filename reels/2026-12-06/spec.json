@@ -1,0 +1,133 @@
+{
+ "account": "empire",
+ "day": "2026-12-06",
+ "format": "deals",
+ "lookKey": "night.0|headline|lollipop|plate",
+ "look": {
+  "skin": "night",
+  "palette": 0,
+  "cover": "headline",
+  "chart": "lollipop",
+  "scene": "plate",
+  "chartScene": false,
+  "tilt": 0,
+  "shape": 1,
+  "key": "night.0|headline|lollipop|plate"
+ },
+ "fonts": {
+  "head": "Brico",
+  "body": "InterV",
+  "num": "Brico"
+ },
+ "palette": {
+  "bg": "#111318",
+  "ink": "#ffffff",
+  "soft": "#9aa1ae",
+  "line": "#262a33",
+  "card": "#1a1d24",
+  "hi": "#ffd23f"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "6 Dec 2026",
+ "seed": 52599,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#ff4f86",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "figurecompare.com",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "figure",
+   "name": "FigureCompare",
+   "topic": "Anime figures",
+   "host": "figurecompare.com",
+   "accent": "#ff4f86",
+   "feed": "https://raw.githubusercontent.com/Specifxx/figurecompare/main/data/family/family-feed.json",
+   "tags": "#animefigures #nendoroid #figma #figurecollection",
+   "thing": "Same figure."
+  },
+  "region": "UK",
+  "items": [
+   {
+    "title": "POP UP PARADE Naruto Shippuden - Sasuke Uchiha",
+    "cents": 2495,
+    "refCents": 4699,
+    "currency": "GBP",
+    "store": "TGC Collectables (The Game Collection)",
+    "savingPct": 47,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0023/4029/0630/files/naruto-shippuden-pop-up-parade-sasuke-uchiha-104028_2c6e7.jpg?v=1691641556&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "POP UP PARADE Kirby: Wheelie Rider Ver.",
+    "cents": 4495,
+    "refCents": 7595,
+    "currency": "GBP",
+    "store": "Gamersheek",
+    "savingPct": 41,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0467/3083/8169/files/31c3efcc-abf6-4a51-999f-8e8dffe1aea0.png?v=1792597658&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Nendoroid Hatsune Miku: The Vampire Ver.",
+    "cents": 4795,
+    "refCents": 8195,
+    "currency": "GBP",
+    "store": "Hobby Figures",
+    "savingPct": 41,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0876/7307/8075/files/35_8dfb8e2c-98cd-44e7-87a0-4e0c1331a2b8.png?v=1790752443&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "47% off",
+  "head": "Same figure.",
+  "sub": "3 real Anime figures deals in today's UK stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "GBP",
+   "items": [
+    {
+     "label": "POP UP PARADE N",
+     "value": 2495,
+     "ref": 4699,
+     "pct": 47
+    },
+    {
+     "label": "POP UP PARADE K",
+     "value": 4495,
+     "ref": 7595,
+     "pct": 41
+    },
+    {
+     "label": "Nendoroid Hatsu",
+     "value": 4795,
+     "ref": 8195,
+     "pct": 41
+    }
+   ]
+  },
+  "captionLines": [
+   "1. POP UP PARADE Naruto Shippuden - Sasuke Uchiha: £24.95 at TGC Collectables (The Game Collection) (dearest store £46.99)",
+   "2. POP UP PARADE Kirby: Wheelie Rider Ver.: £44.95 at Gamersheek (dearest store £75.95)",
+   "3. Nendoroid Hatsune Miku: The Vampire Ver.: £47.95 at Hobby Figures (dearest store £81.95)"
+  ],
+  "basis": "UK store prices",
+  "host": "figurecompare.com",
+  "tags": "#animefigures #nendoroid #figma #figurecollection"
+ },
+ "endHead": "FigureCompare",
+ "endLine": "figurecompare.com: every store, compared daily.",
+ "fine": "UK store prices, 6 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
