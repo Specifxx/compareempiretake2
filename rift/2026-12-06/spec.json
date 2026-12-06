@@ -1,0 +1,132 @@
+{
+ "account": "rift",
+ "day": "2026-12-06",
+ "format": "gifts",
+ "lookKey": "paper.2|frame|columns|bleed",
+ "look": {
+  "skin": "paper",
+  "palette": 2,
+  "cover": "frame",
+  "chart": "columns",
+  "scene": "bleed",
+  "chartScene": false,
+  "tilt": 1,
+  "shape": 1,
+  "key": "paper.2|frame|columns|bleed"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#f6f1e3",
+  "ink": "#151515",
+  "soft": "#585248",
+  "line": "#ddd3bd",
+  "card": "#fffdf6",
+  "hi": "#2457e0"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "6 Dec 2026",
+ "seed": 53905,
+ "brand": {
+  "name": "TCG Prices",
+  "color": "#2457e0",
+  "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n<title>TCG Prices</title>\n<g transform=\"translate(32 32) scale(.96) translate(-32 -28.5)\">\n<rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(-22 32 60)\"/><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(22 32 60)\"/><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(0 32 60)\"/>\n<g transform=\"rotate(-22 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#ef4a2e\" stroke=\"#16141a\" stroke-width=\"2.8\"/></g>\n<g transform=\"rotate(22 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#ffc928\" stroke=\"#16141a\" stroke-width=\"2.8\"/></g>\n<g transform=\"rotate(0 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#2f66f0\" stroke=\"#16141a\" stroke-width=\"2.8\"/><rect x=\"25\" y=\"13\" width=\"14\" height=\"14\" rx=\"1.4\" fill=\"#fff\" stroke=\"#16141a\" stroke-width=\"1.8\"/>\n<g transform=\"rotate(45 32 20)\"><path d=\"M26.6 20 29.8 16.7H37V23.3H29.8Z\" fill=\"#2f66f0\" stroke=\"#16141a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>\n<circle cx=\"30\" cy=\"20\" r=\"1.1\" fill=\"#fff\"/></g>\n<path d=\"M25.5 32.5h13M25.5 37h8\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g>\n</g>\n</svg>",
+  "hat": true
+ },
+ "host": "tcgprices.app",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "dex",
+   "name": "DexCompare",
+   "topic": "Pokémon",
+   "host": "dexcompare.io",
+   "accent": "#ffcb05",
+   "feed": "https://raw.githubusercontent.com/Specifxx/CompareEmpire/main/apps/dexcompare-sealed/data/public/family/family-feed.json",
+   "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Delta Reign Checklane Blister",
+    "cents": 549,
+    "refCents": 999,
+    "currency": "USD",
+    "store": "Keystone Games LLC",
+    "savingPct": 45,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0936/4737/2569/files/220_d6961cd6-9b24-4cc2-9f55-ac87d8825e6e.png?v=1787724140",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Journey Together - 3 Pack Blister - Scrafty",
+    "cents": 1500,
+    "refCents": 2748,
+    "currency": "USD",
+    "store": "Devastation Store Miami",
+    "savingPct": 45,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/610948_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Guardians Rising Booster Pack",
+    "cents": 2500,
+    "refCents": 4500,
+    "currency": "USD",
+    "store": "Trading Card World",
+    "savingPct": 44,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/129889_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under $50",
+  "head": "Pokémon gifts",
+  "sub": "3 in-stock Pokémon gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Delta Reign Che",
+     "value": 549,
+     "ref": 999,
+     "pct": 45
+    },
+    {
+     "label": "Journey Togethe",
+     "value": 1500,
+     "ref": 2748,
+     "pct": 45
+    },
+    {
+     "label": "Guardians Risin",
+     "value": 2500,
+     "ref": 4500,
+     "pct": 44
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Delta Reign Checklane Blister: $5.49 at Keystone Games LLC (median store price $9.99)",
+   "2. Journey Together - 3 Pack Blister - Scrafty: $15 at Devastation Store Miami (median store price $27.48)",
+   "3. Guardians Rising Booster Pack: $25 at Trading Card World (median store price $45)"
+  ],
+  "basis": "US store prices",
+  "host": "tcgprices.app",
+  "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
+ },
+ "endHead": "Every store. One list.",
+ "endLine": "Pokémon, Magic, One Piece, Riftbound and more: the cheapest store, checked every day.",
+ "fine": "US store prices, 6 Dec 2026, before shipping. Prices change. Independent; not affiliated with any game's publisher.",
+ "coverAt": 1.9
+}
