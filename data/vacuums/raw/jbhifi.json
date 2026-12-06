@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-05T22:38:16.196Z",
+ "scrapedAt": "2026-12-06T22:41:18.560Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -212,7 +212,7 @@
    "price": 599,
    "wasPrice": 949,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906953-Product-0-I-639255495006267990.jpg?v=1789952770",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dyson"
   },
   {
@@ -655,16 +655,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "803338",
-   "title": "Roborock Qrevo Edge C Vacuum Cleaner (White)",
-   "url": "https://www.jbhifi.com.au/products/roborock-qrevo-edge-c-vacuum-cleaner-white",
-   "price": 984,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803338-Product-0-I-638778529802349733_0dd7bb30-df03-4484-8511-9026e556a26e.jpg?v=1742256437",
-   "inStock": true,
-   "brand": "Roborock"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "888259",
    "title": "Roborock Saros 20 Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-saros-20-vacuum-cleaner",
@@ -691,6 +681,16 @@
    "url": "https://www.jbhifi.com.au/products/shark-aquareach-pro-hard-surface-vacuum-and-mop-system",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919258-Product-0-I-639291753602783862.jpg?v=1793578636",
+   "inStock": true,
+   "brand": "Shark"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "665684",
+   "title": "Shark Cordless Detect Pro Stick Vacuum with Auto Empty System (Brass)",
+   "url": "https://www.jbhifi.com.au/products/shark-cordless-detect-pro-stick-vacuum-with-auto-empty-system-brass",
+   "price": 647,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/665684-Product-0-I-638350906203012801.jpg?v=1699493894",
    "inStock": true,
    "brand": "Shark"
   },
@@ -921,7 +921,8 @@
    "sku": "817749",
    "title": "Tineco iFloor U5 Stretch",
    "url": "https://www.jbhifi.com.au/products/tineco-ifloor-u5-stretch",
-   "price": 394,
+   "price": 244,
+   "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817749-Product-0-I-638942835003116224.jpg?v=1758686766",
    "inStock": true,
    "brand": "Tineco"
