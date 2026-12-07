@@ -62,7 +62,7 @@ export function HomeView({ region }: { region: RegionId }) {
             /mnt/project-files/design-system): centred on a phone, left-aligned from 640px, and from 1024px today's real price gap
             beside it as the one picture. No pill above the headline: the creators link and the Christmas line sit under the search. */}
         <div className="container-x relative grid items-center gap-10 pb-6 pt-6 sm:pb-10 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_420px]">
-          <div className="hero-copy mx-auto max-w-3xl text-center sm:mx-0 sm:text-left">
+          <div className="hero-copy mx-auto w-full min-w-0 max-w-3xl text-center sm:mx-0 sm:text-left">
             <p className="hero-kicker eyebrow mb-3 hidden sm:block">Price guide · {R.name}</p>
             <h1 className="hero-h1 text-3xl font-bold leading-tight tracking-tight sm:text-5xl">
               {/* Says what and where (review of 19 Nov 2026: the old "Every store's price, cheapest first." named no category,
@@ -80,6 +80,15 @@ export function HomeView({ region }: { region: RegionId }) {
             <div className="hero-search mt-6 hidden max-w-2xl md:block">
               <SearchBox size="lg" />
             </div>
+            {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}
+            {popular.length >= 4 && (
+              <div className="hero-popular mt-4 flex min-w-0 items-center gap-2 overflow-x-auto scrollbar-none">
+                <span className="shrink-0 text-xs text-ink-mute">Popular</span>
+                {popular.slice(0, 5).map((p) => (
+                  <Link prefetch={false} key={p.href} href={p.href} className="chip shrink-0 rounded-lg py-1 text-[13px]">{p.model}</Link>
+                ))}
+              </div>
+            )}
             <div className="mt-4 hidden sm:block">
               <HomeRegionPicker region={region} regions={liveRegions()} />
             </div>

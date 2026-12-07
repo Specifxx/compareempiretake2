@@ -2870,3 +2870,26 @@ order-by date. The TCGplayer sale card (pop-up) is unchanged. This replaces the 
 ## 2026-12-05, owner (Bill): paid rows blend in as ordinary price rows at the top
 
 Owner: paid rows blend in as ordinary price rows at the top; only the Best price tag and a small Ad tag remain; no coloured or larger pinned rows. The pinned eBay and Amazon rows (and the eBay search row) take the store row's padding and its own button (`rounded-lg bg-brand`, as a paid store's), not the eBay blue or the amber `btn-amazon`; the Amazon price rule is unchanged (an API price or no price). The ad strips in the in-content block and the phone dock are labelled "Ad", not "Sponsored". This supersedes the 2026-11-18 amber Amazon row button for the pinned row only; the compact `AmazonButton` keeps `.btn-amazon`.
+
+## 2026-12-07: A buy button on every card, a verdict on the product page, a phone buy bar (owner picked the redesign)
+
+Owner, 2026-12-07: "I like fable's redesign better - lets implement and deploy it to live", after a head-to-head HTML test
+(`/mnt/project-files/design-test/fable/`). The site already had most of what the preview drew (the paid rows at the top, the
+price check, the filters, the price board), so what shipped is the part that was new, aimed at buy clicks:
+
+- **Cards carry "Buy at <store>".** `buyTarget` (lib/browse.ts) is the cheapest in-stock outright listing, only when its price is
+  the card's own `bestPrice`; no button otherwise. It rides `PhoneSummary.buy` and the grid file (`GRID_FORMAT` 2). `PhoneCard` and
+  `DealCard` are now an `<article>` with a stretched product link, so the button is a real link of its own, through `storeLink`
+  (an Awin store keeps its tracked link). Clicks are `buy_click` kind `card` and `deal-card`.
+- **The product page's verdict.** The price, the store that has it, how many stores share it, and one "Go to <store>" button
+  (kind `top-store`), in one outlined box with the price check. The paid eBay button stays beside it as a second button (kind
+  `ebay-top`, unchanged), so its clicks can be read against 30 Nov to 6 Dec. Never a button to a store without stock.
+- **A phone buy bar** under 1024px (`data-buybar`, kind `buybar`): the price, the store and "Go to store". The bottom nav and
+  the ad dock already step aside for `data-buybar`; the feedback button rides above it.
+- **Home.** "Popular" links to the five most compared phones under the search, and the price board shows on phones too.
+
+Not changed, on purpose: the order of the price rows (owner, 2026-12-05), the Amazon row (API price or no number), the Christmas
+look, URLs, titles and structured data. Left out of this release: a buy button in search results (the search index has no store
+URL, and adding one to every entry would grow a file each searching visitor downloads). Read on 14 Dec: `buy_click` by kind
+(`card`, `deal-card`, `top-store`, `buybar`) and `ebay-top` clicks against the week before; if `ebay-top` falls by more than a
+fifth with no rise in earnings elsewhere, give the eBay button its fill back.

@@ -12,6 +12,7 @@ import { ebayTitleMatches } from "./ebay-match";
 import { inFocus } from "./focus";
 import { foldBrands, tidyName } from "./product-names";
 import { dataPath, money, REGION_IDS, REGIONS, withRegion, type RegionId } from "./region";
+import { buyTarget } from "./browse";
 import type { Catalog, CategoryId, Offer, Phone, Retailer, RetailerId, StoreSeries, Variant } from "./types";
 
 /**
@@ -225,6 +226,8 @@ export interface PhoneSummary {
   ebayPrice?: number;
   /** The store with the cheapest in-stock outright price: set by /api/products only (the saved list), never in a page. */
   bestStore?: string;
+  /** Where the card's "Buy at" button goes: the cheapest in-stock outright listing, only when it is the card's own price. */
+  buy?: { r: RetailerId; u: string };
 }
 
 /** The store selling the product cheapest today, outright and in stock (any variant). */
@@ -266,6 +269,7 @@ export function summarise(p: Phone): PhoneSummary {
     ebayPrice: p.ebay?.price,
     atLowest: p.variants.some((v) => v.previousBest !== undefined && v.bestPrice <= (v.lowestEver ?? Infinity) && v.bestPrice < v.previousBest),
     codes: p.codes,
+    buy: buyTarget(p),
   };
 }
 

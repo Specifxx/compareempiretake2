@@ -370,6 +370,11 @@ html[data-ad-dock] [data-feedback-button] {
 @media (prefers-reduced-motion: reduce) { .bn, .bn[data-bottomnav-bar="hidden"], .bn-ico { transition: none; } }
 /* The feedback button rides above the phone bottom nav while the nav shows. */
 html[data-bottomnav] [data-feedback-button] { translate: 0 calc(-1 * var(--bn-space)); }
+/* ...and above the product page's phone buy bar (2026-12-07), which also needs room under the footer. */
+@media (max-width: 1023.98px) {
+  html:has(.buybar) [data-feedback-button] { translate: 0 -4.5rem; }
+  body:has(.buybar) footer { padding-bottom: 5rem; }
+}
 @media (prefers-reduced-motion: no-preference) { [data-feedback-button] { transition-property: transform, translate; transition-duration: 0.22s; } }
 
 /* The dock A/B (lib/dock-arm.ts, 2026-11-18): in the "on" arm the phone dock stays up while the bottom nav shows, lifted just above it

@@ -24,7 +24,7 @@ export function boardRows(d: Pick<Deal, "variant">): { retailer: Deal["offer"]["
 /**
  * The home hero's one picture (owner, 2026-11-27: "improve the graphics"): today's widest price gap as the site sees it, one
  * product's real store prices drawn as bars, cheapest first. Real data from the morning's import, never a mock-up; a deal with
- * fewer than three stores in stock draws nothing. Server HTML, no script, desktop only (the phone's hero stays the headline).
+ * fewer than three stores in stock draws nothing. Server HTML, no script. On phones too since 2026-12-07 (owner picked the redesign).
  */
 /** The deal whose stores disagree most (as a share of the dearest price), among those with three or more in stock. Pure. */
 export function widestGap(deals: Pick<Deal, "variant">[]): number {
@@ -50,7 +50,7 @@ export function HeroBoard({ deals, updated }: { deals: Deal[]; updated: string }
   const href = `${withRegion(`/${deal.phone.category}/${deal.phone.slug}`, region)}?v=${deal.variant.id}`;
   const img = deal.offer.image ?? deal.phone.image;
   return (
-    <Link href={href} prefetch={false} className="hero-board card group hidden w-full max-w-[420px] justify-self-end p-5 lg:block" aria-label={`${deal.phone.name}: compare ${rows.length} stores`}>
+    <Link href={href} prefetch={false} className="hero-board card group block w-full min-w-0 justify-self-center p-4 sm:p-5 lg:max-w-[420px] lg:justify-self-end" aria-label={`${deal.phone.name}: compare ${rows.length} stores`}>
       <div className="flex items-center justify-between">
         <span className="eyebrow">Today&apos;s price gap</span>
         <span className="text-xs text-ink-mute">{updated}</span>
