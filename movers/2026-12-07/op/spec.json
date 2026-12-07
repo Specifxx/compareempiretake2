@@ -1,0 +1,110 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "op",
+ "siteName": "OP Compare",
+ "topic": "One Piece Card Game",
+ "host": "opcompare.app",
+ "accent": "#e0454a",
+ "page": "opcompare.app/movers",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
+ "range": "30 Nov → 7 Dec",
+ "basis": "TCGplayer market price",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Mr. 1 (Daz.Bonez)",
+   "sub": "EB01: Extra Booster Memorial Collection",
+   "before": 1012,
+   "after": 1603,
+   "pct": 58,
+   "image": null,
+   "tile": {
+    "number": "EB01-027",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/mr-1-daz-bonez-eb01-027",
+   "card": true
+  },
+  {
+   "name": "Crocodile",
+   "sub": "OP14-EB04: The Azure Sea's Seven",
+   "before": 1080,
+   "after": 1624,
+   "pct": 50,
+   "image": null,
+   "tile": {
+    "number": "OP14-120",
+    "rarity": "SEC"
+   },
+   "link": "https://opcompare.app/card/crocodile-op14-120",
+   "card": true
+  },
+  {
+   "name": "Gin · Alternate Art",
+   "sub": "OP15-EB04: Adventure on Kami's Island",
+   "before": 641,
+   "after": 897,
+   "pct": 40,
+   "image": null,
+   "tile": {
+    "number": "OP15-007",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/gin-op15-007-alternate-art",
+   "card": true
+  }
+ ],
+ "down": [
+  {
+   "name": "Iceburg · Alternate Art",
+   "sub": "OP18: The Dominance of God",
+   "before": 1337,
+   "after": 774,
+   "pct": -42,
+   "image": null,
+   "tile": {
+    "number": "OP18-061",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/iceburg-op18-061-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Mr.4 & Miss.Merry Christmas · Alternate Art",
+   "sub": "OP18: The Dominance of God",
+   "before": 1328,
+   "after": 813,
+   "pct": -39,
+   "image": null,
+   "tile": {
+    "number": "OP18-051",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/mr-4-and-miss-merry-christmas-op18-051-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Black Maria · Alternate Art",
+   "sub": "EB05: Extra Booster One Piece Heroines Edition Vol. 2",
+   "before": 1219,
+   "after": 768,
+   "pct": -37,
+   "image": null,
+   "tile": {
+    "number": "EB05-037",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/black-maria-eb05-037-alternate-art",
+   "card": true
+  }
+ ],
+ "fine": "TCGplayer market price, 30 Nov vs 7 Dec 2026. Prices change. Not affiliated with Bandai or Toei Animation."
+}

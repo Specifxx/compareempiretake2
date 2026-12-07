@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "dex",
+ "siteName": "DexCompare",
+ "topic": "Pokémon TCG",
+ "host": "dexcompare.app",
+ "accent": "#ffcb05",
+ "page": "dexcompare.app/us/price-moves",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
+ "range": "30 Nov → 7 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Ascended Heroes Collection - Larry (1-Tab)",
+   "sub": "Collection",
+   "before": 1701,
+   "after": 2449,
+   "pct": 44,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666907_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-collection-larry-1-tab",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Holiday Calendar 2025",
+   "sub": "Collection",
+   "before": 11000,
+   "after": 13095,
+   "pct": 19,
+   "stores": 4,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/639828_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/holiday-calendar-2025",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Chaos Rising Elite Trainer Box",
+   "sub": "Elite Trainer Box",
+   "before": 5999,
+   "after": 6895,
+   "pct": 15,
+   "stores": 63,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/684450_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/chaos-rising-elite-trainer-box",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Glory of Team Rocket Japanese Booster Box (SV10)",
+   "sub": "Japanese Booster Box",
+   "before": 13599,
+   "after": 9499,
+   "pct": -30,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/629197_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/glory-of-team-rocket-sv10-japanese-booster-box",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Perfect Order Pokémon Center Elite Trainer Box",
+   "sub": "Pokémon Center Elite Trainer Box",
+   "before": 9999,
+   "after": 7099,
+   "pct": -29,
+   "stores": 27,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/672404_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/perfect-order-pokemon-center-elite-trainer-box",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Ascended Heroes - Tech Sticker Collection - Charmander",
+   "sub": "Collection",
+   "before": 3099,
+   "after": 2200,
+   "pct": -29,
+   "stores": 7,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666908_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-tech-sticker-collection-charmander",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 30 Nov vs 7 Dec 2026. Prices change. Not affiliated with Nintendo, The Pokémon Company or Creatures."
+}

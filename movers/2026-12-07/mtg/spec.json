@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "mtg",
+ "siteName": "MTG Compare",
+ "topic": "Magic: The Gathering",
+ "host": "mtgcompare.app",
+ "accent": "#e8743b",
+ "page": "mtgcompare.app/us",
+ "from": "2026-11-30",
+ "to": "2026-12-07",
+ "range": "30 Nov → 7 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Lorwyn Eclipsed Bundle",
+   "sub": "Bundle",
+   "before": 4000,
+   "after": 5799,
+   "pct": 45,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/656340_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/lorwyn-eclipsed-bundle",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Marvel's Spider-Man Bundle",
+   "sub": "Bundle",
+   "before": 3500,
+   "after": 4999,
+   "pct": 43,
+   "stores": 24,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/621115_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/marvels-spider-man-bundle",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "The Hobbit Scene Box - Treasures of Smaug",
+   "sub": "Scene Box",
+   "before": 3498,
+   "after": 4499,
+   "pct": 29,
+   "stores": 20,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/692969_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/the-hobbit-scene-box-treasures-of-smaug",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Foundations Commander Deck - Tramplesaurus Rex",
+   "sub": "Commander Deck",
+   "before": 6495,
+   "after": 4499,
+   "pct": -31,
+   "stores": 11,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693144_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-tramplesaurus-rex",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Foundations Commander Deck - Reign of Dragons",
+   "sub": "Commander Deck",
+   "before": 4999,
+   "after": 3999,
+   "pct": -20,
+   "stores": 14,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693143_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-reign-of-dragons",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Foundations Commander Deck - Wretched Ranks",
+   "sub": "Commander Deck",
+   "before": 3999,
+   "after": 3374,
+   "pct": -16,
+   "stores": 25,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693142_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-wretched-ranks",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 30 Nov vs 7 Dec 2026. Prices change. Unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards."
+}
