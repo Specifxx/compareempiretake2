@@ -8,6 +8,7 @@ import { money, withRegion } from "@/lib/region";
 import { sized } from "@/lib/image-size";
 import { storeLink } from "@/lib/store-links";
 import { ExternalIcon } from "./icons";
+import { XpSeen, XpShow } from "./Xp";
 
 // `rank` is kept for callers; every deal now shows its saving on the photo (owner, 2026-11-10 redesign).
 export function DealCard({ d }: { d: Deal; rank?: number }) {
@@ -42,6 +43,8 @@ export function DealCard({ d }: { d: Deal; rank?: number }) {
           <span className="price text-xl">{money(d.offer.price, d.phone.region)}</span>
           <span className="text-sm text-ink-mute line-through">{money(Math.round(d.reference), d.phone.region)}</span>
           {buy && (
+            <XpShow id="c1" arm="on">
+              <XpSeen id="c1" />
             <a
               href={buy.href}
               target="_blank"
@@ -54,6 +57,7 @@ export function DealCard({ d }: { d: Deal; rank?: number }) {
             >
               Buy <ExternalIcon className="h-3.5 w-3.5" />
             </a>
+            </XpShow>
           )}
         </div>
       </div>

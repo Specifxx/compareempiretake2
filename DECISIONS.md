@@ -2893,3 +2893,14 @@ look, URLs, titles and structured data. Left out of this release: a buy button i
 URL, and adding one to every entry would grow a file each searching visitor downloads). Read on 14 Dec: `buy_click` by kind
 (`card`, `deal-card`, `top-store`, `buybar`) and `ebay-top` clicks against the week before; if `ebay-top` falls by more than a
 fifth with no rise in earnings elsewhere, give the eBay button its fill back.
+
+## 2026-12-07: The redesign's card buy button is A/B tested (c1)
+
+Owner, 2026-12-07: "a series of more A/B testings". The "Buy at <store>" button on every product card and deal card (shipped the same
+day, #258) is held out for half the visitors from 8 to 22 Dec: `on` (the control, as shipped) or `off` (the card without it). The A/B
+kit is DexCompare's (`lib/xp.ts`, `components/Xp.tsx`): a coin in the visitor's browser tossed in `<head>` before the first paint,
+both arms in the server HTML, one `xp` event `c1:<arm>:<stage>`; the exposure is a card with a button drawn, the goals are buy clicks
+(and paid clicks) per visit, counted from SiteAnalytics' one store-link listener. RiftCompare's reader puts it on Empire HQ and in
+the Monday report. The rule fixed now: no verdict before 22 Dec; then p < 0.05 on buy clicks decides, otherwise the button stays.
+This replaces the 14 Dec before/after read of buy_click by kind as the button's verdict (that read stays as a check). The boot script
+also makes Vercel's event queue first, so an event sent on page load is never dropped. `tests/xp.test.ts`.

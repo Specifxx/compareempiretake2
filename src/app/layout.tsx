@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { SiteAnalytics } from "@/components/SiteAnalytics";
+import { XpRoot } from "@/components/Xp";
+import { XP_BOOT_SCRIPT } from "@/lib/xp";
 import { ShareArrival } from "@/components/ShareArrival";
 import { Header } from "@/components/Header";
 import { HolidayStrip } from "@/components/HolidayStrip";
@@ -120,6 +122,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: REGION_BOOT_SCRIPT }} />
         {/* Premium members (owner, 2026-11-28): data-adfree before first paint, from this browser's cached membership. lib/premium-member.ts. */}
         <script dangerouslySetInnerHTML={{ __html: ADFREE_BOOT_SCRIPT }} />
+        {/* The A/B kit (lib/xp.ts): Vercel's event queue first, then each live test's coin and the CSS for the visitor's arm. */}
+        <script dangerouslySetInnerHTML={{ __html: XP_BOOT_SCRIPT }} />
         <link rel="alternate" type="application/rss+xml" title="Compare Empire guides" href="/feed.xml" />
         {/* Impact reads the non-standard `value` attribute (compareempire.com, added 2026-11-17). */}
         <meta {...({ name: "impact-site-verification", value: "ac33b0a7-2d32-4f82-b333-5217684fa690" } as object)} />
@@ -166,6 +170,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <PhoneDock />
         <AdFreeSync />
         <SiteAnalytics />
+        <XpRoot />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
         {BOTTOM_NAV !== "off" && <BottomNav mode={BOTTOM_NAV} />}
