@@ -27,6 +27,7 @@ import "@/components/site-reviews/site-reviews.css";
 import { CHRISTMAS_FESTIVE_LAYER, SEASON_BOOT_SCRIPT } from "@/lib/season";
 import { BottomNav } from "@/components/BottomNav";
 import { BOTTOM_NAV } from "@/lib/bottom-nav";
+import { SideRails } from "@/components/SideRails";
 import { ADFREE_BOOT_SCRIPT } from "@/lib/premium-member";
 import { AdFreeSync } from "@/components/account/AdFreeSync";
 
@@ -150,6 +151,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <RegionNotice />
         <main>{children}</main>
         <Footer />
+        {/* Ad cards in the gutters from 1600px (owner, 2026-12-06): fixed, so they never move the page. */}
+        <SideRails />
         <CompareTray />
         {/* The quick view is back (owner, 2026-11-17: "quick view open must apply to all product"): a click on any product link opens it
             (the 2026-11-10 redesign had unmounted it). tests/quick-view-all-links.test.ts pins the mount. */}

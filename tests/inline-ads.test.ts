@@ -54,7 +54,8 @@ test("block: in the page, browser only, native, one per page, no side rails left
   assert.match(c, /min-h-\[/, "height reserved: CLS 0");
   assert.doesNotMatch(c.replace(/^\/\/.*$/gm, ""), /fixed|sticky|absolute inset-x|z-\d/, "nothing floating");
   assert.equal(MIN_WIDTH, 1280);
-  assert.ok(!existsSync(new URL("../src/components/SideRails.tsx", import.meta.url)), "the side rails are gone");
+  // Gutter ad cards are back (owner, 2026-12-06): SideRails.tsx, fixed from 1600px (tests/side-rails.test.ts).
+  assert.ok(existsSync(new URL("../src/components/SideRails.tsx", import.meta.url)), "the gutter cards exist");
   assert.ok(!existsSync(new URL("../src/components/EbayStrip.tsx", import.meta.url)), "one block, not a strip too");
   assert.ok(!existsSync(new URL("../src/components/AmazonPicks.tsx", import.meta.url)), "one block, not an Amazon grid too");
   assert.doesNotMatch(read("src/app/globals.css"), /calc\(100vw - 320px\)/, "the column keeps its whole width");
