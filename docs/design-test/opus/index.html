@@ -13,7 +13,7 @@
    COLOUR warm white paper, ink, one Compare Empire blue for actions; Christmas red + green only in the hat and strip
    TYPE   Geist for words, Geist Mono for every price; four sizes
    LAYOUT header + search, ladder hero, categories, gap deals, shelves; product = price table above the fold */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#faf9f6,#0f1012);--card:light-dark(#fff,#17181b);--ink:light-dark(#15171a,#eceae6);--mute:light-dark(#5d6168,#9a9da3);
 --line:light-dark(#e7e4de,#2a2c30);--plate:light-dark(#f3f2ee,#202226);--blue:light-dark(#1f4fd8,#6f95ff);--blueink:#fff;
 --save:light-dark(#11793f,#4fcf86);--xred:light-dark(#c3122f,#ff5a6e);--xgreen:light-dark(#1d6b3a,#4fcf86);--soft:light-dark(#eef2fd,#1c2333)}
@@ -69,7 +69,7 @@ h1{font-size:clamp(32px,4.2vw,50px);line-height:1.04;letter-spacing:-.035em;marg
 /* ladder card */
 .lad{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(20,20,30,.35)}
 .lad-h{display:flex;gap:14px;align-items:center;margin-bottom:16px}
-.ph{background:var(--plate);border-radius:10px;display:grid;place-items:center;overflow:hidden;flex:none}
+.ph{background:#f3f2ee;border-radius:10px;display:grid;place-items:center;overflow:hidden;flex:none}
 .ph img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
 .lad-h .ph{width:84px;height:84px;padding:6px}
 .kick{font-size:13px;color:var(--mute);margin:0 0 2px}
@@ -203,7 +203,7 @@ dl.specs{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:8px 0 0
   <div class="hi">
    <a class="ic" href="#home" aria-label="Saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg></a>
    <a class="ic" href="#home" aria-label="Account"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
-   <button class="rg" aria-label="Region: United States">🇺🇸 <span>US</span> <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+   <button class="rg" aria-label="Region: United States"><svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" rx="2" fill="#b22234"/><path d="M0 2h20M0 5h20M0 8h20M0 11h20" stroke="#fff" stroke-width="1.1"/><rect width="9" height="7.5" fill="#3c3b6e"/></svg> <span>US</span> <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
   </div>
  </div>
  <nav class="cats" aria-label="Categories"><div class="w" id="nav"></div></nav>
