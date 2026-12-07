@@ -45,7 +45,9 @@ fi
 # cannot be read, build (fail open).
 MIN_GAP_HOURS="${MIN_GAP_HOURS:-12}"
 # PRICE RELEASES IGNORE EVERY LIMIT (owner, 2026-12-04). A data commit always builds.
-DATA_RELEASE_RE='^(data: (daily 
+DATA_RELEASE_RE='^(data: (daily |weekly )?prices|data: prices|Card prices:)'
+recent_production_build() {
+  printf '%s' "$subject" | grep -qE -- "$DATA_RELEASE_RE" && return 1
   printf '%s' "$subject" | grep -qiF -- '[urgent]' && return 1
   local prev="${VERCEL_GIT_PREVIOUS_SHA:-}" prev_ts now
   [ -z "$prev" ] && return 1
