@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compare Empire redesign (Opus)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a calm, fast shop counter: the cheapest price and the store selling it, first, every time
+   IDEA   the shelf price tag: one big number, the store's name under it, the saving in green
+   PICTURE the live price ladder (real stores, real gaps) is the hero, with a Buy button on it
+   COLOUR warm white paper, ink, one Compare Empire blue for actions; Christmas red + green only in the hat and strip
+   TYPE   Geist for words, Geist Mono for every price; four sizes
+   LAYOUT header + search, ladder hero, categories, gap deals, shelves; product = price table above the fold */
+:root{color-scheme:light dark;
+--bg:light-dark(#faf9f6,#0f1012);--card:light-dark(#fff,#17181b);--ink:light-dark(#15171a,#eceae6);--mute:light-dark(#5d6168,#9a9da3);
+--line:light-dark(#e7e4de,#2a2c30);--plate:light-dark(#f3f2ee,#202226);--blue:light-dark(#1f4fd8,#6f95ff);--blueink:#fff;
+--save:light-dark(#11793f,#4fcf86);--xred:light-dark(#c3122f,#ff5a6e);--xgreen:light-dark(#1d6b3a,#4fcf86);--soft:light-dark(#eef2fd,#1c2333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+.m{font-family:Geist,system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:-.015em}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.mute{color:var(--mute)}.save{color:var(--save)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;white-space:nowrap}
+.btn.go{background:var(--blue);border-color:var(--blue);color:var(--blueink)}
+.btn.go:hover{filter:brightness(1.08)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 45%,transparent);outline-offset:2px}
+.ad{font-size:11px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px;line-height:17px}
+.tag{font-size:12px;font-weight:600;border-radius:4px;padding:1px 7px;background:light-dark(#e6f4ec,#173022);color:var(--save);white-space:nowrap}
+/* preview bar (not part of the design) */
+.pv{background:#15171a;color:#cfd2d6;font-size:13px}.pv .w{display:flex;gap:16px;align-items:center;min-height:36px;flex-wrap:wrap}
+.pv a{color:#fff;opacity:.7}.pv a.on{opacity:1;text-decoration:underline}
+/* header */
+.xmas{background:var(--xred);color:#fff;font-size:14px}.xmas .w{display:flex;gap:10px;align-items:center;min-height:36px}
+.xmas b{font-weight:600}.xmas a{margin-left:auto;font-weight:600;white-space:nowrap}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:19px;letter-spacing:-.02em;flex:none}
+.logo span{color:var(--blue)}
+.sb{flex:1;display:flex;align-items:center;gap:10px;height:46px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 14px;max-width:620px}
+.sb input{flex:1;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);outline:none}
+.sb kbd{font:12px "Geist Mono",monospace;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.hi{display:flex;gap:6px;margin-left:auto;align-items:center}
+.ic{display:grid;place-items:center;width:44px;height:44px;border-radius:8px}.ic:hover{background:var(--plate)}
+.rg{display:flex;align-items:center;gap:6px;height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font-weight:600;font-size:14px}
+nav.cats{border-top:1px solid var(--line)}
+nav.cats .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.cats a{flex:none;padding:11px 11px;font-size:14.5px;color:var(--mute);white-space:nowrap;border-bottom:2px solid transparent}
+nav.cats a:hover,nav.cats a.on{color:var(--ink);border-color:var(--ink)}
+nav.cats a.deal{color:var(--xred);font-weight:600}
+/* home hero */
+.hero{padding:40px 0 28px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:48px;align-items:center}
+h1{font-size:clamp(32px,4.2vw,50px);line-height:1.04;letter-spacing:-.035em;margin:0 0 14px;text-wrap:balance;font-weight:700}
+.lead{font-size:18px;color:var(--mute);max-width:520px;margin:0 0 22px}
+.big{height:56px;max-width:none;border-width:1.5px;border-color:var(--ink);border-radius:12px}
+.big input{font-size:17px}.big .btn{min-height:40px;margin-right:-8px}
+.pop{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;font-size:14px}
+.pop a{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px}
+.pop a:hover{border-color:var(--ink)}
+.proof{display:flex;gap:22px;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--mute)}
+.proof b{color:var(--ink);font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--save);margin-right:6px;vertical-align:1px}
+/* ladder card */
+.lad{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(20,20,30,.35)}
+.lad-h{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+.ph{background:var(--plate);border-radius:10px;display:grid;place-items:center;overflow:hidden;flex:none}
+.ph img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+.lad-h .ph{width:84px;height:84px;padding:6px}
+.kick{font-size:13px;color:var(--mute);margin:0 0 2px}
+.lad-h h3{font-size:17px;line-height:1.25;margin:0;font-weight:600}
+.rows{display:grid;gap:2px}
+.rw{display:grid;grid-template-columns:minmax(0,1fr) 120px 92px;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.rw .bar{height:8px;border-radius:4px;background:var(--plate);overflow:hidden}
+.rw .bar i{display:block;height:100%;background:var(--mute);opacity:.35;border-radius:4px}
+.rw.best .bar i{background:var(--save);opacity:1}
+.rw.best{font-weight:600}.rw .m{text-align:right}
+.lad-f{display:flex;gap:10px;align-items:center;margin-top:16px;padding-top:16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.lad-f .btn.go{flex:1}
+/* sections */
+section{padding:30px 0}
+.sh{display:flex;align-items:baseline;gap:16px;margin-bottom:16px}
+h2{font-size:24px;letter-spacing:-.02em;margin:0;font-weight:650;line-height:1.15}
+.sh p{margin:0;color:var(--mute);font-size:15px}
+.sh .all{margin-left:auto;color:var(--blue);font-weight:600;font-size:15px;white-space:nowrap}
+.cg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.cg a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px}
+.cg a:hover{border-color:var(--ink)}
+.cg .ph{aspect-ratio:4/3;padding:8px}
+.cg b{font-weight:600;font-size:15px;line-height:1.2}.cg small{color:var(--mute);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px;position:relative}
+.pc:hover{border-color:color-mix(in srgb,var(--ink) 40%,var(--line))}
+.pc .ph{aspect-ratio:4/3;padding:12px}
+.pc h3{font-size:15px;line-height:1.3;font-weight:500;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.pc .pr{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.pc .pr .m{font-size:22px;font-weight:600}
+.pc .at{font-size:14px;color:var(--mute)}
+.pc .gap{font-size:13.5px;color:var(--save);font-weight:600;margin-top:-6px}
+.lad-mini{display:flex;gap:3px;height:6px}.lad-mini i{flex:1;border-radius:3px;background:var(--plate)}.lad-mini i:first-child{background:var(--save)}
+.pc .ft{display:flex;gap:8px;margin-top:auto}
+.pc .ft .btn{flex:1;min-height:40px;font-size:14px;padding:0 10px}.pc .ft .btn.go{display:block;line-height:40px;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.pc .cmp{position:absolute;inset:0;z-index:0}.pc .ft{position:relative;z-index:1}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.rail>*{scroll-snap-align:start}
+.eb{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:6px;font-size:14px}
+.eb .ph{aspect-ratio:1;padding:8px}.eb p{margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.3}
+.band{background:var(--card);border-block:1px solid var(--line)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;padding:30px 0}
+.how h3{font-size:17px;margin:0 0 4px}.how p{margin:0;color:var(--mute);font-size:15px}
+.news{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:28px 0}
+.news form{display:flex;gap:8px;flex:1;max-width:460px}.news input{flex:1;height:44px;border:1px solid var(--line);border-radius:8px;padding:0 12px;font-size:16px;background:var(--bg);color:var(--ink)}
+footer{padding:30px 0 90px;font-size:14px;color:var(--mute)}
+footer .cols{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:24px}
+footer h4{color:var(--ink);font-size:14px;margin:0 0 8px}footer a{display:block;padding:3px 0}
+/* product page */
+.crumb{font-size:14px;color:var(--mute);padding:16px 0 4px}.crumb a:hover{color:var(--ink)}
+.pp{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:40px;padding:12px 0 24px;align-items:start}.cols3{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;padding:8px 0}
+.gal{position:sticky;top:130px}.gal .ph{aspect-ratio:1;padding:28px;border-radius:14px}
+.thumbs{display:flex;gap:8px;margin-top:10px}.thumbs .ph{width:64px;height:64px;padding:4px;border:1px solid var(--line);cursor:pointer}.thumbs .ph.on{border-color:var(--ink)}
+.pi h1{font-size:clamp(26px,3vw,36px);margin:2px 0 10px}
+.brand{color:var(--blue);font-weight:600;font-size:15px}
+.tagline{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--mute)}
+.buy{border:1.5px solid var(--ink);border-radius:14px;padding:18px;background:var(--card);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:center}
+.buy .big{font-size:42px;letter-spacing:-.03em;font-weight:600;line-height:1}
+.buy .who{font-size:16px}.buy .who b{font-weight:600}
+.buy .acts{grid-row:span 3;display:grid;gap:8px;min-width:220px}
+.buy .acts .btn{min-height:50px;font-size:16px}
+.verdict{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--soft);font-size:15px}
+.verdict svg{flex:none}
+.var{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.var a{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:14px;background:var(--card)}.var a.on{border-color:var(--ink);font-weight:600}
+table.pt{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.pt td,.pt th{padding:13px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:middle}
+.pt th{font-size:13px;color:var(--mute);font-weight:500;border-top:0;background:var(--plate)}
+.pt .num{text-align:right}.pv2{display:none}@media(max-width:700px){.pv2{display:flex}}
+.pt .st{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pt .st b{font-weight:600}
+.pt .sub{font-size:13px;color:var(--mute)}
+.pt .m.p{font-size:17px;font-weight:600}
+.pt a.lk{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:76px;padding:0 14px;border-radius:8px;border:1px solid var(--line);font-weight:600}
+.pt tr.best a.lk{background:var(--blue);border-color:var(--blue);color:#fff}
+.pt tr:hover td{background:color-mix(in srgb,var(--plate) 60%,transparent)}
+details.more{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+details.more summary{padding:14px;cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;gap:8px}
+details.more summary::after{content:"+";margin-left:auto;color:var(--mute)}details.more[open] summary::after{content:"−"}
+.mlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0 14px 14px}
+.mlist a{border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:32px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.panel h3{margin:0 0 4px;font-size:17px}
+.fig{position:relative;height:200px;margin-top:10px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+dl.specs{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:8px 0 0;font-size:15px}dl.specs dt{color:var(--mute)}dl.specs dd{margin:0}
+.faq details{border-top:1px solid var(--line);padding:12px 0}.faq summary{cursor:pointer;font-weight:600}.faq p{margin:8px 0 0;color:var(--mute)}
+.bb{display:none}
+/* category */
+.ch{padding:18px 0 8px}.ch h1{font-size:clamp(28px,3.4vw,40px)}
+.fl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.fl button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer;min-height:38px}
+.fl button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fl select{margin-left:auto;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;padding:0 10px}
+.adrow{grid-column:1/-1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.adrow .sh{margin-bottom:10px}.adrow h2{font-size:18px}
+.view{display:none}.view.on{display:block}
+@media(max-width:1080px){.cg{grid-template-columns:repeat(4,minmax(0,1fr))}.cg a:nth-child(n+9){display:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.hero .w,.pp,.cols2,.cols3{grid-template-columns:minmax(0,1fr)}.gal{position:static}.hero{padding-top:24px}.how{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}.mlist{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+ .hd{gap:10px;min-height:58px}.hd .sb{display:none}.logo{font-size:17px}.rg span{display:none}
+ .xmas .w{font-size:13px}.xmas .hide{display:none}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .pc{padding:10px;gap:8px}.pc .pr .m{font-size:18px}.pc h3{font-size:14px}.pc .ft .btn.sec{display:none}
+ .cg{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:42%;overflow-x:auto;scroll-snap-type:x mandatory}.cg a:nth-child(n+9){display:grid}.cg a{scroll-snap-align:start}
+ .lead{font-size:16px}.hp{display:none}.pv .hide-sm{display:none}.big{height:52px}.big .btn{display:none}
+ .proof{gap:8px 16px;font-size:13px}
+ .rw{grid-template-columns:minmax(0,1fr) 56px 84px;font-size:14px}
+ .sh{flex-wrap:wrap;gap:4px 12px}.sh p{order:3;flex-basis:100%;font-size:14px}h2{font-size:21px}
+ .buy{grid-template-columns:1fr}.buy .acts{grid-row:auto;min-width:0}.buy .big{font-size:34px}
+ .gal .ph{aspect-ratio:16/10;padding:12px}.thumbs{display:none}.pi{display:contents}.gal{order:1}.pi>*:not(.brand):not(h1){order:2}.pp{gap:12px}.pi h1{margin:0}.buy .acts{order:5}.gal .verdict{display:none}details.more summary .mute{display:none}
+ .pt thead{display:none}.pt tr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;border-top:1px solid var(--line)}.pt td{border:0;padding:10px 8px}.pt td.ck{display:none}.pt td:first-child{padding-left:12px}
+ .mlist{grid-template-columns:1fr}
+ .bb{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;align-items:center;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -8px 24px -16px rgba(0,0,0,.3)}
+ .bb .m{font-size:20px;font-weight:600}.bb .btn{margin-left:auto}
+ .fl select{margin-left:0}
+ footer .cols{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference){.rw .bar i{transition:width .6s ease}}
+</style>
+</head>
+<body>
+<div class="pv"><div class="w"><b style="color:#fff">Redesign preview · Opus</b><a href="#home" data-v="home">Home</a><a href="#tvs" data-v="tvs">Category (TVs)</a><a href="#product" data-v="product">Product</a><span class="hide-sm">Real US prices from the 7 Dec import. Not live.</span></div></div>
+<div class="xmas"><div class="w"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 14.2 7 17l1.2-5.6L4 7.6 9.6 7z"/></svg><span><b>Christmas tech gifts.</b> <span class="hide">Today's real price drops, checked this morning.</span></span><a href="#home">See gifts →</a></div></div>
+<header>
+ <div class="w hd">
+  <a class="logo" href="#home" aria-label="Compare Empire home">
+   <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="8" width="32" height="30" rx="7" fill="var(--blue)"/><path d="M9 30V18l5 5 4-7 4 7 5-5v12z" fill="#fff"/><path d="M6 11c4-9 18-12 27-6l-2 6C24 7 14 8 6 11z" fill="#c3122f"/><rect x="4" y="9" width="30" height="5" rx="2.5" fill="#fff"/><circle cx="35" cy="5" r="4" fill="#fff"/></svg>
+   <span style="color:var(--ink)">Compare<span>Empire</span></span></a>
+  <label class="sb"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="Search 3,200 phones, TVs, laptops…" aria-label="Search"><kbd>/</kbd></label>
+  <div class="hi">
+   <a class="ic" href="#home" aria-label="Saved"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg></a>
+   <a class="ic" href="#home" aria-label="Account"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></a>
+   <button class="rg" aria-label="Region: United States">🇺🇸 <span>US</span> <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+  </div>
+ </div>
+ <nav class="cats" aria-label="Categories"><div class="w" id="nav"></div></nav>
+</header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+ <div class="hero"><div class="w">
+  <div>
+   <label class="sb msb" style="display:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="Search phones, TVs, laptops…" aria-label="Search"></label>
+   <h1>Same product. Different store. Hundreds less.</h1>
+   <p class="lead">We check <b id="m-st"></b> US stores every morning and line their prices up, cheapest in stock first. No store can pay to rank higher.</p>
+   <label class="sb big"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="What are you buying?" aria-label="What are you buying?"><span class="btn go">Compare prices</span></label>
+   <div class="pop"><span class="mute">Popular:</span><a href="#product">Sony BRAVIA 9</a><a href="#home">iPhone 18 Pro Max</a><a href="#home">MacBook Pro M5</a><a href="#home">AirPods Pro</a><a href="#tvs">OLED TVs</a></div>
+   <div class="proof"><span><i class="dot"></i>Prices checked today, 1:41 AM UTC</span><span><b id="m-pr"></b> products</span><span><b id="m-st2"></b> stores</span></div>
+  </div>
+  <div id="ladder"></div>
+ </div></div>
+ <section><div class="w"><div class="sh"><h2>Shop by category</h2><a class="all" href="#tvs">All categories →</a></div><div class="cg" id="cg"></div></div></section>
+ <section><div class="w"><div class="sh"><h2>Biggest gaps today</h2><p>The same product, at least three stores, sorted by what you save by picking the cheapest.</p><a class="all" href="#tvs">All deals →</a></div><div class="grid" id="deals"></div></div></section>
+ <section><div class="w"><div class="sh"><h2>Today on eBay</h2><span class="ad">Ad</span><p>New, Buy It Now listings from US sellers.</p><a class="all" href="#home">More on eBay →</a></div><div class="rail" id="ebay"></div></div></section>
+ <div id="shelves"></div>
+ <div class="band"><div class="w how">
+  <div><h3>Cheapest in stock, first</h3><p>Every list starts with the lowest price you can actually buy today. Out-of-stock stores sit underneath.</p></div>
+  <div><h3>Real stores, checked daily</h3><p>Prices come from the stores' own pages each morning, in US dollars, before tax. We never convert or guess.</p></div>
+  <div><h3>Ads say Ad</h3><p>eBay and Amazon rows are paid links, marked Ad. They never change the store order or the best price.</p></div>
+ </div></div>
+</div>
+
+<!-- CATEGORY -->
+<div class="view" id="v-tvs"><div class="w">
+ <div class="crumb"><a href="#home">Home</a> / TVs</div>
+ <div class="ch"><h1>TVs: today's prices across US stores</h1><p class="lead" style="margin:0" id="tv-lead"></p></div>
+ <div class="fl" id="fl"></div>
+ <div class="grid" id="tvgrid"></div>
+</div></div>
+
+<!-- PRODUCT -->
+<div class="view" id="v-product"><div class="w">
+ <div class="crumb"><a href="#home">Home</a> / <a href="#tvs">TVs</a> / <span id="p-crumb"></span></div>
+ <div class="pp">
+  <div class="gal"><div class="ph" id="p-img"></div><div class="thumbs" id="p-th"></div><div class="verdict" id="p-verdict"></div></div>
+  <div class="pi">
+   <div class="brand" id="p-brand"></div>
+   <h1 id="p-name"></h1>
+   <div class="tagline" id="p-chips"></div>
+   <div class="buy" id="p-buy"></div>
+   <div class="sh" id="stores" style="margin:22px 0 10px"><h2 id="p-ct"></h2><p>Cheapest in stock first · US$ before tax</p></div>
+   <table class="pt"><thead><tr><th>Store</th><th class="num">Price</th><th class="ck">Checked</th><th class="num"><span class="sr">Link</span></th></tr></thead><tbody id="p-rows"></tbody></table>
+   <div class="verdict pv2" id="p-verdict2"></div><details class="more"><summary>More places to look <span class="mute" style="font-weight:400">· refurbished, used, and stores that don't let us read prices</span></summary><div class="mlist" id="p-more"></div></details>
+   <p class="mute" style="font-size:13px;margin:10px 2px">eBay and Amazon rows are ads and affiliate links: we may earn a commission. They are never counted as a store and never change the order. As an Amazon Associate we earn from qualifying purchases.</p>
+  </div>
+ </div>
+ <div class="cols3">
+   <div class="panel"><h3>Price history</h3><p class="mute" style="margin:0;font-size:14px" id="p-hl"></p><div class="fig"><svg id="chart" role="img" aria-label="Best price over time"></svg></div></div>
+   <div class="panel"><h3>Get told when it drops</h3><p class="mute" style="margin:0 0 10px;font-size:14px">One email when any store goes under your price.</p><form class="news" style="padding:0" onsubmit="event.preventDefault()"><input aria-label="Email" placeholder="you@email.com"><button class="btn go">Alert me</button></form></div>
+   <div class="panel"><h3>Key specs</h3><dl class="specs" id="p-specs"></dl></div>
+ </div>
+ <section><div class="sh"><h2>Similar TVs</h2><a class="all" href="#tvs">All TVs →</a></div><div class="grid" id="p-sim"></div></section>
+ <section class="faq" style="max-width:760px"><h2 style="margin-bottom:8px">Questions</h2><div id="p-faq"></div></section>
+ <div class="bb" id="p-bb"></div>
+</div></div>
+</main>
+
+<div class="band"><div class="w news"><div><h2 style="font-size:20px">The week's real price drops, every Friday</h2><p class="mute" style="margin:4px 0 0">One email. Only prices we checked. Unsubscribe any time.</p></div><form onsubmit="event.preventDefault()"><input aria-label="Email" placeholder="you@email.com"><button class="btn go">Subscribe</button></form></div></div>
+<footer><div class="w cols">
+ <div><b style="color:var(--ink)">Compare Empire</b><p>Tech prices from real US stores, checked every morning. Australia, UK, Canada and Singapore too.</p></div>
+ <div><h4>Shop</h4><a href="#tvs">TVs</a><a href="#home">Phones</a><a href="#home">Laptops</a><a href="#home">Deals</a></div>
+ <div><h4>How it works</h4><a href="#home">How we pick stores</a><a href="#home">Affiliate disclosure</a><a href="#home">List your store</a></div>
+ <div><h4>Company</h4><a href="#home">About</a><a href="#home">Contact</a><a href="#home">Our sites</a></div>
+</div></footer>
+
+<script>
+{
+const D={"meta":{"stores":96,"products":3200,"prices":4287},"cats":[{"k":"tvs","n":"TVs","c":237,"i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_2.jpg?v=1718141966"},{"k":"phones","n":"Phones","c":31,"i":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-model-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786041739689"},{"k":"laptops","n":"Laptops","c":354,"i":"https://cdn.shopify.com/s/files/1/1183/6364/files/ac0b3e61-c8ca-4887-934a-92cd93fa21ab.jpg?v=1773769014"},{"k":"headphones","n":"Headphones","c":509,"i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/assets_Asset_Hierarchy_Consumer_Assets_Accessories_Headphones_Earbuds_2026_WH-1000XX_Product_Images_Black_1000X_THE_COLLEXION_slider_closeup_black-Mid.jpg?v=1779302610"},{"k":"tablets","n":"Tablets","c":77,"i":"https://cdn.shopify.com/s/files/1/1183/6364/files/0dcdde5c-2eb6-4fd4-8e06-8c151f7d1362.jpg?v=1760563749"},{"k":"monitors","n":"Monitors","c":108,"i":"https://content.abt.com/image.php/e1f406b9803cc001fbc14fe6de7fc066?image=/images/products/BDP_Images/lg-gaming-monitor-39GX950B-B-front.jpg&ck=2&width=165&height=150&canvas"},{"k":"coffee-machines","n":"Coffee machines","c":313,"i":"https://cdn.shopify.com/s/files/1/0266/5549/0157/products/lelit-bianca-v3-espresso-machinecomiso-coffee-732802.jpg?v=1722202424"},{"k":"cameras","n":"Cameras","c":602,"i":"https://cdn.shopify.com/s/files/1/0347/0445/7864/files/615CHYijcDL.jpg?v=1778877638"},{"k":"smartwatches","n":"Smartwatches","c":207,"i":"https://cdn.shopify.com/s/files/1/0347/0445/7864/files/616Mak1wJsL.jpg?v=1790196035"},{"k":"lego","n":"LEGO","c":44,"i":"https://cdn.shopify.com/s/files/1/0809/8086/9418/files/72152_boxprod_v39_en-us.png?v=1778940610"},{"k":"soundbars","n":"Soundbars","c":128,"i":"https://content.abt.com/image.php/1abd93f13123889268308b6776b1a151?image=/images/products/BDP_Images/sony-soundbar-HTA9000-top-angled.jpg&ck=2&width=165&height=150&canvas"},{"k":"speakers","n":"Speakers","c":193,"i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/sonos_era_300_-_side_angle_-_black_2.jpg?v=1718141177"},{"k":"desktops","n":"Desktop PCs","c":103,"i":"https://content.abt.com/image.php/917c41e65708d078a84b765d5d89e472?image=/images/products/BDP_Images/apple-desktop-computers-MHQM4LL-A-main-view-of-the-apple-mac-mini-ultracompact-desktop-compute.jpg&ck=2&width=165&height=150&canvas"},{"k":"drones","n":"Drones","c":92,"i":"https://cdn.shopify.com/s/files/1/1267/4771/files/qnj2sgeliz05cu0bktqi.jpg?v=1776453126"},{"k":"robot-vacuums","n":"Robot vacuums","c":73,"i":"https://cdn.shopify.com/s/files/1/1183/6364/files/deb47b87-1ac7-4914-8936-e65409412d23.jpg?v=1786038095"},{"k":"vacuums","n":"Cordless vacuums","c":73,"i":"https://cdn.shopify.com/s/files/1/0711/9342/8243/files/hx2-cd-lifestyle.webp?v=1685046658"},{"k":"cpus","n":"CPUs","c":40,"i":"https://cdn.shopify.com/s/files/1/0408/5792/7834/products/pic-amd_1d9337e7-e164-4b94-aeb8-706f78e52967.png?v=1678218839"},{"k":"routers","n":"Routers","c":11,"i":"https://content.abt.com/image.php/eacf6b8be1f5ede6da31f83f3748fbc7?image=/images/products/BDP_Images/eero-wireless-routers-B09HK6WYMC-front-angled.jpg&ck=2&width=165&height=150&canvas"},{"k":"consoles","n":"Consoles","c":5,"i":"https://assets.nintendo.com/image/upload/f_auto/q_auto/w_960/ncom/My%20Nintendo%20Store/EN-US/Nintendo%20Switch%202/Hardware/128067-nintendo-switch-2-mario-kart-world-bundle-package-front-2000x2000"}],"deals":[{"s":"sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-85","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 Mini LED QLED 4K HDR Google TV (2024) 85\"","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_3.jpg?v=1718141966","r":[["ProjectorScreen.com",4499.99],["Electronics Expo",6498],["ListenUp",6498]],"sp":[["Screen size","85\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-75","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 Mini LED QLED 4K HDR Google TV (2024) 75\"","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_2.jpg?v=1718141966","r":[["Audio Advice",3398],["BrandsMart USA",3399.99],["ProjectorScreen.com",3999.99],["ListenUp",4598],["Electronics Expo",4898]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"lelit-bianca-v3-espresso-machine-stainless","c":"coffee-machines","b":"Lelit","n":"Lelit Bianca V3 Espresso Machine Stainless","i":"https://cdn.shopify.com/s/files/1/0266/5549/0157/products/lelit-bianca-v3-espresso-machinecomiso-coffee-732802.jpg?v=1722202424","r":[["Comiso Coffee",2999.95],["Espresso Outlet",2999.95],["Majesty Coffee",2999.95],["Di Pacci USA",4299]],"sp":[["Type","Manual espresso"]],"v":"Standard"},{"s":"sony-bravia-7-ii-85-true-rgb-4k-google-tv-with-gemini","c":"tvs","b":"Sony","n":"Sony BRAVIA 7 II 85\" True RGB 4K Google TV with Gemini","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_barvia_7_75_85_hero_image-v2_3_2.jpg?v=1718141993","r":[["BrandsMart USA",2699.99],["ProjectorScreen.com",2799.99],["ListenUp",2998],["Electronics Expo",3998]],"sp":[["Screen size","85\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"fujifilm-x100vi-digital-camera","c":"cameras","b":"Fujifilm","n":"Fujifilm X100VI Digital Camera","i":"https://cdn.shopify.com/s/files/1/0650/7423/3398/files/hnwwfc5xy3xamabdadmr.jpg?v=1756995084","r":[["Glazer's Camera",1799.95],["Pro Photo Supply",1799.99],["6th Ave Electronics",2909.95]],"sp":[["Type","Mirrorless / interchangeable"],["Kit","Body only"]],"v":"Standard"},{"s":"sony-k75xr70-bravia-7-75-4k-mini-led-smart-tv","c":"tvs","b":"Sony","n":"Sony K75XR70 BRAVIA 7 75\" 4K Mini-LED Smart TV","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_barvia_7_75_85_hero_image-v2_3.jpg?v=1718141984","r":[["ListenUp",1998],["ProjectorScreen.com",2199.99],["Electronics Expo",3098]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-bravia-8-ii-qd-oled-4k-hdr-google-tv-2025-65","c":"tvs","b":"Sony","n":"Sony BRAVIA 8 II QD-OLED 4K HDR Google TV (2025) 65\"","i":"https://content.abt.com/image.php/4dd52e1e962c7d20788ed357cb541049?image=/images/products/BDP_Images/sony-tv-XR80M2-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",2198],["Audio Advice",2198],["Electronics Expo",3298]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","QD-OLED"]],"v":"Standard"},{"s":"samsung-s85h-oled-4k-smart-tv-77-2026","c":"tvs","b":"Samsung","n":"Samsung S85H OLED 4K Smart TV 77\" (2026)","i":"https://content.abt.com/image.php/04cb864c4c87e3a146242e7d0ba7802d?image=/images/products/BDP_Images/samsung-oled-4k-tv-QN55S85HAEXZA-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1797.99],["ListenUp",1797.99],["BrandsMart USA",1799.99],["Samsung",2799.99]],"sp":[["Screen size","77\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"}],"rows":{"phones":[{"s":"apple-iphone-18-pro","c":"phones","b":"Apple","n":"Apple iPhone 18 Pro","i":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-model-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786041739689","r":[["Apple",1199],["Swiftronics",1249.99],["Expercom",1329]],"sp":[],"v":"256GB"},{"s":"apple-iphone-18-pro-max","c":"phones","b":"Apple","n":"Apple iPhone 18 Pro Max","i":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-model-unselect-gallery-1-202609?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786041739689","r":[["Apple",1299],["Expercom",1299]],"sp":[],"v":"256GB"},{"s":"apple-iphone-17","c":"phones","b":"Apple","n":"Apple iPhone 17","i":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-unselect-gallery-1-202509_GEO_US?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1758739981140","r":[["Apple",929],["Expercom",1029]],"sp":[],"v":"256GB"},{"s":"google-pixel-11-pro","c":"phones","b":"Google","n":"Google Pixel 11 Pro","i":"https://cdn.shopify.com/s/files/1/0708/3566/7238/files/19949836.jpg?v=1791302761","r":[["Google Store",749],["Swiftronics",929.99]],"sp":[],"v":"256GB"},{"s":"apple-iphone-17e","c":"phones","b":"Apple","n":"Apple iPhone 17e","i":"https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-unselect-gallery-1-202603_GEO_US?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1770766619353","r":[["Apple",699],["Expercom",779]],"sp":[],"v":"256GB"},{"s":"google-pixel-11","c":"phones","b":"Google","n":"Google Pixel 11","i":"https://cdn.shopify.com/s/files/1/0708/3566/7238/files/19949840.jpg?v=1791570731","r":[["Google Store",699],["Swiftronics",719.99]],"sp":[],"v":"256GB"},{"s":"google-pixel-10","c":"phones","b":"Google","n":"Google Pixel 10","i":"https://cdn.shopify.com/s/files/1/0708/3566/7238/files/Pixel10Frost.jpg?v=1768593394","r":[["Swiftronics",579.99],["Google Store",799]],"sp":[],"v":"128GB"},{"s":"google-pixel-10a","c":"phones","b":"Google","n":"Google Pixel 10a","i":"https://cdn.shopify.com/s/files/1/0708/3566/7238/files/10aBerry.jpg?v=1772556124","r":[["Swiftronics",459.99],["Google Store",549]],"sp":[],"v":"128GB"}],"tvs":[{"s":"sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-75","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 Mini LED QLED 4K HDR Google TV (2024) 75\"","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_2.jpg?v=1718141966","r":[["Audio Advice",3398],["BrandsMart USA",3399.99],["ProjectorScreen.com",3999.99],["ListenUp",4598],["Electronics Expo",4898]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-bravia-9-ii-65-true-rgb-4k-google-tv-with-gemini","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 II 65\" True RGB 4K Google TV with Gemini","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_1.jpg?v=1718141966","r":[["Audio Advice",2798],["BrandsMart USA",2799.99],["ProjectorScreen.com",2799.99],["Electronics Expo",3598],["ListenUp",3598]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-k77xr80-bravia-8-77-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K77XR80 BRAVIA 8 77\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",2198],["Audio Advice",2198],["BrandsMart USA",2198],["ProjectorScreen.com",2198],["Electronics Expo",2998]],"sp":[["Screen size","77\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k75xr70m2-bravia-7-ii-75-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K75XR70M2 BRAVIA 7 II 75 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/ffc29dd892d3b8ba01aabb94be266754?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K65XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1998],["Audio Advice",1998],["ProjectorScreen.com",1998],["World Wide Stereo",1998],["BrandsMart USA",1999.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k65xr80-bravia-8-65-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K65XR80 BRAVIA 8 65\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1598],["Audio Advice",1598],["ProjectorScreen.com",1598],["World Wide Stereo",1598],["BrandsMart USA",1699.99]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k65xr70m2-bravia-7-ii-65-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K65XR70M2 BRAVIA 7 II 65 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/ffc29dd892d3b8ba01aabb94be266754?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K65XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1498],["Audio Advice",1498],["BrandsMart USA",1498],["ProjectorScreen.com",1498],["World Wide Stereo",1498]],"sp":[["Screen size","65\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k55xr80-bravia-8-55-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K55XR80 BRAVIA 8 55\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1298],["Audio Advice",1298],["BrandsMart USA",1298],["ProjectorScreen.com",1298],["World Wide Stereo",1298]],"sp":[["Screen size","55\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k98xr70m2-bravia-7-ii-98-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K98XR70M2 BRAVIA 7 II 98 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/dad951036963f75213cae342160fc818?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K98XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",8998],["Audio Advice",8998],["BrandsMart USA",8998],["ProjectorScreen.com",8999.99]],"sp":[["Screen size","98\""],["Resolution","4K UHD"]],"v":"Standard"}],"laptops":[{"s":"apple-macbook-air-15-m5-24gb-ram-512gb","c":"laptops","b":"Apple","n":"Apple MacBook Air 15\" (M5) 24GB RAM \u00b7 512GB","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/ac0b3e61-c8ca-4887-934a-92cd93fa21ab.jpg?v=1773769014","r":[["DataVision",1609],["Expercom",1619],["Apple",1699],["Small Dog Electronics",1719.99]],"sp":[["Processor","Apple M5"],["Memory","24GB"],["Storage","512GB"],["Screen","15\""]],"v":"Standard"},{"s":"apple-macbook-air-13-m5-24gb-ram-512gb","c":"laptops","b":"Apple","n":"Apple MacBook Air 13\" (M5) 24GB RAM \u00b7 512GB","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/0dcd946e-ebb1-4925-8acb-5deadb55b98e.jpg?v=1773768848","r":[["DataVision",1424],["Expercom",1429],["Apple",1499],["Small Dog Electronics",1519.99]],"sp":[["Processor","Apple M5"],["Memory","24GB"],["Storage","512GB"],["Screen","13\""]],"v":"Standard"},{"s":"apple-macbook-air-13-m5-16gb-ram-512gb","c":"laptops","b":"Apple","n":"Apple MacBook Air 13\" (M5) 16GB RAM \u00b7 512GB","i":"https://cdn.shopify.com/s/files/1/0044/3911/3762/files/MacBook_Air_13-in_M5_Midnight_PDP_Image_Position_1__en-US.jpg?v=1790969750","r":[["Expercom",1239],["Apple",1299],["Small Dog Electronics",1319.99],["DataVision",1329]],"sp":[["Processor","Apple M5"],["Memory","16GB"],["Storage","512GB"],["Screen","13\""]],"v":"Standard"},{"s":"apple-macbook-pro-16-m5-max-128gb-ram-4tb","c":"laptops","b":"Apple","n":"Apple MacBook Pro 16\" (M5 Max) 128GB RAM \u00b7 4TB","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/c5f6a20f-58ac-42c9-bde3-e75257d40761.jpg?v=1773768848","r":[["DataVision",7504],["Expercom",7699],["Small Dog Electronics",7999.99]],"sp":[["Processor","Apple M5 Max"],["Memory","128GB"],["Storage","4TB"],["Screen","16\""]],"v":"Standard"},{"s":"apple-macbook-pro-16-m5-max-64gb-ram-2tb","c":"laptops","b":"Apple","n":"Apple MacBook Pro 16\" (M5 Max) 64GB RAM \u00b7 2TB","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/87aee4c2-4a0f-4be8-b1a2-8377c6ad46d9.jpg?v=1773768818","r":[["DataVision",5074],["Expercom",5139],["Small Dog Electronics",5399.99]],"sp":[["Processor","Apple M5 Max"],["Memory","64GB"],["Storage","2TB"],["Screen","16\""]],"v":"Standard"},{"s":"apple-macbook-pro-14-m5-max-64gb-ram-2tb","c":"laptops","b":"Apple","n":"Apple MacBook Pro 14\" (M5 Max) 64GB RAM \u00b7 2TB","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/d117b108-de19-4f46-871e-2d826984d3f4.jpg?v=1773769132","r":[["DataVision",4794],["Expercom",4859],["Small Dog Electronics",5099.99]],"sp":[["Processor","Apple M5 Max"],["Memory","64GB"],["Storage","2TB"],["Screen","14\""]],"v":"Standard"},{"s":"apple-macbook-pro-16-m5-max-48gb-ram-2tb","c":"laptops","b":"Apple","n":"Apple MacBook Pro 16\" (M5 Max) 48GB RAM \u00b7 2TB","i":"https://cdn.shopify.com/s/files/1/0044/3911/3762/files/1-SLV-IMG-19249573_m_jpeg_1.jpg?v=1772841917","r":[["Expercom",4759],["Small Dog Electronics",4999.99],["Apple",5399]],"sp":[["Processor","Apple M5 Max"],["Memory","48GB"],["Storage","2TB"],["Screen","16\""]],"v":"Standard"},{"s":"apple-macbook-pro-16-m5-max-36gb-ram-2tb","c":"laptops","b":"Apple","n":"Apple MacBook Pro 16\" (M5 Max) 36GB RAM \u00b7 2TB","i":"https://cdn.shopify.com/s/files/1/0044/3911/3762/files/1-SLV-IMG-19249573_m_jpeg_1.jpg?v=1772841917","r":[["Expercom",4189],["Apple",4399],["Small Dog Electronics",4399.99]],"sp":[["Processor","Apple M5 Max"],["Memory","36GB"],["Storage","2TB"],["Screen","16\""]],"v":"Standard"}],"headphones":[{"s":"sony-1000x-the-collexion-wireless-noise-cancelling-headphones-black","c":"headphones","b":"Sony","n":"Sony 1000X THE COLLEXION Wireless Noise Cancelling Headphones Black","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/assets_Asset_Hierarchy_Consumer_Assets_Accessories_Headphones_Earbuds_2026_WH-1000XX_Product_Images_Black_1000X_THE_COLLEXION_slider_closeup_black-Mid.jpg?v=1779302610","r":[["Audio Advice",548],["Beach Camera",548],["DataVision",548],["Focus Camera",548],["Moon Audio",548],["World Wide Stereo",548],["Audio46",549.99]],"sp":[["Type","Over-ear"],["Noise cancelling","Yes"]],"v":"Standard"},{"s":"sony-wh-1000xm6-wireless-noise-canceling-headphones","c":"headphones","b":"Sony","n":"Sony WH-1000XM6 Wireless Noise Canceling Headphones","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/assets_Asset_Hierarchy_Consumer_Assets_Accessories_Headphones_Earbuds_2025_WH-1000XM6_eComm_Product_Images_Black_01_WH-1000XM6_standard_black.jpg?v=1747333919","r":[["Audio Advice",348],["DataVision",348],["ListenUp",348],["Moon Audio",348],["World Wide Stereo",348],["Swiftronics",369.99]],"sp":[["Type","Over-ear"],["Noise cancelling","Yes"]],"v":"Standard"},{"s":"focal-hadenys-open-back-headphones","c":"headphones","b":"Focal","n":"Focal Hadenys Open-Back Headphones","i":"https://cdn.shopify.com/s/files/1/0065/4432/6771/files/hadenys_angled_5c8768d6-2834-4a3c-bb97-ddca882737e4.png?v=1762467771","r":[["Audio46",599],["Electronics Expo",599],["ListenUp",599],["ProjectorScreen.com",599],["Bloom Audio",749]],"sp":[["Type","Over-ear"]],"v":"Standard"},{"s":"focal-bathys-mg-wireless-headphones-brown","c":"headphones","b":"Focal","n":"Focal Bathys MG Wireless Headphones Brown","i":"https://cdn.shopify.com/s/files/1/1564/1247/files/Bathys_MG_34_Pack_Flam_100_A.jpg?v=1782492263","r":[["Upscale Audio",1199],["Headphones.com",1199],["Audio46",1199],["Abt",1199]],"sp":[["Type","Over-ear"],["Noise cancelling","Yes"]],"v":"Standard"},{"s":"focal-lensys-professional-closed-back-headphones","c":"headphones","b":"Focal","n":"Focal Lensys Professional Closed-Back Headphones","i":"https://cdn.shopify.com/s/files/1/1162/4422/files/focal-lensys-professional-closed-back-headphones-product-type-1224819.jpg?v=1763764737","r":[["Electronics Expo",599],["Vintage King",599],["World Wide Stereo",599],["ListenUp",699]],"sp":[["Type","Over-ear"]],"v":"Standard"},{"s":"apple-airpods-max-2","c":"headphones","b":"Apple","n":"Apple AirPods Max 2","i":"https://cdn.shopify.com/s/files/1/1183/6364/files/9987bdbb-b298-4161-99d1-74fad18e6d37.jpg?v=1773682879","r":[["DataVision",499],["Apple",549],["Expercom",549],["Small Dog Electronics",549.99]],"sp":[["Type","Over-ear"]],"v":"Standard"},{"s":"audio-technica-audio-technica-ath-r70xa-open-back-reference-headphones","c":"headphones","b":"Audio-Technica","n":"Audio-Technica Audio-Technica ATH-R70xa Open-Back Reference Headphones","i":"https://cdn.shopify.com/s/files/1/0658/8848/5479/files/audio-technica-ath-r70xa_473014_1_066f0d63-805d-4170-8d38-ac803a916fff.jpg?v=1787096369","r":[["Audio46",379],["World Wide Stereo",379],["Bloom Audio",379],["Vintage King",379]],"sp":[["Type","Over-ear"]],"v":"Standard"},{"s":"sony-wh-1000xm6-wireless-noise-canceling-headphones-with-qn3-processor","c":"headphones","b":"Sony","n":"Sony WH-1000XM6 Wireless Noise-Canceling Headphones with QN3 Processor","i":"https://cdn.shopify.com/s/files/1/0725/7020/8392/files/899c5fa6-7a68-47ef-a05c-4615b5c5ccd1.jpg?v=1785888600","r":[["TechForLess",337.97],["Focus Camera",348],["Audio46",349.99],["The Source AV",449.99]],"sp":[["Type","Over-ear"],["Noise cancelling","Yes"]],"v":"Standard"}]},"tvs":[{"s":"sony-bravia-9-mini-led-qled-4k-hdr-google-tv-2024-75","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 Mini LED QLED 4K HDR Google TV (2024) 75\"","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_2.jpg?v=1718141966","r":[["Audio Advice",3398],["BrandsMart USA",3399.99],["ProjectorScreen.com",3999.99],["ListenUp",4598],["Electronics Expo",4898]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-bravia-9-ii-65-true-rgb-4k-google-tv-with-gemini","c":"tvs","b":"Sony","n":"Sony BRAVIA 9 II 65\" True RGB 4K Google TV with Gemini","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_9_65_75_85_hero_image_1.jpg?v=1718141966","r":[["Audio Advice",2798],["BrandsMart USA",2799.99],["ProjectorScreen.com",2799.99],["Electronics Expo",3598],["ListenUp",3598]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-k77xr80-bravia-8-77-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K77XR80 BRAVIA 8 77\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",2198],["Audio Advice",2198],["BrandsMart USA",2198],["ProjectorScreen.com",2198],["Electronics Expo",2998]],"sp":[["Screen size","77\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k75xr70m2-bravia-7-ii-75-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K75XR70M2 BRAVIA 7 II 75 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/ffc29dd892d3b8ba01aabb94be266754?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K65XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1998],["Audio Advice",1998],["ProjectorScreen.com",1998],["World Wide Stereo",1998],["BrandsMart USA",1999.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k65xr80-bravia-8-65-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K65XR80 BRAVIA 8 65\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1598],["Audio Advice",1598],["ProjectorScreen.com",1598],["World Wide Stereo",1598],["BrandsMart USA",1699.99]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k65xr70m2-bravia-7-ii-65-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K65XR70M2 BRAVIA 7 II 65 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/ffc29dd892d3b8ba01aabb94be266754?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K65XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1498],["Audio Advice",1498],["BrandsMart USA",1498],["ProjectorScreen.com",1498],["World Wide Stereo",1498]],"sp":[["Screen size","65\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k55xr80-bravia-8-55-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K55XR80 BRAVIA 8 55\" 4K OLED Smart TV","i":"https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1298],["Audio Advice",1298],["BrandsMart USA",1298],["ProjectorScreen.com",1298],["World Wide Stereo",1298]],"sp":[["Screen size","55\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k98xr70m2-bravia-7-ii-98-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K98XR70M2 BRAVIA 7 II 98 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/dad951036963f75213cae342160fc818?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K98XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",8998],["Audio Advice",8998],["BrandsMart USA",8998],["ProjectorScreen.com",8999.99]],"sp":[["Screen size","98\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k75xr90m2-bravia-9-ii-75-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K75XR90M2 BRAVIA 9 II 75 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/f8096acca33018e73e3442530dae71ad?image=/images/products/BDP_Images/sony-tv-K65XR90M2.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",4598],["Audio Advice",4598],["BrandsMart USA",4599.99],["ProjectorScreen.com",4599.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-k65xr90m2-bravia-9-ii-65-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K65XR90M2 BRAVIA 9 II 65 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/f8096acca33018e73e3442530dae71ad?image=/images/products/BDP_Images/sony-tv-K65XR90M2.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",3598],["Audio Advice",3598],["World Wide Stereo",3598],["BrandsMart USA",3599.99]],"sp":[["Screen size","65\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"samsung-lst7d-terrace-partial-sun-neo-qled-4k-tv-55","c":"tvs","b":"Samsung","n":"Samsung LST7D Terrace Partial Sun Neo QLED 4K TV 55\"","i":"https://content.abt.com/image.php/070bca830110fe210a7859dee971e36d?image=/images/products/BDP_Images/samsung-tv-LST7D-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",3497.99],["World Wide Stereo",3497.99],["Audio Advice",3499.99],["BrandsMart USA",3499.99]],"sp":[["Screen size","55\""],["Resolution","4K UHD"],["Panel","QLED"]],"v":"Standard"},{"s":"sony-bravia-7-ii-85-true-rgb-4k-google-tv-with-gemini","c":"tvs","b":"Sony","n":"Sony BRAVIA 7 II 85\" True RGB 4K Google TV with Gemini","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_barvia_7_75_85_hero_image-v2_3_2.jpg?v=1718141993","r":[["BrandsMart USA",2699.99],["ProjectorScreen.com",2799.99],["ListenUp",2998],["Electronics Expo",3998]],"sp":[["Screen size","85\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-85-bravia-5-class-mini-led-4k-hdr-google-tv","c":"tvs","b":"Sony","n":"Sony 85\" BRAVIA 5 Class Mini LED 4K HDR Google TV","i":"https://content.abt.com/image.php/3704bc117654d0b83a947340968ceaac?image=/images/products/BDP_Images/sony-tv-K75XR50-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1798],["Audio Advice",1798],["BrandsMart USA",1798],["Electronics Expo",2398]],"sp":[["Screen size","85\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"samsung-s85h-oled-4k-smart-tv-77-2026","c":"tvs","b":"Samsung","n":"Samsung S85H OLED 4K Smart TV 77\" (2026)","i":"https://content.abt.com/image.php/04cb864c4c87e3a146242e7d0ba7802d?image=/images/products/BDP_Images/samsung-oled-4k-tv-QN55S85HAEXZA-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1797.99],["ListenUp",1797.99],["BrandsMart USA",1799.99],["Samsung",2799.99]],"sp":[["Screen size","77\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"samsung-qn75qn80hafxza-qn80h-75-inch-4k-neoqled-tv","c":"tvs","b":"Samsung","n":"Samsung QN75QN80HAFXZA QN80H 75 Inch 4K NeoQLED TV","i":"https://content.abt.com/image.php/ff9a9144d58f66f0045bba31e1dbe205?image=/images/products/BDP_Images/samsung-tv-qn80h.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1597.99],["BrandsMart USA",1599.99],["Electronics Expo",1999.99],["Samsung",1999.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Neo QLED (Mini LED)"]],"v":"Standard"},{"s":"sony-75-bravia-5-class-mini-led-4k-hdr-google-tv","c":"tvs","b":"Sony","n":"Sony 75\" BRAVIA 5 Class Mini LED 4K HDR Google TV","i":"https://content.abt.com/image.php/3704bc117654d0b83a947340968ceaac?image=/images/products/BDP_Images/sony-tv-K75XR50-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1498],["Audio Advice",1498],["BrandsMart USA",1498],["Electronics Expo",1998]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-bravia-7-ii-65-true-rgb-4k-google-tv-with-gemini","c":"tvs","b":"Sony","n":"Sony BRAVIA 7 II 65\" True RGB 4K Google TV with Gemini","i":"https://cdn.shopify.com/s/files/1/0495/6910/4031/files/a9aa5c91-4fab-4b61-9932-e6774cf1dd62.jpg?v=1779892846","r":[["ListenUp",1498],["Audio Advice",1698],["ProjectorScreen.com",1699.99],["Electronics Expo",2598]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"samsung-r85h-4k-hdr-smart-tv-75-2026","c":"tvs","b":"Samsung","n":"Samsung R85H 4K HDR Smart TV 75\" (2026)","i":"https://content.abt.com/image.php/fec7386a7866131b6fedef8e17dd81ce?image=/images/products/BDP_Images/samsung-tv-MRN75R85HAFXZA.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1497.99],["ListenUp",1497.99],["BrandsMart USA",1499.99],["Samsung",2799.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"sony-65-bravia-5-class-mini-led-4k-hdr-google-tv","c":"tvs","b":"Sony","n":"Sony 65\" BRAVIA 5 Class Mini LED 4K HDR Google TV","i":"https://content.abt.com/image.php/5e1b1329beb2e442205ffd2f7ad1ada1?image=/images/products/BDP_Images/sony-tv-K55XR50-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1298],["Audio Advice",1298],["BrandsMart USA",1298],["Electronics Expo",1498]],"sp":[["Screen size","65\""],["Resolution","4K UHD"],["Panel","Mini LED"]],"v":"Standard"},{"s":"sony-k55xr70m2-bravia-7-ii-55-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K55XR70M2 BRAVIA 7 II 55 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/4b6c94f9a43ec550d2436182f2dbe86f?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K55XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1198],["Audio Advice",1198],["BrandsMart USA",1198],["ProjectorScreen.com",1198]],"sp":[["Screen size","55\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"samsung-s90h-oled-4k-smart-tv-48-2026","c":"tvs","b":"Samsung","n":"Samsung S90H OLED 4K Smart TV 48\" (2026)","i":"https://content.abt.com/image.php/0a83db2a35fba465bec2b125a5b7527d?image=/images/products/BDP_Images/samsung-tv-QN83S90H-image-1.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1197.99],["Beach Camera",1197.99],["ListenUp",1197.99],["BrandsMart USA",1199.99]],"sp":[["Screen size","48\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"sony-k50xr70m2-bravia-7-ii-50-inch-4k-true-rgb-tv","c":"tvs","b":"Sony","n":"Sony K50XR70M2 BRAVIA 7 II 50 Inch 4K True RGB TV","i":"https://content.abt.com/image.php/4b6c94f9a43ec550d2436182f2dbe86f?image=/images/products/BDP_Images/sony-rgb-4k-smart-tv-K55XR70M2-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",1098],["Audio Advice",1098],["BrandsMart USA",1098],["ProjectorScreen.com",1098]],"sp":[["Screen size","50\""],["Resolution","4K UHD"]],"v":"Standard"},{"s":"lg-48-oled48c6pua-4k-smart-tv-2026","c":"tvs","b":"LG","n":"LG 48\" OLED48C6PUA 4K Smart TV 2026","i":"https://content.abt.com/image.php/d6e7456a4b05b5dbf4699b9bc8084e37?image=/images/products/BDP_Images/lg-oled-4k-tv-OLED48C6PUA-front.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",999.99],["LG",999.99],["ListenUp",999.99],["Beach Camera",1199.99]],"sp":[["Screen size","48\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard"},{"s":"samsung-lst9d-terrace-full-sun-neo-qled-4k-tv-75","c":"tvs","b":"Samsung","n":"Samsung LST9D Terrace Full Sun Neo QLED 4K TV 75\"","i":"https://content.abt.com/image.php/0018126ad604673700b8c82bd092971f?image=/images/products/BDP_Images/samsung-tv-LST9D-front-view.jpg&ck=2&width=165&height=150&canvas","r":[["Abt",9997.99],["ListenUp",9997.99],["Audio Advice",9999.99]],"sp":[["Screen size","75\""],["Resolution","4K UHD"],["Panel","Neo QLED (Mini LED)"]],"v":"Standard"}],"product":{"s":"sony-k77xr80-bravia-8-77-4k-oled-smart-tv","c":"tvs","b":"Sony","n":"Sony K77XR80 BRAVIA 8 77\" 4K OLED Smart TV","i":"https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_8_55_65_77_hero_image_3.jpg?v=1718141973","r":[["Abt",2198],["Audio Advice",2198],["BrandsMart USA",2198],["ProjectorScreen.com",2198],["Electronics Expo",2998]],"sp":[["Screen size","77\""],["Resolution","4K UHD"],["Panel","OLED"]],"v":"Standard","im":["https://cdn.shopify.com/s/files/1/0572/3281/8260/files/01-_bravia_8_55_65_77_hero_image_3.jpg?v=1718141973","https://cdn.shopify.com/s/files/1/0802/4332/7234/files/238f62e2-d255-47ed-9830-9b1b87477f1d.jpg?v=1795198426","https://cdn.shopify.com/s/files/1/0688/5693/8670/files/Sony_K_77XR80_sony_bravia_8_77_oled_television_4k_hdr_smart_tv_1.jpg?v=1753815351","https://cdn.shopify.com/s/files/1/0727/2860/9079/files/7_a37841f2-4049-4b6b-9f89-4f8f84267853.jpg?v=1773938182","https://content.abt.com/image.php/e1b1cedf9706be2139643371804c4ef6?image=/images/products/BDP_Images/sony-tv-bravia-8-oled-front-view.jpg&ck=2&width=165&height=150&canvas"],"h":[["2026-10-24",2798],["2026-10-25",2798],["2026-10-26",2498],["2026-10-27",2498],["2026-10-28",2498],["2026-10-29",2498],["2026-10-30",2498],["2026-10-31",2498],["2026-11-01",2498],["2026-11-02",2498],["2026-11-03",2498],["2026-11-04",2498],["2026-11-05",2498],["2026-11-06",2498],["2026-11-07",2498],["2026-11-08",2498],["2026-11-09",2298],["2026-11-10",2298],["2026-11-11",2298],["2026-11-12",2298],["2026-11-13",2298],["2026-11-14",2298],["2026-11-15",2298],["2026-11-16",2198],["2026-11-17",2198],["2026-11-18",2198],["2026-11-19",2198],["2026-11-20",2198],["2026-11-21",2198],["2026-11-22",2198],["2026-11-24",2198],["2026-11-25",2198],["2026-11-26",2198],["2026-11-27",2198],["2026-11-28",2198],["2026-11-29",2198],["2026-12-01",2198],["2026-12-02",2198],["2026-12-03",2198],["2026-12-04",2198],["2026-12-05",2198],["2026-12-06",2198]]},"ebay":[{"t":"NEW DJI Matrice 4TD w/ Battery, DJI RC Plus 2 Enterprise","p":7999.99,"s":0,"i":"https://i.ebayimg.com/images/g/GGsAAeSwP3hqIZYd/s-l225.jpg"},{"t":"Leica Q3 43 Digital Camera (19084) (Black)","p":6990,"s":0,"i":"https://i.ebayimg.com/images/g/x2QAAeSwWrFqwiCl/s-l225.jpg"},{"t":"Canon EOS R1 Mirrorless Camera US Brand New In Box 0 Shutter Count Free Shipping","p":5999.99,"s":0,"i":"https://i.ebayimg.com/images/g/prwAAeSwUo1q0vXU/s-l225.jpg"},{"t":"Fujifilm GFX100RF Mirrorless Digital Camera - Black","p":5099,"s":0,"i":"https://i.ebayimg.com/images/g/EDEAAeSwEqxrEYEP/s-l225.jpg"},{"t":"Nikon Z 9 FX-Format Mirrorless Camera Body (Intenrational Model)","p":4309.95,"s":0,"i":"https://i.ebayimg.com/images/g/i9gAAeSwJZZq~gZI/s-l225.jpg"},{"t":"Sony Alpha a7R VI ILCE-7RM6 Full-Frame Mirrorless Camera Body Only, No Battery","p":3849.99,"s":19.99,"i":"https://i.ebayimg.com/images/g/61cAAeSwIPdq-cQW/s-l225.jpg"}],"ck":{"Abt":"01:34","Audio Advice":"01:35","Beach Camera":"01:36","BrandsMart USA":"01:36","Electronics Expo":"01:37","Hot Rod Cameras":"02:39","LG":"01:39","ListenUp":"01:39","Panasonic":"01:39","ProjectorScreen.com":"01:40","Samsung":"01:41","TechForLess":"01:41","World Wide Stereo":"01:42"}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const usd=(n,dp)=>'$'+(dp===false||Number.isInteger(n)?Math.round(n).toLocaleString('en-US'):n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}));
+const save=p=>p.r.length>1?p.r[p.r.length-1][1]-p.r[0][1]:0;
+const img=(src,alt)=>`<img src="${esc(src)}" alt="${esc(alt||'')}" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'mute',textContent:'Photo'}))">`;
+const short=n=>n.replace(/ Google TV.*$| Smart TV.*$/,'').replace(/\s+\(\d{4}\)/,'');
+const N={tvs:'TVs',phones:'Phones',laptops:'Laptops',headphones:'Headphones'};
+$('m-st').textContent=D.meta.stores;$('m-st2').textContent=D.meta.stores;$('m-pr').textContent=D.meta.products.toLocaleString('en-US');
+$('nav').innerHTML=`<a class="deal" href="#home">Deals</a>`+D.cats.slice(0,12).map(c=>`<a href="#tvs" data-c="${c.k}">${esc(c.n)}</a>`).join('')+`<a href="#home">Stores</a>`;
+
+// ladder hero: the deal with the most stores
+const L=D.deals.find(p=>p.r.length>=5)||D.deals[0];
+const max=L.r[L.r.length-1][1];
+$('ladder').innerHTML=`<div class="lad"><div class="lad-h"><div class="ph">${img(L.i,L.n)}</div><div><p class="kick">Today's price ladder · ${L.r.length} stores</p><h3>${esc(short(L.n))}</h3></div></div>
+<div class="rows">${L.r.map((x,k)=>`<div class="rw${k?'':' best'}"><span>${esc(x[0])}${k?'':' <span class="tag">Best price</span>'}</span><span class="bar"><i style="width:${Math.max(8,x[1]/max*100).toFixed(0)}%"></i></span><span class="m">${usd(x[1])}</span></div>`).join('')}</div>
+<div class="lad-f"><a class="btn go" href="#product">Buy at ${esc(L.r[0][0])}<span class="m hp"> · ${usd(L.r[0][1])}</span></a><a class="btn" href="#product">All ${L.r.length} stores</a></div>
+<p class="save" style="margin:10px 0 0;font-size:14px;font-weight:600">${usd(save(L))} less than ${esc(L.r[L.r.length-1][0])} for the same TV.</p></div>`;
+
+$('cg').innerHTML=D.cats.slice(0,14).map(c=>`<a href="#tvs"><div class="ph">${img(c.i,'')}</div><b>${esc(c.n)}</b><small>${c.c.toLocaleString()} compared</small></a>`).join('');
+
+const card=(p,opt={})=>`<article class="pc"><a class="cmp" href="#product" aria-label="Compare ${esc(p.n)}"></a><div class="ph">${img(p.i,p.n)}</div><h3>${esc(p.n)}</h3>
+<div class="pr"><span class="m">${usd(p.r[0][1])}</span><span class="at">at ${esc(p.r[0][0])}</span></div>
+${save(p)>0?`<div class="gap">Up to ${usd(save(p),false)} less than the other ${p.r.length-1}</div>`:''}
+<div class="lad-mini" title="${p.r.length} stores">${p.r.map(()=>'<i></i>').join('')}</div>
+<div class="ft"><a class="btn go" href="#product">Buy at ${esc(p.r[0][0])}</a><a class="btn sec" href="#product">Compare ${p.r.length}</a></div></article>`;
+$('deals').innerHTML=D.deals.map(p=>card(p)).join('');
+$('ebay').innerHTML=D.ebay.map(e=>`<a class="eb" href="#home"><div class="ph">${img(e.i,'')}</div><p>${esc(e.t)}</p><span><span class="m" style="font-weight:600">${usd(e.p)}</span> <span class="mute">${e.s?'+ '+usd(e.s)+' delivery':'free delivery'}</span></span><span class="ad" style="justify-self:start">Ad · eBay</span></a>`).join('');
+$('shelves').innerHTML=Object.keys(D.rows).map(k=>`<section><div class="w"><div class="sh"><h2>Most compared ${N[k].toLowerCase()}</h2><a class="all" href="#tvs">All ${N[k].toLowerCase()} →</a></div><div class="grid">${D.rows[k].slice(0,4).map(p=>card(p)).join('')}</div></div></section>`).join('');
+
+// category
+const tv=D.tvs;let brand='All',sort='save';
+const brands=['All',...new Set(tv.map(p=>p.b))];
+const sizeOf=p=>parseInt((p.sp.find(s=>s[0]==='Screen size')||[,'0'])[1]);
+$('tv-lead').textContent=`${D.cats.find(c=>c.k==='tvs').c} TVs compared. These ${tv.length} are stocked by the most stores, so the gap is real.`;
+const drawTv=()=>{
+ let L=tv.filter(p=>brand==='All'||p.b===brand);
+ L=[...L].sort(sort==='save'?(a,b)=>save(b)-save(a):sort==='low'?(a,b)=>a.r[0][1]-b.r[0][1]:(a,b)=>sizeOf(b)-sizeOf(a));
+ $('fl').innerHTML=brands.map(b=>`<button class="${b===brand?'on':''}" data-b="${esc(b)}">${esc(b)}</button>`).join('')+`<select id="sort" aria-label="Sort"><option value="save">Biggest saving</option><option value="low">Lowest price</option><option value="size">Biggest screen</option></select>`;
+ $('sort').value=sort;
+ const cards=L.map(p=>card(p));
+ if(cards.length>8)cards.splice(8,0,`<div class="adrow"><div class="sh"><h2>TVs on eBay today</h2><span class="ad">Ad</span><p>New, Buy It Now, US sellers.</p></div><div class="rail">${D.ebay.slice(0,5).map(e=>`<a class="eb" href="#tvs"><div class="ph">${img(e.i,'')}</div><p>${esc(e.t)}</p><span class="m" style="font-weight:600">${usd(e.p)}</span></a>`).join('')}</div></div>`);
+ $('tvgrid').innerHTML=cards.join('')||'<p class="mute">No TVs from this brand today.</p>';
+};
+$('fl').addEventListener('click',e=>{const b=e.target.closest('button');if(b){brand=b.dataset.b;drawTv();}});
+$('fl').addEventListener('change',e=>{if(e.target.id==='sort'){sort=e.target.value;drawTv();}});
+drawTv();
+
+// product
+const P=D.product,best=P.r[0],dear=P.r[P.r.length-1];
+$('p-crumb').textContent=short(P.n);$('p-brand').textContent=P.b;$('p-name').textContent=P.n;
+$('p-img').innerHTML=img(P.im[0]||P.i,P.n);
+$('p-th').innerHTML=P.im.slice(0,5).map((u,k)=>`<button class="ph${k?'':' on'}" data-u="${esc(u)}" aria-label="Photo ${k+1}">${img(u,'')}</button>`).join('');
+$('p-th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('p-img').innerHTML=img(b.dataset.u,P.n);[...$('p-th').children].forEach(x=>x.classList.toggle('on',x===b));});
+$('p-chips').innerHTML=P.sp.map(s=>`<span class="chip">${esc(s[1])}</span>`).join('')+`<span class="chip">${P.r.length} stores in stock</span>`;
+$('p-buy').innerHTML=`<div class="mute" style="font-size:14px">Cheapest in stock today</div>
+<div class="acts"><a class="btn go" href="#stores">Buy at ${esc(best[0])}</a><a class="btn" href="#stores">Compare all ${P.r.length} stores ↓</a></div>
+<div class="m big">${usd(best[1])}</div>
+<div class="who">at <b>${esc(best[0])}</b>${P.r.filter(x=>x[1]===best[1]).length>1?` and ${P.r.filter(x=>x[1]===best[1]).length-1} other stores`:''} · <span class="save" style="font-weight:600">${usd(save(P),false)} less than ${esc(dear[0])}</span></div>`;
+const H=P.h.map(x=>x[1]),lo=Math.min(...H),hi=Math.max(...H),first=P.h[0];
+const vtxt=best[1]<=lo?`Lowest we've seen since ${new Date(first[0]+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}.`:best[1]<H.reduce((a,b)=>a+b,0)/H.length?'Below its usual price.':'About its usual price.';
+$('p-verdict').innerHTML=`<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--save)" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><div><b>${vtxt}</b> <span class="mute">${P.h.length} days of daily checks: high ${usd(hi)}, low ${usd(lo)}.</span> <a href="#chart" style="color:var(--blue);font-weight:600">History →</a></div>`;
+$('p-verdict2').innerHTML=$('p-verdict').innerHTML;$('p-ct').textContent=`Compare ${P.r.length} stores`;
+const ago=k=>D.ck[k]?`Today ${D.ck[k]} UTC`:'Today';
+const paid=[['eBay','New, Buy It Now from US sellers','Search eBay'],['Amazon','Sold by Amazon and marketplace sellers','Check Amazon']];
+$('p-rows').innerHTML=paid.map(x=>`<tr><td><div class="st"><b>${x[0]}</b><span class="ad">Ad</span></div><div class="sub">${x[1]}</div></td><td class="num mute">See price</td><td class="ck mute">Live search</td><td class="num"><a class="lk" href="#stores">link</a></td></tr>`).join('')+
+P.r.map((x,k)=>{const b=x[1]===best[1];return `<tr class="${b?'best':''}"><td><div class="st"><b>${esc(x[0])}</b>${b?'<span class="tag">Best price</span>':''}</div><div class="sub">In stock${b?' · cheapest today':` · <span>+${usd(x[1]-best[1],false)}</span>`}</div></td><td class="num"><span class="m p">${usd(x[1])}</span></td><td class="ck mute">${ago(x[0])}</td><td class="num"><a class="lk" href="#stores">link</a></td></tr>`}).join('');
+$('p-more').innerHTML=[['Refurbished on eBay','Ad'],['Used on eBay','Ad'],['Best Buy','search'],['Walmart','search'],['Target','search'],['Costco','search']].map(x=>`<a href="#stores"><span>${x[0]}</span><span class="${x[1]==='Ad'?'ad':'mute'}">${x[1]==='Ad'?'Ad':'Search ↗'}</span></a>`).join('');
+$('p-hl').textContent=`Best price each day since ${new Date(first[0]+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}. Today ${usd(best[1])}.`;
+$('p-specs').innerHTML=P.sp.map(s=>`<dt>${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('')+`<dt>Brand</dt><dd>${esc(P.b)}</dd>`;
+$('p-sim').innerHTML=D.tvs.filter(p=>p.s!==P.s).slice(0,4).map(p=>card(p)).join('');
+$('p-faq').innerHTML=[[`What is the cheapest price for the ${short(P.n)}?`,`${usd(best[1])} at ${best[0]}, the lowest in-stock price across the ${P.r.length} US stores we checked this morning.`],[`Which stores sell it?`,P.r.map(x=>x[0]).join(', ')+'.'],[`Is now a good time to buy?`,vtxt+` Over ${P.h.length} days its best price ranged from ${usd(lo)} to ${usd(hi)}.`]].map(q=>`<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join('');
+$('p-bb').innerHTML=`<div><div class="m">${usd(best[1])}</div><div class="mute" style="font-size:13px">at ${esc(best[0])} · ${P.r.length} stores</div></div><a class="btn go" href="#stores">Buy at ${esc(best[0])}</a>`;
+const s=$('chart');
+const draw=()=>{const W=s.clientWidth,Ht=s.clientHeight;if(!W)return;const pad={l:W<420?6:56,r:8,t:10,b:22};
+ const y0=Math.min(lo,best[1])*0.97,y1=hi*1.02,x=i=>pad.l+i/(P.h.length-1)*(W-pad.l-pad.r),y=v=>pad.t+(1-(v-y0)/(y1-y0))*(Ht-pad.t-pad.b);
+ const pts=P.h.map((p,i)=>`${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(' ');
+ const tk=[hi,lo].filter((v,i,a)=>a.indexOf(v)===i);
+ s.innerHTML=(W<420?'':tk.map(v=>`<line x1="${pad.l}" x2="${W-pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${pad.l-6}" y="${y(v)+4}" text-anchor="end" font-size="11" fill="var(--mute)" font-family="Geist Mono">${usd(v,false)}</text>`).join(''))+
+ `<polyline points="${pts}" fill="none" stroke="var(--blue)" stroke-width="2"/><circle cx="${x(P.h.length-1)}" cy="${y(P.h[P.h.length-1][1])}" r="4" fill="var(--blue)"/>`+
+ `<text x="${pad.l}" y="${Ht-4}" font-size="11" fill="var(--mute)">${new Date(first[0]+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}</text><text x="${W-pad.r}" y="${Ht-4}" font-size="11" text-anchor="end" fill="var(--mute)">Today</text>`;};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+const route=()=>{const v=(location.hash||'#home').slice(1);const id=['home','tvs','product'].includes(v)?v:(v==='stores'||v==='chart'?'product':'home');
+ document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id==='v-'+id));
+ document.querySelectorAll('.pv a').forEach(a=>a.classList.toggle('on',a.dataset.v===id));
+ document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',id==='tvs'&&a.dataset.c==='tvs'));
+ if(['home','tvs','product'].includes(v))window.scrollTo(0,0);draw();};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
