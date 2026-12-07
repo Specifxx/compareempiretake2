@@ -2904,3 +2904,9 @@ both arms in the server HTML, one `xp` event `c1:<arm>:<stage>`; the exposure is
 the Monday report. The rule fixed now: no verdict before 22 Dec; then p < 0.05 on buy clicks decides, otherwise the button stays.
 This replaces the 14 Dec before/after read of buy_click by kind as the button's verdict (that read stays as a check). The boot script
 also makes Vercel's event queue first, so an event sent on page load is never dropped. `tests/xp.test.ts`.
+
+## 2026-12-07: Two buying guides for the categories visitors click most (owner: more guides on every site)
+
+`/guides/best-graphics-cards-2026` and `/guides/best-laptops-2026`: laptops and graphics cards lead the buy clicks in
+`data/demand.json` and neither had a guide. Both are built from the guide blocks (`by:` on GPU and Memory, `top:`), so every price is
+a store's own; the prose makes no benchmark, release or forecast claim. The monitors and best-time-to-buy guides link them.

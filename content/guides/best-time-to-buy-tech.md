@@ -41,4 +41,4 @@ These are today's real price drops at the stores in your country: below the prod
 
 Every product page on Compare Empire has a price chart going back as far as we have tracked it, and lists every store's price side by side. Before you buy, check two things: is today's price near the bottom of the chart, and is anyone else cheaper today? If both are yes, it's a good time to buy, whatever the calendar says.
 
-For the next big sale, see [how to tell a real Black Friday deal](/guides/black-friday-2026-real-tech-deals).
+For the next big sale, see [how to tell a real Black Friday deal](/guides/black-friday-2026-real-tech-deals). Buying now? See [which laptop to buy](/guides/best-laptops-2026) and [which graphics card to buy](/guides/best-graphics-cards-2026).
