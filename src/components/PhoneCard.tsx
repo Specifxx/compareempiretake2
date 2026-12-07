@@ -9,6 +9,7 @@ import { sized } from "@/lib/image-size";
 import { RETAILERS } from "@/lib/retailers";
 import { storeLink } from "@/lib/store-links";
 import { ExternalIcon } from "./icons";
+import { XpSeen, XpShow } from "./Xp";
 
 /**
  * One product in a grid, drawn like a big comparison site's listing (owner, 2026-11-10): photo on white, name,
@@ -66,6 +67,8 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
           )}
         </div>
         {buy && (
+          <XpShow id="c1" arm="on">
+            <XpSeen id="c1" />
           <a
             href={buy.href}
             target="_blank"
@@ -79,6 +82,7 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
             <span className="truncate">Buy at {buy.name}</span>
             <ExternalIcon className="h-3.5 w-3.5 shrink-0" />
           </a>
+          </XpShow>
         )}
         <div className="relative z-10 -mx-2 -mb-2 mt-1 flex justify-start">
           <CompareToggle slug={p.href} />
