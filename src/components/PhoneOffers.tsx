@@ -84,6 +84,9 @@ export function PhoneOffers({
     return [...new Set([...fromColour, ...phone.images])].slice(0, 6);
   }, [colour, shown, phone.images]);
   const best = rows[0]?.best;
+  // The verdict's own button and the phone buy bar: the cheapest store, only while it has stock.
+  const topBuy = best?.inStock ? best : undefined;
+  const sharing = topBuy ? rows.filter((r) => r.best.inStock && r.best.price === topBuy.price).length : 0;
   const top = rows.length > 1 ? Math.max(...rows.map((r) => r.best.price)) : undefined;
 
   // Word of mouth: the message names the real gap between two stores, in-stock outright prices only.
@@ -114,15 +117,36 @@ export function PhoneOffers({
       <div className="min-w-0">
         <div className="text-sm font-semibold text-brand">{phone.brand}</div>
         <h1 className="mt-1 font-display text-3xl font-bold tracking-tight sm:text-4xl">{phone.model}</h1>
-        <div className="mt-4 flex flex-col gap-3">
-          <div className="flex flex-wrap items-end gap-x-5 gap-y-3">
-          <div className="shrink-0">
+        {/* The verdict (owner picked the redesign, 2026-12-07): the price, who has it, and one button straight to that store. The
+            eBay button stays beside it as the paid link it is. */}
+        <div className="verdict mt-4 flex flex-col gap-3 rounded-xl border border-ink/70 bg-bg-card p-4 sm:p-5">
+          <div>
             <div className="text-xs text-ink-mute">Lowest price{vLabel ? ` · ${vLabel}` : ""} · {rows.length} {rows.length === 1 ? "store" : "stores"} compared</div>
-            <div className="price text-4xl">{$(variant.bestPrice)}</div>
+            <div className="flex flex-wrap items-baseline gap-x-3">
+              <span className="price text-4xl sm:text-[2.75rem]">{$(variant.bestPrice)}</span>
+              {topBuy && <span className="text-sm text-ink-soft">at {RETAILERS[topBuy.retailer].name}</span>}
+            </div>
             {top && top > variant.bestPrice && (
               <div className="mt-1 text-xs font-semibold text-save">Save {$((top - variant.bestPrice))} vs dearest store</div>
             )}
+            {topBuy && sharing > 1 && <div className="mt-1 text-xs text-ink-mute">{sharing} stores share this price</div>}
           </div>
+          <div className="flex flex-wrap items-start gap-x-3 gap-y-2">
+          {topBuy && (
+            <a
+              href={storeLink(topBuy.url, "top").href}
+              target="_blank"
+              rel={storeLink(topBuy.url, "top").rel}
+              data-buy={topBuy.retailer}
+              data-buy-product={href}
+              data-buy-price={topBuy.price}
+              data-buy-kind="top-store"
+              className="btn-primary min-h-[3rem] flex-1 px-5 text-base sm:flex-none"
+            >
+              Go to {RETAILERS[topBuy.retailer].name}
+              <ExternalIcon className="h-4 w-4" />
+            </a>
+          )}
           <div className="flex flex-col gap-1.5">
           <a
             href={phone.ebay?.url ?? ebaySearch(mq, { condition: "new", customid: `p-${phone.category}-${phone.slug}-top`, phones: phone.category === "phones", region })}
@@ -131,7 +155,7 @@ export function PhoneOffers({
             data-buy="ebay"
             data-buy-product={href}
             data-buy-kind="ebay-top"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-brand-ink shadow-sm transition hover:opacity-90"
+            className={topBuy ? "btn-ghost min-h-[3rem] shrink-0" : "inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-brand-ink shadow-sm transition hover:opacity-90"}
           >
             <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#E53238] ring-1 ring-white/70" />
             {phone.ebay ? <>Buy on eBay {$(phone.ebay.price)}</> : "Check eBay"}
@@ -294,6 +318,29 @@ export function PhoneOffers({
           <div className="card p-5">{chart[variant.id]}</div>
         </div>
       </div>
+      {/* The phone buy bar (2026-12-07): the price and the cheapest store stay in reach while the table scrolls. `data-buybar`
+          tells the bottom nav and the ad dock to step aside. Under lg only; the desktop has the verdict beside the photo. */}
+      {topBuy && (
+        <div data-buybar="" className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-2.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.625rem + env(safe-area-inset-bottom))" }}>
+          <div className="min-w-0 flex-1">
+            <div className="price text-xl leading-tight">{$(topBuy.price)}</div>
+            <div className="truncate text-xs text-ink-mute">{RETAILERS[topBuy.retailer].name} · cheapest of {rows.length}</div>
+          </div>
+          <a
+            href={storeLink(topBuy.url, "buybar").href}
+            target="_blank"
+            rel={storeLink(topBuy.url, "buybar").rel}
+            data-buy={topBuy.retailer}
+            data-buy-product={href}
+            data-buy-price={topBuy.price}
+            data-buy-kind="buybar"
+            className="btn-primary min-h-[2.75rem] shrink-0 px-5"
+          >
+            Go to store
+            <ExternalIcon className="h-4 w-4" />
+          </a>
+        </div>
+      )}
     </div>
   );
 }

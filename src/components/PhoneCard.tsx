@@ -6,15 +6,21 @@ import { SaveButton } from "./SaveButton";
 import { money } from "@/lib/region";
 import { Currency } from "./RegionTag";
 import { sized } from "@/lib/image-size";
+import { RETAILERS } from "@/lib/retailers";
+import { storeLink } from "@/lib/store-links";
+import { ExternalIcon } from "./icons";
 
 /**
  * One product in a grid, drawn like a big comparison site's listing (owner, 2026-11-10): photo on white, name,
  * the lowest price and how many stores it was compared across. A click opens the product page (no quick view).
+ * Since 2026-12-07 (owner picked the redesign) the card also carries "Buy at <store>": the cheapest in-stock store's own
+ * listing, one click from any grid. The card is an article with a stretched link, so the button is a real link of its own.
  */
 export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority?: boolean; showCategory?: boolean }) {
   const pct = p.saving > 0 ? Math.round((p.saving / (p.bestPrice + p.saving)) * 100) : 0;
+  const buy = p.buy && RETAILERS[p.buy.r] ? { ...storeLink(p.buy.u, "card"), id: p.buy.r, name: RETAILERS[p.buy.r].name } : null;
   return (
-    <Link href={p.href} prefetch={false} className="card tile-hover group relative flex flex-col overflow-hidden">
+    <article className="card tile-hover group relative flex flex-col overflow-hidden">
       <div className="img-tile pc-plate relative aspect-[4/3.4] border-b border-line/60">
         {p.image ? (
           <img src={sized(p.image, 220)} alt={p.name} loading={priority ? "eager" : "lazy"} className="product-img absolute inset-0 h-full w-full object-contain p-5" />
@@ -29,11 +35,13 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
             {pct >= 5 ? <span className="pc-badge rounded-[6px] bg-save px-1.5 py-0.5 text-[11px] font-bold text-bg-card">−{pct}%</span> : <span className="pc-badge rounded-[6px] bg-ink px-1.5 py-0.5 text-[11px] font-semibold text-bg-card">Lowest price yet</span>}
           </div>
         )}
-        <SaveButton slug={p.href} className="absolute right-2 top-2" />
+        <SaveButton slug={p.href} className="absolute right-2 top-2 z-10" />
       </div>
       <div className="flex flex-1 flex-col p-3.5">
         <h3 className="line-clamp-2 text-[15px] font-semibold leading-snug group-hover:text-brand group-hover:underline">
-          {p.brand && !p.model.toLowerCase().startsWith(p.brand.toLowerCase()) ? `${p.brand} ` : ""}{p.model}
+          <Link href={p.href} prefetch={false} className="after:absolute after:inset-0 after:content-['']">
+            {p.brand && !p.model.toLowerCase().startsWith(p.brand.toLowerCase()) ? `${p.brand} ` : ""}{p.model}
+          </Link>
         </h3>
         <div className="mt-0.5 line-clamp-1 text-xs text-ink-mute">
           {showCategory && <>{categoryById(p.category)?.name} · </>}
@@ -49,7 +57,7 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
           </div>
           {/* Two quiet lines, one colour (2026-11-27): how many stores, and eBay's price labelled as eBay's. */}
           <div className="mt-1.5 text-xs text-ink-mute">
-            {p.retailerCount} {p.retailerCount === 1 ? "store" : "stores"} compared
+            {p.retailerCount} {p.retailerCount === 1 ? "store" : "stores"} compared{p.saving > 0 && pct < 5 ? ` · save ${money(p.saving, p.region)}` : ""}
           </div>
           {p.ebayPrice !== undefined && (
             <div className="mt-0.5 flex items-baseline gap-1 text-xs text-ink-mute">
@@ -57,10 +65,25 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
             </div>
           )}
         </div>
-        <div className="-mx-2 -mb-2 mt-1 flex justify-start">
+        {buy && (
+          <a
+            href={buy.href}
+            target="_blank"
+            rel={buy.rel}
+            data-buy={buy.id}
+            data-buy-product={p.href}
+            data-buy-price={p.bestPrice}
+            data-buy-kind="card"
+            className="btn-primary relative z-10 mt-3 min-h-[2.375rem] w-full gap-1.5 px-2.5 py-2 text-[13px]"
+          >
+            <span className="truncate">Buy at {buy.name}</span>
+            <ExternalIcon className="h-3.5 w-3.5 shrink-0" />
+          </a>
+        )}
+        <div className="relative z-10 -mx-2 -mb-2 mt-1 flex justify-start">
           <CompareToggle slug={p.href} />
         </div>
       </div>
-    </Link>
+    </article>
   );
 }
