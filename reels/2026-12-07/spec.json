@@ -1,0 +1,133 @@
+{
+ "account": "empire",
+ "day": "2026-12-07",
+ "format": "gifts",
+ "lookKey": "paper.0|stack|columns|ticket",
+ "look": {
+  "skin": "paper",
+  "palette": 0,
+  "cover": "stack",
+  "chart": "columns",
+  "scene": "ticket",
+  "chartScene": false,
+  "tilt": 6,
+  "shape": 1,
+  "key": "paper.0|stack|columns|ticket"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#f4efe6",
+  "ink": "#16140f",
+  "soft": "#5d574b",
+  "line": "#d8cfbf",
+  "card": "#fffaf1",
+  "hi": "#d43a2f"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "7 Dec 2026",
+ "seed": 63930,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#ff4f86",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "figurecompare.com",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "figure",
+   "name": "FigureCompare",
+   "topic": "Anime figures",
+   "host": "figurecompare.com",
+   "accent": "#ff4f86",
+   "feed": "https://raw.githubusercontent.com/Specifxx/figurecompare/main/data/family/family-feed.json",
+   "tags": "#animefigures #nendoroid #figma #figurecollection",
+   "thing": "Same figure."
+  },
+  "region": "CA",
+  "items": [
+   {
+    "title": "Pop Mart Zsiga Take It Slow Series Figures",
+    "cents": 1000,
+    "refCents": 2499,
+    "currency": "CAD",
+    "store": "Springer",
+    "savingPct": 60,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0063/4971/7559/files/Untitled_b99ec859-8923-42c5-848d-e90497e01b01.png?v=1763763686&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "POP UP PARADE My Hero Academia - Tomura Shigaraki",
+    "cents": 3000,
+    "refCents": 6999,
+    "currency": "CAD",
+    "store": "Torchlight Games and Hobbies",
+    "savingPct": 57,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0440/6493/1998/products/961aceba059c88956cf782cf04e18bed-510x680-1.jpg?v=1688622375&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "POP UP PARADE Love&Producer - Qiluo Zhou",
+    "cents": 3000,
+    "refCents": 6900,
+    "currency": "CAD",
+    "store": "Torchlight Games and Hobbies",
+    "savingPct": 57,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0015/3849/0415/files/e756500c200c5db2100d80e9fe7f691d.jpg?v=1734129482&width=600",
+    "refLabel": "dearest store",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under C$70",
+  "head": "Anime figures gifts",
+  "sub": "3 in-stock Anime figures gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "CAD",
+   "items": [
+    {
+     "label": "Pop Mart Zsiga ",
+     "value": 1000,
+     "ref": 2499,
+     "pct": 60
+    },
+    {
+     "label": "POP UP PARADE M",
+     "value": 3000,
+     "ref": 6999,
+     "pct": 57
+    },
+    {
+     "label": "POP UP PARADE L",
+     "value": 3000,
+     "ref": 6900,
+     "pct": 57
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Pop Mart Zsiga Take It Slow Series Figures: C$10 at Springer (dearest store C$24.99)",
+   "2. POP UP PARADE My Hero Academia - Tomura Shigaraki: C$30 at Torchlight Games and Hobbies (dearest store C$69.99)",
+   "3. POP UP PARADE Love&Producer - Qiluo Zhou: C$30 at Torchlight Games and Hobbies (dearest store C$69)"
+  ],
+  "basis": "CA store prices",
+  "host": "figurecompare.com",
+  "tags": "#animefigures #nendoroid #figma #figurecollection"
+ },
+ "endHead": "FigureCompare",
+ "endLine": "figurecompare.com: every store, compared daily.",
+ "fine": "CA store prices, 7 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
