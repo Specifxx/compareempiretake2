@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-06T22:22:32.402Z",
+ "scrapedAt": "2026-12-08T04:05:42.109Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -68,7 +68,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-macbook-air-13-inch-with-m5-chip-1tb-24gb-silver",
    "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748041-Product-0-I-639081654719346408.jpg?v=1790763185",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -88,7 +88,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-macbook-air-13-inch-with-m5-chip-1tb-24gb-starlight",
    "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/511614-Product-0-I-639081645603092548.jpg?v=1790763064",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -637,7 +637,6 @@
    "title": "Apple MacBook Pro 16-inch with M5 Max Chip, 2TB/48GB (Silver)",
    "url": "https://www.jbhifi.com.au/products/apple-macbook-pro-16-inch-with-m5-max-chip-2tb-48gb-silver",
    "price": 7247,
-   "wasPrice": 7796,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/452763-Product-0-I-639081764489575737.jpg?v=1790762982",
    "inStock": true,
    "brand": "Apple"
@@ -648,7 +647,6 @@
    "title": "Apple MacBook Pro 16-inch with M5 Max Chip, 2TB/48GB (Space Black)",
    "url": "https://www.jbhifi.com.au/products/apple-macbook-pro-16-inch-with-m5-max-chip-2tb-48gb-space-black",
    "price": 7247,
-   "wasPrice": 7796,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/315022-Product-0-I-639081687603634979.jpg?v=1790763024",
    "inStock": true,
    "brand": "Apple"
@@ -672,6 +670,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/673380-Product-0-I-639081688202933806.jpg?v=1790762985",
    "inStock": true,
    "brand": "Apple"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "807671",
+   "title": "ASUS CX14 14\" Full HD Chromebook (Intel N50)[4GB/128GB]",
+   "url": "https://www.jbhifi.com.au/products/asus-cx14-14-full-hd-chromebook-intel-n504gb-128gb",
+   "price": 529,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807671-Product-0-I-639149179202374909.jpg?v=1779321188",
+   "inStock": true,
+   "brand": "Asus"
   },
   {
    "retailer": "jbhifi",
@@ -990,7 +998,7 @@
    "url": "https://www.jbhifi.com.au/products/asus-zenbook-14-14-3k-oled-touch-laptop-pink-intel-core-ultra-7-355512gb-16gb",
    "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918220-Product-0-I-639298842603404728.jpg?v=1794287526",
-   "inStock": false,
+   "inStock": true,
    "brand": "Asus"
   },
   {
@@ -1011,6 +1019,16 @@
    "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906684-Product-0-I-639297966002863853.jpg?v=1794200063",
    "inStock": false,
+   "brand": "Asus"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "791838",
+   "title": "ASUS Zenbook A14 14\" OLED Copilot+ AI PC Laptop (Snapdragon X Plus)[512GB/16GB]",
+   "url": "https://www.jbhifi.com.au/products/asus-zenbook-a14-14-oled-copilot-ai-pc-laptop-snapdragon-x-plus512gb-16gb",
+   "price": 1999,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791838-Product-0-I-639144095401765313.jpg?v=1778812808",
+   "inStock": true,
    "brand": "Asus"
   },
   {
@@ -1110,6 +1128,16 @@
    "url": "https://www.jbhifi.com.au/products/dell-15-dc15250-15-6-fhd-laptop-intel-core-i7-1355u512gb-16gb",
    "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/916285-Product-0-I-639274543803221910.jpg?v=1791857659",
+   "inStock": true,
+   "brand": "Dell"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "832091",
+   "title": "Dell 15 DC15250 15.6\" Full HD Laptop (Intel Core i7)[512GB]",
+   "url": "https://www.jbhifi.com.au/products/dell-15-dc15250-15-6-full-hd-laptop-intel-core-i7512gb",
+   "price": 1699,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/832091-Product-0-I-639144207001976735.jpg?v=1779169345",
    "inStock": true,
    "brand": "Dell"
   },
@@ -1789,6 +1817,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "816938",
+   "title": "Lenovo 14\" OLED Touchscreen Chromebook Plus Laptop With Gemini (256GB/16GB)",
+   "url": "https://www.jbhifi.com.au/products/lenovo-14-oled-touchscreen-chromebook-plus-laptop-with-gemini-256gb-16gb",
+   "price": 1399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816938-Product-0-I-639143992805846211.jpg?v=1778802493",
+   "inStock": true,
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "907074",
    "title": "Lenovo 15M8910 15.3\" WUXGA Chromebook (MTK-540)[128GB/4GB]",
    "url": "https://www.jbhifi.com.au/products/lenovo-15m8910-15-3-wuxga-chromebook-mtk-540128gb-4gb",
@@ -2025,16 +2063,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "797403",
-   "title": "Lenovo IdeaPad Slim 3i 14\" WUXGA Laptop (Intel Core i5)[512GB/8GB]",
-   "url": "https://www.jbhifi.com.au/products/lenovo-ideapad-slim-3i-14-wuxga-laptop-intel-core-i5512gb-8gb",
-   "price": 1299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/797403-Product-0-I-639143995202848656.jpg?v=1778802791",
-   "inStock": true,
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "805513",
    "title": "Lenovo IdeaPad Slim 3x 15.3\" 2K Copilot+ AI PC Laptop (Snapdragon X)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/lenovo-ideapad-slim-3x-15-3-2k-copilot-ai-pc-laptop-snapdragon-x512gb-16gb",
@@ -2090,7 +2118,7 @@
    "url": "https://www.jbhifi.com.au/products/lenovo-ideapad-slim-5i-ultra-14-oled-ai-pc-notebook-intel-core-5256gb-8gb-dreamy-violet",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920593-Product-0-I-639306377406062505.jpg?v=1795041006",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -2100,7 +2128,7 @@
    "url": "https://www.jbhifi.com.au/products/lenovo-ideapad-slim-5i-ultra-14-oled-ai-pc-notebook-intel-core-5512gb-16gb-chill-blue",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920596-Product-0-I-639306411604912280.jpg?v=1795044424",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -2185,16 +2213,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "899165",
-   "title": "Lenovo Legion 7 Pro 16\" WQXGA 240Hz Gaming Laptop (Intel Core Ultra 9 - 290HX)[GeForce RTX 5090]",
-   "url": "https://www.jbhifi.com.au/products/lenovo-legion-7-pro-16-wqxga-240hz-gaming-laptop-intel-core-ultra-9-290hxgeforce-rtx-5090",
-   "price": 7999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899165-Product-0-I-639197622620244378.jpg?v=1784165526",
-   "inStock": false,
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "840468",
    "title": "Lenovo Legion 9i 18\" WQUXGA 240Hz Gaming Laptop (Intel Core Ultra 9-275HX)[GeForce RTX 5090]",
    "url": "https://www.jbhifi.com.au/products/lenovo-legion-9i-18-wquxga-240hz-gaming-laptop-intel-core-ultra-9-275hxgeforce-rtx-5090",
@@ -2260,7 +2278,18 @@
    "url": "https://www.jbhifi.com.au/products/lenovo-loq-15-6-fhd-144hz-gaming-laptop-intel-core-i7geforce-rtx-4050",
    "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/722247-Product-0-I-638478722475692468.jpg?v=1791174810",
-   "inStock": false,
+   "inStock": true,
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "899170",
+   "title": "Lenovo LOQ 15.6\" Full HD 144Hz Gaming Laptop (AMD Ryzen 7-170)[GeForce RTX 4050]",
+   "url": "https://www.jbhifi.com.au/products/lenovo-loq-15-6-full-hd-144hz-gaming-laptop-amd-ryzen-7-170geforce-rtx-4050",
+   "price": 1699,
+   "wasPrice": 1899,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899170-Product-0-I-639165804007286484.jpg?v=1780983665",
+   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -2370,16 +2399,6 @@
    "url": "https://www.jbhifi.com.au/products/lenovo-yoga-pro-9-15-3-wqxga-oled-touch-laptop-nvidia-rtx-spark-n1x-20-core1tb-64gb",
    "price": 7999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918162-Product-0-I-639271212004368077.jpg?v=1791524471",
-   "inStock": true,
-   "brand": "Lenovo - Yoga"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "888302",
-   "title": "Lenovo Yoga S7 14\" WUXGA OLED Copilot+ AI PC Laptop (Intel Core Ultra 7 - 256V)[1TB/16GB]",
-   "url": "https://www.jbhifi.com.au/products/lenovo-yoga-s7-14-wuxga-oled-copilot-ai-pc-laptop-intel-core-ultra-7-256v1tb-16gb",
-   "price": 2299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888302-Product-0-I-639122416803176092.jpg?v=1776645246",
    "inStock": true,
    "brand": "Lenovo - Yoga"
   },

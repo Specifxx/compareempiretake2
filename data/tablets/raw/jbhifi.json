@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-06T22:33:34.077Z",
+ "scrapedAt": "2026-12-08T04:17:54.835Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -178,7 +178,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-512gb-wi-fi-pink",
    "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803406-Product-0-I-638767396225756030.jpg?v=1741143123",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -457,7 +457,7 @@
    "price": 1199,
    "wasPrice": 1449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807681-Product-0-I-639080821988598392.jpg?v=1772485446",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -644,7 +644,7 @@
    "price": 1299,
    "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807695-Product-0-I-639080837409380147.jpg?v=1772487006",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -677,7 +677,7 @@
    "price": 1549,
    "wasPrice": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807727-Product-0-I-639080830805574486.jpg?v=1772486345",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -688,7 +688,7 @@
    "price": 1549,
    "wasPrice": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748024-Product-0-I-639080835604239046.jpg?v=1791174802",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1757,16 +1757,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10105221",
-   "title": "Laser 10.1 Inch Android 15 Tablet 64GB Wi-Fi 6 (Blue)",
-   "url": "https://www.jbhifi.com.au/products/laser-10-1-inch-android-15-tablet-64gb-wi-fi-6-blue",
-   "price": 149,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/9fc2f20b4b564179aa7a629b014dc7d3.jpg?v=1795049412",
-   "inStock": true,
-   "brand": "Laser"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "10107769",
    "title": "Laser 13-inch Android 16 Tablet with Wi-Fi and 128GB",
    "url": "https://www.jbhifi.com.au/products/laser-13-inch-android-16-tablet-with-wi-fi-and-128gb",
@@ -1830,7 +1820,8 @@
    "sku": "899162",
    "title": "Lenovo Legion Tab 8.8\" 2.5K Qualcomm Snapdragon 256GB Android Tablet (Glacier White)",
    "url": "https://www.jbhifi.com.au/products/lenovo-legion-tab-8-8-2-5k-qualcomm-snapdragon-256gb-android-tablet-glacier-white",
-   "price": 999,
+   "price": 699,
+   "wasPrice": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899162-Product-0-I-639152693405451940.jpg?v=1779673397",
    "inStock": true,
    "brand": "Lenovo"
@@ -2124,7 +2115,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-128gb-grey",
    "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804639-Product-0-I-638791488034646082.jpg?v=1743552072",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung"
   },
   {
@@ -2281,7 +2272,7 @@
    "price": 1549,
    "wasPrice": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831598-Product-0-I-638922939608017939.jpg?v=1756697225",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung"
   },
   {
