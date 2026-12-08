@@ -1,0 +1,134 @@
+{
+ "account": "rift",
+ "day": "2026-12-08",
+ "format": "gifts",
+ "lookKey": "paper.0|frame|columns|plate",
+ "look": {
+  "skin": "paper",
+  "palette": 0,
+  "cover": "frame",
+  "chart": "columns",
+  "scene": "plate",
+  "chartScene": true,
+  "tilt": -6,
+  "shape": 2,
+  "key": "paper.0|frame|columns|plate"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#f4efe6",
+  "ink": "#16140f",
+  "soft": "#5d574b",
+  "line": "#d8cfbf",
+  "card": "#fffaf1",
+  "hi": "#2457e0"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "8 Dec 2026",
+ "seed": 67532,
+ "brand": {
+  "name": "TCG Prices",
+  "color": "#2457e0",
+  "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\">\n<title>TCG Prices</title>\n<g transform=\"translate(32 32) scale(.96) translate(-32 -28.5)\">\n<rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(-22 32 60)\"/><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(22 32 60)\"/><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"6\" stroke-linejoin=\"round\" transform=\"rotate(0 32 60)\"/>\n<g transform=\"rotate(-22 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#ef4a2e\" stroke=\"#16141a\" stroke-width=\"2.8\"/></g>\n<g transform=\"rotate(22 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#ffc928\" stroke=\"#16141a\" stroke-width=\"2.8\"/></g>\n<g transform=\"rotate(0 32 60)\"><rect x=\"21\" y=\"9\" width=\"22\" height=\"34\" rx=\"3.5\" fill=\"#2f66f0\" stroke=\"#16141a\" stroke-width=\"2.8\"/><rect x=\"25\" y=\"13\" width=\"14\" height=\"14\" rx=\"1.4\" fill=\"#fff\" stroke=\"#16141a\" stroke-width=\"1.8\"/>\n<g transform=\"rotate(45 32 20)\"><path d=\"M26.6 20 29.8 16.7H37V23.3H29.8Z\" fill=\"#2f66f0\" stroke=\"#16141a\" stroke-width=\"1.3\" stroke-linejoin=\"round\"/>\n<circle cx=\"30\" cy=\"20\" r=\"1.1\" fill=\"#fff\"/></g>\n<path d=\"M25.5 32.5h13M25.5 37h8\" stroke=\"#fff\" stroke-width=\"2.4\" stroke-linecap=\"round\"/></g>\n</g>\n</svg>",
+  "hat": true
+ },
+ "host": "tcgprices.app",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "rift",
+   "name": "RiftCompare",
+   "topic": "Riftbound",
+   "host": "riftcompare.com",
+   "accent": "#1ea65c",
+   "feed": "https://raw.githubusercontent.com/Specifxx/TCGEmpire/main/data/public/family/family-feed.json",
+   "tags": "#riftbound #riftboundtcg #leagueoflegends #tcgdeals",
+   "fine": "RiftCompare is fan-made and isn't endorsed by Riot Games."
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Riftbound Unleashed Champion Deck (Vi)",
+    "cents": 999,
+    "refCents": 1999,
+    "currency": "USD",
+    "store": "Mystic TCG",
+    "savingPct": 50,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0578/3247/2765/files/R-CD6.png?v=1779731923",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Riftbound Origins Booster Pack",
+    "cents": 500,
+    "refCents": 952,
+    "currency": "USD",
+    "store": "DK's Cards",
+    "savingPct": 47,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/1023/1857/1813/files/635366-disc-16e15917-sf8d860ef7d-u1000.jpg?v=1795654455",
+    "refLabel": "median store price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Riftbound Spirit Forged Champion Deck (Fiora)",
+    "cents": 1999,
+    "refCents": 3499,
+    "currency": "USD",
+    "store": "Gator's Card Den",
+    "savingPct": 43,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0714/4774/0450/files/SpiritforgedFioraDeck.png?v=1770924232",
+    "refLabel": "median store price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under $50",
+  "head": "Riftbound gifts",
+  "sub": "3 in-stock Riftbound gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Riftbound Unlea",
+     "value": 999,
+     "ref": 1999,
+     "pct": 50
+    },
+    {
+     "label": "Riftbound Origi",
+     "value": 500,
+     "ref": 952,
+     "pct": 47
+    },
+    {
+     "label": "Riftbound Spiri",
+     "value": 1999,
+     "ref": 3499,
+     "pct": 43
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Riftbound Unleashed Champion Deck (Vi): $9.99 at Mystic TCG (median store price $19.99)",
+   "2. Riftbound Origins Booster Pack: $5 at DK's Cards (median store price $9.52)",
+   "3. Riftbound Spirit Forged Champion Deck (Fiora): $19.99 at Gator's Card Den (median store price $34.99)"
+  ],
+  "basis": "US store prices",
+  "host": "tcgprices.app",
+  "tags": "#riftbound #riftboundtcg #leagueoflegends #tcgdeals",
+  "fine": "RiftCompare is fan-made and isn't endorsed by Riot Games."
+ },
+ "endHead": "Every store. One list.",
+ "endLine": "Pokémon, Magic, One Piece, Riftbound and more: the cheapest store, checked every day.",
+ "fine": "US store prices, 8 Dec 2026, before shipping. Prices change. RiftCompare is fan-made and isn't endorsed by Riot Games.",
+ "coverAt": 1.9
+}
