@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:42:42.405Z",
+ "scrapedAt": "2026-12-08T06:56:32.273Z",
  "offers": [
   {
    "retailer": "us-worldwidestereo",
@@ -363,7 +363,7 @@
    "url": "https://www.worldwidestereo.com/products/bowers-wilkins-zepplin-pro-edition-wireless-speaker-space-grey",
    "price": 899,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_0d73267b-1f3f-46a0-b45d-8e5e7f39d855.jpg?v=1757699451",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins"
   },
   {
@@ -413,7 +413,7 @@
    "url": "https://www.worldwidestereo.com/products/denon-home-400-wireless-smart-speaker-charcoal",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Denon-Home-400-Wireless-Smart-Speaker-Black-Image-01.jpg?v=1774352296",
-   "inStock": false,
+   "inStock": true,
    "brand": "Denon"
   },
   {
@@ -433,7 +433,7 @@
    "url": "https://www.worldwidestereo.com/products/denon-home-600-wireless-smart-speaker-charcoal",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Denon-Home-600-Wireless-Smart-Speaker-Black-Image-01.jpg?v=1774352297",
-   "inStock": false,
+   "inStock": true,
    "brand": "Denon"
   },
   {
@@ -997,7 +997,7 @@
    "sku": "52513059635511",
    "title": "JBL PartyBox 130 Portable Party Speaker (Black)",
    "url": "https://www.worldwidestereo.com/products/jbl-partybox-130-portable-party-speaker-black",
-   "price": 449.95,
+   "price": 349.95,
    "wasPrice": 540,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-PartyBox-130-Portable-Party-Speaker-Black-Image-01.jpg?v=1782145524",
    "inStock": true,
@@ -1008,7 +1008,7 @@
    "sku": "52513059799351",
    "title": "JBL PartyBox 130 Portable Party Speaker (White)",
    "url": "https://www.worldwidestereo.com/products/jbl-partybox-130-portable-party-speaker-white",
-   "price": 449.95,
+   "price": 349.95,
    "wasPrice": 540,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-PartyBox-130-Portable-Party-Speaker-White-Image-01.jpg?v=1782145525",
    "inStock": true,
@@ -1416,16 +1416,6 @@
   },
   {
    "retailer": "us-worldwidestereo",
-   "sku": "47261432873271",
-   "title": "Klipsch The One Plus Premium Bluetooth 5.3 Speaker (Walnut)",
-   "url": "https://www.worldwidestereo.com/products/klipsch-the-one-plus-premium-bluetooth-5-3-speaker-walnut",
-   "price": 274.99,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/180300_WWS1.jpg?v=1762447805",
-   "inStock": false,
-   "brand": "Klipsch"
-  },
-  {
-   "retailer": "us-worldwidestereo",
    "sku": "49825436238135",
    "title": "Marantz Grand Horizon Wireless Speaker (Black)",
    "url": "https://www.worldwidestereo.com/products/marantz-grand-horizon-wireless-speaker-black",
@@ -1719,7 +1709,7 @@
    "sku": "52987108983095",
    "title": "Sony SRSULT700 ULT TOWER 7 Wireless Party Speaker",
    "url": "https://www.worldwidestereo.com/products/sony-srsult700-ult-tower-7-wireless-party-speaker",
-   "price": 498,
+   "price": 448,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sony-SRSULT700-ULT-TOWER-7-Wireless-Party-Speaker-Image-01.jpg?v=1789414339",
    "inStock": false,
@@ -1752,7 +1742,7 @@
    "sku": "50552787566903",
    "title": "Sony ULT TOWER 9 Bluetooth Party Speaker",
    "url": "https://www.worldwidestereo.com/products/sony-ult-tower-9-bluetooth-party-speaker",
-   "price": 848,
+   "price": 798,
    "wasPrice": 899.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_39088ddb-a4e3-4b29-83dc-e2fcd266ef47.jpg?v=1761141661",
    "inStock": false,
@@ -1763,7 +1753,7 @@
    "sku": "50552787632439",
    "title": "Sony ULT TOWER 9AC Bluetooth Party Speaker",
    "url": "https://www.worldwidestereo.com/products/sony-ult-tower-9ac-bluetooth-party-speaker",
-   "price": 698,
+   "price": 648,
    "wasPrice": 749.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_c0243498-8cae-44cd-b395-4d185a7dde6c.jpg?v=1745587191",
    "inStock": false,
@@ -1927,7 +1917,7 @@
    "url": "https://www.worldwidestereo.com/products/yamaha-musiccast-50-wireless-speaker-white",
    "price": 649.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/w1_427dab29-bae9-4f3f-9605-f01a3bdfa718.jpg?v=1762447779",
-   "inStock": true,
+   "inStock": false,
    "brand": "Yamaha"
   },
   {

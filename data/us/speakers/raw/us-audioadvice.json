@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:35:07.428Z",
+ "scrapedAt": "2026-12-08T06:49:10.115Z",
  "offers": [
   {
    "retailer": "us-audioadvice",
@@ -461,7 +461,7 @@
    "price": 139.95,
    "wasPrice": 199.95,
    "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/LS_JBL_CHARGE_6_BLACK_HERO_071_x1_dda78c2c-d613-4427-9836-816d56f42c4e.jpg?v=1755617047",
-   "inStock": true,
+   "inStock": false,
    "brand": "JBL",
    "mpn": "CHARGE6-BLK"
   },
@@ -977,8 +977,7 @@
    "sku": "41796375511124",
    "title": "Klipsch Miami Music City Series Party Speaker",
    "url": "https://www.audioadvice.com/products/klipsch-miami-music-city-series-premium-party-speaker",
-   "price": 399.99,
-   "wasPrice": 699.99,
+   "price": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/Klipsch-Miami-Shot1_16fe94eb-79db-4697-b43c-ce39036b4dbb.jpg?v=1777401116",
    "inStock": true,
    "brand": "Klipsch",
@@ -1000,8 +999,7 @@
    "sku": "41796369678420",
    "title": "Klipsch New York Music City Series Party Speaker",
    "url": "https://www.audioadvice.com/products/klipsch-new-york-music-city-series-ultimate-party-speaker",
-   "price": 599.99,
-   "wasPrice": 899.99,
+   "price": 899.99,
    "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/Klipsch-New_York-Shot1_54ff47e9-4140-40d9-b5f2-c52043c73a11.jpg?v=1777401170",
    "inStock": true,
    "brand": "Klipsch",
@@ -1012,8 +1010,7 @@
    "sku": "41796386521172",
    "title": "Klipsch Vegas Music City Series Party Speaker",
    "url": "https://www.audioadvice.com/products/klipsch-vegas-music-city-series-compact-premium-party-speaker",
-   "price": 249.99,
-   "wasPrice": 379.99,
+   "price": 379.99,
    "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/Klipsch-Vegas-Box2_535821f8-e905-4edd-8854-7805b81230c9.jpg?v=1777401199",
    "inStock": true,
    "brand": "Klipsch",
@@ -1106,6 +1103,28 @@
    "inStock": false,
    "brand": "McIntosh",
    "mpn": "RS250"
+  },
+  {
+   "retailer": "us-audioadvice",
+   "sku": "48826255212628",
+   "title": "Onkyo GX-AiO150 All-In-One Music System Black",
+   "url": "https://www.audioadvice.com/products/onkyo-gx-aio150-all-in-one-music-system?variant=48826255212628",
+   "price": 599,
+   "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/OnkyoGX-AiO150All-In-OneMusicSystem_23.png?v=1796199118",
+   "inStock": true,
+   "brand": "Onkyo",
+   "mpn": "GX-AIO150-BLK"
+  },
+  {
+   "retailer": "us-audioadvice",
+   "sku": "48826255245396",
+   "title": "Onkyo GX-AiO150 All-In-One Music System White",
+   "url": "https://www.audioadvice.com/products/onkyo-gx-aio150-all-in-one-music-system?variant=48826255245396",
+   "price": 599,
+   "image": "https://cdn.shopify.com/s/files/1/0572/3281/8260/files/OnkyoGX-AiO150All-In-OneMusicSystem_9.png?v=1796199118",
+   "inStock": true,
+   "brand": "Onkyo",
+   "mpn": "GX-AIO150-WHT"
   },
   {
    "retailer": "us-audioadvice",

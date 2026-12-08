@@ -1,15 +1,6 @@
 {
- "scrapedAt": "2026-12-07T01:14:40.455Z",
+ "scrapedAt": "2026-12-08T06:30:14.395Z",
  "offers": [
-  {
-   "retailer": "msy",
-   "sku": "/product/apple-iphone-17-pro-max-256gb-cosmic-orange-mfyn4x-a-91753",
-   "title": "Apple iPhone 17 Pro Max 256GB - Cosmic Orange",
-   "url": "https://www.msy.com.au/product/apple-iphone-17-pro-max-256gb-cosmic-orange-mfyn4x-a-91753",
-   "price": 2139,
-   "image": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Mobile-Phone-Apple-iPhone-17-Pro-Max-256GB-Cosmic-Orange-MFYN4X-A-4.jpg",
-   "inStock": true
-  },
   {
    "retailer": "msy",
    "sku": "/product/apple-iphone-17-pro-max-512gb-cosmic-orange-mfyt4x-a-90679",
@@ -17,6 +8,15 @@
    "url": "https://www.msy.com.au/product/apple-iphone-17-pro-max-512gb-cosmic-orange-mfyt4x-a-90679",
    "price": 2499,
    "image": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Mobile-Phone-Apple-iPhone-17-Pro-Max-512GB-Cosmic-Orange-MFYT4X-A-4.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
+   "sku": "/product/apple-iphone-17-pro-max-512gb-silver-mfyq4x-a-91386",
+   "title": "Apple iPhone 17 Pro Max 512GB - Silver",
+   "url": "https://www.msy.com.au/product/apple-iphone-17-pro-max-512gb-silver-mfyq4x-a-91386",
+   "price": 2539,
+   "image": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Mobile-Phone-Apple-iPhone-17-Pro-Max-512GB-Silver-MFYQ4X-A-3.jpg",
    "inStock": true
   },
   {
@@ -183,6 +183,15 @@
   },
   {
    "retailer": "msy",
+   "sku": "/product/apple-iphone-18-pro-max-256gb-glacier-mjxr4x-a-97285",
+   "title": "Apple iPhone 18 Pro Max 256GB - Glacier",
+   "url": "https://www.msy.com.au/product/apple-iphone-18-pro-max-256gb-glacier-mjxr4x-a-97285",
+   "price": 2249,
+   "image": "https://assets.msy.com.au/newsite/images/202611/thumb_img/Mobile-Phone-Apple-iPhone-18-Pro-Max-256GB-Glacier-MJXR4X-A-3.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
    "sku": "/product/apple-iphone-18-pro-max-2tb-black-mjy24x-a-96700",
    "title": "Apple iPhone 18 Pro Max 2TB - Black",
    "url": "https://www.msy.com.au/product/apple-iphone-18-pro-max-2tb-black-mjy24x-a-96700",
@@ -201,29 +210,11 @@
   },
   {
    "retailer": "msy",
-   "sku": "/product/apple-iphone-18-pro-max-2tb-glacier-mjy54x-a-96703",
-   "title": "Apple iPhone 18 Pro Max 2TB - Glacier",
-   "url": "https://www.msy.com.au/product/apple-iphone-18-pro-max-2tb-glacier-mjy54x-a-96703",
-   "price": 4599,
-   "image": "https://assets.msy.com.au/newsite/images/202610/thumb_img/Mobile-Phone-Apple-iPhone-18-Pro-Max-2TB-Glacier-MJY54X-A-3.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
    "sku": "/product/apple-iphone-18-pro-max-2tb-silver-mjy34x-a-96701",
    "title": "Apple iPhone 18 Pro Max 2TB - Silver",
    "url": "https://www.msy.com.au/product/apple-iphone-18-pro-max-2tb-silver-mjy34x-a-96701",
    "price": 4599,
    "image": "https://assets.msy.com.au/newsite/images/202610/thumb_img/Mobile-Phone-Apple-iPhone-18-Pro-Max-2TB-Silver-MJY34X-A-3.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
-   "sku": "/product/apple-iphone-18-pro-max-512gb-burgundy-mjxv4x-a-96837",
-   "title": "Apple iPhone 18 Pro Max 512GB - Burgundy",
-   "url": "https://www.msy.com.au/product/apple-iphone-18-pro-max-512gb-burgundy-mjxv4x-a-96837",
-   "price": 2699,
-   "image": "https://assets.msy.com.au/newsite/images/202610/thumb_img/Mobile-Phone-Apple-iPhone-18-Pro-Max-512GB-Burgundy-MJXV4X-A-3.jpg",
    "inStock": true
   },
   {
@@ -332,24 +323,6 @@
    "url": "https://www.msy.com.au/product/samsung-galaxy-s25-ultra-6-9in-256gb-5g-smartphone-black-sm-s938bzkaats-91133",
    "price": 1599,
    "image": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Mobile-Phone-Samsung-Galaxy-S25-Ultra-6-9in-256GB-5G-Smartphone-Black-SM-S938BZKAATS-10.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
-   "sku": "/product/samsung-galaxy-s26-6-3in-fhd-256gb-5g-mobile-phone-black-sm-s942bzkeats-96145",
-   "title": "Samsung Galaxy S26 6.3in FHD+ 256GB 5G Mobile Phone - Black",
-   "url": "https://www.msy.com.au/product/samsung-galaxy-s26-6-3in-fhd-256gb-5g-mobile-phone-black-sm-s942bzkeats-96145",
-   "price": 1200,
-   "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Samsung-Galaxy-S26-6-3in-FHD-256GB-5G-Mobile-Phone-Black-SM-S942BZKEATS-10.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
-   "sku": "/product/samsung-galaxy-s26-enterprise-edition-6-3in-256gb-mobile-phone-sm-s942bzkests-95113",
-   "title": "Samsung Galaxy S26 Enterprise Edition 6.3in 256GB Mobile Phone",
-   "url": "https://www.msy.com.au/product/samsung-galaxy-s26-enterprise-edition-6-3in-256gb-mobile-phone-sm-s942bzkests-95113",
-   "price": 1299,
-   "image": "https://assets.msy.com.au/newsite/images/202607/thumb_img/Samsung-Galaxy-S26-Enterprise-Edition-6-3in-256GB-Mobile-Phone-SM-S942BZKESTS-11.jpg",
    "inStock": true
   },
   {

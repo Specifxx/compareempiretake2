@@ -1,12 +1,13 @@
 {
- "scrapedAt": "2026-12-07T01:41:32.526Z",
+ "scrapedAt": "2026-12-08T06:55:31.021Z",
  "offers": [
   {
    "retailer": "us-starforge",
    "sku": "48364666716374",
    "title": "Horizon IV",
    "url": "https://www.starforgesystems.com/products/horizon-iv",
-   "price": 1499.99,
+   "price": 1399.99,
+   "wasPrice": 1499.99,
    "image": "https://cdn.shopify.com/s/files/1/0642/3648/6870/files/Trim_0007_Horizon4_Core_Hero_HD-edit.png?v=1793746504",
    "inStock": true,
    "brand": "Starforge"
@@ -27,7 +28,8 @@
    "sku": "48364666814678",
    "title": "Horizon IV Pro",
    "url": "https://www.starforgesystems.com/products/horizon-iv-pro",
-   "price": 1599.99,
+   "price": 1499.99,
+   "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/0642/3648/6870/files/Trim_0008_Horizon4_Pro_Hero_HD-edit.png?v=1793746431",
    "inStock": true,
    "brand": "Starforge"
@@ -161,7 +163,7 @@
    "price": 8999.99,
    "wasPrice": 9999.99,
    "image": "https://cdn.shopify.com/s/files/1/0642/3648/6870/files/Shopify_0044_APNX-ULTIMATE-HeroImage.jpg?v=1776368492",
-   "inStock": false,
+   "inStock": true,
    "brand": "Starforge"
   },
   {
@@ -172,7 +174,7 @@
    "price": 8799.99,
    "wasPrice": 9799.99,
    "image": "https://cdn.shopify.com/s/files/1/0642/3648/6870/files/Shopify_0044_APNX-ULTIMATE-HeroImage.jpg?v=1776368492",
-   "inStock": false,
+   "inStock": true,
    "brand": "Starforge"
   }
  ]

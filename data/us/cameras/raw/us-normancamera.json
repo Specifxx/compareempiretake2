@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:39:58.619Z",
+ "scrapedAt": "2026-12-08T06:54:01.283Z",
  "offers": [
   {
    "retailer": "us-normancamera",
@@ -48,7 +48,8 @@
    "sku": "9934070",
    "title": "Canon EOS R5 Mirrorless Digital Camera (Body Only)",
    "url": "https://normancamera.com/products/canon-eos-r5-mirrorless-digital-camera-body-only",
-   "price": 3299,
+   "price": 2399,
+   "wasPrice": 3299,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2509411.jpg?v=1777392979",
    "inStock": false,
    "brand": "Canon"
@@ -100,7 +101,7 @@
    "url": "https://normancamera.com/products/canon-eos-r6-mark-iii-mirrorless-digital-camera-body-only",
    "price": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2653898.jpg?v=1777394079",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -192,7 +193,8 @@
    "sku": "9936908",
    "title": "Canon PowerShot V1 Digital Camera",
    "url": "https://normancamera.com/products/canon-powershot-v1-digital-camera",
-   "price": 1029,
+   "price": 849,
+   "wasPrice": 1029,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2564007.jpg?v=1777394016",
    "inStock": true,
    "brand": "Canon"
@@ -774,7 +776,7 @@
    "url": "https://normancamera.com/products/norman-70th-anniversary-vintage-crewneck-sweatshirt?variant=54113224818988",
    "price": 62.5,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/unisex-vintage-garment-dyed-easer-sweatshirt-g.-dyed-blush-front-6ab5620c2c964.jpg?v=1790272028",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-normancamera",
@@ -866,7 +868,7 @@
    "url": "https://normancamera.com/products/om-system-tough-tg-7-digital-camera-red",
    "price": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2510912.jpg?v=1753517953",
-   "inStock": false,
+   "inStock": true,
    "brand": "OM System"
   },
   {

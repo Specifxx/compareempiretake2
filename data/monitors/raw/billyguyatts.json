@@ -1,12 +1,13 @@
 {
- "scrapedAt": "2026-12-07T01:15:24.990Z",
+ "scrapedAt": "2026-12-08T06:30:57.301Z",
  "offers": [
   {
    "retailer": "billyguyatts",
    "sku": "877689",
    "title": "LG 24\" FHD IPS 144Hz Gaming Monitor",
    "url": "https://www.billyguyatts.com.au/products/lg-24-fhd-ips-144hz-gaming-monitor-877689",
-   "price": 189,
+   "price": 173,
+   "wasPrice": 189,
    "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG24G411BB-877689-02072026_20_1.jpg?v=1783347694",
    "inStock": false
   },
@@ -33,7 +34,8 @@
    "sku": "877693",
    "title": "LG 27\" FHD IPS 200Hz Gaming Monitor",
    "url": "https://www.billyguyatts.com.au/products/lg-27-fhd-ips-200hz-gaming-monitor-877693",
-   "price": 319,
+   "price": 289,
+   "wasPrice": 319,
    "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG27G523BB-877693-02072026_20_1.jpg?v=1783347713",
    "inStock": false
   },
@@ -76,6 +78,15 @@
   },
   {
    "retailer": "billyguyatts",
+   "sku": "877698",
+   "title": "LG 32\" FHD 3-Side Borderless Monitor - IPS 120Hz 1ms-Response",
+   "url": "https://www.billyguyatts.com.au/products/lg-32-fhd-3-side-borderless-monitor-ips-120hz-1ms-response-877698",
+   "price": 329,
+   "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG32U401BB-877698-191026_20_1.jpg?v=1792426821",
+   "inStock": false
+  },
+  {
+   "retailer": "billyguyatts",
    "sku": "877691",
    "title": "LG 32\" FHD IPS 144Hz Gaming Monitor",
    "url": "https://www.billyguyatts.com.au/products/lg-32-fhd-ips-144hz-gaming-monitor-877691",
@@ -88,10 +99,18 @@
    "sku": "877694",
    "title": "LG 32\" UltraGear 4k UHD OLED with AGLR Gaming Monitor",
    "url": "https://www.billyguyatts.com.au/products/lg-32-ultragear-4k-uhd-oled-with-aglr-gaming-monitor-877694",
-   "price": 1931,
-   "wasPrice": 2099,
+   "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG32GX870BB-877694-02072026_20_1.jpg?v=1783347718",
    "inStock": false
+  },
+  {
+   "retailer": "billyguyatts",
+   "sku": "877695",
+   "title": "LG 45\" UltraGear Dual-Mode 5K2K Gaming Monitor",
+   "url": "https://www.billyguyatts.com.au/products/lg-45-ultragear-dual-mode-5k2k-gaming-monitor-877695",
+   "price": 3299,
+   "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG45GX950BB-877695-231026_20_1.jpg?v=1792718267",
+   "inStock": true
   },
   {
    "retailer": "billyguyatts",
@@ -109,6 +128,17 @@
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/LG-LG34G600AB-872434-02102025_20_1.jpg?v=1769591935",
    "inStock": false
+  },
+  {
+   "retailer": "billyguyatts",
+   "sku": "878405",
+   "title": "Verbatim 15.6\" Portable Monitor with Full HD 1080p Display - Slim Design",
+   "url": "https://www.billyguyatts.com.au/products/verbatim-15-6-portable-monitor-with-full-hd-1080p-display-slim-design-878405",
+   "price": 172,
+   "wasPrice": 189,
+   "image": "https://cdn.shopify.com/s/files/1/0674/4935/6473/files/VERBATIM-6803905-878405-130826_20_1.jpg?v=1787234918",
+   "inStock": false,
+   "brand": "VERBATIM"
   }
  ]
 }

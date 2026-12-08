@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:40:25.219Z",
+ "scrapedAt": "2026-12-08T06:54:23.711Z",
  "offers": [
   {
    "retailer": "us-pictureline",
@@ -325,7 +325,7 @@
    "url": "https://www.pictureline.com/products/canon-powershot-elph-360-hs-a-camera-silver",
    "price": 379.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Canon-PowerShot-ELPH-360-HS-A-Camera-Silver-1_eefee16f-cbbc-49fb-b393-7590bc30956d.jpg?v=1757371117",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "7283C001"
   },
@@ -432,8 +432,7 @@
    "sku": "CP.OS.00000506.02",
    "title": "DJI Osmo Action 6 Adventure Combo",
    "url": "https://www.pictureline.com/products/dji-osmo-action-6-pro-adventure-combo",
-   "price": 479,
-   "wasPrice": 536,
+   "price": 536,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/DJI-Osmo-Action-6-1_27586a16-9158-4ecc-a52d-291e800bdeca.jpg?v=1763675071",
    "inStock": true,
    "mpn": "CP.OS.00000506.02"
@@ -1413,7 +1412,7 @@
    "price": 579.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Tough-TG-7-Camera-Red-1.jpg?v=1705336196",
-   "inStock": true,
+   "inStock": false,
    "brand": "Olympus",
    "mpn": "V110030RU000"
   },
@@ -1424,7 +1423,7 @@
    "url": "https://www.pictureline.com/products/panasonic-lumix-dc-zs99-digital-camera-black-1",
    "price": 697.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/TZ99_K_front.jpg?v=1785387872",
-   "inStock": false,
+   "inStock": true,
    "brand": "Panasonic",
    "mpn": "DC-ZS99K9"
   },
@@ -1446,7 +1445,7 @@
    "url": "https://www.pictureline.com/products/panasonic-lumix-l10-digital-camera-black",
    "price": 1499.99,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/lumix-l10-black-1.jpg?v=1781729874",
-   "inStock": true,
+   "inStock": false,
    "brand": "Panasonic",
    "mpn": "DC-L10K"
   },
@@ -1581,8 +1580,7 @@
    "sku": "ILCE7CM2B",
    "title": "Sony a7C II Mirrorless Camera (Black)",
    "url": "https://www.pictureline.com/products/sony-a7c-ii-mirrorless-camera-black",
-   "price": 2098,
-   "wasPrice": 2498,
+   "price": 2498,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/a7C-II-Mirrorless-Camera-Black-1.jpg?v=1704236506",
    "inStock": true,
    "brand": "Sony",
@@ -1593,8 +1591,7 @@
    "sku": "ILCE-7CM2/S",
    "title": "Sony a7C II Mirrorless Camera (Silver)",
    "url": "https://www.pictureline.com/products/sony-a7c-ii-mirrorless-camera-silver",
-   "price": 2098,
-   "wasPrice": 2498,
+   "price": 2498,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/a7C-II-Mirrorless-Camera-Silver-2.jpg?v=1704236528",
    "inStock": true,
    "brand": "Sony",
@@ -1909,7 +1906,8 @@
    "sku": "CCP-BK-2",
    "title": "WANDRD PRVKE Camera Cube Pro (21L)",
    "url": "https://www.pictureline.com/products/wandrd-prvke-camera-cube-pro-21l",
-   "price": 109,
+   "price": 87.2,
+   "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/wandrd-prvke-camera-cube-pro-21l-open-empty-interior-view.jpg?v=1790182426",
    "inStock": true,
    "brand": "WANDRD",
@@ -1920,9 +1918,10 @@
    "sku": "CCPP-BK-2",
    "title": "WANDRD PRVKE Camera Cube Pro + (31L)",
    "url": "https://www.pictureline.com/products/wandrd-prvke-camera-cube-pro-31l",
-   "price": 119,
+   "price": 95.2,
+   "wasPrice": 119,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/wandrd-prvke-camera-cube-pro-31l-open-interior-view.jpg?v=1790195279",
-   "inStock": false,
+   "inStock": true,
    "brand": "WANDRD",
    "mpn": "CCPP-BK-2"
   }

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:23:25.878Z",
+ "scrapedAt": "2026-12-08T06:38:26.154Z",
  "offers": [
   {
    "retailer": "ple",
@@ -152,7 +152,7 @@
    "url": "https://www.ple.com.au/products/676927/asus-gaming-v16-v3607-16-core-7-240h-rtx-5060-32gb1tb-win-11-pro-ai-notebook",
    "price": 2899,
    "image": "https://plecom.imgix.net/iil-435535-676927.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -393,7 +393,8 @@
    "brand": "ASUS",
    "mpn": "FA506NCG-HN319W",
    "url": "https://www.ple.com.au/products/686986/asus-tuf-gaming-a15-fa506-156-144hz-ryzen-7-8845hs-rtx-3050-16gb512gb-win-11-notebook",
-   "price": 2199,
+   "price": 1399,
+   "wasPrice": 2199,
    "image": "https://plecom.imgix.net/iil-479427-686986.jpg?w=600&h=600",
    "inStock": false
   },
@@ -531,18 +532,6 @@
    "price": 2299,
    "image": "https://plecom.imgix.net/iil-467643-683945.jpg?w=600&h=600",
    "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "683946",
-   "title": "ASUS Vivobook S14 (S3407) - 14\" OLED, Ultra 7 355, 32GB/512GB - Win 11 Notebook",
-   "brand": "ASUS",
-   "mpn": "S3407AA-SF721W",
-   "url": "https://www.ple.com.au/products/683946/asus-vivobook-s14-s3407-14-oled-ultra-7-355-32gb512gb-win-11-notebook",
-   "price": 2499,
-   "wasPrice": 2699,
-   "image": "https://plecom.imgix.net/iil-469091-683946.jpg?w=600&h=600",
-   "inStock": true
   },
   {
    "retailer": "ple",
@@ -803,18 +792,6 @@
    "url": "https://www.ple.com.au/products/685368/gigabyte-gaming-a16-5th-16-165hz-ryzen-7-170-rtx-5050-16gb512gb-win-11-gaming-notebook",
    "price": 2199,
    "image": "https://plecom.imgix.net/iil-472262-685368.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "685367",
-   "title": "Gigabyte GAMING A16 (5VH) - 16\" 165Hz, Ryzen 7 170, RTX 5060, 16GB/512GB - Win 11 Gaming Notebook",
-   "brand": "Gigabyte",
-   "mpn": "GAMING A16 5VHP3AU893SH",
-   "url": "https://www.ple.com.au/products/685367/gigabyte-gaming-a16-5vh-16-165hz-ryzen-7-170-rtx-5060-16gb512gb-win-11-gaming-notebook",
-   "price": 1799,
-   "wasPrice": 2299,
-   "image": "https://plecom.imgix.net/iil-472279-685367.jpg?w=600&h=600",
    "inStock": true
   },
   {

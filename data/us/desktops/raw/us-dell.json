@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:36:47.324Z",
+ "scrapedAt": "2026-12-08T06:51:29.828Z",
  "offers": [
   {
    "retailer": "us-dell",
@@ -40,8 +40,19 @@
    "brand": "Dell",
    "title": "Dell 24 All-in-One Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dell24allinoneec24250",
-   "price": 999.99,
+   "price": 949.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec24250/media-gallery/white/touch/dell-ec24250t-aio-gy-mldspk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1083&qlt=100,0&resMode=sharp2&size=1083,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dell24allinoneec24260",
+   "brand": "Dell",
+   "title": "Dell 24 All-in-One Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dell24allinoneec24260",
+   "price": 1399.99,
+   "image": "https://i.dell.com/assetlink/img/en/aio-dell-24-ec24260-gy-gallery-1-dl1f7mc-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1028&qlt=100,0&resMode=sharp2&size=1028,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -51,7 +62,7 @@
    "brand": "Dell",
    "title": "Dell 27 All-in-One Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dell27allinoneec27250",
-   "price": 1079.99,
+   "price": 1099.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec27250/media-gallery/white/non-touch/fabric-speaker/desktop-dell-ec27250nt-aio-gy-fbcspk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1062&qlt=100,0&resMode=sharp2&size=1062,804",
    "inStock": true,
    "fromPrice": true
@@ -62,7 +73,7 @@
    "brand": "Dell",
    "title": "Dell 27 All-In-One Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dell27allinoneec27260",
-   "price": 1499.99,
+   "price": 1299.99,
    "image": "https://i.dell.com/assetlink/img/en/aio-dell-27-ec27260t-gy-gallery-1-dl1f7d9-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1000&qlt=100,0&resMode=sharp2&size=1000,804",
    "inStock": true,
    "fromPrice": true
@@ -75,6 +86,17 @@
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
    "price": 7590,
    "image": "https://i.dell.com/assetlink/img/global/micro-desktop-dm1273-black-gallery-1-dl12wbaz-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1587&qlt=100,0&resMode=sharp2&size=1587,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "precision5860tower",
+   "brand": "Dell",
+   "title": "Dell Precision 5860 Tower",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/precision5860tower",
+   "price": 4104,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/precision-desktops/desktop-precision-5860/media-gallery/desktop-precision-5860-black-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=447&qlt=100,0&resMode=sharp2&size=447,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -95,8 +117,30 @@
    "brand": "Dell",
    "title": "Dell Pro 24 All-in-One 35W Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpro24allinone35wqc24251",
-   "price": 1458,
+   "price": 1477,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qc24251/media-gallery/desktop-aio-dell-pro-qc24251-fixst-cam-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=967&qlt=100,0&resMode=sharp2&size=967,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro24allinone65wqc24250",
+   "brand": "Dell",
+   "title": "Dell Pro 24 All-in-One 65W Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpro24allinone65wqc24250",
+   "price": 1768,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qc24250/media-gallery/desktop-aio-dell-pro-qc24250-fixst-cam-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=961&qlt=100,0&resMode=sharp2&size=961,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro5microp5m1260",
+   "brand": "Dell",
+   "title": "Dell Pro 5 Micro Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpro5microp5m1260",
+   "price": 1553,
+   "image": "https://i.dell.com/assetlink/img/global/dell-pro-p5m1260-micro-desktop-c-30030rf000-bk-dl169my-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=435&qlt=100,0&resMode=sharp2&size=435,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -117,7 +161,7 @@
    "brand": "Dell",
    "title": "Dell Pro Essential Slim Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproessentialslimqvs1260",
-   "price": 878,
+   "price": 824,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qvs1260/media-gallery/with-reader/desktop-qvs1260-slim-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=485&qlt=100,0&resMode=sharp2&size=485,804",
    "inStock": true,
    "fromPrice": true
@@ -128,9 +172,42 @@
    "brand": "Dell",
    "title": "Dell Pro Essential Slim Desktop - Intel Core i5-14500, 16 GB DDR5, 256 GB SSD",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproessentialslimqvs1260/qvs1260_so_6",
-   "price": 1025,
+   "price": 1065,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qvs1260/media-gallery/with-reader/desktop-qvs1260-slim-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=485&qlt=100,0&resMode=sharp2&size=485,804",
    "inStock": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproessentialtowerqvt1260",
+   "brand": "Dell",
+   "title": "Dell Pro Essential Tower Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproessentialtowerqvt1260",
+   "price": 848,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ect1250/media-gallery/with-reader/desktop-tower-ect1250-c-no-ssd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromaxmicrofcm2250",
+   "brand": "Dell",
+   "title": "Dell Pro Max Micro Desktop",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellpromaxmicrofcm2250",
+   "price": 1436,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fcm2250/media-gallery/desktop-dell-pro-max-fcm2250-micro-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=507&qlt=100,0&resMode=sharp2&size=507,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromaxslimfcs1250",
+   "brand": "Dell",
+   "title": "Dell Pro Max Slim Desktop",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellpromaxslimfcs1250",
+   "price": 1585,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fcs1250/media-gallery/odd/desktop-dell-pro-max-fcs1250-slim-odd-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=480&qlt=100,0&resMode=sharp2&size=480,804",
+   "inStock": true,
+   "fromPrice": true
   },
   {
    "retailer": "us-dell",
@@ -138,7 +215,7 @@
    "brand": "Dell",
    "title": "Dell Pro Max Tower T2 Desktop",
    "url": "https://www.dell.com/en-us/shop/workstation/spd/dellpromaxtowert2fct2250",
-   "price": 1476,
+   "price": 1486,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fcst2250/media-gallery/desktop-dell-pro-max-fct2250-tower-bk-lockable-hdd-slim-odd-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=611&qlt=100,0&resMode=sharp2&size=611,804",
    "inStock": true,
    "fromPrice": true
@@ -149,7 +226,7 @@
    "brand": "Dell",
    "title": "Dell Pro Micro Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromicroqcm1250",
-   "price": 974,
+   "price": 1154,
    "image": "https://i.dell.com/assetlink/img/global/desktop-pro-qcm1250-micro-black-gallery-1-dl11avy1-original.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
    "inStock": true,
    "fromPrice": true
@@ -160,10 +237,20 @@
    "brand": "Dell",
    "title": "Dell Pro Micro Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromicroqcm1255",
-   "price": 891,
+   "price": 1061,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/desktops-and-all-in-ones/dell-pro-desktop/qcm1255/dell-pro-qcm1255-micro-desktop-c-00015rf000-bk.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
    "inStock": true,
    "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "ttghf5_so_13",
+   "brand": "Dell",
+   "title": "Dell Pro Micro Desktop - Intel Core Ultra 5 235T, 16 GB DDR5, 256 GB SSD",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromicroqcm1250/ttghf5_so_13",
+   "price": 1433,
+   "image": "https://i.dell.com/assetlink/img/global/desktop-pro-qcm1250-micro-black-gallery-1-dl11avy1-original.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
+   "inStock": true
   },
   {
    "retailer": "us-dell",
@@ -173,6 +260,39 @@
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellpromicroplusqbm1250",
    "price": 1765,
    "image": "https://i.dell.com/assetlink/img/global/desktop-pro-qbm1250-micro-black-gallery-1-dup11224216579468106-dl11bg12-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=354&qlt=100,0&resMode=sharp2&size=354,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision7t1pw7t1260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 7 T1 Desktop",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellproprecision7t1pw7t1260",
+   "price": 1308,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-7-t1-pw7t1260/media-gallery/desktop-precision-pw7t1260-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=508&qlt=100,0&resMode=sharp2&size=508,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision9t2pw9t2260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T2 Desktop",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellproprecision9t2pw9t2260",
+   "price": 4124,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t2-pw9t2260/media-gallery/desktop-precision-pw9t2260-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=553&qlt=100,0&resMode=sharp2&size=553,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision9t6pw9t6260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T6 Desktop",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellproprecision9t6pw9t6260",
+   "price": 7979,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t6-pw9t6260/media-gallery/desktop-precision-pw9t6260-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=617&qlt=100,0&resMode=sharp2&size=617,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -189,24 +309,25 @@
   },
   {
    "retailer": "us-dell",
-   "sku": "dellproslimqcs1250",
+   "sku": "dellpromaxwithgb300fct6263",
    "brand": "Dell",
-   "title": "Dell Pro Slim Desktop",
-   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproslimqcs1250",
-   "price": 1115,
-   "image": "https://i.dell.com/assetlink/img/global/desktop-pro-qcs1250-slim-odd-black-gallery-1-dl1feup-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=509&qlt=100,0&resMode=sharp2&size=509,804",
+   "title": "Dell Pro Precision with GB300",
+   "url": "https://www.dell.com/en-us/shop/workstation/spd/dellpromaxwithgb300fct6263",
+   "price": 140735,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fct6263/media-gallery/desktop-dell-pro-max-fct6263-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=566&qlt=100,0&resMode=sharp2&size=566,804",
    "inStock": true,
    "fromPrice": true
   },
   {
    "retailer": "us-dell",
-   "sku": "qcs1250_so_18",
+   "sku": "dellproslimqcs1250",
    "brand": "Dell",
-   "title": "Dell Pro Slim Desktop - Intel Core i5-14500, 16 GB DDR5, 512 GB SSD",
-   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproslimqcs1250/qcs1250_so_18",
-   "price": 1115,
+   "title": "Dell Pro Slim Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellproslimqcs1250",
+   "price": 1335,
    "image": "https://i.dell.com/assetlink/img/global/desktop-pro-qcs1250-slim-odd-black-gallery-1-dl1feup-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=509&qlt=100,0&resMode=sharp2&size=509,804",
-   "inStock": true
+   "inStock": true,
+   "fromPrice": true
   },
   {
    "retailer": "us-dell",
@@ -225,7 +346,7 @@
    "brand": "Dell",
    "title": "Dell Pro Tower Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellprotowerqct1250",
-   "price": 1010,
+   "price": 1029,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qct1250/media-gallery/desktop-dell-pro-qct1250-tower-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=486&qlt=100,0&resMode=sharp2&size=486,804",
    "inStock": true,
    "fromPrice": true
@@ -247,7 +368,7 @@
    "brand": "Dell",
    "title": "Dell Slim Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellslimecs1250",
-   "price": 899.99,
+   "price": 999.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ecs1250/media-gallery/with-reader/desktop-ecs1250-slim-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=485&qlt=100,0&resMode=sharp2&size=485,804",
    "inStock": true,
    "fromPrice": true
@@ -265,22 +386,43 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "ecs1250_so_30",
+   "brand": "Dell",
+   "title": "Dell Slim Desktop - Intel Core Ultra 5 225, 16 GB DDR5, 512 GB SSD",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/dellslimecs1250/ecs1250_so_30",
+   "price": 1329.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ecs1250/media-gallery/with-reader/desktop-ecs1250-slim-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=485&qlt=100,0&resMode=sharp2&size=485,804",
+   "inStock": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "delltowerect1250",
    "brand": "Dell",
    "title": "Dell Tower Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerect1250",
-   "price": 999.99,
+   "price": 899.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ect1250/media-gallery/with-reader/desktop-tower-ect1250-c-no-ssd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
    "inStock": true,
    "fromPrice": true
   },
   {
    "retailer": "us-dell",
-   "sku": "ect1250_so_f68f",
+   "sku": "delltowerdt1265",
    "brand": "Dell",
-   "title": "Dell Tower Desktop - Intel Core Ultra 7 265, 32 GB DDR5, 1 TB SSD",
-   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerect1250/ect1250_so_f68f",
-   "price": 1479.99,
+   "title": "Dell Tower Desktop",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerdt1265",
+   "price": 829.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-essential/pvt1265/media-gallery/desktop-pvt1265-pro-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=526&qlt=100,0&resMode=sharp2&size=526,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "ect1250_so_16",
+   "brand": "Dell",
+   "title": "Dell Tower Desktop - Intel Core Ultra 5 225, 16 GB DDR5, 512 GB SSD",
+   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerect1250/ect1250_so_16",
+   "price": 1179.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ect1250/media-gallery/with-reader/desktop-tower-ect1250-c-no-ssd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=560&qlt=100,0&resMode=sharp2&size=560,804",
    "inStock": true
   },
@@ -290,20 +432,10 @@
    "brand": "Dell",
    "title": "Dell Tower Plus Desktop",
    "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerplusebt2250",
-   "price": 1249.99,
+   "price": 1449.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ebt2250/mg/black/desktop-tower-ebt2250-c-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=625&qlt=100,0&resMode=sharp2&size=625,804",
    "inStock": true,
    "fromPrice": true
-  },
-  {
-   "retailer": "us-dell",
-   "sku": "ebt2250_reg_01",
-   "brand": "Dell",
-   "title": "Dell Tower Plus Desktop - Intel Core Ultra 7 265, 16 GB DDR5, 512 GB SSD",
-   "url": "https://www.dell.com/en-us/shop/desktop-computers/spd/delltowerplusebt2250/ebt2250_reg_01",
-   "price": 1249.99,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ebt2250/mg/gray/desktop-tower-ebt2250-c-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=633&qlt=100,0&resMode=sharp2&size=633,804",
-   "inStock": true
   }
  ]
 }

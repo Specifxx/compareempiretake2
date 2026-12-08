@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:51:40.242Z",
+ "scrapedAt": "2026-12-08T07:05:17.020Z",
  "offers": [
   {
    "retailer": "uk-dell",
@@ -86,6 +86,28 @@
    "url": "https://www.dell.com/en-gb/shop/workstation/spd/precisiontower7875",
    "price": 4787.14,
    "image": "https://i.dell.com/assetlink/img/en/desktop-precison-7875-black-gallery-1-dl1e3an-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=503&qlt=100,0&resMode=sharp2&size=503,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "precision7960rack",
+   "brand": "Dell",
+   "title": "Dell Precision 7960 Rack",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/precision7960rack",
+   "price": 7284.34,
+   "image": "https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/precision-t7690/media-gallery/rack/server-workstation-precision-r7960-bezel-black-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=3495&qlt=100,0&resMode=sharp2&size=3495,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "precision7960tower",
+   "brand": "Dell",
+   "title": "Dell Precision 7960 Tower Workstation",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/precision7960tower",
+   "price": 5670.34,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/precision-t7690/media-gallery/tower/desktop-precision-7960-t-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=595&qlt=100,0&resMode=sharp2&size=595,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -282,6 +304,50 @@
    "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellproprecision7t1pw7t1260",
    "price": 1248.34,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-7-t1-pw7t1260/media-gallery/desktop-precision-pw7t1260-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=508&qlt=100,0&resMode=sharp2&size=508,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "dellproprecision9t2pw9t2260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T2 Desktop",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellproprecision9t2pw9t2260",
+   "price": 4376.74,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t2-pw9t2260/media-gallery/desktop-precision-pw9t2260-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=553&qlt=100,0&resMode=sharp2&size=553,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "dellproprecision9t4pw9t4260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T4 Desktop",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellproprecision9t4pw9t4260",
+   "price": 6048.34,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t4-pw9t4260/media-gallery/desktop-dell-pro-precision-pw9t4260-premium-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=549&qlt=100,0&resMode=sharp2&size=549,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "dellproprecision9t6pw9t6260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 9 T6 Desktop",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellproprecision9t6pw9t6260",
+   "price": 7494.65,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t6-pw9t6260/media-gallery/desktop-precision-pw9t6260-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=617&qlt=100,0&resMode=sharp2&size=617,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "dellpromaxwithgb300fct6263",
+   "brand": "Dell",
+   "title": "Dell Pro Precision with GB300",
+   "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellpromaxwithgb300fct6263",
+   "price": 155955.58,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fct6263/media-gallery/desktop-dell-pro-max-fct6263-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=566&qlt=100,0&resMode=sharp2&size=566,804",
    "inStock": true,
    "fromPrice": true
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-07T01:59:29.268Z",
+ "scrapedAt": "2026-12-08T07:14:14.796Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -50,6 +50,26 @@
    "url": "https://www.laptopsdirect.co.uk/dji-matrice-3doverseas-edition-cp.en.00000513.01/version.asp",
    "price": 4343.97,
    "image": "https://www.laptopsdirect.co.uk/Images/CP.EN.00000513.01_1_Classic.jpg?v=6",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1950131",
+   "mpn": "CP.EN.00000445.04",
+   "title": "DJI Mavic 3 Multispectral Universal Edition",
+   "url": "https://www.laptopsdirect.co.uk/dji-mavic-3-multispectral-universal-edition-cp.en.00000445.04/version.asp",
+   "price": 4122.3,
+   "image": "https://www.laptopsdirect.co.uk/Images/CP.EN.00000445.04_1_Classic.png?v=9",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2009302",
+   "mpn": "CP.MA.00000849.01",
+   "title": "DJI Mavic 4 Pro",
+   "url": "https://www.laptopsdirect.co.uk/dji-mavic-4-pro-cp.ma.00000849.01/version.asp",
+   "price": 1689,
+   "image": "https://www.laptopsdirect.co.uk/Images/CP.MA.00000849.01_1_Classic.png?v=9",
    "inStock": true
   },
   {
@@ -111,9 +131,8 @@
    "title": "Potensic ATOM SE Standard Kit",
    "url": "https://www.laptopsdirect.co.uk/potensic-atom-se-standard-kit-apm1410611/version.asp",
    "price": 209.97,
-   "wasPrice": 230,
    "image": "https://www.laptopsdirect.co.uk/Images/APM1410611_1_Classic.png?v=5",
-   "inStock": true
+   "inStock": false
   }
  ]
 }
