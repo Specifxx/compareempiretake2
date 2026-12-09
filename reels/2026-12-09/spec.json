@@ -1,0 +1,132 @@
+{
+ "account": "empire",
+ "day": "2026-12-09",
+ "format": "deals",
+ "lookKey": "paper.1|stack|lollipop|ticket",
+ "look": {
+  "skin": "paper",
+  "palette": 1,
+  "cover": "stack",
+  "chart": "lollipop",
+  "scene": "ticket",
+  "chartScene": true,
+  "tilt": 5,
+  "shape": 3,
+  "key": "paper.1|stack|lollipop|ticket"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#efe9dd",
+  "ink": "#10161f",
+  "soft": "#4c5563",
+  "line": "#cfc6b4",
+  "card": "#fbf7ee",
+  "hi": "#1f4fd1"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "9 Dec 2026",
+ "seed": 76000,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#2457e0",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "tcgprices.app",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "tcgprices",
+   "name": "TCG Prices",
+   "topic": "Sealed TCG",
+   "host": "tcgprices.app",
+   "accent": "#2457e0",
+   "feed": "https://raw.githubusercontent.com/Specifxx/tcgcompare/main/data/public/family/family-feed.json",
+   "tags": "#tcg #tradingcards #sealed #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Twilight Masquerade Booster Box Case",
+    "cents": 144000,
+    "refCents": 227507,
+    "currency": "USD",
+    "store": "Primepull TCG",
+    "savingPct": 37,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/544384_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Surging Sparks Booster Box Case",
+    "cents": 134395,
+    "refCents": 189972,
+    "currency": "USD",
+    "store": "Primepull TCG",
+    "savingPct": 29,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/580708_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Perfect Order Booster Box Case",
+    "cents": 69427,
+    "refCents": 96659,
+    "currency": "USD",
+    "store": "Primepull TCG",
+    "savingPct": 28,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/672395_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "37% off",
+  "head": "Same box.",
+  "sub": "3 real Sealed TCG deals in today's US stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Twilight Masque",
+     "value": 144000,
+     "ref": 227507,
+     "pct": 37
+    },
+    {
+     "label": "Surging Sparks ",
+     "value": 134395,
+     "ref": 189972,
+     "pct": 29
+    },
+    {
+     "label": "Perfect Order B",
+     "value": 69427,
+     "ref": 96659,
+     "pct": 28
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Twilight Masquerade Booster Box Case: $1,440 at Primepull TCG (TCGplayer market price $2,275.07)",
+   "2. Surging Sparks Booster Box Case: $1,343.95 at Primepull TCG (TCGplayer market price $1,899.72)",
+   "3. Perfect Order Booster Box Case: $694.27 at Primepull TCG (TCGplayer market price $966.59)"
+  ],
+  "basis": "US store prices",
+  "host": "tcgprices.app",
+  "tags": "#tcg #tradingcards #sealed #tcgdeals"
+ },
+ "endHead": "TCG Prices",
+ "endLine": "tcgprices.app: every store, compared daily.",
+ "fine": "US store prices, 9 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
