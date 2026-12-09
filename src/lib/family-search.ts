@@ -23,7 +23,7 @@ export const FAMILY_SEARCH_SITES = [
   { key: "cyberpunk", name: "Cyberpunk Compare", url: "https://cyberpunkcompare.com", topic: "Cyberpunk TCG" },
   { key: "bandai", name: "BandaiCompare", url: "https://bandaicompare.com", topic: "Union Arena, Fusion World and Digimon sealed" },
   { key: "wargame", name: "WargameCompare", url: "https://wargamecompare.com", topic: "Miniature wargames" },
-  { key: "figure", name: "FigureCompare", url: "https://figurecompare.com", topic: "Anime figures" },
+  // FigureCompare: paused 2026-12-09 (owner), not read.
 ] as const;
 export type FamilySearchSite = (typeof FAMILY_SEARCH_SITES)[number]["key"];
 
