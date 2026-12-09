@@ -57,7 +57,7 @@ export const COMPARE_DIRECTORY: readonly CompareDirectoryEntry[] = [
   },
   // Hobby
   { name: "WargameCompare", label: "Miniature wargame prices", cluster: "hobby", compareUrl: "https://wargamecompare.com/compare-warhammer-prices" },
-  { name: "FigureCompare", label: "Anime figure prices", cluster: "hobby", compareUrl: "https://figurecompare.com/compare-funko-pop-prices" },
+  // FigureCompare: paused 2026-12-09 (owner), so not listed.
   {
     name: "BrickCompare",
     label: "Sealed LEGO set prices",

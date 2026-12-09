@@ -35,14 +35,14 @@ test("a sister's feed: only well-formed products with whole positive cents in kn
 });
 
 test("a site that failed today keeps yesterday's items; a site over four days old drops out of results", () => {
-  const yesterday: FamilySearchIndex = { v: 1, generatedAt: "2026-11-09T07:00:00Z", sites: { mtg: "2026-11-09T07:00:00Z", figure: "2026-11-01T07:00:00Z" }, items: [["mtg", "Foundations Play Booster Box", "/{r}/p/fdn", { US: 13999 }], ["figure", "Nendoroid Miku", "/f/miku", { US: 5500 }]] };
+  const yesterday: FamilySearchIndex = { v: 1, generatedAt: "2026-11-09T07:00:00Z", sites: { mtg: "2026-11-09T07:00:00Z", wargame: "2026-11-01T07:00:00Z" }, items: [["mtg", "Foundations Play Booster Box", "/{r}/p/fdn", { US: 13999 }], ["wargame", "Combat Patrol Miku", "/p/miku", { US: 5500 }]] };
   const dex = feedItems("dex", feed("dex", { a: { n: "Foundations of Fun Box", u: "/{r}/p/fun", p: { US: 2000 } } }))!;
   const idx = buildFamilySearch({ dex }, yesterday, new Date(NOW));
   assert.equal(idx.items.length, 3);
   assert.equal(idx.sites.mtg, "2026-11-09T07:00:00Z");
   const hits = searchFamily(idx, "foundations", "US", 10, NOW);
   assert.deepEqual(hits.map((h) => h.url).sort(), ["https://dexcompare.app/us/p/fun", "https://mtgcompare.app/us/p/fdn"]);
-  assert.equal(searchFamily(idx, "miku", "US", 10, NOW).length, 0, "FigureCompare's feed is nine days old");
+  assert.equal(searchFamily(idx, "miku", "US", 10, NOW).length, 0, "WargameCompare's feed is nine days old");
   assert.equal(searchFamily(idx, "foundations", "UK", 10, NOW).length, 0, "no UK price, no UK result: never a conversion");
   assert.equal(hits.find((h) => h.site === "mtg")?.currency, "USD");
 });

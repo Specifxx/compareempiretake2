@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 // Paused sites are not listed (owner, 2026-12-09: "cut the sites that aren't earning us money"): their Vercel projects are
 // paused, so a link would land on an error page. FAMILY_SITES is the same file in every repo, so the filter lives here.
-const PAUSED: readonly string[] = ["wax"];
+const PAUSED: readonly string[] = ["wax", "figure"];
 
 const ORDER: ClusterId[] = ["cards", "hobby", "tech"];
 const INTRO: Record<ClusterId, string> = {
