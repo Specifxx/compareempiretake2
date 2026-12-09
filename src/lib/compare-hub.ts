@@ -47,7 +47,7 @@ export const COMPARE_DIRECTORY: readonly CompareDirectoryEntry[] = [
     compareUrl: "https://bandaicompare.com/compare-bandai-card-prices",
   },
   { name: "Cyberpunk Compare", label: "Cyberpunk TCG prices", cluster: "cards", compareUrl: "https://cyberpunkcompare.com/compare-cyberpunk-card-prices" },
-  { name: "SportsCardCompare", label: "Sealed sports card box prices", cluster: "cards", compareUrl: "https://sportscardcompare.com/compare-sports-card-prices" },
+  // SportsCardCompare and MotorCompare: paused 2026-12-09 (owner: cut the sites that are not earning), so not listed.
   {
     name: "TCG Prices",
     label: "Sealed trading card game prices across games",
@@ -69,7 +69,6 @@ export const COMPARE_DIRECTORY: readonly CompareDirectoryEntry[] = [
   { name: "ScentCompare", label: "Perfume and cologne prices", cluster: "tech", compareUrl: "https://scentcompare.app/compare-perfume-prices" },
   { name: "Kaeyoung", label: "Korean skincare prices", cluster: "tech", compareUrl: "https://kaeyoung.com/compare-korean-skincare-prices" },
   { name: "CamCompare", label: "Camera and lens prices", cluster: "tech", compareUrl: "https://www.camcompare.app/compare-camera-prices" },
-  { name: "MotorCompare", label: "Car parts prices", cluster: "tech", compareUrl: "https://motorcompare.app/compare-car-parts-prices" },
 ];
 
 export const CLUSTER_NAMES: Record<CompareCluster, string> = { cards: "Card games", hobby: "Hobby", tech: "Tech and more" };

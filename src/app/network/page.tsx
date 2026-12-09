@@ -11,6 +11,10 @@ export const metadata: Metadata = {
   alternates: { canonical: "/network" },
 };
 
+// Paused sites are not listed (owner, 2026-12-09: "cut the sites that aren't earning us money"): their Vercel projects are
+// paused, so a link would land on an error page. FAMILY_SITES is the same file in every repo, so the filter lives here.
+const PAUSED: readonly string[] = ["wax"];
+
 const ORDER: ClusterId[] = ["cards", "hobby", "tech"];
 const INTRO: Record<ClusterId, string> = {
   cards: "Booster boxes, sealed product and singles, compared across independent card stores.",
@@ -32,7 +36,7 @@ export default function NetworkPage() {
           <h2 id={`network-${c}`} className="font-display text-2xl font-bold tracking-tight">{CLUSTER_NAMES[c]}</h2>
           <p className="mt-1 text-sm text-ink-mute">{INTRO[c]}</p>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {FAMILY_SITES.filter((s) => sameSide("empire", s.id) && (s.clusters[0] === c || (c === "hobby" && s.clusters.includes("hobby")))).map((s) => (
+            {FAMILY_SITES.filter((s) => !PAUSED.includes(s.id) && sameSide("empire", s.id) && (s.clusters[0] === c || (c === "hobby" && s.clusters.includes("hobby")))).map((s) => (
               <li key={`${c}-${s.id}`} className="card p-4">
                 {s.id === "empire" ? (
                   <Link prefetch={false} href="/" className="font-semibold hover:underline">{s.name}</Link>
