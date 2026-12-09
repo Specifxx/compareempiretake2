@@ -25,14 +25,12 @@ const ALLOWED_HOSTS = new Set([
   "gundamcompare.com",
   "bandaicompare.com",
   "cyberpunkcompare.com",
-  "sportscardcompare.com",
   "tcgprices.app",
   "wargamecompare.com",
   "figurecompare.com",
   "scentcompare.app",
   "kaeyoung.com",
   "www.camcompare.app",
-  "motorcompare.app",
 ]);
 
 test("hub compare page exists with a short title, description and canonical", () => {

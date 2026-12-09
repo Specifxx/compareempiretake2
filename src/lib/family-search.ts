@@ -22,7 +22,6 @@ export const FAMILY_SEARCH_SITES = [
   { key: "ygo", name: "YGO Compare", url: "https://ygocompare.com", topic: "Yu-Gi-Oh! sealed" },
   { key: "cyberpunk", name: "Cyberpunk Compare", url: "https://cyberpunkcompare.com", topic: "Cyberpunk TCG" },
   { key: "bandai", name: "BandaiCompare", url: "https://bandaicompare.com", topic: "Union Arena, Fusion World and Digimon sealed" },
-  { key: "wax", name: "SportsCardCompare", url: "https://sportscardcompare.com", topic: "Sealed sports cards" },
   { key: "wargame", name: "WargameCompare", url: "https://wargamecompare.com", topic: "Miniature wargames" },
   { key: "figure", name: "FigureCompare", url: "https://figurecompare.com", topic: "Anime figures" },
 ] as const;
