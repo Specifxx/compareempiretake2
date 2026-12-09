@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T06:38:20.568Z",
+ "scrapedAt": "2026-12-09T04:20:03.528Z",
  "offers": [
   {
    "retailer": "ple",
@@ -277,6 +277,18 @@
    "url": "https://www.ple.com.au/products/672025/asus-geforce-rtx-5080-prime-oc-16gb-gddr7",
    "price": 3199,
    "image": "https://plecom.imgix.net/iil-417470-672025.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "678460",
+   "title": "ASUS GeForce RTX 5080 ProArt OC 16GB GDDR7",
+   "brand": "ASUS",
+   "mpn": "PROART-RTX5080-O16G",
+   "url": "https://www.ple.com.au/products/678460/asus-geforce-rtx-5080-proart-oc-16gb-gddr7",
+   "price": 3199,
+   "wasPrice": 3499,
+   "image": "https://plecom.imgix.net/iil-446826-678460.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -572,7 +584,7 @@
    "url": "https://www.ple.com.au/products/672376/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7",
    "price": 2199,
    "image": "https://plecom.imgix.net/iil-418509-672376.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -658,6 +670,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "687479",
+   "title": "Gigabyte GeForce RTX 5080 Windforce OC V2 SFF 16GB GDDR7",
+   "brand": "Gigabyte",
+   "mpn": "GV-N5080WF3OCV2-16GD",
+   "url": "https://www.ple.com.au/products/687479/gigabyte-geforce-rtx-5080-windforce-oc-v2-sff-16gb-gddr7",
+   "price": 3499,
+   "image": "https://plecom.imgix.net/iil-481729-687479.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "672364",
    "title": "Gigabyte GeForce RTX 5090 Aorus Master 32GB GDDR7",
    "brand": "Gigabyte",
@@ -722,7 +745,7 @@
    "url": "https://www.ple.com.au/products/689396/inno3d-geforce-rtx-5060-twin-x2-v2-8gb-gddr7",
    "price": 799,
    "image": "https://plecom.imgix.net/iil-491067-689396.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1518,6 +1541,17 @@
    "url": "https://www.ple.com.au/products/674634/zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7",
    "price": 3549,
    "image": "https://plecom.imgix.net/iil-425581-674634.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "672353",
+   "title": "ZOTAC Gaming GeForce RTX 5090 SOLID OC 32GB GDDR7",
+   "brand": "Zotac",
+   "mpn": "ZT-B50900J-10P",
+   "url": "https://www.ple.com.au/products/672353/zotac-gaming-geforce-rtx-5090-solid-oc-32gb-gddr7-",
+   "price": 12999,
+   "image": "https://plecom.imgix.net/iil-413642-672353.jpg?w=600&h=600",
    "inStock": true
   },
   {

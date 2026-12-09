@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T06:51:34.731Z",
+ "scrapedAt": "2026-12-09T04:33:18.178Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -271,7 +271,7 @@
    "price": 799,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3418597.jpg?v=1758278077",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "CAER501845200ES"
   },
@@ -295,7 +295,7 @@
    "price": 799,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3113595.jpg?v=1755698777",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "5811C012"
   },
@@ -732,7 +732,7 @@
    "url": "https://www.focuscamera.com/products/canon-3637c001-cameras-point-shoot-cameras",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/6f3e37555be92da853044e989a4067960ecd8852826890dc54624ffdd5f837e3-c6e974aa6432169e.jpg?v=1769531920",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "3637C001"
   },
@@ -903,7 +903,7 @@
    "sku": "42170131972144",
    "title": "DJI Osmo Pocket 3",
    "url": "https://www.focuscamera.com/products/dji-cpos0000030101-video-cameras-action-cameras",
-   "price": 419,
+   "price": 379,
    "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3323581.jpg?v=1752229324",
    "inStock": true,
@@ -2067,7 +2067,7 @@
    "sku": "42755304325168",
    "title": "Kodak PIXPRO FZ45 Friendly Zoom Digital Camera (White)",
    "url": "https://www.focuscamera.com/products/kodak-fz45wh-cameras-point-shoot-cameras",
-   "price": 119.99,
+   "price": 108.95,
    "wasPrice": 128,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/0ee3cc902ee3f2db8ae0648a2ab602f1779ce869d895c37275f0d630dd2369ef-121bc70bfb57db19.jpg?v=1772477040",
    "inStock": true,
@@ -2093,7 +2093,7 @@
    "price": 189,
    "wasPrice": 189.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3082715.jpg?v=1752452725",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "WPZ2BL"
   },
@@ -2105,7 +2105,7 @@
    "price": 179.99,
    "wasPrice": 189.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2651733.jpg?v=1755005326",
-   "inStock": true,
+   "inStock": false,
    "brand": "JK Imaging, LTD",
    "mpn": "WPZ2YL"
   },
@@ -2116,7 +2116,7 @@
    "url": "https://www.focuscamera.com/products/kodak-wpz2rd-cameras-point-shoot-cameras",
    "price": 189,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3266996.jpg?v=1751635545",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "WPZ2RD"
   },
@@ -3415,6 +3415,18 @@
   },
   {
    "retailer": "us-focuscamera",
+   "sku": "51309372342320",
+   "title": "Panasonic LUMIX G100D Mirrorless Camera with 12-32mm F3.5-5.6 Lens",
+   "url": "https://www.focuscamera.com/products/panasonic-dc-g100dkk9-cameras-mirrorless-cameras",
+   "price": 549.99,
+   "wasPrice": 749.99,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698772.jpg?v=1796660877",
+   "inStock": true,
+   "brand": "PANASONIC CORPORATION OF N.A.",
+   "mpn": "DC-G100DKK9"
+  },
+  {
+   "retailer": "us-focuscamera",
    "sku": "42161499111472",
    "title": "Panasonic LUMIX G7 Mirrorless Camera with 14-42mm f/3.5-5.6 Lens (Black)",
    "url": "https://www.focuscamera.com/products/panasonic-dmc-g7kk-cameras-mirrorless-cameras",
@@ -3466,7 +3478,7 @@
    "price": 1397.99,
    "wasPrice": 1897.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3314143.jpg?v=1759779165",
-   "inStock": true,
+   "inStock": false,
    "brand": "PANASONIC CORPORATION OF N.A.",
    "mpn": "DC-G9M2BODY"
   },
@@ -4326,7 +4338,7 @@
    "price": 798,
    "wasPrice": 948,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3466207.jpg?v=1751618226",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "ILCE6100KB"
   },

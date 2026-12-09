@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T06:38:31.410Z",
+ "scrapedAt": "2026-12-09T04:20:12.870Z",
  "offers": [
   {
    "retailer": "ple",
@@ -47,7 +47,7 @@
    "price": 224,
    "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-388058-651833.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -358,6 +358,18 @@
    "price": 569,
    "wasPrice": 689,
    "image": "https://plecom.imgix.net/iil-369944-664056.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "664055",
+   "title": "Intel Core i9 14900F Raptor Lake 24 Core 32 Thread Up To 6.0GHz LGA1700 - No iGPU Retail Box",
+   "brand": "Intel",
+   "mpn": "BX8071514900F",
+   "url": "https://www.ple.com.au/products/664055/intel-core-i9-14900f-raptor-lake-24-core-32-thread-up-to-60ghz-lga1700-no-igpu-retail-box",
+   "price": 869,
+   "wasPrice": 939,
+   "image": "https://plecom.imgix.net/iil-369951-664055.jpg?w=600&h=600",
    "inStock": true
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T07:05:13.722Z",
+ "scrapedAt": "2026-12-09T04:46:51.095Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
@@ -135,7 +135,8 @@
    "sku": "90IG0A30-MO9C10",
    "title": "ASUS RT-BE90U BE9400 AiMesh wireless router 2.5 Gigabit Ethernet Tri-band (2.4 GHz / 5 GHz / 6 GHz) Black",
    "url": "https://directcomputers.co.uk/products/asus-w-l-router-wifi-7-be9400-rt-be90u",
-   "price": 175.99,
+   "price": 170.99,
+   "wasPrice": 175.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/e29ef8bb1f1a5248c92ac32ec3b70791.jpg?v=1782610235",
    "inStock": true,
    "brand": "ASUS",
@@ -187,6 +188,17 @@
    "inStock": true,
    "brand": "D-LINK",
    "mpn": "DWR-933W"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "V2767-K",
+   "title": "DrayTek 2767 VDSL 2.5G wired router 2.5 Gigabit Ethernet White",
+   "url": "https://directcomputers.co.uk/products/draytek-vigor2767-35b-router",
+   "price": 193.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ccbf3e3ebabdead4270db797b23843fd.jpg?v=1781280927",
+   "inStock": true,
+   "brand": "DRAYTEK",
+   "mpn": "V2767-K"
   },
   {
    "retailer": "uk-directcomputers",
@@ -270,18 +282,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "V2767AX-4G-K",
-   "title": "DrayTek Vigor 2767ax-4G VDSL 2.5GbE Ethernet Router with AX3000 Wireless and integrated 4G/LTE Modem",
-   "url": "https://directcomputers.co.uk/products/draytek-vigor2767ax-4g-35b-router",
-   "price": 364.99,
-   "wasPrice": 373.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/6b9419088b0036d2ba8a3a7a30eb2d63.jpg?v=1781327307",
-   "inStock": true,
-   "brand": "DRAYTEK",
-   "mpn": "V2767AX-4G-K"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "V2865-K",
    "title": "DrayTek Vigor 2865 wired router Gigabit Ethernet Grey, White",
    "url": "https://directcomputers.co.uk/products/draytek-v2865-k-vigor-2865-multi-wan-firewall-vdsl-modem-router",
@@ -314,6 +314,17 @@
    "inStock": true,
    "brand": "DRAYTEK",
    "mpn": "V2865LAX-5G-K"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "V2867-K",
+   "title": "DrayTek Vigor 2867 wired router 10 Gigabit Ethernet, Gigabit Ethernet, 2.5 Gigabit Ethernet White",
+   "url": "https://directcomputers.co.uk/products/draytek-vigor2867-router",
+   "price": 363.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/f281cb9ef51d53d07e2402bbf1b20f6f.jpg?v=1782610104",
+   "inStock": true,
+   "brand": "DRAYTEK",
+   "mpn": "V2867-K"
   },
   {
    "retailer": "uk-directcomputers",
@@ -479,6 +490,17 @@
    "inStock": true,
    "brand": "TPLINK",
    "mpn": "MB135-4G"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "Halo H50G(3-pack)",
+   "title": "Mercusys AC1900 Whole Home Mesh Wi-Fi System",
+   "url": "https://directcomputers.co.uk/products/tp-link-ac1900-whole-home-mesh-wi-fi-sys",
+   "price": 123.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/fb69eba1658959ff25385d893f1d4ca2.jpg?v=1782287803",
+   "inStock": true,
+   "brand": "TP-LINK",
+   "mpn": "Halo H50G(3-pack)"
   },
   {
    "retailer": "uk-directcomputers",
@@ -748,7 +770,8 @@
    "sku": "FWA70-EU0202F",
    "title": "Zyxel Nebula FWA70 wireless router 2.5 Gigabit Ethernet 5G",
    "url": "https://directcomputers.co.uk/products/fwa70-5g-outdoor-router-2",
-   "price": 376.99,
+   "price": 372.99,
+   "wasPrice": 376.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/d3d74e56f2dffe24da83abd8f946a5a7_3287bf4d-fe64-4b38-9c10-468dfeb0ddf1.jpg?v=1796608925",
    "inStock": true,
    "brand": "ZYXEL",

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T07:16:07.488Z",
+ "scrapedAt": "2026-12-09T04:57:54.997Z",
  "offers": [
   {
    "retailer": "uk-toysntuck",
@@ -273,7 +273,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-10412-duplo-animal-train",
    "price": 18,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/377350_52d88a7a-8f2b-40c8-892d-8d78e506d0e8.jpg?v=1704735258",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "10412"
   },
@@ -1067,7 +1067,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-11216-bluey-grannies-with-bingo-and-bluey",
    "price": 13,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/26_8fbd7284-6fb9-42bf-858a-e5811ed729f4.jpg?v=1780665511",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "11216"
   },
@@ -1530,7 +1530,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-21272-minecraft-woodland-mansion-fighting-ring",
    "price": 45,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/543070_50f44188-a796-41f9-839e-76d7403505f0.jpg?v=1740830502",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "21272"
   },
@@ -2432,7 +2432,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-31383-floral-perfume-bottle",
    "price": 25,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/160.jpg?v=1780667201",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "31383"
   },
@@ -3081,7 +3081,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-42203-technic-tipping-dump-truck",
    "price": 45,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/543180_abd8a493-8ae1-4f84-b616-def7f102debc.jpg?v=1740835356",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "42203"
   },
@@ -4003,7 +4003,8 @@
    "sku": "43019",
    "title": "Lego 43019 Editions Football",
    "url": "https://www.toysntuck.co.uk/products/lego-43019-editions-football",
-   "price": 100,
+   "price": 90,
+   "wasPrice": 100,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/64474_6d53d9b8-4285-4f45-bb03-2178f6aa06cc0.jpg?v=1773340189",
    "inStock": true,
    "brand": "LEGO",
@@ -4522,7 +4523,8 @@
    "sku": "43301",
    "title": "Lego 43304 Disney Toy Story Slinky Dog Bookends",
    "url": "https://www.toysntuck.co.uk/products/lego-43304-disney-toy-story-slinky-dog-bookends",
-   "price": 145,
+   "price": 125,
+   "wasPrice": 145,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/43301_1.jpg?v=1777627073",
    "inStock": true,
    "brand": "LEGO",
@@ -4623,7 +4625,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-60404-city-burger-truck",
    "price": 18,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/376680_884c7e92-1d70-4830-93f2-0c68ee9d2a3b.jpg?v=1704532361",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "60404"
   },
@@ -6359,7 +6361,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-75400-star-wars-plo-koons-jedi-starfighter-microfighter",
    "price": 13,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/57313_7c3ea607-7048-44d7-8782-b0dc500c34710.jpg?v=1756979288",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75400"
   },
@@ -7524,7 +7526,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-76320-marvel-iron-man-war-machine-vs-hammer-drones",
    "price": 18,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/59048_51445afb-8d6c-4bf3-93fd-f8fa93e119530.jpg?v=1756830939",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "76320"
   },
@@ -7727,6 +7729,17 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "76346"
+  },
+  {
+   "retailer": "uk-toysntuck",
+   "sku": "76347",
+   "title": "Lego 76347 Marvel Avengers: Doomsday Quinjet",
+   "url": "https://www.toysntuck.co.uk/products/lego-76347-marvel-avengers-doomsday-quinjet",
+   "price": 55,
+   "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/5_a0737300-f986-4c35-9b2e-d4ffa622ae21.jpg?v=1796740271",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76347"
   },
   {
    "retailer": "uk-toysntuck",
@@ -8057,7 +8070,7 @@
    "url": "https://www.toysntuck.co.uk/products/lego-76458-harry-potter-thestral-family",
    "price": 60,
    "image": "https://cdn.shopify.com/s/files/1/0712/9785/9884/files/57245_a6306708-a91f-4122-88e9-4fb6797cf9c80.jpg?v=1756825338",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "76458"
   },

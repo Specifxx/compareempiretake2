@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T06:53:33.128Z",
+ "scrapedAt": "2026-12-09T04:35:01.351Z",
  "offers": [
   {
    "retailer": "us-moonaudio",
@@ -409,7 +409,7 @@
    "sku": "bathys-mg-ch",
    "title": "Focal Bathys MG Wireless Closed Back Headphones Chestnut",
    "url": "https://www.moon-audio.com/products/bathys-mg-wireless-headphones?variant=53637497946426",
-   "price": 1199,
+   "price": 1349,
    "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/Bathys_MG_34_Pack_A-Photoroom.jpg?v=1742933082",
    "inStock": true,
@@ -420,7 +420,7 @@
    "sku": "bathys-mg-gr",
    "title": "Focal Bathys MG Wireless Closed Back Headphones Graphen Grey",
    "url": "https://www.moon-audio.com/products/bathys-mg-wireless-headphones?variant=53717462745402",
-   "price": 1199,
+   "price": 1349,
    "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/focal-bathys-main-01.jpg?v=1783709860",
    "inStock": true,
@@ -514,17 +514,6 @@
   },
   {
    "retailer": "us-moonaudio",
-   "sku": "rs1x",
-   "title": "Grado RS1x Headphones",
-   "url": "https://www.moon-audio.com/products/grado-rs1x-reference-headphone",
-   "price": 750,
-   "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/grado-sr1x-main-02__16718.1684418437.1280.1280.png?v=1719252706",
-   "inStock": true,
-   "brand": "Grado",
-   "mpn": "rs1x"
-  },
-  {
-   "retailer": "us-moonaudio",
    "sku": "grado-signature-hp-100-se",
    "title": "Grado Signature HP100 SE Headphones",
    "url": "https://www.moon-audio.com/products/grado-signature-hp100-se-headphone",
@@ -588,6 +577,17 @@
    "inStock": true,
    "brand": "Grell",
    "mpn": "grell-oae2-headphones"
+  },
+  {
+   "retailer": "us-moonaudio",
+   "sku": "GW200-B",
+   "title": "GW200 – Open-Back Wireless Bluetooth Headphones",
+   "url": "https://www.moon-audio.com/products/grado-gw200-open-back-wireless-bluetooth-headphones-moon-audio",
+   "price": 329,
+   "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/GW200resized.jpg?v=1794931815",
+   "inStock": true,
+   "brand": "Grado",
+   "mpn": "GW200-B"
   },
   {
    "retailer": "us-moonaudio",
@@ -829,13 +829,24 @@
   {
    "retailer": "us-moonaudio",
    "sku": "emp-6.3-copper-1",
-   "title": "Meze Empyrean 2 Headphones",
-   "url": "https://www.moon-audio.com/products/empyrean-2-headphones",
+   "title": "Meze Empyrean 2 Headphones Black",
+   "url": "https://www.moon-audio.com/products/empyrean-2-headphones?variant=68239617753402",
    "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/Meze-Empyrean-II-Manta-Black-Stand-01.jpg?v=1752873558",
    "inStock": true,
    "brand": "Meze Audio",
    "mpn": "emp-6.3-copper-1"
+  },
+  {
+   "retailer": "us-moonaudio",
+   "sku": "emp-2-MARMURA",
+   "title": "Meze Empyrean 2 Headphones Marmura",
+   "url": "https://www.moon-audio.com/products/empyrean-2-headphones?variant=68239617786170",
+   "price": 4000,
+   "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/Empyrean_Marmura_resized_5.jpg?v=1796741096",
+   "inStock": true,
+   "brand": "Meze Audio",
+   "mpn": "emp-2-MARMURA"
   },
   {
    "retailer": "us-moonaudio",
@@ -875,7 +886,7 @@
    "sku": "HD660S2",
    "title": "Sennheiser HD 660S2 Headphones",
    "url": "https://www.moon-audio.com/products/sennheiser-hd-660s2-headphones",
-   "price": 429.95,
+   "price": 479.95,
    "wasPrice": 679.95,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/sennheiser-hd660s2-01__55304.1681226026.1280.1280.jpg?v=1719254634",
    "inStock": true,
@@ -887,7 +898,7 @@
    "sku": "HD800S",
    "title": "Sennheiser HD800S Headphones",
    "url": "https://www.moon-audio.com/products/sennheiser-hd800s-headphones",
-   "price": 1499.95,
+   "price": 1799.95,
    "wasPrice": 1999.95,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/Sennheiser_HD800s-Headphones_Black-Dragon_01__65220.1682511481.1280.1280.jpg?v=1719247692",
    "inStock": true,
@@ -899,7 +910,7 @@
    "sku": "Sennheiser-HD-820",
    "title": "Sennheiser HD820 Headphones",
    "url": "https://www.moon-audio.com/products/sennheiser-hd-820-headphones",
-   "price": 1699.95,
+   "price": 1999.95,
    "wasPrice": 2199.95,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/sennheiser-hd-820__33282.1681226101.1280.1280.jpg?v=1719248601",
    "inStock": true,
@@ -911,7 +922,7 @@
    "sku": "hdb-630-black",
    "title": "Sennheiser HDB 630 Closed-Back Wireless Headphones Black",
    "url": "https://www.moon-audio.com/products/hdb-630-closed-back-wireless-headphones?variant=54129739039034",
-   "price": 399.95,
+   "price": 449.95,
    "wasPrice": 499.95,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/sennheiser_hdb_630_usb_c_cable.jpg?v=1760015823",
    "inStock": true,
@@ -923,7 +934,7 @@
    "sku": "hdb-630-silver",
    "title": "Sennheiser HDB 630 Closed-Back Wireless Headphones Silver",
    "url": "https://www.moon-audio.com/products/hdb-630-closed-back-wireless-headphones?variant=54129739530554",
-   "price": 399.95,
+   "price": 449.95,
    "wasPrice": 499.95,
    "image": "https://cdn.shopify.com/s/files/1/0834/0245/7402/files/hdb_630_resized_4.jpg?v=1790341976",
    "inStock": true,

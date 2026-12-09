@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T07:18:47.553Z",
+ "scrapedAt": "2026-12-09T05:00:31.567Z",
  "offers": [
   {
    "retailer": "sg-stereo",
@@ -238,7 +238,7 @@
    "price": 48,
    "wasPrice": 69,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/ath_cks330nc_bg_1_1_png.webp?v=1791275559",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio Technica"
   },
   {
@@ -260,7 +260,7 @@
    "price": 48,
    "wasPrice": 69,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/ath-cks330nc-bl_png.webp?v=1791275559",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio Technica"
   },
   {
@@ -441,7 +441,7 @@
    "url": "https://www.stereo.com.sg/products/beyerdynamic-dt770-pro-80ohms-studio-monitoring-headphones",
    "price": 280,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/dt-770-pro-80-ohm-handmade-in-germany-perspective_transparent.png?v=1788858687",
-   "inStock": true,
+   "inStock": false,
    "brand": "Beyerdynamic"
   },
   {
@@ -532,7 +532,7 @@
    "price": 179,
    "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/sf_qceb25_black_pdp_ecomm-gallery_img-1_1_1.png?v=1755158456",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose",
    "mpn": "017817853460-Black"
   },
@@ -640,7 +640,7 @@
    "price": 275,
    "wasPrice": 379,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCUEBII26-Black_SF_EcommGallery_1_1632x1224_9cd39ee4-2bc7-4e83-bac2-1bb0586aa284.avif?v=1758174208",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -684,7 +684,7 @@
    "price": 275,
    "wasPrice": 379,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCUEBII26-White_AEM_EcommGallery_1_1200x1022_a71e4459-e939-444a-b05a-2035c432efda.avif?v=1758174208",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -695,7 +695,7 @@
    "price": 459,
    "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCUHII26-BoseBlack_SF_PDP_E-Comm_Gallery_1_1500x1120_5b861712-9a89-4ee2-83b0-45ee15741b0b.avif?v=1760052213",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -717,7 +717,7 @@
    "price": 459,
    "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCUHIILE26-DesertGold_SF_PDP_E-Comm-Gallery_1_1632x1224_8d4de12a-a85f-4912-8cd9-cae1ef270c7e.avif?v=1761034217",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -728,7 +728,7 @@
    "price": 459,
    "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/QCUHIILE26-DriftwoodSand_E-Comm_Gallery_1_1632x1224_adb5bf17-e7fd-4bd4-b6c6-5a538476f126.avif?v=1767241772",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -2361,6 +2361,56 @@
   },
   {
    "retailer": "sg-stereo",
+   "sku": "44326969278499",
+   "title": "JBL Live 780NC Wireless Noise Cancelling Headphone Black",
+   "url": "https://www.stereo.com.sg/products/jbl-live-780nc-wireless-noise-cancelling-headphone?variant=44326969278499",
+   "price": 239,
+   "wasPrice": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Live_780_NC_Product_Image_Hero_Black.png?v=1796718094",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326969311267",
+   "title": "JBL Live 780NC Wireless Noise Cancelling Headphone Blue",
+   "url": "https://www.stereo.com.sg/products/jbl-live-780nc-wireless-noise-cancelling-headphone?variant=44326969311267",
+   "price": 239,
+   "wasPrice": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Live_780_NC_Product_Image_Hero_Blue.png?v=1796718094",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326969245731",
+   "title": "JBL Live 780NC Wireless Noise Cancelling Headphone champagne",
+   "url": "https://www.stereo.com.sg/products/jbl-live-780nc-wireless-noise-cancelling-headphone?variant=44326969245731",
+   "price": 239,
+   "wasPrice": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Live_780_NC_Product_Image_Hero_Beige.png?v=1796718094",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326969212963",
+   "title": "JBL Live 780NC Wireless Noise Cancelling Headphone Green",
+   "url": "https://www.stereo.com.sg/products/jbl-live-780nc-wireless-noise-cancelling-headphone?variant=44326969212963",
+   "price": 239,
+   "wasPrice": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Live_780_NC_Product_Image_Hero_Green.png?v=1796718094",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326969344035",
+   "title": "JBL Live 780NC Wireless Noise Cancelling Headphone Purple",
+   "url": "https://www.stereo.com.sg/products/jbl-live-780nc-wireless-noise-cancelling-headphone?variant=44326969344035",
+   "price": 239,
+   "wasPrice": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Live_780_NC_Product_Image_Hero_Lavender.png?v=1796718094",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
    "sku": "40896824967203",
    "title": "JBL Sense Lite Open Ear Earphones Beige",
    "url": "https://www.stereo.com.sg/products/jbl-sense-lite-open-ear-earphones?variant=40896824967203",
@@ -2588,6 +2638,56 @@
    "wasPrice": 59.9,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/JBL_Tune_520CUSB-C_Hero_White.png?v=1763381760",
    "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326964264995",
+   "title": "JBL Tune 530BT On-Ear Wireless Headphone Beige",
+   "url": "https://www.stereo.com.sg/products/jbl-tune-530bt-on-ear-wireless-headphone?variant=44326964264995",
+   "price": 79.9,
+   "wasPrice": 96,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Tune_530BT_Product-Image_Hero_Beige.png?v=1796716735",
+   "inStock": true
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326964297763",
+   "title": "JBL Tune 530BT On-Ear Wireless Headphone Black",
+   "url": "https://www.stereo.com.sg/products/jbl-tune-530bt-on-ear-wireless-headphone?variant=44326964297763",
+   "price": 79.9,
+   "wasPrice": 96,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Tune_530BT_Product-Image_Hero_Black.png?v=1796716734",
+   "inStock": false
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326964363299",
+   "title": "JBL Tune 530BT On-Ear Wireless Headphone Lavender",
+   "url": "https://www.stereo.com.sg/products/jbl-tune-530bt-on-ear-wireless-headphone?variant=44326964363299",
+   "price": 79.9,
+   "wasPrice": 96,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Tune_530BT_Product-Image_Hero_Purple.png?v=1796716735",
+   "inStock": false
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326964330531",
+   "title": "JBL Tune 530BT On-Ear Wireless Headphone Navy",
+   "url": "https://www.stereo.com.sg/products/jbl-tune-530bt-on-ear-wireless-headphone?variant=44326964330531",
+   "price": 79.9,
+   "wasPrice": 96,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Tune_530BT_Product-Image_Hero_Blue.png?v=1796716735",
+   "inStock": false
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326964396067",
+   "title": "JBL Tune 530BT On-Ear Wireless Headphone white",
+   "url": "https://www.stereo.com.sg/products/jbl-tune-530bt-on-ear-wireless-headphone?variant=44326964396067",
+   "price": 79.9,
+   "wasPrice": 96,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/01.LS_JBL_Tune_530BT_Product-Image_Hero_White.png?v=1796716734",
+   "inStock": false
   },
   {
    "retailer": "sg-stereo",
@@ -3430,7 +3530,7 @@
    "price": 469,
    "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/MOMENTUM_5_White_Main_jpg.webp?v=1780286381",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sennheiser"
   },
   {
@@ -4177,6 +4277,39 @@
   },
   {
    "retailer": "sg-stereo",
+   "sku": "44326963839011",
+   "title": "Sony WH1000XM4C Noise Cancelling Headphones Black",
+   "url": "https://www.stereo.com.sg/products/sony-wh1000xm4c-noise-cancelling-headphones?variant=44326963839011",
+   "price": 299,
+   "wasPrice": 359,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/Product-Intro-2-M-9.webp?v=1796716157",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326963904547",
+   "title": "Sony WH1000XM4C Noise Cancelling Headphones Lavender",
+   "url": "https://www.stereo.com.sg/products/sony-wh1000xm4c-noise-cancelling-headphones?variant=44326963904547",
+   "price": 299,
+   "wasPrice": 359,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/Product-Intro-12-M-4.webp?v=1796716158",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "sg-stereo",
+   "sku": "44326963871779",
+   "title": "Sony WH1000XM4C Noise Cancelling Headphones Silver",
+   "url": "https://www.stereo.com.sg/products/sony-wh1000xm4c-noise-cancelling-headphones?variant=44326963871779",
+   "price": 299,
+   "wasPrice": 359,
+   "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/Product-Intro-7-M-7.webp?v=1796716157",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "sg-stereo",
    "sku": "4548736132603-Black",
    "title": "Sony WH1000XM5 Noise Cancelling Headphone Black",
    "url": "https://www.stereo.com.sg/products/sony-wh1000xm5?variant=40584090943523",
@@ -4426,7 +4559,7 @@
    "url": "https://www.stereo.com.sg/products/soundcore-liberty-5-pro-noise-cancelling-earphones-with-clear-voice-calls?variant=42450815352867",
    "price": 239,
    "image": "https://cdn.shopify.com/s/files/1/0703/4830/8515/files/soundcore-midnight-black-liberty-5-pro-noise-cancelling-earbuds_3838x_png.webp?v=1780395271",
-   "inStock": true,
+   "inStock": false,
    "brand": "Soundcore"
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T06:55:24.190Z",
+ "scrapedAt": "2026-12-09T04:36:55.000Z",
  "offers": [
   {
    "retailer": "us-skullcandy",
@@ -33,7 +33,7 @@
    "price": 199.99,
    "wasPrice": 279.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26B_Crusher_1080_ANC_Candy_S6CNW-U044_Web_Buy_Boxes_1.png?v=1782316427",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6CNW-U044"
   },
@@ -405,7 +405,7 @@
    "url": "https://www.skullcandy.com/products/dime-3-true-wireless-earbuds?variant=44700889448505",
    "price": 34.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/Dime3_PSR-Blue_1.png?v=1762210407",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S2DCW-T990"
   },
@@ -745,6 +745,18 @@
   },
   {
    "retailer": "us-skullcandy",
+   "sku": "44522494492729",
+   "title": "Icon® ANC Realtree APX Black Orange",
+   "url": "https://www.skullcandy.com/products/icon-anc?variant=44522494492729",
+   "price": 69.99,
+   "wasPrice": 129.99,
+   "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_iconANC_realtree-apx-black.png?v=1768951057",
+   "inStock": true,
+   "brand": "Skullcandy",
+   "mpn": "S5IOW-T991"
+  },
+  {
+   "retailer": "us-skullcandy",
    "sku": "43838997037113",
    "title": "Icon® ANC True Black",
    "url": "https://www.skullcandy.com/products/icon-anc?variant=43838997037113",
@@ -775,7 +787,7 @@
    "price": 9.99,
    "wasPrice": 14.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/25A_Jib_USBC_Plasma_S2JMY-S995_Buy_Boxes_1.png?v=1758044556",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S2JMY-S995"
   },
@@ -1122,7 +1134,7 @@
    "price": 19.99,
    "wasPrice": 27.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26A_Smokin_Buds_360_Plasma_S2SPW-T995_Buy_Boxes_1.png?v=1778185892",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S2SPW-T995"
   },
@@ -1146,7 +1158,7 @@
    "price": 19.99,
    "wasPrice": 27.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/smokin_buds_buy_box_bone_1_1.png?v=1771460278",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S2TAW-S951"
   },
