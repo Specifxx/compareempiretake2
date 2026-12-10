@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T01:17:18.360Z",
+ "scrapedAt": "2026-12-10T05:44:43.661Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -648,7 +648,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-12-46mm-dark-bronze-aluminium-case-gps-dark-bronze-milanese-loop-s-m",
    "price": 829,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913754-Product-0-I-639246094812607688.jpg?v=1789012746",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1396,21 +1396,10 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "572992",
-   "title": "Garmin epix ™ (Gen 2) Sports Watch (Slate Steel)",
-   "url": "https://www.jbhifi.com.au/products/garmin-epix-gen-2-sports-watch-slate-steel",
-   "price": 746,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/572992-Product-0-I-637781752361915819.jpg?v=1642538908",
-   "inStock": true,
-   "brand": "Garmin"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "652374",
    "title": "Garmin epix ™ Pro (Gen 2) Sapphire Edition 42mm Soft Gold with Light Sand Band",
    "url": "https://www.jbhifi.com.au/products/garmin-epix-pro-gen-2-sapphire-edition-42mm-soft-gold-with-light-sand-band",
-   "price": 677,
-   "wasPrice": 1699,
+   "price": 747,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/652374-Product-0-I-638211493205945564.jpg?v=1685552586",
    "inStock": true,
    "brand": "Garmin"
@@ -2765,8 +2754,7 @@
    "sku": "878580",
    "title": "Pixbee Fit Gen 2 Kids Smart Watch (Pink/Lilac)",
    "url": "https://www.jbhifi.com.au/products/pixbee-fit-gen-2-kids-smart-watch-pink-lilac",
-   "price": 59,
-   "wasPrice": 79,
+   "price": 79,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/878580-Product-0-I-639002503203109172.jpg?v=1764653585",
    "inStock": true,
    "brand": "Pixbee"
@@ -2776,8 +2764,7 @@
    "sku": "894539",
    "title": "Pixbee Pro 2 4G Kids Smart Watch (Black)",
    "url": "https://www.jbhifi.com.au/products/pixbee-pro-2-4g-kids-smart-watch-black",
-   "price": 198,
-   "wasPrice": 207,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894539-Product-0-I-639153643807650136.jpg?v=1779767646",
    "inStock": true,
    "brand": "Pixbee"
@@ -2787,8 +2774,7 @@
    "sku": "894540",
    "title": "Pixbee Pro 2 4G Kids Smart Watch (Space Grey)",
    "url": "https://www.jbhifi.com.au/products/pixbee-pro-2-4g-kids-smart-watch-space-grey",
-   "price": 198,
-   "wasPrice": 207,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894540-Product-0-I-639153645602864078.jpg?v=1779767826",
    "inStock": true,
    "brand": "Pixbee"
@@ -3028,7 +3014,8 @@
    "sku": "678227",
    "title": "Ryze Trek Smart Watch GPS (Black/Red)",
    "url": "https://www.jbhifi.com.au/products/ryze-trek-smart-watch-gps-black-red",
-   "price": 249,
+   "price": 155,
+   "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678227-Product-0-I-638481301220137089.jpg?v=1712533686",
    "inStock": true,
    "brand": "Ryze"
@@ -3038,7 +3025,8 @@
    "sku": "678228",
    "title": "Ryze Trek Smart Watch GPS (Olive/Black)",
    "url": "https://www.jbhifi.com.au/products/ryze-trek-smart-watch-gps-olive-black",
-   "price": 249,
+   "price": 155,
+   "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678228-Product-0-I-638439801603131093_67bd0c76-961c-448a-a8cf-261f23d468a4.jpg?v=1712548631",
    "inStock": true,
    "brand": "Ryze"
@@ -3170,11 +3158,21 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "754673",
-   "title": "Samsung Galaxy Watch7 LTE 40mm (Cream)",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch7-lte-40mm-cream",
-   "price": 649,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754673-Product-0-I-638562549003002811.jpg?v=1791256451",
+   "sku": "654755",
+   "title": "Samsung Galaxy Watch6 Classic 47mm (Black)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch6-classic-47mm-black",
+   "price": 399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/654755-Product-0-I-638307592863552126.jpg?v=1791256254",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "754668",
+   "title": "Samsung Galaxy Watch7 40mm (Green)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch7-40mm-green",
+   "price": 549,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754668-Product-0-I-638562486603899358.jpg?v=1791256450",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -3365,7 +3363,7 @@
    "price": 558,
    "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904721-Product-0-I-639203637004465270.jpg?v=1793047205",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung"
   },
   {

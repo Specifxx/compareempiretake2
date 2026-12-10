@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T01:35:07.946Z",
+ "scrapedAt": "2026-12-10T05:52:08.710Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -74,7 +74,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-24b30h3-bw-24-fhd-120hz-monitor",
    "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807743-Product-0-I-639087917404928523.jpg?v=1773195007",
-   "inStock": true,
+   "inStock": false,
    "brand": "Aoc"
   },
   {
@@ -84,7 +84,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-24g42e-24-fhd-200hz-gaming-monitor",
    "price": 179,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781926-Product-0-I-639125137804666619.jpg?v=1779678089",
-   "inStock": false,
+   "inStock": true,
    "mpn": "24G42E",
    "brand": "Aoc"
   },
@@ -650,17 +650,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "660273",
-   "title": "Blaupunkt BP32GM240 32\" FHD 240Hz Curved Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/blaupunkt-bp32gm240-32-fhd-240hz-curved-gaming-monitor",
-   "price": 299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/660273-Product-0-I-638344762804768090.jpg?v=1698880988",
-   "inStock": true,
-   "mpn": "BP32GM240",
-   "brand": "Blaupunkt"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "910931",
    "title": "Blaupunkt BP32MLD1152 31.5\" 4K 144Hz Mini LED Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/blaupunkt-bp32mld1152-31-5-4k-144hz-mini-led-gaming-monitor",
@@ -1006,6 +995,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "660802",
+   "title": "Lenovo Legion Y27QF-30 27\" QHD 240Hz Gaming Monitor",
+   "url": "https://www.jbhifi.com.au/products/lenovo-legion-y27qf-30-27-qhd-240hz-gaming-monitor",
+   "price": 499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660802-Product-0-I-638719817403959734.jpg?v=1736385493",
+   "inStock": true,
+   "mpn": "Y27QF-30",
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "907047",
    "title": "Lenovo LOQ 24-10 23.8\" FHD 200Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lenovo-loq-24-10-23-8-fhd-200hz-gaming-monitor",
@@ -1213,8 +1213,7 @@
    "sku": "749935",
    "title": "LG UltraGear GS60QC 27\" QHD 180Hz Curved Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lg-ultragear-gs60qc-27-qhd-180hz-curved-gaming-monitor",
-   "price": 314,
-   "wasPrice": 449,
+   "price": 449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/749935-Product-0-I-638567646006410977.jpg?v=1721167871",
    "inStock": true,
    "mpn": "GS60QC",
@@ -1225,8 +1224,7 @@
    "sku": "749936",
    "title": "LG UltraGear GS60QC 31.5\" QHD 180Hz Curved Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lg-ultragear-gs60qc-31-5-qhd-180hz-curved-gaming-monitor",
-   "price": 384,
-   "wasPrice": 549,
+   "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/749936-Product-0-I-638567654406045203.jpg?v=1721168711",
    "inStock": true,
    "mpn": "GS60QC",
@@ -1251,16 +1249,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633097-Product-0-I-638267204435364603.jpg?v=1691124552",
    "inStock": true,
    "mpn": "G32C4X",
-   "brand": "Msi"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "791315",
-   "title": "MSI MAG 244C 24\" 180Hz FHD Curved Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/msi-mag-244c-24-180hz-fhd-curved-gaming-monitor",
-   "price": 259,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791315-Product-0-I-638760467441259096.jpg?v=1740450009",
-   "inStock": true,
    "brand": "Msi"
   },
   {
@@ -1313,7 +1301,7 @@
    "url": "https://www.jbhifi.com.au/products/msi-mag-321up-32-4k-uhd-240hz-qd-oled-gaming-monitor",
    "price": 1829,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896085-Product-0-I-639123340204280339.jpg?v=1776737285",
-   "inStock": false,
+   "inStock": true,
    "mpn": "321UP",
    "brand": "Msi"
   },
@@ -1346,7 +1334,7 @@
    "url": "https://www.jbhifi.com.au/products/msi-modern-md342cqp-34-uwqhd-120hz-usb-c-98w-curved-professional-monitor",
    "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791308-Product-0-I-638668906805058138.jpg?v=1731294971",
-   "inStock": false,
+   "inStock": true,
    "mpn": "MD342CQP",
    "brand": "Msi"
   },
@@ -1413,17 +1401,6 @@
    "price": 199,
    "wasPrice": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840544-Product-0-I-639158844002493022.jpg?v=1780287666",
-   "inStock": true,
-   "brand": "Hp Omen"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "840545",
-   "title": "OMEN G2 27\" QHD 180Hz Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/omen-g2-27-qhd-180hz-gaming-monitor",
-   "price": 299,
-   "wasPrice": 499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840545-Product-0-I-639158889006501679.jpg?v=1780292225",
    "inStock": true,
    "brand": "Hp Omen"
   },
@@ -1500,7 +1477,7 @@
    "url": "https://www.jbhifi.com.au/products/philips-34b2u3600c-34-wqhd-120hz-monitor-with-usb-c",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807578-Product-0-I-638938615811793553.jpg?v=1758264847",
-   "inStock": false,
+   "inStock": true,
    "mpn": "34B2U3600C",
    "brand": "Philips"
   },
@@ -1597,7 +1574,8 @@
    "sku": "782244",
    "title": "Samsung 49\" Odyssey OLED G95SD DQHD 240Hz Curved Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-49-odyssey-oled-g95sd-dqhd-240hz-curved-gaming-monitor",
-   "price": 2699,
+   "price": 1999,
+   "wasPrice": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/782244-Product-0-I-638599647005355013.jpg?v=1724371213",
    "inStock": true,
    "mpn": "G95SD",
@@ -1664,7 +1642,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-ls32fm700uexxy-m70f-32-4k-uhd-smart-monitor",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815053-Product-0-I-638880611445952219.jpg?v=1752464413",
-   "inStock": false,
+   "inStock": true,
    "mpn": "LS32FM700UEXXY",
    "brand": "Samsung"
   },
@@ -1779,17 +1757,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "615137",
-   "title": "Samsung Odyssey G6 32\" Curved QHD Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g6-32-curved-qhd-gaming-monitor",
-   "price": 719,
-   "wasPrice": 899,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/615137-Product-0-I-638047952241191772.jpg?v=1669159320",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "881647",
    "title": "Samsung Odyssey G6 G60SD 27\" QHD 360Hz OLED Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g6-g60sd-27-qhd-360hz-oled-gaming-monitor",
@@ -1836,9 +1803,10 @@
    "sku": "675802",
    "title": "Samsung S65TC 34\" Ultra-wide Curved WQHD Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-s65tc-34-ultra-wide-curved-wqhd-monitor",
-   "price": 1099,
+   "price": 899,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/675802-Product-0-I-638433081605121403.jpg?v=1707711435",
-   "inStock": true,
+   "inStock": false,
    "mpn": "S65TC",
    "brand": "Samsung"
   },
@@ -1847,8 +1815,7 @@
    "sku": "907067",
    "title": "Samsung Viewfinity S8 S80UH 27\" 4K UHD Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-viewfinity-s8-s80uh-27-4k-uhd-monitor",
-   "price": 549,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907067-Product-0-I-639225408606241525.jpg?v=1786944125",
    "inStock": false,
    "mpn": "S80UH",
@@ -1859,8 +1826,7 @@
    "sku": "907068",
    "title": "Samsung Viewfinity S8 S80UH 32\" 4K UHD Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-viewfinity-s8-s80uh-32-4k-uhd-monitor",
-   "price": 649,
-   "wasPrice": 799,
+   "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907068-Product-1-I-639225390007247218.jpg?v=1786944246",
    "inStock": false,
    "mpn": "S80UH",

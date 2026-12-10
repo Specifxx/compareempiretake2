@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T01:30:20.151Z",
+ "scrapedAt": "2026-12-10T05:47:05.199Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -16,7 +16,8 @@
    "sku": "914999",
    "title": "Amazon Echo Dot (Agave Green) [2026]",
    "url": "https://www.jbhifi.com.au/products/amazon-echo-dot-agave-green-2026",
-   "price": 199,
+   "price": 149,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914999-Product-0-I-639287456402767727.jpg?v=1793148905",
    "inStock": true,
    "brand": "Amazon"
@@ -36,7 +37,8 @@
    "sku": "915001",
    "title": "Amazon Echo Dot (Glacier White) [2026]",
    "url": "https://www.jbhifi.com.au/products/amazon-echo-dot-glacier-white-2026",
-   "price": 199,
+   "price": 149,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/915001-Product-0-I-639287458803031923.jpg?v=1793255705",
    "inStock": true,
    "brand": "Amazon"
@@ -46,7 +48,8 @@
    "sku": "915000",
    "title": "Amazon Echo Dot (Stealth Grey) [2026]",
    "url": "https://www.jbhifi.com.au/products/amazon-echo-dot-stealth-grey-2026",
-   "price": 199,
+   "price": 149,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/915000-Product-0-I-639287455806307493.jpg?v=1793148846",
    "inStock": true,
    "brand": "Amazon"
@@ -724,7 +727,7 @@
    "url": "https://www.jbhifi.com.au/products/edifier-m90-compact-powered-bluetooth-speakers-black",
    "price": 429,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904554-Product-0-I-639186593402595238.jpg?v=1783062736",
-   "inStock": true,
+   "inStock": false,
    "brand": "Edifier"
   },
   {
@@ -1115,7 +1118,7 @@
    "url": "https://www.jbhifi.com.au/products/jbl-cove-m1-connected-wifi-speaker-black",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/911479-Product-0-I-639257331603230047.jpg?v=1790136425",
-   "inStock": false,
+   "inStock": true,
    "brand": "Jbl"
   },
   {
@@ -1125,7 +1128,7 @@
    "url": "https://www.jbhifi.com.au/products/jbl-cove-p1-connected-wifi-speaker-black",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/911480-Product-0-I-639257326804393786.jpg?v=1790137025",
-   "inStock": false,
+   "inStock": true,
    "brand": "Jbl"
   },
   {
@@ -1851,17 +1854,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "899014",
-   "title": "Marshall Kilburn III Portable Speaker (Brown)",
-   "url": "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-brown",
-   "price": 399,
-   "wasPrice": 449,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899014-Product-0-I-639147375604022038.jpg?v=1779140826",
-   "inStock": true,
-   "brand": "Marshall"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "840248",
    "title": "Marshall Kilburn III Portable Speaker (Cream)",
    "url": "https://www.jbhifi.com.au/products/marshall-kilburn-iii-portable-speaker-cream",
@@ -2092,7 +2084,7 @@
    "price": 412,
    "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/832680-Product-0-I-638916813603004294.jpg?v=1756084633",
-   "inStock": false,
+   "inStock": true,
    "brand": "Polk Audio"
   },
   {
@@ -2122,7 +2114,7 @@
    "url": "https://www.jbhifi.com.au/products/qsc-cb10-compact-battery-powered-loudspeaker-system",
    "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904660-Product-0-I-639195736206724560.jpg?v=1783976887",
-   "inStock": false,
+   "inStock": true,
    "brand": "Qsc"
   },
   {
@@ -2749,8 +2741,7 @@
    "sku": "826661",
    "title": "Ultimate Ears Everboom Portable Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-everboom-portable-bluetooth-speaker-black",
-   "price": 249,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/826661-Product-0-I-638543444404008861.jpg?v=1791256448",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2760,8 +2751,7 @@
    "sku": "826662",
    "title": "Ultimate Ears Everboom Portable Bluetooth Speaker (Cobalt Blue)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-everboom-portable-bluetooth-speaker-cobalt-blue",
-   "price": 249,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/826662-Product-0-I-638543446809483771.jpg?v=1791256453",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2771,8 +2761,7 @@
    "sku": "826663",
    "title": "Ultimate Ears Everboom Portable Bluetooth Speaker (Lilac Lime)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-everboom-portable-bluetooth-speaker-lilac-lime",
-   "price": 249,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/826663-Product-0-I-638543449212058796.jpg?v=1791256462",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2782,8 +2771,7 @@
    "sku": "826664",
    "title": "Ultimate Ears Everboom Portable Bluetooth Speaker (Raspberry)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-everboom-portable-bluetooth-speaker-raspberry",
-   "price": 249,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/826664-Product-0-I-638543451005089775.jpg?v=1791256453",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2848,8 +2836,7 @@
    "sku": "926661",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Active Black)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-active-black",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/926661-Product-0-I-638543454614545603.jpg?v=1719185593",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2859,8 +2846,7 @@
    "sku": "926665",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Cobalt Blue)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-cobalt-blue",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/926665-Product-0-I-638543457014012012.jpg?v=1719185657",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2870,8 +2856,7 @@
    "sku": "926662",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Enchanting Lilac)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-enchanting-lilac",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/926662-Product-0-I-638543464807657825.jpg?v=1719185600",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2881,8 +2866,7 @@
    "sku": "926663",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Hyper Pink)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-hyper-pink",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/926663-Product-0-I-638543492409039621.jpg?v=1719185654",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2892,8 +2876,7 @@
    "sku": "926664",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Joyous Bright)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-joyous-bright",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/926664-Product-0-I-638543493006689175.jpg?v=1719185655",
    "inStock": true,
    "brand": "Ultimate Ears"
@@ -2903,8 +2886,7 @@
    "sku": "989704",
    "title": "Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Sand Beige)",
    "url": "https://www.jbhifi.com.au/products/ultimate-ears-wonderboom-4-portable-bluetooth-speaker-sand-beige",
-   "price": 129,
-   "wasPrice": 149,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/989704-Product-0-I-638826045608471297.jpg?v=1747007828",
    "inStock": true,
    "brand": "Ultimate Ears"
