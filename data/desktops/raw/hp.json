@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:19:42.249Z",
+ "scrapedAt": "2026-12-10T08:25:16.591Z",
  "offers": [
   {
    "retailer": "hp",
@@ -21,7 +21,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-all-in-one-desktop-ai-24-cr2000a-pc-bd0e9pa.html",
    "price": 1299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/m/2/m2946765_2.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -41,7 +41,7 @@
    "brand": "HP",
    "title": "HP 27 inch All-in-One Desktop PC 27-cr0025a",
    "url": "https://www.hp.com/au-en/shop/hp-27-inch-all-in-one-27-cr0025a-pc-d9ub8pa.html",
-   "price": 1599,
+   "price": 3099,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08666968_2_2.png",
    "inStock": true
   },
@@ -74,7 +74,7 @@
    "brand": "HP",
    "title": "HP 27 inch All-in-One Desktop PC 27-cr1005a",
    "url": "https://www.hp.com/au-en/shop/hp-27-inch-all-in-one-27-cr1005a-pc-bd0r1pa.html",
-   "price": 1099,
+   "price": 1699,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08666968_2_1.png",
    "inStock": true
   },
@@ -315,7 +315,7 @@
    "mpn": "C0XD9PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 23.8 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0xd9pt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0xd9pt-4.html",
    "price": 3239,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-8-aio-g1i-23.8-pc-front_3.png",
    "inStock": false
@@ -360,7 +360,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Desktop PC M02-0013a",
    "url": "https://www.hp.com/au-en/shop/hp-omnidesk-desktop-m02-0013a-pc-d97llpa.html",
-   "price": 1199,
+   "price": 2199,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/D/9/D97LLPA-1_T1773704512.png",
    "inStock": true
   },
@@ -393,7 +393,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop M05-0001a PC",
    "url": "https://www.hp.com/au-en/shop/hp-omnidesk-mini-desktop-m05-0001a-pc-e44ltpa.html",
-   "price": 2999,
+   "price": 3699,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/E/4/E44LTPA-1_T1786597169.png",
    "inStock": true
   },
@@ -415,7 +415,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop M05-0004a PC",
    "url": "https://www.hp.com/au-en/shop/hp-omnidesk-mini-desktop-m05-0004a-pc-e44lwpa.html",
-   "price": 2199,
+   "price": 2499,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/E/4/E44LWPA-1_T1786943220.png",
    "inStock": true
   },
@@ -465,17 +465,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "D88B8PT",
-   "mpn": "D88B8PT",
-   "brand": "HP",
-   "title": "HP Pro Mini 400 G9 Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-pro-mini-400-g9-desktop-pc-d88b8pt.html",
-   "price": 1899,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88B8PT-1_T1777948830.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "B27SWPT",
    "mpn": "B27SWPT",
    "brand": "HP",
@@ -483,6 +472,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-pro-mini-400-g9-desktop-pc-b27swpt.html",
    "price": 1599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/B/2/B27SWPT-1_T1748419846.png",
+   "inStock": false
+  },
+  {
+   "retailer": "hp",
+   "sku": "D88B8PT",
+   "mpn": "D88B8PT",
+   "brand": "HP",
+   "title": "HP Pro Mini 400 G9 Desktop PC",
+   "url": "https://www.hp.com/au-en/shop/hp-pro-mini-400-g9-desktop-pc-d88b8pt.html",
+   "price": 1899,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88B8PT-1_T1777948830.png",
    "inStock": false
   },
   {
@@ -509,17 +509,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "D88BNPT",
-   "mpn": "D88BNPT",
-   "brand": "HP",
-   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-d88bnpt.html",
-   "price": 2519,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BNPT-1_T1777948847.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "D88BMPT",
    "mpn": "D88BMPT",
    "brand": "HP",
@@ -527,6 +516,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-d88bmpt.html",
    "price": 2294,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BMPT-1_T1777948840.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
+   "sku": "D88BNPT",
+   "mpn": "D88BNPT",
+   "brand": "HP",
+   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
+   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-d88bnpt.html",
+   "price": 2519,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BNPT-1_T1777948847.png",
    "inStock": true
   },
   {

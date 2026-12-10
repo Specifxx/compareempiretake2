@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:33:20.374Z",
+ "scrapedAt": "2026-12-10T08:38:40.450Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -489,7 +489,7 @@
    "price": 129,
    "wasPrice": 179,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3656511.jpg?v=1786370720",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose",
    "mpn": "888507-0110"
   },
@@ -908,7 +908,7 @@
    "price": 129,
    "wasPrice": 179,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3650818.jpg?v=1784901259",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose",
    "mpn": "888507-0100"
   },
@@ -1576,6 +1576,17 @@
    "inStock": false,
    "brand": "Cleanbox Technology",
    "mpn": "K7BLACK"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51325785899056",
+   "title": "Hamilton Buhl SC-7V SchoolMate Deluxe Over-Ear Stereo Headphones with 3.5mm Plug and Volume Control",
+   "url": "https://www.focuscamera.com/products/sc-7v-audio-electronics-headphones-earbuds",
+   "price": 15.99,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3568552_1ea56e63-b635-425b-aa0c-c3c65d9bda2f.png?v=1796744625",
+   "inStock": true,
+   "brand": "HAMILTON BUHL",
+   "mpn": "SC-7V"
   },
   {
    "retailer": "us-focuscamera",
@@ -2717,10 +2728,10 @@
    "sku": "50996652572720",
    "title": "Sony INZONE E9 Wired in-Ear Monitor for Gaming (Glass Purple)",
    "url": "https://www.focuscamera.com/products/sony-ierg900v-audio-electronics-headphones-earbuds",
-   "price": 108,
+   "price": 109.99,
    "wasPrice": 148,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3685505.jpg?v=1793738855",
-   "inStock": false,
+   "inStock": true,
    "brand": "TD Synnex - Sony",
    "mpn": "IERG900V"
   },
@@ -3106,7 +3117,7 @@
    "sku": "42972387541040",
    "title": "Sony WF-1000XM6 Wireless Earbuds (Black) with 3-in-1 Portable Accessory",
    "url": "https://www.focuscamera.com/products/sony-wf1000xm6b-ic-audio-electronics-headphones-earbuds",
-   "price": 249.99,
+   "price": 199.99,
    "wasPrice": 328,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/e4d8184d54ef414cabb22a88f40b557eae17109395aac5540d8add6c8e7fcf10-9a94523c0edf7ffb.jpg?v=1776964562",
    "inStock": true,
@@ -3357,7 +3368,7 @@
    "price": 248,
    "wasPrice": 398,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3011278.jpg?v=1770312237",
-   "inStock": false,
+   "inStock": true,
    "brand": "TD Synnex - Sony",
    "mpn": "WH1000XM5B"
   },

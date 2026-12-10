@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:12:00.082Z",
+ "scrapedAt": "2026-12-10T08:18:04.290Z",
  "offers": [
   {
    "retailer": "alternativebrewing",
@@ -1825,6 +1825,16 @@
   },
   {
    "retailer": "alternativebrewing",
+   "sku": "51704",
+   "title": "Fellow Espresso Series 1 Coffee Machine Woodland Walnut",
+   "url": "https://www.alternativebrewing.com.au/products/fellow-espresso-series-1?variant=69245150527687",
+   "price": 2599,
+   "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Fellow_Espresso_Series_1_Coffee_Machine_Woodland.jpg?v=1796885867",
+   "inStock": true,
+   "brand": "Fellow"
+  },
+  {
+   "retailer": "alternativebrewing",
    "sku": "199874268989",
    "title": "Flair 49 Pro Espresso Maker",
    "url": "https://www.alternativebrewing.com.au/products/flair-49-pro-espresso-maker",
@@ -2015,7 +2025,7 @@
    "price": 999,
    "wasPrice": 1099.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Gaggia-Classic-Pro-E24-Espresso-Machine-Orange.jpg?v=1772414072",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "E24-I9481/LBSTR"
   },
@@ -2514,7 +2524,8 @@
    "sku": "LPSMXS02AU",
    "title": "La Pavoni Cellini Mini X Coffee Machine Stainless",
    "url": "https://www.alternativebrewing.com.au/products/la-pavoni-cellini-x-coffee-machine?variant=46553519718599",
-   "price": 3190,
+   "price": 2490,
+   "wasPrice": 3190,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/la_pavoni_cellini_x_stainless_coffee_machine.jpg?v=1779324677",
    "inStock": true,
    "brand": "La Pavoni",
@@ -2980,7 +2991,7 @@
    "url": "https://www.alternativebrewing.com.au/products/moccamaster-select?variant=44524182274247",
    "price": 549.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Moccamaster-Select-Coffee-Maker-Grey.jpg?v=1774824251",
-   "inStock": true,
+   "inStock": false,
    "brand": "Moccamaster"
   },
   {
@@ -3251,7 +3262,7 @@
    "price": 214.9,
    "wasPrice": 229,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/ac971d92-a15f-40d5-b23f-f814f76322da.webp?v=1770256937",
-   "inStock": true,
+   "inStock": false,
    "brand": "Outin"
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:32:52.554Z",
+ "scrapedAt": "2026-12-10T08:38:28.161Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -8,7 +8,7 @@
    "url": "https://www.electronicsexpo.com/products/audio-technica-at-sp65xbt-portable-wireless-bluetooth-speaker",
    "price": 79,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/audio-technica-at-sp65xbt-portable-wireless-bluetooth-speaker-4557823.jpg?v=1753291918",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audio Technica",
    "mpn": "AUDATHSP65XBT.FBA"
   },
@@ -438,7 +438,8 @@
    "sku": "HARLUNA2BLK.FBA",
    "title": "Harman Kardon Luna 2 - Wireless Bluetooth Speaker Black",
    "url": "https://www.electronicsexpo.com/products/harman-kardon-luna-2-wireless-bluetooth-speaker-with-ai-sound-boost-ambient-light-ip67-waterproof-dustproof-built-in-battery-for-12-hours-playtime-multi-speaker-connection-by-auracast-black?variant=50945124794543",
-   "price": 199.95,
+   "price": 189.95,
+   "wasPrice": 199.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/81NAKU56d4L._AC_SL1500.avif?v=1795545085",
    "inStock": true,
    "brand": "Harman Kardon",
@@ -449,7 +450,8 @@
    "sku": "HARLUNA2WSD.FBA",
    "title": "Harman Kardon Luna 2 - Wireless Bluetooth Speaker sand",
    "url": "https://www.electronicsexpo.com/products/harman-kardon-luna-2-wireless-bluetooth-speaker-with-ai-sound-boost-ambient-light-ip67-waterproof-dustproof-built-in-battery-for-12-hours-playtime-multi-speaker-connection-by-auracast-black?variant=50945124827311",
-   "price": 199.95,
+   "price": 189.95,
+   "wasPrice": 199.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/81CkcDETz8L._AC_SL1500.avif?v=1795545074",
    "inStock": true,
    "brand": "Harman Kardon",
@@ -1022,7 +1024,7 @@
    "price": 69.95,
    "wasPrice": 109.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-grip-waterproof-portable-bluetooth-speaker-with-ambient-light-product-type-4342319.jpg?v=1757714955",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-electronicsexpo",
@@ -1368,7 +1370,7 @@
    "sku": "JBLXTREME2BLK.FBA",
    "title": "JBL Xtreme 2 Waterproof Portable Bluetooth Speaker Black",
    "url": "https://www.electronicsexpo.com/products/jbl-xtreme-2-portable-waterproof-wireless-bluetooth-speaker?variant=12300828213353",
-   "price": 199.99,
+   "price": 249.99,
    "wasPrice": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/jbl-xtreme-2-waterproof-portable-bluetooth-speaker-product-type-7813088.jpg?v=1753293353",
    "inStock": true,
@@ -1379,7 +1381,7 @@
    "sku": "JBLXTREME2SQUA.FBA",
    "title": "JBL Xtreme 2 Waterproof Portable Bluetooth Speaker Camouflage",
    "url": "https://www.electronicsexpo.com/products/jbl-xtreme-2-portable-waterproof-wireless-bluetooth-speaker?variant=42665664938159",
-   "price": 199.99,
+   "price": 249.99,
    "wasPrice": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/jbl-xtreme-2-waterproof-portable-bluetooth-speaker-product-type-8256544.jpg?v=1753293354",
    "inStock": true,
@@ -1478,8 +1480,7 @@
    "sku": "JBLXTREME5BLU.FBA",
    "title": "JBL Xtreme 5 Waterproof Portable Bluetooth Speaker",
    "url": "https://www.electronicsexpo.com/products/jbl-xtreme-5-portable-waterproof-speaker-with-massive-legendary-jbl-sound-ambient-edge-lighting-convenient-shoulder-strap-supports-lossless-usb-c-audio-built-in-powerbank-auracast?variant=46797526630575",
-   "price": 329.95,
-   "wasPrice": 399.95,
+   "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-xtreme-5-waterproof-portable-bluetooth-speaker-product-type-5519991.jpg?v=1777069523",
    "inStock": true,
    "mpn": "JBLXTREME5BLU.FBA"
@@ -1489,8 +1490,7 @@
    "sku": "JBLXTREME5BLK.FBA",
    "title": "JBL Xtreme 5 Waterproof Portable Bluetooth Speaker Black",
    "url": "https://www.electronicsexpo.com/products/jbl-xtreme-5-portable-waterproof-speaker-with-massive-legendary-jbl-sound-ambient-edge-lighting-convenient-shoulder-strap-supports-lossless-usb-c-audio-built-in-powerbank-auracast?variant=46797524959407",
-   "price": 329.95,
-   "wasPrice": 399.95,
+   "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-xtreme-5-waterproof-portable-bluetooth-speaker-product-type-5935568.jpg?v=1777069523",
    "inStock": false,
    "mpn": "JBLXTREME5BLK.FBA"
@@ -1500,8 +1500,7 @@
    "sku": "JBLXTREME5QUA.FBA",
    "title": "JBL Xtreme 5 Waterproof Portable Bluetooth Speaker Camouflage",
    "url": "https://www.electronicsexpo.com/products/jbl-xtreme-5-portable-waterproof-speaker-with-massive-legendary-jbl-sound-ambient-edge-lighting-convenient-shoulder-strap-supports-lossless-usb-c-audio-built-in-powerbank-auracast?variant=46797529874607",
-   "price": 329.95,
-   "wasPrice": 399.95,
+   "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-xtreme-5-waterproof-portable-bluetooth-speaker-product-type-8735294.jpg?v=1777069523",
    "inStock": true,
    "mpn": "JBLXTREME5QUA.FBA"

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-08T07:08:11.854Z",
+ "scrapedAt": "2026-12-10T08:55:50.315Z",
  "offers": [
   {
    "retailer": "uk-hughes",
@@ -29,6 +29,16 @@
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/audio-technica/ath-s220btbk",
    "price": 39.97,
    "image": "https://cdn6.hughes.co.uk/media/84/17/7a/1708597974/AUD-ATH-S220BTBK-E.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "ath-sq1twbk",
+   "brand": "Audio Technica",
+   "title": "Audio Technica ATH-SQ1TWBK Bluetooth Wireless Earbuds - Black",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/audio-technica/ath-sq1twbk",
+   "price": 39.97,
+   "image": "https://cdn6.hughes.co.uk/media/3d/3d/9f/1708527456/AUD-ATH-SQ1TWBK-D.jpg",
    "inStock": false
   },
   {
@@ -153,16 +163,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "tourpro3-ltt",
-   "brand": "Jbl",
-   "title": "JBL Tour Pro 3 Wireless In-Ear Headphones with Smart Charging Case - Latte",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/tourpro3-ltt",
-   "price": 199.97,
-   "image": "https://cdn6.hughes.co.uk/media/df/55/31/1761673289/JBL-TOURPRO3-LTT-A.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "520btblkeu",
    "brand": "Jbl",
    "title": "JBL Tune 520BT Bluetooth Headphones - Black",
@@ -253,12 +253,32 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "wflex2blk",
+   "sku": "wflex2wht",
    "brand": "Jbl",
-   "title": "JBL Wave Flex 2 True Wireless In-Ear Headphones Noise Cancelling - Black",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wflex2blk",
-   "price": 49.99,
-   "image": "https://cdn6.hughes.co.uk/media/45/99/9d/1761749897/JBL-WFLEX2BLK-A.jpg",
+   "title": "JBL Wave Flex 2 True Wireless In-Ear Headphones Noise Cancelling - White",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wflex2wht",
+   "price": 46.97,
+   "image": "https://cdn6.hughes.co.uk/media/2d/f3/eb/1761749936/JBL-WFLEX2WHT-A.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "wflexwht",
+   "brand": "Jbl",
+   "title": "JBL Wave Flex Bluetooth Earbuds - White",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wflexwht",
+   "price": 30.97,
+   "image": "https://cdn6.hughes.co.uk/media/cc/b0/b4/1695225266/JBL-WFLEXWHTc.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "wbeamblk",
+   "brand": "Jbl",
+   "title": "JBL WBEAMBLK Wave BEAM True Wireless Earbuds - Black",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wbeamblk",
+   "price": 35.97,
+   "image": "https://cdn6.hughes.co.uk/media/48/7b/e6/1695287525/jbl-wbeamblk.jpg",
    "inStock": false
   },
   {
@@ -269,16 +289,6 @@
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wbeamwht",
    "price": 26.97,
    "image": "https://cdn6.hughes.co.uk/media/e3/55/0d/1695287621/jbl-wbeamwht.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "tat2206pk-00",
-   "brand": "Philips",
-   "title": "Philips TAT2206PK-00 True Wireless Earbuds with Bluetooth 5.0",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/philips/tat2206pk-00",
-   "price": 22.97,
-   "image": "https://cdn6.hughes.co.uk/media/c0/bb/99/1668424536/phi-tat2206pk-00.jpg",
    "inStock": false
   },
   {
@@ -327,7 +337,7 @@
    "brand": "Technics",
    "title": "Technics EAH-AZ100-EK AZ100 True Wireless Earbuds with Magnetic Fluid Driver - Black",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz100ek",
-   "price": 249,
+   "price": 179,
    "image": "https://cdn6.hughes.co.uk/media/3b/4a/65/1739203987/TEC-EAHAZ100EK-A.jpg",
    "inStock": true
   },
@@ -337,7 +347,7 @@
    "brand": "Technics",
    "title": "Technics EAH-AZ100-ES AZ100 True Wireless Earbuds with Magnetic Fluid Driver - Silver",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz100es",
-   "price": 249,
+   "price": 179,
    "image": "https://cdn6.hughes.co.uk/media/e9/14/54/1739204018/TEC-EAHAZ100ES-A.jpg",
    "inStock": false
   },
@@ -357,7 +367,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80EA Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80ea",
-   "price": 199,
+   "price": 129,
    "image": "https://cdn6.hughes.co.uk/media/6f/01/57/1727169179/TEC-EAHAZ80EA-F.jpg",
    "inStock": false
   },
@@ -367,7 +377,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80EK Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80ek",
-   "price": 199,
+   "price": 129,
    "image": "https://cdn6.hughes.co.uk/media/4f/70/c6/1697794882/TEC-EAHAZ80EK-L.jpg",
    "inStock": false
   },
@@ -377,7 +387,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80ES Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80es",
-   "price": 199,
+   "price": 129,
    "image": "https://cdn6.hughes.co.uk/media/27/3c/e6/1697795819/TEC-EAHAZ80ES-J.jpg",
    "inStock": false
   }

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:09:48.976Z",
+ "scrapedAt": "2026-12-10T08:17:04.763Z",
  "offers": [
   {
    "retailer": "samsung",
@@ -48,6 +48,16 @@
    "url": "https://www.samsung.com/au/smartphones/galaxy-s26/buy/?modelCode=SM-S942BZDEATS",
    "price": 1649,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/au/s2602/gallery/au-galaxy-s26-s942-578622-sm-s942bzdeats-thumb-550887576",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "samsung",
+   "sku": "Galaxy S26",
+   "title": "Samsung Galaxy S26",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-s26/buy/?modelCode=SM-S942BZKEATS",
+   "price": 1649,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/s2602/gallery/au-galaxy-s26-s942-sm-s942bzkeats-thumb-550882838",
    "inStock": true,
    "fromPrice": true
   },
@@ -103,6 +113,16 @@
   },
   {
    "retailer": "samsung",
+   "sku": "Galaxy S26+",
+   "title": "Samsung Galaxy S26+",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-s26/buy/?modelCode=SM-S947BZKAATS",
+   "price": 1949,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/s2602/gallery/au-galaxy-s26-s947-sm-s947bzkaats-thumb-550875212",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "samsung",
    "sku": "Galaxy XCover7",
    "title": "Samsung Galaxy XCover7",
    "url": "https://www.samsung.com/au/smartphones/others/galaxy-xcover7-black-128gb-sm-g556bzkdsts/",
@@ -113,11 +133,21 @@
   },
   {
    "retailer": "samsung",
+   "sku": "Galaxy Z Flip8",
+   "title": "Samsung Galaxy Z Flip8",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-z-flip8/buy/?modelCode=SM-F776BLGAATS",
+   "price": 1949,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/f2607/gallery/au-galaxy-zflip8-f776-599217-sm-f776blgaats-thumb-553737560",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "samsung",
    "sku": "Galaxy Z Fold8",
    "title": "Samsung Galaxy Z Fold8",
-   "url": "https://www.samsung.com/au/smartphones/galaxy-z-fold8/buy/?modelCode=SM-F971BZGDATS",
-   "price": 2699,
-   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/f2607/gallery/au-galaxy-z-fold8-f971-599197-sm-f971bzgdats-thumb-553736577",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-z-fold8/buy/?modelCode=SM-F971BZGHATS",
+   "price": 3599,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/f2607/gallery/au-galaxy-z-fold8-f971-599197-sm-f971bzghats-thumb-553736607",
    "inStock": true,
    "fromPrice": true
   },
@@ -128,6 +158,16 @@
    "url": "https://www.samsung.com/au/smartphones/galaxy-z-fold8-ultra/buy/?modelCode=SM-F976BDGDATS",
    "price": 2999,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/au/f2607/gallery/au-galaxy-z-fold8-ultra-f976-599173-sm-f976bdgdats-thumb-553735204",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "samsung",
+   "sku": "Galaxy Z Fold8 Ultra",
+   "title": "Samsung Galaxy Z Fold8 Ultra",
+   "url": "https://www.samsung.com/au/smartphones/galaxy-z-fold8-ultra/buy/?modelCode=SM-F976BZKGATS",
+   "price": 3299,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/au/f2607/gallery/au-galaxy-z-fold8-ultra-f976-sm-f976bzkgats-thumb-553717902",
    "inStock": true,
    "fromPrice": true
   }

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:20:05.674Z",
+ "scrapedAt": "2026-12-10T08:25:54.829Z",
  "offers": [
   {
    "retailer": "ple",
@@ -497,7 +497,7 @@
    "url": "https://www.ple.com.au/products/682758/aoc-gaming-c32g42ze-315-curved-1080p-260hz-03ms-va-monitor",
    "price": 369,
    "image": "https://plecom.imgix.net/iil-463394-682758.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1165,8 +1165,7 @@
    "brand": "ASUS",
    "mpn": "XG27UCGR",
    "url": "https://www.ple.com.au/products/683204/asus-rog-strix-xg27ucgr-gen2-27-4k-2160p-162hz1080p-485hz-dual-mode-03ms-fast-ips-monitor",
-   "price": 459,
-   "wasPrice": 599,
+   "price": 599,
    "image": "https://plecom.imgix.net/iil-464159-683204.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1199,8 +1198,7 @@
    "brand": "ASUS",
    "mpn": "XG34WCDMS",
    "url": "https://www.ple.com.au/products/684816/asus-rog-strix-xg34wcdms-qd-oled-34-curved-1440p-280hz-003ms-gaming-monitor",
-   "price": 1299,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://plecom.imgix.net/iil-471319-684816.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1713,6 +1711,17 @@
    "url": "https://www.ple.com.au/products/671753/benq-mobiuz-ex271u-27-4k-2160p-165hz-gaming-monitor",
    "price": 799,
    "image": "https://plecom.imgix.net/iil-412561-671753.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "688834",
+   "title": "BenQ PD2732U - 27\" 4K 60Hz Adobe RGB Thunderbolt 4 IPS Monitor",
+   "brand": "BenQ",
+   "mpn": "PD2732U",
+   "url": "https://www.ple.com.au/products/688834/benq-pd2732u-27-4k-60hz-adobe-rgb-thunderbolt-4-ips-monitor",
+   "price": 1299,
+   "image": "https://plecom.imgix.net/iil-491742-688834.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -2580,7 +2589,7 @@
    "brand": "MSI",
    "mpn": "MAG 275CF X24",
    "url": "https://www.ple.com.au/products/682815/msi-mag-275cf-x24-27-1080p-240hz-05ms-rapid-va-gaming-monitor",
-   "price": 209,
+   "price": 199,
    "wasPrice": 229,
    "image": "https://plecom.imgix.net/iil-463040-682815.jpg?w=600&h=600",
    "inStock": true
@@ -3249,7 +3258,7 @@
    "brand": "Samsung",
    "mpn": "LS34DG850SEXXY",
    "url": "https://www.ple.com.au/products/668738/samsung-odyssey-oled-g8-34-curved-1440p-175hz-gaming-monitor",
-   "price": 1029,
+   "price": 1399,
    "wasPrice": 1799,
    "image": "https://plecom.imgix.net/iil-409763-668738.jpg?w=600&h=600",
    "inStock": true
@@ -3261,7 +3270,7 @@
    "brand": "Samsung",
    "mpn": "LS49DG930SEXXY",
    "url": "https://www.ple.com.au/products/668739/samsung-odyssey-oled-g9-49-curved-1440p-240hz-gaming-monitor",
-   "price": 1249,
+   "price": 1599,
    "wasPrice": 2299,
    "image": "https://plecom.imgix.net/iil-409767-668739.jpg?w=600&h=600",
    "inStock": true

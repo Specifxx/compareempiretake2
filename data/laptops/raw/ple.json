@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-09T04:20:07.590Z",
+ "scrapedAt": "2026-12-10T08:25:56.682Z",
  "offers": [
   {
    "retailer": "ple",
@@ -121,25 +121,26 @@
   },
   {
    "retailer": "ple",
+   "sku": "680233",
+   "title": "ASUS Gaming V16 (V3607) - 16\" Core 5 210H, RTX 3050, 16GB/512GB - Win 11 AI Notebook",
+   "brand": "ASUS",
+   "mpn": "V3607VJ-RP133W",
+   "url": "https://www.ple.com.au/products/680233/asus-gaming-v16-v3607-16-core-5-210h-rtx-3050-16gb512gb-win-11-ai-notebook",
+   "price": 1599,
+   "image": "https://plecom.imgix.net/iil-452376-680233.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "672666",
    "title": "ASUS Gaming V16 (V3607) - 16\" Core 7 240H, RTX 4050, 16GB/512GB - Win 11 Home AI Notebook",
    "brand": "ASUS",
    "mpn": "V3607VU-RP036W",
    "url": "https://www.ple.com.au/products/672666/asus-gaming-v16-v3607-16-core-7-240h-rtx-4050-16gb512gb-win-11-home-ai-notebook",
-   "price": 2099,
+   "price": 1699,
+   "wasPrice": 2099,
    "image": "https://plecom.imgix.net/iil-418272-672666.jpg?w=600&h=600",
    "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "676927",
-   "title": "ASUS Gaming V16 (V3607) - 16\" Core 7 240H, RTX 5060, 32GB/1TB - Win 11 Pro AI Notebook",
-   "brand": "ASUS",
-   "mpn": "V3607VM-RP032X",
-   "url": "https://www.ple.com.au/products/676927/asus-gaming-v16-v3607-16-core-7-240h-rtx-5060-32gb1tb-win-11-pro-ai-notebook",
-   "price": 2899,
-   "image": "https://plecom.imgix.net/iil-435535-676927.jpg?w=600&h=600",
-   "inStock": false
   },
   {
    "retailer": "ple",
@@ -170,8 +171,7 @@
    "brand": "ASUS",
    "mpn": "H7606WW-SE009X",
    "url": "https://www.ple.com.au/products/683246/asus-proart-p16-h7606-16-4k-oled-120hz-touch-ryzen-ai-9-hx-370-rtx-5080-64gb2tb-win-11-pro-notebook",
-   "price": 7699,
-   "wasPrice": 9199,
+   "price": 9199,
    "image": "https://plecom.imgix.net/iil-465351-683246.jpg?w=600&h=600",
    "inStock": false
   },
@@ -305,7 +305,8 @@
    "brand": "ASUS",
    "mpn": "RC73YA-NH002W",
    "url": "https://www.ple.com.au/products/679387/asus-rog-xbox-ally-7-120hz-ryzen-z2-a-16gb512gb-gaming-handheld-white",
-   "price": 999,
+   "price": 749,
+   "wasPrice": 999,
    "image": "https://plecom.imgix.net/iil-448110-679387.jpg?w=600&h=600",
    "inStock": true
   },
@@ -429,7 +430,8 @@
    "brand": "ASUS",
    "mpn": "F1504VA-BQ751W",
    "url": "https://www.ple.com.au/products/688841/asus-vivobook-15-f1504va-16-ultra-7-150u-16gb512gb-win-11-notebook-silver",
-   "price": 1699,
+   "price": 1499,
+   "wasPrice": 1699,
    "image": "https://plecom.imgix.net/iil-488360-688841.jpg?w=600&h=600",
    "inStock": true
   },
@@ -440,8 +442,7 @@
    "brand": "ASUS",
    "mpn": "M1502NAQ-BQ025W",
    "url": "https://www.ple.com.au/products/684880/asus-vivobook-15-m1502-156-ryzen-5-150-8gb512gb-win-11-notebook-quiet-blue",
-   "price": 959,
-   "wasPrice": 1199,
+   "price": 1199,
    "image": "https://plecom.imgix.net/iil-471617-684880.jpg?w=600&h=600",
    "inStock": true
   },
@@ -486,7 +487,8 @@
    "brand": "ASUS",
    "mpn": "E1404FA-EB1615WS",
    "url": "https://www.ple.com.au/products/682896/asus-vivobook-go-14-e1404-14-athlon-silver-4gb128gb-win-11-notebook",
-   "price": 699,
+   "price": 449,
+   "wasPrice": 699,
    "image": "https://plecom.imgix.net/iil-462522-682896.jpg?w=600&h=600",
    "inStock": true
   },
@@ -589,9 +591,21 @@
    "brand": "ASUS",
    "mpn": "UX3405CA-QL756W",
    "url": "https://www.ple.com.au/products/688842/asus-zenbook-14-ux3405ca-14-oled-ultra-7-225h-16gb512gb-win-11-notebook",
-   "price": 2299,
+   "price": 1499,
+   "wasPrice": 2299,
    "image": "https://plecom.imgix.net/iil-488420-688842.jpg?w=600&h=600",
    "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689687",
+   "title": "ASUS Zenbook 14 (UX3480KA) - 14\" OLED, Ryzen AI 7 345, 24GB/1TB - Win 11 Notebook",
+   "brand": "ASUS",
+   "mpn": "UX3480KA-U708W",
+   "url": "https://www.ple.com.au/products/689687/asus-zenbook-14-ux3480ka-14-oled-ryzen-ai-7-345-24gb1tb-win-11-notebook",
+   "price": 2999,
+   "image": "https://plecom.imgix.net/iil-492219-689687.jpg?w=600&h=600",
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -600,7 +614,8 @@
    "brand": "ASUS",
    "mpn": "UX3407NA-QD043W",
    "url": "https://www.ple.com.au/products/687285/asus-zenbook-a14-ux3407-14-oled-snapdragon-x2-elite-32gb1tb-win-11-ai-notebook",
-   "price": 3699,
+   "price": 3499,
+   "wasPrice": 3699,
    "image": "https://plecom.imgix.net/iil-480648-687285.jpg?w=600&h=600",
    "inStock": false
   },
@@ -611,8 +626,7 @@
    "brand": "ASUS",
    "mpn": "UX8407AA-SN999W",
    "url": "https://www.ple.com.au/products/683947/asus-zenbook-duo-ux5406-14-3k-144hz-oled-touch-ultra-x7-358h-32gb1tb-win-11-notebook",
-   "price": 5119,
-   "wasPrice": 6399,
+   "price": 6399,
    "image": "https://plecom.imgix.net/iil-472225-683947.jpg?w=600&h=600",
    "inStock": false
   },
@@ -634,7 +648,8 @@
    "brand": "ASUS",
    "mpn": "UX5406AA-SU033W",
    "url": "https://www.ple.com.au/products/682809/asus-zenbook-s-14-ux5406-14-3k-oled-120hz-touch-ultra-9-386h-32gb1tb-win-11-notebook",
-   "price": 4999,
+   "price": 4699,
+   "wasPrice": 4999,
    "image": "https://plecom.imgix.net/iil-462048-682809.jpg?w=600&h=600",
    "inStock": true
   },
@@ -645,8 +660,7 @@
    "brand": "ASUS",
    "mpn": "UM5606GA-SR079W",
    "url": "https://www.ple.com.au/products/682810/asus-zenbook-s-16-um5606-16-3k-oled-120hz-touch-ryzen-ai-7-445-32gb1tb-win-11-notebook",
-   "price": 3499,
-   "wasPrice": 3999,
+   "price": 3999,
    "image": "https://plecom.imgix.net/iil-462066-682810.jpg?w=600&h=600",
    "inStock": true
   },
@@ -657,9 +671,10 @@
    "brand": "ASUS",
    "mpn": "UM5606KA-RJ114X-WH",
    "url": "https://www.ple.com.au/products/682908/asus-zenbook-s16-um506-16-3k-oled-120hz-touch-ryzen-ai-7-350-16gb1tb-win-11-pro-stylus-copilot-notebook",
-   "price": 2999,
+   "price": 2499,
+   "wasPrice": 2999,
    "image": "https://plecom.imgix.net/iil-462465-682908.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -823,6 +838,30 @@
   },
   {
    "retailer": "ple",
+   "sku": "679599",
+   "title": "Gigabyte GAMING A16 PRO (DXH) - 16\" 165Hz, Core 7 240H, RTX 5070 Ti, 32GB/1TB - Win 11 Notebook",
+   "brand": "Gigabyte",
+   "mpn": "GAMING A16 PRO DXHG4AUCC4SH",
+   "url": "https://www.ple.com.au/products/679599/gigabyte-gaming-a16-pro-dxh-16-165hz-core-7-240h-rtx-5070-ti-32gb1tb-win-11-notebook",
+   "price": 3399,
+   "wasPrice": 3499,
+   "image": "https://plecom.imgix.net/iil-449221-679599.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "679598",
+   "title": "Gigabyte GAMING A16 PRO (DYH) - 16\" 165Hz, Core 7 240H, RTX 5080, 32GB/1TB - Win 11 Notebook",
+   "brand": "Gigabyte",
+   "mpn": "GAMING A16 PRO DYHG5AUCC4SH",
+   "url": "https://www.ple.com.au/products/679598/gigabyte-gaming-a16-pro-dyh-16-165hz-core-7-240h-rtx-5080-32gb1tb-win-11-notebook",
+   "price": 4199,
+   "wasPrice": 4299,
+   "image": "https://plecom.imgix.net/iil-449697-679598.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "684735",
    "title": "Lenovo ThinkBook 14 G9 (21UY) - 14\" Core 5 210H, 16GB/512GB - Win 11 Pro Notebook",
    "brand": "Lenovo",
@@ -974,7 +1013,7 @@
    "url": "https://www.ple.com.au/products/688189/msi-crosshair-16-max-hx-e2wgxk-16-oled-165hz-ultra-7-255hx-rtx-5070-16gb1tb-win-11-gaming-notebook",
    "price": 3899,
    "image": "https://plecom.imgix.net/iil-487943-688189.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
