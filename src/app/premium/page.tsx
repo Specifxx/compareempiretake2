@@ -28,7 +28,7 @@ export default function PremiumPage() {
         </ul>
         <h2>How it works</h2>
         <p>
-          Sign in with Google, Discord or an emailed link (no password), pick monthly or yearly, and start the 14-day trial through Stripe&rsquo;s secure checkout.
+          Sign in with Google, Discord or an emailed link (no password), pick monthly or yearly, and pay through Stripe&rsquo;s secure checkout. Or buy a one-off Day, Week or Month pass: charged once, never renews.
           You are not charged until day 15, and you can cancel any time from <strong>Manage billing</strong> on this page. If it lapses, your free alerts keep working.
         </p>
         <h2>What it does not do</h2>
