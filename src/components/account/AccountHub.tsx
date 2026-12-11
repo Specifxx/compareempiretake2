@@ -69,7 +69,7 @@ export function AccountHub({ info }: { info: StoredPremium }) {
         <Tile href="#alerts" label="Price alerts" value={alerts.s === "ok" ? String(list.length) : "–"} sub={alerts.s === "ok" ? `${live} live` : alerts.s === "error" ? "Couldn't load" : "Loading…"} />
         <Tile href="/saved" label="Saved" value={String(savedList.length)} sub="On this device" />
         <div className="col-span-2 lg:col-span-1">
-          <Tile href="/premium" label="Premium" value={member ? "Active" : "Free plan"} sub={member ? (untilLine(info.until) ? `Renews or ends ${untilLine(info.until)}` : "Active") : "14 days free"} gold={member} />
+          <Tile href="/premium" label="Premium" value={member ? "Active" : "Free plan"} sub={member ? (untilLine(info.until) ? `${info.source === "pass" ? "Pass ends" : "Renews or ends"} ${untilLine(info.until)}` : "Active") : "Passes from US$0.99"} gold={member} />
         </div>
       </div>
 
@@ -108,7 +108,7 @@ export function AccountHub({ info }: { info: StoredPremium }) {
 
       {!member && (
         <Link prefetch={false} href="/premium" onClick={() => trackPremium("profile_premium_click", {})} className="block rounded-lg bg-ink p-5 text-bg-card sm:p-6">
-          <span className="block text-xs font-bold uppercase tracking-widest text-[#F5A524]">★ Premium · 14 days free</span>
+          <span className="block text-xs font-bold uppercase tracking-widest text-[#F5A524]">★ Premium · passes from US$0.99</span>
           <span className="mt-1 block text-lg font-bold">One Compare Empire account, everywhere</span>
           <span className="mt-1 block text-sm opacity-80">US$4.99 a month or US$39.99 a year. Comparing prices stays free for everyone.</span>
         </Link>

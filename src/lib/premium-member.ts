@@ -11,7 +11,7 @@ export const PREMIUM_SIGN_IN = "/account";
 export const PREMIUM_STORE_KEY = "ce_premium_v1";
 /** How long a cached "is a member" answer is trusted before the browser asks again. */
 export const PREMIUM_RECHECK_MS = 60 * 60 * 1000;
-export const PREMIUM_PRICE_LINE = "US$4.99 a month or US$39.99 a year, 14 days free (card needed), cancel any time";
+export const PREMIUM_PRICE_LINE = "US$4.99 a month or US$39.99 a year, cancel any time, or a one-off pass from US$0.99";
 
 export interface StoredPremium {
   t: string;
@@ -47,7 +47,7 @@ export function readStored(): StoredPremium | null {
   try {
     const v = JSON.parse(localStorage.getItem(PREMIUM_STORE_KEY) || "null") as Partial<StoredPremium> | null;
     if (!v || typeof v.t !== "string" || !v.t) return null;
-    return { t: v.t, premium: v.premium === true && stillActive(typeof v.until === "string" ? v.until : null), until: typeof v.until === "string" ? v.until : null, source: parseSource(v.source), who: typeof v.who === "string" ? v.who : "", checkedAt: Number(v.checkedAt) || 0 };
+    return { t: v.t, premium: v.premium === true && stillActive(typeof v.until === "string" ? v.until : null), until: typeof v.until === "string" ? v.until : null, source: "source" in v ? parseSource(v.source) : undefined, who: typeof v.who === "string" ? v.who : "", checkedAt: Number(v.checkedAt) || 0 };
   } catch {
     return null;
   }
@@ -178,7 +178,7 @@ export async function signInWithCode(code: string): Promise<SignInResult> {
   return keep(j);
 }
 
-/** Open Stripe Checkout for the signed-in member (14 days free, card needed). Returns the URL to go to, or a message. */
+/** Open Stripe Checkout for the signed-in member (charged at once: no trial). Returns the URL to go to, or a message. */
 export async function startCheckout(token: string, plan: "monthly" | "annual"): Promise<{ url: string } | { message: string; signIn?: boolean }> {
   const { status, j } = await premiumApi("checkout", { token, plan });
   if (j.url) return { url: j.url };

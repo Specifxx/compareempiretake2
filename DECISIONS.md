@@ -2923,3 +2923,11 @@ member whose Premium is a pass (`source: "pass"`) sees "Your Premium pass", the 
 (there is nothing to bill), and can add time; a cached membership stops the minute its end passes (`stillActive`). The plan
 notes no longer say "after your 14 free days": checkout has charged at once since 3 Dec. The funnel event keeps its name
 `premium_trial_click` so the reads stay comparable.
+
+## 2026-12-11: The last "14 days free" lines are gone, and a pass holder can subscribe from the member card
+
+Review of the one-off passes (same day). The Premium page's title and eyebrow, the sign-in perks, the account hub's tile and
+banner and `PREMIUM_PRICE_LINE` still promised "14 days free", and the page said "You are not charged until day 15": checkout has
+had no trial since 3 Dec. They now name the plan and the one-off passes. The member card: a pass holder sees "Subscribe for
+US$4.99 a month or US$39.99 a year" (the shared service always allowed it; no button existed), and after a repeat purchase the
+page waits for the new end before reloading instead of showing the old one for up to an hour.
