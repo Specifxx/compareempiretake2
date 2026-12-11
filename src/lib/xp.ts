@@ -37,7 +37,8 @@ export interface XpTest {
 export const XP_TESTS: readonly XpTest[] = [
   // c1 GROWTH (owner, 2026-12-07: "a series of more A/B testings"): the redesign's "Buy at <store>" button on every product card and
   //    deal card (on, the control: shipped 7 Dec) against the card without it (off). Goal: buy clicks per visit, then paid clicks.
-  { id: "c1", arms: ["on", "off"], start: "2026-12-08T00:00:00Z", end: "2026-12-22T00:00:00Z" },
+  // c1 ENDED 11 Dec 2026 (owner, focus plan): too few visits to read (15 vs 30 buyers). Everyone keeps the shipped button ("on").
+  { id: "c1", arms: ["on", "off"], start: "2026-12-08T00:00:00Z", end: "2026-12-11T05:00:00Z" },
 ];
 
 export const XP_BACK_DAYS = 14;
