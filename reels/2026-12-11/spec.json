@@ -1,0 +1,132 @@
+{
+ "account": "empire",
+ "day": "2026-12-11",
+ "format": "deals",
+ "lookKey": "night.1|split|pairs|bleed",
+ "look": {
+  "skin": "night",
+  "palette": 1,
+  "cover": "split",
+  "chart": "pairs",
+  "scene": "bleed",
+  "chartScene": false,
+  "tilt": 3,
+  "shape": 3,
+  "key": "night.1|split|pairs|bleed"
+ },
+ "fonts": {
+  "head": "Brico",
+  "body": "InterV",
+  "num": "Brico"
+ },
+ "palette": {
+  "bg": "#14122a",
+  "ink": "#ffffff",
+  "soft": "#a39fc6",
+  "line": "#2a2748",
+  "card": "#1d1a39",
+  "hi": "#ff7ab6"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "11 Dec 2026",
+ "seed": 65720,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#e8743b",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "mtgcompare.app",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "mtg",
+   "name": "MTG Compare",
+   "topic": "Magic",
+   "host": "mtgcompare.app",
+   "accent": "#e8743b",
+   "feed": "https://raw.githubusercontent.com/Specifxx/mtgcompare/main/data/public/family/family-feed.json",
+   "tags": "#mtg #magicthegathering #mtgsealed #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Marvel Super Heroes - Beginner Box",
+    "cents": 1499,
+    "refCents": 2995,
+    "currency": "USD",
+    "store": "Collector Store",
+    "savingPct": 50,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/675613_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Marvel Super Heroes Bundle",
+    "cents": 3499,
+    "refCents": 6995,
+    "currency": "USD",
+    "store": "Burbank Sportscards",
+    "savingPct": 50,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/675615_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Phyrexia: All Will Be One Jumpstart Booster Box",
+    "cents": 10000,
+    "refCents": 20000,
+    "currency": "USD",
+    "store": "Dragon Egg Games",
+    "savingPct": 50,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/451876_in_1000x1000.jpg",
+    "refLabel": "median store price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "50% off",
+  "head": "Same box.",
+  "sub": "3 real Magic deals in today's US stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Marvel Super He",
+     "value": 1499,
+     "ref": 2995,
+     "pct": 50
+    },
+    {
+     "label": "Marvel Super He",
+     "value": 3499,
+     "ref": 6995,
+     "pct": 50
+    },
+    {
+     "label": "Phyrexia: All W",
+     "value": 10000,
+     "ref": 20000,
+     "pct": 50
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Marvel Super Heroes - Beginner Box: $14.99 at Collector Store (median store price $29.95)",
+   "2. Marvel Super Heroes Bundle: $34.99 at Burbank Sportscards (median store price $69.95)",
+   "3. Phyrexia: All Will Be One Jumpstart Booster Box: $100 at Dragon Egg Games (median store price $200)"
+  ],
+  "basis": "US store prices",
+  "host": "mtgcompare.app",
+  "tags": "#mtg #magicthegathering #mtgsealed #tcgdeals"
+ },
+ "endHead": "MTG Compare",
+ "endLine": "mtgcompare.app: every store, compared daily.",
+ "fine": "US store prices, 11 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
