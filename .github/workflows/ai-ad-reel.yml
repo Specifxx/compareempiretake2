@@ -1,0 +1,88 @@
+name: AI ad reel
+
+# Owner, 2026-12-11: "post it in tcgprices insta - have a schedule to post". Posts the AI ad reels kept on the
+# never-deployed `reels` branch under ai-ads/<batch>/<n>/ (reel.mp4, cover.png, caption.txt), one a day, in the order
+# of ai-ads/<batch>/schedule.json, to @tcgprices.app with the same token as the daily reel (IG_ACCESS_TOKEN_RIFT).
+# Real prices only: before posting, the product's cheapest in-stock US price on TCG Prices (Specifxx/tcgcompare
+# data/public) or TCGplayer's low must still be at or under the price the reel shows, otherwise that reel is skipped
+# (skipped.json) and the next one waits for tomorrow. Never posts a reel twice (posted.json). 08:30 UTC, away from the
+# daily reel at 01:40.
+on:
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: ai-ad-reel
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Pick today's reel
+        run: |
+          cp social/reels/publish.mjs /tmp/publish.mjs
+          git fetch -q origin reels
+          git checkout -q -f -B reels origin/reels
+          echo "REELS_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          node - <<'JS'
+          const fs = require('fs');
+          const today = new Date().toISOString().slice(0, 10);
+          let pick = null;
+          for (const batch of fs.readdirSync('ai-ads').sort()) {
+            const f = `ai-ads/${batch}/schedule.json`;
+            if (!fs.existsSync(f)) continue;
+            for (const e of JSON.parse(fs.readFileSync(f, 'utf8'))) {
+              const dir = `ai-ads/${batch}/${e.n}`;
+              if (e.post > today || fs.existsSync(`${dir}/posted.json`) || fs.existsSync(`${dir}/skipped.json`)) continue;
+              pick = { ...e, dir }; break;
+            }
+            if (pick) break;
+          }
+          if (!pick) { console.log('nothing due'); process.exit(0); }
+          fs.writeFileSync('/tmp/pick.json', JSON.stringify(pick));
+          console.log('due:', JSON.stringify(pick));
+          JS
+      - name: Check the price still holds
+        run: |
+          [ -f /tmp/pick.json ] || exit 0
+          node --input-type=module - <<'JS'
+          import fs from 'fs';
+          const p = JSON.parse(fs.readFileSync('/tmp/pick.json', 'utf8'));
+          const raw = (f) => fetch(`https://raw.githubusercontent.com/Specifxx/tcgcompare/main/data/public/${f}`).then((r) => r.json());
+          const stores = Object.fromEntries((await raw('stores.json')).map((s) => [s.key, s.market]));
+          const row = (await raw(`prices/${p.setId}.json`))[String(p.productId)] || {};
+          const us = (row.o || []).filter((o) => o[2] && stores[o[0]] === 'US').map((o) => o[1]);
+          const low = Object.values(row.t || {}).map((t) => t.low).filter(Boolean);
+          const now = Math.min(...us, ...low);
+          console.log(`${p.slug}: reel shows ${p.cents}, cheapest now ${now}`);
+          if (!(now <= p.cents)) {
+            fs.writeFileSync(`${p.dir}/skipped.json`, JSON.stringify({ at: new Date().toISOString(), cents: p.cents, now }) + '\n');
+            fs.unlinkSync('/tmp/pick.json');
+            console.log('price moved up: skipped');
+          }
+          JS
+          if [ -n "$(git status --porcelain ai-ads)" ]; then
+            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ai-ads && git commit -qm "AI ad reel skipped: price moved" && git push -q origin reels
+          fi
+      - name: Post to Instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID_RIFT }}
+          IG_USERNAME: tcgprices.app
+        run: |
+          [ -f /tmp/pick.json ] || exit 0
+          dir=$(node -p "require('/tmp/pick.json').dir")
+          node /tmp/publish.mjs "$dir"
+          if [ -f "$dir/posted.json" ]; then
+            git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            for i in 1 2 3; do git add "$dir/posted.json" && git commit -qm "posted AI ad $dir" && git push -q origin reels && break; git pull -q --rebase origin reels; done
+          fi
