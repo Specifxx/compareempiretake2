@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T05:52:08.710Z",
+ "scrapedAt": "2026-12-11T07:58:44.616Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -302,7 +302,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-q27g4f-27-qhd-fast-ips-180hz-gaming-monitor",
    "price": 289,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781894-Product-0-I-638617835410890654.jpg?v=1726186812",
-   "inStock": true,
+   "inStock": false,
    "mpn": "Q27G4F",
    "brand": "Aoc"
   },
@@ -547,6 +547,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/ecde23d063cd4559b70f26719abb0938.jpg?v=1795987934",
    "inStock": true,
    "mpn": "PD2706U",
+   "brand": "Benq"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10106887",
+   "title": "BenQ PD3205U 31.5\" 4K UHD sRGB USB-C Designer Monitor",
+   "url": "https://www.jbhifi.com.au/products/benq-pd3205u-31-5-4k-uhd-srgb-usb-c-designer-monitor",
+   "price": 865.01,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/1987749dce42434bb0a1e543233a0689.jpg?v=1796860637",
+   "inStock": true,
+   "mpn": "PD3205U",
    "brand": "Benq"
   },
   {
@@ -995,17 +1006,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "660802",
-   "title": "Lenovo Legion Y27QF-30 27\" QHD 240Hz Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/lenovo-legion-y27qf-30-27-qhd-240hz-gaming-monitor",
-   "price": 499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660802-Product-0-I-638719817403959734.jpg?v=1736385493",
-   "inStock": true,
-   "mpn": "Y27QF-30",
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "907047",
    "title": "Lenovo LOQ 24-10 23.8\" FHD 200Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lenovo-loq-24-10-23-8-fhd-200hz-gaming-monitor",
@@ -1075,7 +1075,7 @@
    "url": "https://www.jbhifi.com.au/products/lg-16-view-wqxga-ips-portable-monitor-with-usb-type-c",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633099-Product-0-I-638278220062517048.jpg?v=1692225253",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lg"
   },
   {
@@ -1488,7 +1488,7 @@
    "url": "https://www.jbhifi.com.au/products/philips-34e1c5600he-34-curved-100hz-wqhd-monitor-with-windows-hello-webcam",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633501-Product-0-I-638375766603245880.jpg?v=1701980539",
-   "inStock": false,
+   "inStock": true,
    "mpn": "34E1C5600HE",
    "brand": "Philips"
   },
@@ -1667,17 +1667,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815055-Product-0-I-638905630216794669.jpg?v=1754966293",
    "inStock": true,
    "mpn": "M90SF",
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "777970",
-   "title": "Samsung Odyssey G3 27\" FHD 180Hz Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g3-27-fhd-180hz-gaming-monitor",
-   "price": 259,
-   "wasPrice": 329,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/777970-Product-0-I-638575678804717949.jpg?v=1721971331",
-   "inStock": true,
    "brand": "Samsung"
   },
   {

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T05:46:35.329Z",
+ "scrapedAt": "2026-12-11T07:48:55.451Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -68,7 +68,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-cellular-silver",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791809-Product-0-I-638767375221077977.jpg?v=1741140823",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -268,7 +268,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-128gb-wi-fi-purple",
    "price": 1249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807680-Product-0-I-639080812803357965.jpg?v=1772484545",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -588,7 +588,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-128gb-wi-fi-purple",
    "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807696-Product-0-I-639080827805412953.jpg?v=1772486045",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -903,16 +903,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "747997",
-   "title": "Apple iPad mini 8.3-inch Wi-Fi + Cellular 256GB (Starlight)[A17 Pro Chip]",
-   "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-cellular-256gb-starlighta17-pro-chip",
-   "price": 1399,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747997-Product-0-I-638646304354605931.jpg?v=1744178698",
-   "inStock": true,
-   "brand": "Apple"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "748022",
    "title": "Apple iPad mini 8.3-inch Wi-Fi + Cellular 512GB (Blue)[A17 Pro Chip]",
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-cellular-512gb-bluea17-pro-chip",
@@ -956,7 +946,8 @@
    "sku": "747975",
    "title": "Apple iPad mini 8.3-inch Wi-Fi 256GB (Purple)[A17 Pro Chip]",
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-256gb-purplea17-pro-chip",
-   "price": 1149,
+   "price": 999,
+   "wasPrice": 1149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747975-Product-0-I-638646304560065735.jpg?v=1737003464",
    "inStock": true,
    "brand": "Apple"
@@ -966,7 +957,8 @@
    "sku": "747982",
    "title": "Apple iPad mini 8.3-inch Wi-Fi 256GB (Space Grey)[A17 Pro Chip]",
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-256gb-space-greya17-pro-chip",
-   "price": 1149,
+   "price": 999,
+   "wasPrice": 1149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747982-Product-0-I-638646304620270727.jpg?v=1737003464",
    "inStock": true,
    "brand": "Apple"
@@ -976,7 +968,8 @@
    "sku": "747971",
    "title": "Apple iPad mini 8.3-inch Wi-Fi 256GB (Starlight)[A17 Pro Chip]",
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-256gb-starlighta17-pro-chip",
-   "price": 1149,
+   "price": 999,
+   "wasPrice": 1149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747971-Product-0-I-638646304627195091.jpg?v=1737002763",
    "inStock": true,
    "brand": "Apple"
@@ -1438,7 +1431,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-cellular-space-blackm5",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747991-Product-0-I-638961726004805597.jpg?v=1760591406",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1458,7 +1451,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-13-inch-1tb-wi-fi-space-blackm5",
    "price": 3649,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747973-Product-0-I-638961726602722413.jpg?v=1760631426",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {

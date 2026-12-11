@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T05:47:05.199Z",
+ "scrapedAt": "2026-12-11T07:53:39.935Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -682,16 +682,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10101763",
-   "title": "Divoom MiniToo Retro Pixel DIY LED Display Bluetooth Speaker",
-   "url": "https://www.jbhifi.com.au/products/divoom-minitoo-retro-pixel-diy-led-display-bluetooth-speaker",
-   "price": 99,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/e60454fad7bb4b0bae3b310c9acfb84e.jpg?v=1793665220",
-   "inStock": true,
-   "brand": "Divoom"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "904542",
    "title": "Edifier M60 Compact Powered Bluetooth Speakers  (Classic Oak)",
    "url": "https://www.jbhifi.com.au/products/edifier-m60-compact-powered-bluetooth-speakers-classic-oak",
@@ -1147,7 +1137,6 @@
    "title": "JBL Flip 6 Portable Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-flip-6-portable-bluetooth-speaker-black",
    "price": 129,
-   "wasPrice": 169,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/597793-Product-0-I-637945074777598358_414e0af1-7f7d-472e-b093-5f4563d7a5fa.jpg?v=1658874950",
    "inStock": true,
    "brand": "Jbl"
@@ -1158,7 +1147,6 @@
    "title": "JBL Flip 6 Portable Bluetooth Speaker (Blue)",
    "url": "https://www.jbhifi.com.au/products/jbl-flip-6-portable-bluetooth-speaker-blue",
    "price": 129,
-   "wasPrice": 169,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/597794-Product-0-I-637945070583397301.jpg?v=1658874344",
    "inStock": true,
    "brand": "Jbl"
@@ -1317,7 +1305,8 @@
    "sku": "895997",
    "title": "JBL PartyBox 130 Portable Party Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-130-portable-party-speaker-black",
-   "price": 419,
+   "price": 349,
+   "wasPrice": 419,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895997-Product-0-I-639166463409291126.jpg?v=1781049615",
    "inStock": true,
    "brand": "Jbl"
@@ -1327,7 +1316,8 @@
    "sku": "899238",
    "title": "JBL PartyBox 130 Portable Party Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-130-portable-party-speaker-white",
-   "price": 419,
+   "price": 349,
+   "wasPrice": 419,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899238-Product-0-I-639166464002739119.jpg?v=1781049666",
    "inStock": true,
    "brand": "Jbl"
@@ -1401,7 +1391,8 @@
    "sku": "909144",
    "title": "JBL Pulse 6 Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-pulse-6-bluetooth-speaker-black",
-   "price": 449,
+   "price": 299,
+   "wasPrice": 449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/909144-Product-0-I-639226191605645887.jpg?v=1787022425",
    "inStock": true,
    "brand": "Jbl"
@@ -1793,10 +1784,20 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "921955",
+   "title": "Marshall Bromley 150 Party Speaker",
+   "url": "https://www.jbhifi.com.au/products/marshall-bromley-150-party-speaker",
+   "price": 599,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/921955-Product-0-I-639324725404815280.jpg?v=1796875806",
+   "inStock": false,
+   "brand": "Marshall"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "894614",
    "title": "Marshall Bromley 450 Party Speaker",
    "url": "https://www.jbhifi.com.au/products/marshall-bromley-450-party-speaker",
-   "price": 1079,
+   "price": 915,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894614-Product-0-I-639093910807628502.jpg?v=1773794345",
    "inStock": true,
    "brand": "Marshall"
@@ -1806,7 +1807,7 @@
    "sku": "841639",
    "title": "Marshall Bromley 750 Party Speaker",
    "url": "https://www.jbhifi.com.au/products/marshall-bromley-750-party-speaker",
-   "price": 1799,
+   "price": 1529,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841639-Product-0-I-638931650405889000.jpg?v=1757568306",
    "inStock": true,
    "brand": "Marshall"
