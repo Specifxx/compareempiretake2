@@ -2910,3 +2910,16 @@ also makes Vercel's event queue first, so an event sent on page load is never dr
 `/guides/best-graphics-cards-2026` and `/guides/best-laptops-2026`: laptops and graphics cards lead the buy clicks in
 `data/demand.json` and neither had a guide. Both are built from the guide blocks (`by:` on GPU and Memory, `top:`), so every price is
 a store's own; the prose makes no benchmark, release or forecast claim. The monitors and best-time-to-buy guides link them.
+
+## 2026-12-11: One-off Premium passes on the Premium page, and no trial copy left
+
+Owner (11 Dec): "once-off premium access, like one day premium access for like $1 … 1 day access, 1 week access … like gym
+memberships … on all of our compare websites", and no trials on any subscription. The shared Premium service (RiftCompare
+DECISIONS.md, same date) now sells a Day Pass US$0.99, a Week Pass US$2.99 and a Month Pass US$6.99 to every member not on a
+subscription: one Stripe payment each, never renewed, time added to the end of what is left. Here `PassOffers.tsx` draws the
+passes the service sends (title, price, line), so a price changes only there: signed-in members get their own list from
+`/api/sister-premium/status`, signed-out visitors the public `/api/sister-premium/passes` and a "Sign in to buy" button. A
+member whose Premium is a pass (`source: "pass"`) sees "Your Premium pass", the end and the time left, no Manage billing
+(there is nothing to bill), and can add time; a cached membership stops the minute its end passes (`stillActive`). The plan
+notes no longer say "after your 14 free days": checkout has charged at once since 3 Dec. The funnel event keeps its name
+`premium_trial_click` so the reads stay comparable.
