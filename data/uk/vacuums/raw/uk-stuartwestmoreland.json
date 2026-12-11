@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T09:02:24.118Z",
+ "scrapedAt": "2026-12-11T10:29:31.715Z",
  "offers": [
   {
    "retailer": "uk-stuartwestmoreland",
@@ -168,10 +168,10 @@
    "sku": "PENCILVAC",
    "title": "Dyson PencilVac Cordless Vacuum Cleaner",
    "url": "https://www.stuartwestmoreland.co.uk/products/dyson-pencilvac-cordless-vacuum-cleaner",
-   "price": 284.97,
+   "price": 329.99,
    "wasPrice": 429.99,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/pencilvac-1.jpg?v=1770813443",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dyson"
   },
   {
@@ -281,10 +281,9 @@
    "sku": "V8CYCNEWKIT",
    "title": "Dyson V8 Cyclone Cordless Vacuum Cleaner with Furniture Cleaning Kit - V8CYCNEWKIT",
    "url": "https://www.stuartwestmoreland.co.uk/products/dyson-v8-cyclone-cordless-vacuum-cleaner-with-furniture-cleaning-kit-v8cycnewkit",
-   "price": 249,
-   "wasPrice": 349,
+   "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/Dyson-V8-Cyclone-Kit-1.jpg?v=1780912136",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dyson",
    "mpn": "V8CYCNEWKIT"
   },
@@ -293,7 +292,8 @@
    "sku": "V8CYCLOWREACH",
    "title": "Dyson V8 Cyclone Cordless Vacuum Cleaner with Low Reach Adaptor",
    "url": "https://www.stuartwestmoreland.co.uk/products/dyson-v8-cyclone-cordless-vacuum-cleaner-with-low-reach-adaptor",
-   "price": 349,
+   "price": 249,
+   "wasPrice": 349,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/dyson-v8-cyc-low-reach.jpg?v=1796639607",
    "inStock": true,
    "brand": "Dyson",
@@ -416,7 +416,8 @@
    "sku": "BOOSTCX1CAT_DOG",
    "title": "Miele Boost CX1 Cat and Dog Bagless Cylinder Vacuum Cleaner",
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-boost-cx1-cat-dog-bagless-cylinder-vacuum-cleaner",
-   "price": 399,
+   "price": 389,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/fcfd51bd-CX1BOOSTCAT_DOG-1.jpg?v=1755270895",
    "inStock": true,
    "brand": "Miele",
@@ -450,7 +451,7 @@
    "sku": "GUARDL1C_DFLEX",
    "title": "Miele Guard L1 Cat & Dog Flex Cylinder Vacuum Cleaner - Obsidian Black",
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-guard-l1-cat-dog-flex-cylinder-vacuum-cleaner-obsidian-black",
-   "price": 290,
+   "price": 288,
    "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/f2540209-GUARDL1C_DFLEX-1.jpg?v=1755271098",
    "inStock": true,
@@ -507,7 +508,7 @@
    "sku": "TRIFLEXHX3C_D",
    "title": "Miele Triflex HX3 Cat & Dog Cordless Vacuum Cleaner – Obsidian Black - 70 Minutes Run Time",
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-triflex-hx3-cat-and-dog-cordless-vacuum-cleaner-obsidian-black",
-   "price": 699,
+   "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/TRIFLEXHX3C_D-4.jpg?v=1781084905",
    "inStock": false,
    "brand": "Miele",
@@ -576,7 +577,7 @@
    "price": 139.99,
    "wasPrice": 199.99,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/2b65321a-906766-1.jpg?v=1755271126",
-   "inStock": true,
+   "inStock": false,
    "brand": "Numatic"
   },
   {
@@ -653,17 +654,6 @@
    "inStock": true,
    "brand": "Polti",
    "mpn": "ROLLYSTEAM_WD10"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "VS15A6031R4/EU",
-   "title": "Samsung Jet 60 Turbo Cordless Stick Vacuum Cleaner - Teal Violet - VS15A6031R4/EU",
-   "url": "https://www.stuartwestmoreland.co.uk/products/samsung-jet-60-turbo-cordless-vacuum-vs15a6031r4-eu",
-   "price": 299,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/VS15A6031R4EU-1.jpg?v=1776681774",
-   "inStock": true,
-   "brand": "Samsung",
-   "mpn": "VS15A6031R4/EU"
   },
   {
    "retailer": "uk-stuartwestmoreland",
@@ -844,6 +834,17 @@
    "inStock": true,
    "brand": "Shark",
    "mpn": "LA400UKT"
+  },
+  {
+   "retailer": "uk-stuartwestmoreland",
+   "sku": "IZ202UK",
+   "title": "Shark IZ202UK Anti Hair Wrap Cordless Vacuum Cleaner with Flexology – 40 Minute Runtime – Blue",
+   "url": "https://www.stuartwestmoreland.co.uk/products/shark-iz202uk-cordless-vacuum-cleaner-blue",
+   "price": 249,
+   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/IZ202UK-1.jpg?v=1796898859",
+   "inStock": false,
+   "brand": "Shark",
+   "mpn": "IZ202UK"
   },
   {
    "retailer": "uk-stuartwestmoreland",

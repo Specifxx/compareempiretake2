@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T08:39:31.439Z",
+ "scrapedAt": "2026-12-11T10:07:14.370Z",
  "offers": [
   {
    "retailer": "us-glazers",
@@ -138,7 +138,7 @@
    "url": "https://www.glazerscamera.com/products/campsnap-cs-8-mini-blue",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/46298CS8MINI-WTBLUE01Hero.png?v=1794514275",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap"
   },
   {
@@ -148,7 +148,7 @@
    "url": "https://www.glazerscamera.com/products/campsnap-cs-8-mini-hot-pink",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/46319CS8MINI-WTPINK01Hero.png?v=1794514961",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap"
   },
   {
@@ -618,7 +618,7 @@
    "url": "https://www.glazerscamera.com/products/fuji-instax-mini-evo-2-black",
    "price": 289.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/455351699586701Hero.png?v=1793132928",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1008,7 +1008,7 @@
    "url": "https://www.glazerscamera.com/products/gopro-media-mod-f-mission-1",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/41070AGFMD-00101Hero.png?v=1786123151",
-   "inStock": false,
+   "inStock": true,
    "brand": "GoPro"
   },
   {
@@ -1079,7 +1079,7 @@
    "url": "https://www.glazerscamera.com/products/hasselblad-release-cord-x",
    "price": 80,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/31700_CP-HB-00000242-01_01_Hero.png?v=1762807706",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hasselblad"
   },
   {
@@ -1659,7 +1659,7 @@
    "url": "https://www.glazerscamera.com/products/leica-hg-dc1-handgrip",
    "price": 235,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/92923_01_Hero.png?v=1684612096",
-   "inStock": false,
+   "inStock": true,
    "brand": "Leica"
   },
   {
@@ -2269,7 +2269,8 @@
    "sku": "1231",
    "title": "Peak Design Camera Cube, Large - Black",
    "url": "https://www.glazerscamera.com/products/peak-camera-cube-v2-large",
-   "price": 119.95,
+   "price": 107.96,
+   "wasPrice": 119.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/1231_BCC-L-BK-3_01_Hero.png?v=1754600526",
    "inStock": true,
    "brand": "Peak Design"
@@ -2279,7 +2280,8 @@
    "sku": "1238",
    "title": "Peak Design Camera Cube, Medium - Black",
    "url": "https://www.glazerscamera.com/products/peak-camera-cube-v2-medium",
-   "price": 99.95,
+   "price": 89.96,
+   "wasPrice": 99.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/1238_BCC-M-BK-2_01_Hero.png?v=1754599112",
    "inStock": true,
    "brand": "Peak Design"
@@ -2289,7 +2291,8 @@
    "sku": "1245",
    "title": "Peak Design Camera Cube, Smedium - Black",
    "url": "https://www.glazerscamera.com/products/peak-camera-cube-v2-smedium",
-   "price": 69.95,
+   "price": 62.96,
+   "wasPrice": 69.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/1245_BCC-SM-BK-2_02_Hero.png?v=1754597910",
    "inStock": true,
    "brand": "Peak Design"
@@ -2299,7 +2302,8 @@
    "sku": "22021",
    "title": "Peak Design Camera Cube, X-Large - Black",
    "url": "https://www.glazerscamera.com/products/peak-camera-cube-v2-x-large",
-   "price": 139.95,
+   "price": 125.96,
+   "wasPrice": 139.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/22021_BCC-XL-BK-3_01_Hero.jpg?v=1744773424",
    "inStock": true,
    "brand": "Peak Design"
@@ -2654,7 +2658,7 @@
    "url": "https://www.glazerscamera.com/products/sony-a7cii-body-black",
    "price": 2499.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/95934_Hero.png?v=1701457910",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony"
   },
   {

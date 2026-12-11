@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T09:03:38.416Z",
+ "scrapedAt": "2026-12-11T10:30:48.332Z",
  "offers": [
   {
    "retailer": "uk-truetoys",
@@ -839,7 +839,7 @@
    "price": 16.99,
    "wasPrice": 17.99,
    "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/157dd0dd-2236-487d-be88-a270403f718e.jpg?v=1768491103",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "60491"
   },
@@ -943,7 +943,7 @@
    "url": "https://www.truetoys.co.uk/products/lego-city-rides-construction-loader-toy-60483",
    "price": 7.99,
    "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/79a605db-3a67-4180-a2e4-a9c2d9614628.jpg?v=1768555521",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "60483"
   },
@@ -1050,7 +1050,7 @@
    "price": 23.99,
    "wasPrice": 29.99,
    "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/tumbnail_7ee866ba-209b-49de-a1ca-46f1575bf530.jpg?v=1757360714",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11041"
   },
@@ -4405,7 +4405,7 @@
    "price": 14.99,
    "wasPrice": 17.99,
    "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/b8c80a80-eb79-4601-a406-a8e4329c4e8b.jpg?v=1768392709",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "21586"
   },
@@ -5018,6 +5018,17 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "11201"
+  },
+  {
+   "retailer": "uk-truetoys",
+   "sku": "3260814",
+   "title": "LEGO PlayStation 72306",
+   "url": "https://www.truetoys.co.uk/products/lego-playstation-72306",
+   "price": 139.99,
+   "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/6c4ecf52-7f6a-4a31-9b11-7135a9ca4a52.jpg?v=1796979461",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72306"
   },
   {
    "retailer": "uk-truetoys",
@@ -6154,7 +6165,7 @@
    "price": 164.99,
    "wasPrice": 219.99,
    "image": "https://cdn.shopify.com/s/files/1/0684/8557/8920/files/tumbnail_4338fe45-f6a2-4b6d-8e56-2fa3de2610f6.jpg?v=1758209131",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "42177"
   },

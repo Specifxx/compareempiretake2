@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T08:59:39.444Z",
+ "scrapedAt": "2026-12-11T10:28:01.190Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -18,8 +18,18 @@
    "title": "ASUS GeForce RTX 3050 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/asus-dual-geforce-rtx-3050-v2-8gb-gddr6-oc-graphics-card-90yv0gh6-m0na00/version.asp",
    "price": 383.97,
-   "wasPrice": 410.38,
+   "wasPrice": 409.18,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0GH6-M0NA00_1_Classic.png?v=19",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2016042",
+   "mpn": "90YV0N12-M0NA00",
+   "title": "ASUS GeForce RTX 5060 8GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/asus-geforce-rtx-5060-8gb-gddr7-graphics-card-90yv0n12-m0na00/version.asp",
+   "price": 531.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/90YV0N12-M0NA00_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -40,7 +50,7 @@
    "title": "ASUS Radeon RX 7600 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/asus-radeon-rx-7600-8gb-gddr6-graphics-card-90yv0ld0-m0na00/version.asp",
    "price": 480.97,
-   "wasPrice": 511.19,
+   "wasPrice": 509.99,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0LD0-M0NA00_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -52,7 +62,7 @@
    "url": "https://www.laptopsdirect.co.uk/asus-tuf-gaming-amd-radeon-rx-9070-xt-16-gb-gddr6-90yv0l70-m0na00/version.asp",
    "price": 1201.97,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0L70-M0NA00_1_Classic.jpg?v=5",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -102,7 +112,18 @@
    "title": "Gigabyte GeForce RTX 3060 Windforce 12GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/gigabyte-geforce-rtx-3060-windforce-12gb-gddr6-oc-graphics-card-v2-gv-n3060wf2oc-12gd-v2/version.asp",
    "price": 452.97,
+   "wasPrice": 487.99,
    "image": "https://www.laptopsdirect.co.uk/Images/GV-N3060WF2OC-12GD%20V2_1_Classic.png?v=25",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2013138",
+   "mpn": "GV-N506TEAGLEOC ICE-16GD",
+   "title": "Gigabyte GeForce RTX 5060 Ti EAGLE OC ICE 16GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-16gb-gddr7-graphics-card-gv-n506teagleoc-ice-16gd/version.asp",
+   "price": 797.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/GV-N506TEAGLEOC%20ICE-16GD_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -111,8 +132,8 @@
    "mpn": "GV-R76GAMING OC-8GD",
    "title": "Gigabyte Radeon RX 7600 OC 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/gigabyte-radeon-rx-7600-8gb-gddr6-oc-graphics-card-gv-r76gaming-oc-8gd/version.asp",
-   "price": 450.97,
-   "wasPrice": 479.99,
+   "price": 462.97,
+   "wasPrice": 486.95,
    "image": "https://www.laptopsdirect.co.uk/Images/GV-R76GAMING%20OC-8GD_1_Classic.jpg?v=5",
    "inStock": true
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T08:59:40.149Z",
+ "scrapedAt": "2026-12-11T10:27:12.444Z",
  "offers": [
   {
    "retailer": "uk-overclockers",
@@ -59,7 +59,7 @@
    "url": "https://www.overclockers.co.uk/asus-rog-strix-g16-nvidia-rtx-5070-32gb-16-wqxga-240hz-amd-ryzen-r9-9955hx-gaming-laptop/LAP-ASU-09470.html",
    "price": 2599.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwefb0a826/images/data/product/d7/42608f/cb8e4e61538d94d5b5af8a93870635245aefcfa1.jpg?sw=500",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-overclockers",
@@ -69,7 +69,7 @@
    "url": "https://www.overclockers.co.uk/asus-rog-strix-g16-nvidia-rtx-5080-16gb-16-wuxga-165hz-amd-ryzen-r9-8940hx-gaming-laptop/LAP-ASU-08726.html",
    "price": 2499.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwb975d655/images/data/product/70/076105/b811a3cf3256abc4a58dfc2ac75f858987953de4.jpg?sw=500",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-overclockers",
@@ -309,7 +309,7 @@
    "url": "https://www.overclockers.co.uk/gigabyte-aero-x16-nvidia-rtx-5060-16gb-16-qhd-165hz-amd-ryzen-ai-7-350-gaming-laptop/LAP-GIG-05353.html",
    "price": 1749.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw2401aae6/images/data/product/e9/7df719/c2701177971697ab564a21c75016be14d288bcb0.jpg?sw=500",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-overclockers",
@@ -463,16 +463,6 @@
   },
   {
    "retailer": "uk-overclockers",
-   "sku": "LAP-MDN-05728",
-   "brand": "Medion",
-   "title": "Medion Erazer Scout E15 NVIDIA RTX 5050 16GB 15.6 FHD 144Hz Intel I5-13420H Gaming Laptop",
-   "url": "https://www.overclockers.co.uk/medion-erazer-scout-e15-nvidia-rtx-5050-16gb-15.6-fhd-144hz-intel-i5-13420h-gaming-laptop/LAP-MDN-05728.html",
-   "price": 999.95,
-   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfdc90ab2/images/data/product/33/c27000/c78c6b2a882ef1c22c485a80701024482454b761.png?sw=500",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-overclockers",
    "sku": "LAP-MSF-09545",
    "brand": "Microsoft",
    "title": "Microsoft Surface Ultra Nvidia RTX SPARK N1X 20-CORE CPU 15\" MiniLED 128GB 1TB Pro AI Laptop",
@@ -489,7 +479,7 @@
    "url": "https://www.overclockers.co.uk/microsoft-surface-ultra-nvidia-rtx-spark-n1x-20-core-cpu-15-miniled-32gb-1tb-pro-ai-laptop/LAP-MSF-09547.html",
    "price": 3858.95,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw3c2934ab/images/data/product/b1/098e91/2cf9cf0d4682e3fe1385e26c1e4f547cf724e4ae.jpg?sw=500",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-overclockers",
@@ -593,22 +583,22 @@
   },
   {
    "retailer": "uk-overclockers",
-   "sku": "LAP-MSI-08493",
-   "brand": "MSI",
-   "title": "MSI Cyborg 15 NVIDIA RTX 5060 16GB 15.6 FHD 144Hz Intel Core 7 240H Gaming Laptop",
-   "url": "https://www.overclockers.co.uk/msi-cyborg-15-nvidia-rtx-5060-16gb-15.6-fhd-144hz-intel-core-7-240h-gaming-laptop/LAP-MSI-08493.html",
-   "price": 1399.99,
-   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw597ec7b2/images/data/product/d2/ca6dc3/b7d6864e5e26baee8cad892371000a3883dc36f6.jpg?sw=500",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-overclockers",
    "sku": "LAP-MSI-09339",
    "brand": "MSI",
    "title": "MSI Cyborg 15 NVIDIA RTX 5060 16GB 15.6 FHD 144Hz Intel Core 7 240H Gaming Laptop",
    "url": "https://www.overclockers.co.uk/msi-cyborg-15-nvidia-rtx-5060-16gb-15.6-fhd-144hz-intel-core-7-240h-gaming-laptop/LAP-MSI-09339.html",
    "price": 1259.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwfdb10d0b/images/data/product/4e/7ad8b3/cf66156ee756d1c648c72350e6cbbc0cec9fd115.jpg?sw=500",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-overclockers",
+   "sku": "LAP-MSI-08493",
+   "brand": "MSI",
+   "title": "MSI Cyborg 15 NVIDIA RTX 5060 16GB 15.6 FHD 144Hz Intel Core 7 240H Gaming Laptop",
+   "url": "https://www.overclockers.co.uk/msi-cyborg-15-nvidia-rtx-5060-16gb-15.6-fhd-144hz-intel-core-7-240h-gaming-laptop/LAP-MSI-08493.html",
+   "price": 1399.99,
+   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw597ec7b2/images/data/product/d2/ca6dc3/b7d6864e5e26baee8cad892371000a3883dc36f6.jpg?sw=500",
    "inStock": true
   },
   {
@@ -629,7 +619,7 @@
    "url": "https://www.overclockers.co.uk/msi-modern-14-14-fhd-16gb-512gb-intel-core-i5-1334u-laptop/LAP-MSI-08944.html",
    "price": 649.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwa311613e/images/data/product/bf/20f24d/aaaa756595ad1933a4fa447b0269d658bb6b7262.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",

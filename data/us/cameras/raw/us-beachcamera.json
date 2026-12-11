@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T08:37:23.359Z",
+ "scrapedAt": "2026-12-11T10:05:00.704Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -21,7 +21,7 @@
    "price": 649,
    "wasPrice": 829.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1105102_1_8fc70d4a-76d4-4ff2-964e-e90ba0b2ecae.jpg?v=1790669487",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "CNEOSR1002DZLK"
   },
@@ -743,18 +743,6 @@
   },
   {
    "retailer": "us-beachcamera",
-   "sku": "OMV110030BU000",
-   "title": "OM Digital Solutions Tough TG-7 12MP 4K 2160p Underwater Digital Camera, Black (V110030BU000)",
-   "url": "https://www.beachcamera.com/products/om-digital-solutions-tough-tg-7-12mp-4k-2160p-underwater-digital-camera-black-v110030bu000",
-   "price": 549.99,
-   "wasPrice": 649.99,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1004713_1.jpg?v=1776974593",
-   "inStock": true,
-   "brand": "OM Digital Solutions",
-   "mpn": "OMV110030BU000"
-  },
-  {
-   "retailer": "us-beachcamera",
    "sku": "OMV210041BU000",
    "title": "OM SYSTEM Olympus OM-1 Mark II 12-40mm Pro II Lens Kit - V210041BU000",
    "url": "https://www.beachcamera.com/products/om-system-olympus-om-1-mark-ii-12-40mm-pro-ii-lens-kit-v210041bu000",
@@ -848,6 +836,18 @@
    "inStock": false,
    "brand": "OM SYSTEM",
    "mpn": "OMDEM10MIVS"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "OMV110030BU000",
+   "title": "OM SYSTEM Olympus Tough TG-7 12MP 4K 2160p Underwater Camera, Black (V110030BU000)",
+   "url": "https://www.beachcamera.com/products/om-digital-solutions-tough-tg-7-12mp-4k-2160p-underwater-digital-camera-black-v110030bu000",
+   "price": 579.99,
+   "wasPrice": 649.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1004713_1.jpg?v=1796923390",
+   "inStock": true,
+   "brand": "OM SYSTEM",
+   "mpn": "OMV110030BU000"
   },
   {
    "retailer": "us-beachcamera",

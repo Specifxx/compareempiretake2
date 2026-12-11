@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T08:37:23.360Z",
+ "scrapedAt": "2026-12-11T10:05:00.705Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -211,7 +211,7 @@
    "price": 599.99,
    "wasPrice": 850.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1162159_1.jpg?v=1793613989",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DELJXD9C"
   },
@@ -324,7 +324,7 @@
    "price": 2738.99,
    "wasPrice": 3341.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1162161_1.jpg?v=1793613892",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DELNGC53"
   },
@@ -448,7 +448,7 @@
    "url": "https://www.beachcamera.com/products/dell-16-pro-16-plus-laptop-in-aluminum-693n6",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1160826_1.jpg?v=1793613799",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DEL693N6"
   },
@@ -1370,7 +1370,7 @@
    "url": "https://www.beachcamera.com/products/lenovo-ts-x914-u7-258v-32g-1t-w11p",
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1110934_1.jpg?v=1755558841",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lenovo",
    "mpn": "LN21QA0004US"
   },
@@ -1773,7 +1773,7 @@
    "url": "https://www.beachcamera.com/products/microsoft-surface-laptop-2026-13-8-touch-snapdragon-x2-elite-16gb-1tb-black",
    "price": 2344.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1230643_1.jpg?v=1796340222",
-   "inStock": true,
+   "inStock": false,
    "brand": "Microsoft",
    "mpn": "MICEP259296"
   },
@@ -1782,7 +1782,8 @@
    "sku": "MICEP259304",
    "title": "Microsoft Surface Laptop 2026, 13.8\" Touch Snapdragon X2 Elite, 16GB/1TB, Dune",
    "url": "https://www.beachcamera.com/products/microsoft-surface-surface-laptop-2026-13-8-touch-snapdragon-x2-elite-16gb-1tb-dune",
-   "price": 1989.99,
+   "price": 1599.99,
+   "wasPrice": 2099.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1230655_1.jpg?v=1796340244",
    "inStock": true,
    "brand": "Microsoft",
@@ -1809,6 +1810,30 @@
    "inStock": true,
    "brand": "Microsoft",
    "mpn": "MICEP259285"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP259499",
+   "title": "Microsoft Surface Laptop 2026, 13.8\" Touch Snapdragon X2 Elite, 16GB/512GB, Black",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-laptop-2026-13-8-touch-snapdragon-x2-elite-16gb-512gb-black",
+   "price": 1399.99,
+   "wasPrice": 1699.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1230690_1.jpg?v=1796916187",
+   "inStock": true,
+   "brand": "Microsoft",
+   "mpn": "MICEP259499"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP259507",
+   "title": "Microsoft Surface Laptop 2026, 13.8\" Touch Snapdragon X2 Elite, 16GB/512GB, Dune",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-laptop-2026-13-8-touch-snapdragon-x2-elite-16gb-512gb-dune",
+   "price": 1399.99,
+   "wasPrice": 1699.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1230703_1.jpg?v=1796916209",
+   "inStock": true,
+   "brand": "Microsoft",
+   "mpn": "MICEP259507"
   },
   {
    "retailer": "us-beachcamera",
@@ -1902,6 +1927,51 @@
    "inStock": false,
    "brand": "Microsoft",
    "mpn": "MSZEJ00001"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP259515",
+   "title": "Microsoft Surface Surface Laptop (2026), 13.8\" 8th Edition – Snapdragon X2 Elite, Jade",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-surface-laptop-2026-13-8-8th-edition-snapdragon-x2-elite-jade",
+   "price": 1399.99,
+   "wasPrice": 1699.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1234605_1.jpg?v=1796944953",
+   "inStock": false,
+   "brand": "Microsoft Surface",
+   "mpn": "MICEP259515"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP260139",
+   "title": "Microsoft Surface Surface Laptop (2026), 15\" 8th Edition – Snapdragon X2 Elite - Black",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-surface-laptop-2026-15-8th-edition-snapdragon-x2-elite-black",
+   "price": 2199.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1234633_1.jpg?v=1796944974",
+   "inStock": false,
+   "brand": "Microsoft Surface",
+   "mpn": "MICEP260139"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP260128",
+   "title": "Microsoft Surface Surface Laptop (2026), 15\" 8th Edition – Snapdragon X2 Elite - Platinum",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-surface-laptop-2026-15-8th-edition-snapdragon-x2-elite-platinum",
+   "price": 2199.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1234638_1.jpg?v=1796944964",
+   "inStock": false,
+   "brand": "Microsoft Surface",
+   "mpn": "MICEP260128"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "MICEP260881",
+   "title": "Microsoft Surface Surface Laptop (2026), 15\" 8th Edition – Snapdragon X2 Plus",
+   "url": "https://www.beachcamera.com/products/microsoft-surface-surface-laptop-2026-15-8th-edition-snapdragon-x2-plus",
+   "price": 1699.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1234616_1.jpg?v=1796944984",
+   "inStock": false,
+   "brand": "Microsoft Surface",
+   "mpn": "MICEP260881"
   },
   {
    "retailer": "us-beachcamera",

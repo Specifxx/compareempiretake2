@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-10T09:06:43.598Z",
+ "scrapedAt": "2026-12-11T10:33:37.796Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -9,7 +9,7 @@
    "price": 155,
    "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0195949688577_C2fIaF78Rwwiul2nG34801TTB6RQ6vepp4uVNRlq.jpg?v=1755000383",
-   "inStock": false,
+   "inStock": true,
    "brand": "APPLE"
   },
   {
@@ -98,7 +98,8 @@
    "sku": "0195951379012",
    "title": "Apple AirPods 5",
    "url": "https://www.challenger.sg/products/mkfw4za-a-airpods-5",
-   "price": 199,
+   "price": 188,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/AirPods_5_White_PDP_Image_Position_1__en-SG.jpg?v=1789027606",
    "inStock": true,
    "brand": "APPLE"
@@ -108,7 +109,8 @@
    "sku": "0195951378695",
    "title": "Apple AirPods 5 with Wireless Charging",
    "url": "https://www.challenger.sg/products/mkft4za-a-airpods-5-wireless-charging",
-   "price": 219,
+   "price": 208,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/AirPods_5_White_PDP_Image_Position_1__en-SG.jpg?v=1789027606",
    "inStock": true,
    "brand": "APPLE"
@@ -132,7 +134,7 @@
    "price": 259,
    "wasPrice": 339,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0197105348158_1.jpg?v=1789975495",
-   "inStock": false,
+   "inStock": true,
    "brand": "ASUS"
   },
   {
@@ -3547,7 +3549,18 @@
    "url": "https://www.challenger.sg/products/razer-blackshark-v2-x-gaming-headset-black",
    "price": 59,
    "wasPrice": 94.9,
-   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/ff7eebbe94c4b80a7743293212f878be.png?v=1754997023",
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/bsv2x-w_bk.jpg?v=1796974771",
+   "inStock": true,
+   "brand": "RAZER"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "8886419379522",
+   "title": "Razer BlackShark V2 X Gaming Headset (Green)",
+   "url": "https://www.challenger.sg/products/razer-blackshark-v2-x-wired-headset-green",
+   "price": 59,
+   "wasPrice": 99,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/bsv2x-w_gn.jpg?v=1796974774",
    "inStock": true,
    "brand": "RAZER"
   },
@@ -3558,7 +3571,7 @@
    "url": "https://www.challenger.sg/products/razer-blackshark-v2-x-gaming-headset-quartz-pink",
    "price": 59,
    "wasPrice": 94.9,
-   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8887910060421_p0nrIwWj8IvjRqeE1FrVCA9todKccr3fLOt3KlT2.jpg?v=1754997847",
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/bsv2x-w_pk.jpg?v=1796974764",
    "inStock": true,
    "brand": "RAZER"
   },
@@ -3569,7 +3582,7 @@
    "url": "https://www.challenger.sg/products/razer-blackshark-v2-x-gaming-headset-white",
    "price": 59,
    "wasPrice": 94.9,
-   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8886419379836_hxGG340A1PNykrDM6MoMBmEutJ6PVVohzBQpjNkb.jpg?v=1754997067",
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/bsv2x-w_wh.jpg?v=1796974768",
    "inStock": true,
    "brand": "RAZER"
   },
@@ -5338,6 +5351,17 @@
    "price": 15.9,
    "wasPrice": 46.9,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/1_26a95a3b-fc05-48bb-88db-82096c715781.jpg?v=1777268147",
+   "inStock": true,
+   "brand": "VALORE"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "6926934844487",
+   "title": "Valore True Wireless Smart Earbuds (EA-022)",
+   "url": "https://www.challenger.sg/products/valore-ea-022-bk-translator-true-wireless-earbuds",
+   "price": 13.9,
+   "wasPrice": 46.9,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/1_bd8eb6e5-810e-40bc-ae24-234c1069f90a.jpg?v=1777268242",
    "inStock": true,
    "brand": "VALORE"
   },
