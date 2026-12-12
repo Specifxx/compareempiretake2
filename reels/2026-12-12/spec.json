@@ -1,0 +1,134 @@
+{
+ "account": "empire",
+ "day": "2026-12-12",
+ "format": "gifts",
+ "lookKey": "poster.0|headline|lollipop|plate",
+ "look": {
+  "skin": "poster",
+  "palette": 0,
+  "cover": "headline",
+  "chart": "lollipop",
+  "scene": "plate",
+  "chartScene": false,
+  "tilt": 6,
+  "shape": 1,
+  "key": "poster.0|headline|lollipop|plate"
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "InterV",
+  "num": "Anton"
+ },
+ "palette": {
+  "bg": "#ffd23f",
+  "ink": "#111111",
+  "soft": "#3b3416",
+  "line": "#111111",
+  "card": "#fff6d6",
+  "hi": "#e2362f"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "12 Dec 2026",
+ "seed": 41030,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#1ea65c",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "riftcompare.com",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "rift",
+   "name": "RiftCompare",
+   "topic": "Riftbound",
+   "host": "riftcompare.com",
+   "accent": "#1ea65c",
+   "feed": "https://raw.githubusercontent.com/Specifxx/TCGEmpire/main/data/public/family/family-feed.json",
+   "tags": "#riftbound #riftboundtcg #leagueoflegends #tcgdeals",
+   "fine": "RiftCompare is fan-made and isn't endorsed by Riot Games."
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Riftbound Unleashed Champion Deck (Vi)",
+    "cents": 999,
+    "refCents": 1999,
+    "currency": "USD",
+    "store": "Mystic TCG",
+    "savingPct": 50,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0578/3247/2765/files/R-CD6.png?v=1779731923",
+    "refLabel": "median store price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Riftbound Origins Booster Pack",
+    "cents": 500,
+    "refCents": 897,
+    "currency": "USD",
+    "store": "DK's Cards",
+    "savingPct": 44,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/1023/1857/1813/files/635366-disc-16e15917-sf8d860ef7d-u1000.jpg?v=1795654455",
+    "refLabel": "median store price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Riftbound Spirit Forged Champion Deck (Fiora)",
+    "cents": 1999,
+    "refCents": 3499,
+    "currency": "USD",
+    "store": "Gator's Card Den",
+    "savingPct": 43,
+    "imgUrl": "https://cdn.shopify.com/s/files/1/0714/4774/0450/files/SpiritforgedFioraDeck.png?v=1770924232",
+    "refLabel": "median store price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under $50",
+  "head": "Riftbound gifts",
+  "sub": "3 in-stock Riftbound gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Riftbound Unlea",
+     "value": 999,
+     "ref": 1999,
+     "pct": 50
+    },
+    {
+     "label": "Riftbound Origi",
+     "value": 500,
+     "ref": 897,
+     "pct": 44
+    },
+    {
+     "label": "Riftbound Spiri",
+     "value": 1999,
+     "ref": 3499,
+     "pct": 43
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Riftbound Unleashed Champion Deck (Vi): $9.99 at Mystic TCG (median store price $19.99)",
+   "2. Riftbound Origins Booster Pack: $5 at DK's Cards (median store price $8.97)",
+   "3. Riftbound Spirit Forged Champion Deck (Fiora): $19.99 at Gator's Card Den (median store price $34.99)"
+  ],
+  "basis": "US store prices",
+  "host": "riftcompare.com",
+  "tags": "#riftbound #riftboundtcg #leagueoflegends #tcgdeals",
+  "fine": "RiftCompare is fan-made and isn't endorsed by Riot Games."
+ },
+ "endHead": "RiftCompare",
+ "endLine": "riftcompare.com: every store, compared daily.",
+ "fine": "US store prices, 12 Dec 2026, before shipping. Prices change. RiftCompare is fan-made and isn't endorsed by Riot Games.",
+ "coverAt": 1.9
+}
