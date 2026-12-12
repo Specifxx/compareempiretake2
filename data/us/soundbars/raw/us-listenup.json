@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:08:13.316Z",
+ "scrapedAt": "2026-12-12T10:34:22.755Z",
  "offers": [
   {
    "retailer": "us-listenup",
@@ -282,9 +282,10 @@
    "sku": "KLI-FLEXUSC100-BLK",
    "title": "Klipsch Flexus Core 100 - 2.1 Channel Sound Bar with Dolby Atmos",
    "url": "https://www.listenup.com/products/klipsch-flexus-core-100-2-1-channel-sound-bar-with-dolby-atmos",
-   "price": 349.99,
+   "price": 349,
+   "wasPrice": 349.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/754fe007-c801-4d49-b617-7b9047e4cc9c.jpg?v=1769186830",
-   "inStock": true,
+   "inStock": false,
    "brand": "Klipsch",
    "mpn": "KLI-FLEXUSC100-BLK"
   },
@@ -501,7 +502,8 @@
    "sku": "SSN-ARCULTRA-BLK",
    "title": "Sonos Arc Ultra Premium Smart Soundbar Black",
    "url": "https://www.listenup.com/products/sonos-arc-ultra-premium-smart-soundbar?variant=47068343369887",
-   "price": 1099,
+   "price": 849,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/5edd69fd-5858-44f6-91c1-6aa68c62adf2_3b0a498b-53f0-415a-82e3-798471457801.jpg?v=1751486382",
    "inStock": true,
    "brand": "Sonos"
@@ -511,7 +513,8 @@
    "sku": "SSN-ARCULTRA-WHI",
    "title": "Sonos Arc Ultra Premium Smart Soundbar White",
    "url": "https://www.listenup.com/products/sonos-arc-ultra-premium-smart-soundbar?variant=47068343402655",
-   "price": 1099,
+   "price": 849,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/7f6648fb-e9f6-44b4-8673-064d69bfe23a.jpg?v=1751486383",
    "inStock": true,
    "brand": "Sonos"
@@ -521,9 +524,10 @@
    "sku": "SSN-BEAM-GEN2-BLK",
    "title": "Sonos BEAM GEN 2 Streaming Powered Soundbar Black",
    "url": "https://www.listenup.com/products/beam-gen-2-streaming-powered-soundbar?variant=42056804368543",
-   "price": 499,
+   "price": 399,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/99721eb9-2ef5-4355-8c97-523202d12d0d.jpg?v=1741896599",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sonos",
    "mpn": "SSN-BEAM-GEN2-BLK"
   },
@@ -532,7 +536,8 @@
    "sku": "SSN-BEAM-GEN2-WHI",
    "title": "Sonos BEAM GEN 2 Streaming Powered Soundbar White",
    "url": "https://www.listenup.com/products/beam-gen-2-streaming-powered-soundbar?variant=42056804401311",
-   "price": 499,
+   "price": 399,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/b81a5765-75b3-4f4b-9b03-8ea58c70d811.jpg?v=1741896598",
    "inStock": false,
    "brand": "Sonos",
@@ -563,7 +568,8 @@
    "sku": "SSN-RAY-BLK",
    "title": "Sonos Ray Wireless Streaming Stereo Soundbar With WiFI Black",
    "url": "https://www.listenup.com/products/sonos-ray-stereo-soundbar?variant=42256980672671",
-   "price": 219,
+   "price": 169,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/00be9989-13b3-4c1f-af46-0cde1c431cb5.jpg?v=1763650257",
    "inStock": true,
    "brand": "Sonos"
@@ -573,7 +579,8 @@
    "sku": "SSN-RAY-WHI",
    "title": "Sonos Ray Wireless Streaming Stereo Soundbar With WiFI White",
    "url": "https://www.listenup.com/products/sonos-ray-stereo-soundbar?variant=42256980639903",
-   "price": 219,
+   "price": 169,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/5b484c82-4e93-4a30-90bf-88ee495f7924.jpg?v=1763650257",
    "inStock": true,
    "brand": "Sonos"

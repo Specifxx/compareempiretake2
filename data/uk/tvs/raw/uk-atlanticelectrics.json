@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:13:59.380Z",
+ "scrapedAt": "2026-12-12T10:39:49.325Z",
  "offers": [
   {
    "retailer": "uk-atlanticelectrics",
@@ -425,6 +425,16 @@
   },
   {
    "retailer": "uk-atlanticelectrics",
+   "sku": "1400020470",
+   "title": "Samsung QE55LS03FAUXXU 55\" 4K The Frame QLED Art Mode Smart TV - Black",
+   "url": "https://www.atlanticelectrics.co.uk/products/samsung-qe55ls03fauxxu-55-4k-the-frame-qled-art-mode-smart-tv",
+   "price": 899,
+   "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/Samsung_QE55LS03FAUXXU.jpg?v=1797002241",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "uk-atlanticelectrics",
    "sku": "1400005172",
    "title": "Samsung QE55Q60DAUXXU 55\" 4K QLED TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/samsung-qe55q60dauxxu-55-4k-qled-tv",
@@ -673,6 +683,16 @@
    "url": "https://www.atlanticelectrics.co.uk/products/samsung-qe83s95faexxu-83-4k-oled-smart-ai-tv",
    "price": 5163.44,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SamsungQE83S95FAEXXU.jpg?v=1791801308",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "uk-atlanticelectrics",
+   "sku": "1400021926",
+   "title": "Samsung QE85LS03FWUXXU 85\" Neo QLED The Frame Pro TV - Black",
+   "url": "https://www.atlanticelectrics.co.uk/products/samsung-qe85ls03fwuxxu-85-neo-qled-the-frame-pro-tv",
+   "price": 2999,
+   "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/Samsung_QE85LS03FWUXXU.jpg?v=1796998438",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -996,6 +1016,7 @@
    "title": "Sony K50XR75M2PB.UKA 50\" BRAVIA 7 II True RGB LED 4K Google TV With AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k50xr75m2pb-uka-50-4k-rgb-led-google-tv-black",
    "price": 1349,
+   "wasPrice": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK50XR75M2PB_UKA_jpeg.jpg?v=1785257758",
    "inStock": true,
    "brand": "Sony"
@@ -1038,6 +1059,7 @@
    "title": "Sony K55XR75M2B.UKA 55\" BRAVIA 7 II True RGB LED 4K Google TV With AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k55xr75m2b-uka-55-4k-rgb-led-google-tv-black",
    "price": 1399,
+   "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK55XR75M2B_UKA_jpeg.jpg?v=1785254660",
    "inStock": true,
    "brand": "Sony"
@@ -1059,6 +1081,7 @@
    "title": "Sony K55XR8M25BP.UKA 55\" BRAVIA 8 II QD-OLED 4K HDR Google TV, Smart TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k55xr8m25bp-uka-55-bravia-8-ii-qd-oled-4k-hdr-google-tv-black",
    "price": 1699,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK55XR8M25BP.UKA.jpg?v=1775043771",
    "inStock": true,
    "brand": "Sony"
@@ -1111,6 +1134,7 @@
    "title": "Sony K65XR75M2B.UKA 65\" BRAVIA 7 II True RGB LED 4K Google TV With AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k65xr75m2b-uka-65-4k-rgb-led-google-tv-black",
    "price": 1749,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK65XR75M2B_UKA_jpeg.jpg?v=1785497438",
    "inStock": true,
    "brand": "Sony"
@@ -1131,6 +1155,7 @@
    "title": "Sony K65XR8M25B.UKA 65\" BRAVIA 8 4K OLED TV, Smart TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k65xr8m25b-uka-65-bravia-8-4k-oled-tv-black",
    "price": 2099,
+   "wasPrice": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK65XR8M25B.UKA.jpg?v=1774890031",
    "inStock": true,
    "brand": "Sony"
@@ -1183,6 +1208,7 @@
    "title": "Sony K75XR75M2PB.UKA 75\" BRAVIA II True RGB LED 4K Google TV With AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k75xr75m2pb-uka-75-4k-rgb-led-google-tv-black",
    "price": 2299,
+   "wasPrice": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK75XR75M2PB_UKA_jpeg.jpg?v=1785246368",
    "inStock": true,
    "brand": "Sony"
@@ -1192,8 +1218,7 @@
    "sku": "1400053992",
    "title": "Sony K75XR95M2PB.UKA 75\" BRAVIA 9 II True RGB LED 4K Google TV With AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k75xr95m2pb-uka-75-4k-rgb-led-google-tv-black",
-   "price": 3899,
-   "wasPrice": 4299,
+   "price": 3999,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK75XR95M2PB_UKA_jpeg.jpg?v=1785502739",
    "inStock": true,
    "brand": "Sony"
@@ -1234,6 +1259,7 @@
    "title": "Sony K85XR75M2PB.UKA 85\" BRAVIA 7 II True RGB LED 4K Google TV with AI XR Processor - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/sony-k85xr75m2pb-uka-85-4k-rgb-led-google-tv-black",
    "price": 2899,
+   "wasPrice": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/SonyK85XR75M2PB_UKA_jpeg.jpg?v=1785509299",
    "inStock": true,
    "brand": "Sony"
@@ -1378,7 +1404,8 @@
    "sku": "1400057077",
    "title": "TCL 55A400 PRO-UK 55\" 4K Ultra HD QD-MINI LED AI Art TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/tcl-55a400-pro-uk-55-4k-ultra-hd-qd-mini-led-ai-art-tv-black",
-   "price": 729,
+   "price": 683,
+   "wasPrice": 729,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/TCL55A400PRO-UK.jpg?v=1790269320",
    "inStock": true
   },
@@ -1387,7 +1414,8 @@
    "sku": "1400049991",
    "title": "TCL 55A400M-UK 55\" QD-MINI LED TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/tcl-55a400m-uk-55-qd-mini-led-tv-black",
-   "price": 599,
+   "price": 549,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/TCL55A400M-UK_jpeg.jpg?v=1786711401",
    "inStock": true
   },
@@ -1441,7 +1469,8 @@
    "sku": "1400057087",
    "title": "TCL 65A400 PRO-UK 65\" 4K Ultra HD QD-MINI LED AI ART TV",
    "url": "https://www.atlanticelectrics.co.uk/products/tcl-65a400-pro-uk-65-4k-ultra-hd-qd-mini-led-ai-art-tv",
-   "price": 899,
+   "price": 837,
+   "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/TCL65A400PRO-UK.jpg?v=1790272569",
    "inStock": true
   },
@@ -1495,7 +1524,8 @@
    "sku": "1400057097",
    "title": "TCL 75A400 PRO-UK 75\" 4K Ultra HD QD-MINI LED AI Art TV",
    "url": "https://www.atlanticelectrics.co.uk/products/tcl-75a400-pro-uk-75-4k-ultra-hd-qd-mini-led-ai-art-tv",
-   "price": 1099,
+   "price": 962,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/TCL75A400PRO-UK.jpg?v=1790328664",
    "inStock": true
   },
@@ -1541,7 +1571,8 @@
    "sku": "1400050251",
    "title": "TCL 75P7L-UK 75\" 4K HDR QLED Direct LED Google TV - Black",
    "url": "https://www.atlanticelectrics.co.uk/products/tcl-75p7l-uk-75-4k-hdr-qled-direct-led-google-tv-black",
-   "price": 749,
+   "price": 709,
+   "wasPrice": 749,
    "image": "https://cdn.shopify.com/s/files/1/0631/0510/6143/files/TCL75P7L-UK_jpeg.jpg?v=1786450814",
    "inStock": true
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:27:03.714Z",
+ "scrapedAt": "2026-12-12T10:52:23.575Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -169,16 +169,6 @@
    "price": 1799.97,
    "image": "https://www.laptopsdirect.co.uk/Images/MWV53BA_1_Classic.png?v=5",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1973274",
-   "mpn": "MWUV3B/A",
-   "title": "Apple iMac 2024 M4 10-Core 16GB RAM 512GB SSD 24 Inch 4.5K All-in-One PC - Silver",
-   "url": "https://www.laptopsdirect.co.uk/apple-imac-m4-16gb-512gb-ssd-24-inch-all-in-one-silver-mwuv3b-a/version.asp",
-   "price": 1689.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/MWUV3BA_1_Classic.png?v=48",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -726,6 +716,7 @@
    "title": "Dell Pro Micro QCM1250 Intel Core Ultra 7 265T 16GB RAM 512GB SSD Windows 11 Pro Desktop PC",
    "url": "https://www.laptopsdirect.co.uk/dell-pro-micro-qcm1250-intel-core-ultra-7-265t-16gb-ram-512gb-ssd-intel-gra-rv6cg/version.asp",
    "price": 1059.97,
+   "wasPrice": 1123.19,
    "image": "https://www.laptopsdirect.co.uk/Images/RV6CG_1_Classic.png?v=5",
    "inStock": true
   },
@@ -757,7 +748,7 @@
    "title": "Dell Pro QC24250 Intel Core Ultra 7 265 16GB RAM 512GB SSD 24 Inch Windows 11 Pro All-in-One PC",
    "url": "https://www.laptopsdirect.co.uk/dell-pro-qc24250-intel-core-ultra-7-265-16gb-512gb-24-inch-windows-11-pro-a-m2hyw/version.asp",
    "price": 1249.97,
-   "wasPrice": 1451.98,
+   "wasPrice": 1475.98,
    "image": "https://www.laptopsdirect.co.uk/Images/M2HYW_1_Classic.png?v=5",
    "inStock": true
   },
@@ -780,6 +771,17 @@
    "price": 1199.97,
    "wasPrice": 1331.98,
    "image": "https://www.laptopsdirect.co.uk/Images/RY02T_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2076991",
+   "mpn": "F0CM3",
+   "title": "Dell Pro QCM1250 Intel Core Ultra 5 235T 8GB RAM 512GB SSD Windows 11 Pro Mini PC",
+   "url": "https://www.laptopsdirect.co.uk/dell-pro-qcm1250-intel-core-ultra-5-235t-8gb-ram-512gb-ssd-windows-11-pro-m-f0cm3/version.asp",
+   "price": 749.97,
+   "wasPrice": 896.38,
+   "image": "https://www.laptopsdirect.co.uk/Images/F0CM3_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -835,6 +837,17 @@
    "price": 699.97,
    "wasPrice": 899.98,
    "image": "https://www.laptopsdirect.co.uk/Images/TKX9D_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2017914",
+   "mpn": "DJTPY",
+   "title": "Dell Pro Slim QCS1250 Intel Core Ultra 7 235 16GB RAM 512GB SSD Windows 11 Pro Desktop PC",
+   "url": "https://www.laptopsdirect.co.uk/dell-pro-slim-qcs1250-intel-core-ultra-7-235-16gb-ram-512gb-ssd-intel-graph-djtpy/version.asp",
+   "price": 1049.97,
+   "wasPrice": 1137.58,
+   "image": "https://www.laptopsdirect.co.uk/Images/DJTPY_1_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -1354,7 +1367,7 @@
    "mpn": "A54ZFET",
    "title": "HP Pro Mini 400 G9 Intel Core i7-14700T 16GB RAM 512GB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/hp-pro-mini-400-g9-intel-core-i7-14700t-16gb-ram-512gb-ssd-windows-11-pro-d-a54zfet/version.asp",
-   "price": 914.97,
+   "price": 934.97,
    "wasPrice": 1151.99,
    "image": "https://www.laptopsdirect.co.uk/Images/A54ZFET_1_Classic.png?v=5",
    "inStock": true
@@ -1377,6 +1390,17 @@
    "url": "https://www.laptopsdirect.co.uk/hp-prodesk-2-mini-g2i-intel-core-5-320-16gb-ram-512-gb-ssd-windows-11-pro-m-e13czet/version.asp",
    "price": 714.97,
    "image": "https://www.laptopsdirect.co.uk/Images/E13CZET_5_Classic.png?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2028927",
+   "mpn": "BY6W9ET",
+   "title": "HP ProDesk 2 SFF G1i E Intel Core i5 13500 16GB RAM 256GB SSD Windows 11 Pro Desktop PC",
+   "url": "https://www.laptopsdirect.co.uk/hp-prodesk-2-g1i-e-sff-intel-core-i5-13500-16gb-ram-256gb-ssd-windows-11-pr-by6w9et/version.asp",
+   "price": 699.97,
+   "wasPrice": 1555.19,
+   "image": "https://www.laptopsdirect.co.uk/Images/BY6W9ET_5_Classic.png?v=3",
    "inStock": true
   },
   {
@@ -1447,7 +1471,7 @@
    "title": "HP ProDesk 4 Mini G1i AI Intel Core Ultra 5 235T 24GB RAM 512GB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/hp-prodesk-4-mini-g1i-ai-intel-core-ultra-5-235t-24gb-ram-512gb-ssd-windows-d43u4et/version.asp",
    "price": 899.97,
-   "wasPrice": 1070.75,
+   "wasPrice": 1027.72,
    "image": "https://www.laptopsdirect.co.uk/Images/D43U4ET_1_Classic.jpg?v=8",
    "inStock": true
   },
@@ -1769,7 +1793,7 @@
    "title": "Lenovo ThinkCentre M75q Gen 5 AMD Ryzen 5 8500G 8GB RAM 256GB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-m75q-gen-5-ryzen-5-8500ge-8gb-ram-256gb-ssd-windows-11-p-12rq003xuk/version.asp",
    "price": 549.97,
-   "wasPrice": 614.45,
+   "wasPrice": 637.19,
    "image": "https://www.laptopsdirect.co.uk/Images/12RQ003XUK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -1805,6 +1829,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2072668",
+   "mpn": "12TT000KUK",
+   "title": "Lenovo ThinkCentre M90q Gen 5 Intel Core i7 14700T 16GB RAM 512GB SSD Windows 11 Pro Mini PC",
+   "url": "https://www.laptopsdirect.co.uk/intel-core-i7-14700t-20c-8p-12e-28t-max-turbo-up-to-5.2ghz-p-core-1.-12tt000kuk/version.asp",
+   "price": 1149.97,
+   "wasPrice": 1247.98,
+   "image": "https://www.laptopsdirect.co.uk/Images/12TT000KUK_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2008693",
    "mpn": "12V80007UK",
    "title": "Lenovo ThinkCentre M90s Gen 5 SFF Intel Core i7 14700 16GB RAM 512GB SSD Windows 11 Pro Desktop PC",
@@ -1831,7 +1866,7 @@
    "title": "Lenovo ThinkCentre neo 30s Gen 5 SFF Intel Core i5-13420H 8GB RAM 256GB SSD Windows 11 Pro Desktop PC",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-neo-30s-intel-core-i5-13420h-8gb-ram-256gb-ssd-windows-1-13dk0010uk/version.asp",
    "price": 549.97,
-   "wasPrice": 589.97,
+   "wasPrice": 607.19,
    "image": "https://www.laptopsdirect.co.uk/Images/13DK0010UK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -1884,6 +1919,7 @@
    "title": "Lenovo ThinkCentre neo 50q Gen 5 Intel Core 5 210H 8GB RAM 256GB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-neo-50q-core-5-210h-8gb-ram-256gb-ssd-windows-11-pro-des-13b90063uk/version.asp",
    "price": 529.97,
+   "wasPrice": 604.79,
    "image": "https://www.laptopsdirect.co.uk/Images/13B90063UK_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -2013,6 +2049,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1995383",
+   "mpn": "10025697",
+   "title": "Medion ERAZER Bandit P20 Intel Core i7-14700F 16GB RAM 1TB SSD RTX 4060 Windows 11 Gaming PC",
+   "url": "https://www.laptopsdirect.co.uk/medion-erazer-bandit-intel-core-i7-14700f-16gb-ram-1tb-ssd-rtx-4060-windows-10025697/version.asp",
+   "price": 1199.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/10025150_1_Classic.png?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1995384",
    "mpn": "10025699",
    "title": "Medion ERAZER Bandit P20 Intel Core i7-14700F 16GB RAM 1TB SSD RTX 4070 Windows 11 Gaming PC",
@@ -2039,7 +2085,7 @@
    "title": "Medion ERAZER Bandit P20 Intel Core Ultra 7 265 16GB RAM 1TB SSD RTX 5060 Windows 11 Gaming PC",
    "url": "https://www.laptopsdirect.co.uk/medion-erazer-bandit-p20-intel-core-ultra-7-265-16gb-ram-1tb-ssd-rtx-5060-w-10026042/version.asp",
    "price": 1398.97,
-   "wasPrice": 1599,
+   "wasPrice": 1599.97,
    "image": "https://www.laptopsdirect.co.uk/Images/10026042_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2105,7 +2151,7 @@
    "title": "Medion ERAZER Engineer X30 Intel Core i7 14700 32GB RAM 2TB SSD RTX 5060 Ti Windows 11 Gaming PC",
    "url": "https://www.laptopsdirect.co.uk/medion-erazer-engineer-x30-intel-core-i7-14700-32gb-ram-2tb-ssd-rtx-5060-ti-10026231/version.asp",
    "price": 1898.98,
-   "wasPrice": 2517.59,
+   "wasPrice": 2509.57,
    "image": "https://www.laptopsdirect.co.uk/Images/10026231_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2447,16 +2493,6 @@
    "price": 729.97,
    "image": "https://www.laptopsdirect.co.uk/Images/7873-1442_1_Classic.png?v=5",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2737020",
-   "mpn": "99-1394",
-   "title": "Stormforce Recoil AMD Ryzen 7 5700X 16GB RAM 1TB SSD RTX 5060 Windows 11 Gaming PC",
-   "url": "https://www.laptopsdirect.co.uk/stormforce-recoil-amd-ryzen-7-5700x-16gb-ram-1tb-ssd-rtx-5060-windows-11-ga-99-1394/version.asp",
-   "price": 1184.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/7873-1452_1_Classic.png?v=5",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",

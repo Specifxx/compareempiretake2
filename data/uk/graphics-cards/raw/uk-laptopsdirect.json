@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:28:01.190Z",
+ "scrapedAt": "2026-12-12T10:52:41.487Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -17,7 +17,7 @@
    "mpn": "90YV0GH6-M0NA00",
    "title": "ASUS GeForce RTX 3050 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/asus-dual-geforce-rtx-3050-v2-8gb-gddr6-oc-graphics-card-90yv0gh6-m0na00/version.asp",
-   "price": 383.97,
+   "price": 385.97,
    "wasPrice": 409.18,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0GH6-M0NA00_1_Classic.png?v=19",
    "inStock": true
@@ -28,9 +28,9 @@
    "mpn": "90YV0N12-M0NA00",
    "title": "ASUS GeForce RTX 5060 8GB GDDR7 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/asus-geforce-rtx-5060-8gb-gddr7-graphics-card-90yv0n12-m0na00/version.asp",
-   "price": 531.97,
+   "price": 274.97,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0N12-M0NA00_1_Classic.jpg?v=5",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -53,16 +53,6 @@
    "wasPrice": 509.99,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0LD0-M0NA00_1_Classic.jpg?v=5",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2017121",
-   "mpn": "90YV0L70-M0NA00",
-   "title": "ASUS TUF Gaming AMD Radeon RX 9070 XT 16 GB GDDR6",
-   "url": "https://www.laptopsdirect.co.uk/asus-tuf-gaming-amd-radeon-rx-9070-xt-16-gb-gddr6-90yv0l70-m0na00/version.asp",
-   "price": 1201.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/90YV0L70-M0NA00_1_Classic.jpg?v=5",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -139,11 +129,22 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1999129",
+   "mpn": "GV-R9070XTGAMING OC-16GD",
+   "title": "Gigabyte Radeon RX 9070 XT GAMING OC 16GB GDDR6 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-graphics-card-gv-r9070xtgaming-oc-16gd/version.asp",
+   "price": 1141.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/GV-R9070XTGAMING%20OC-16GD_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2713883",
    "mpn": "8D6B8AA",
    "title": "HP NVIDIA RTX 2000 ADA 16GB 4MDP Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/hp-nvidia-rtx-2000-ada-16gb-4mdp-graphics-card-8d6b8aa/version.asp",
-   "price": 1406.36,
+   "price": 971.97,
+   "wasPrice": 1427.96,
    "image": "https://www.laptopsdirect.co.uk/Images/8D6B8AA_1_Classic.jpg?v=1",
    "inStock": true
   },

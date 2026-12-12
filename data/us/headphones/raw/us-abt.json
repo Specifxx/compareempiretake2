@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:03:48.638Z",
+ "scrapedAt": "2026-12-12T10:29:49.908Z",
  "offers": [
   {
    "retailer": "us-abt",
@@ -668,7 +668,7 @@
    "url": "https://www.abt.com/Bose-QuietComfort-Ultra-2nd-Gen-Wireless-Noise-Cancelling-Headphones-in-White-8901010200/p/230801.html",
    "price": 349,
    "image": "https://content.abt.com/image.php/c3f3124998e632ab9209bd85a39cfeea?image=/images/products/BDP_Images/Bose-Noise-Cancelling-Headphones-890101-0200.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bose",
    "mpn": "890101-0200"
   },
@@ -1086,7 +1086,7 @@
    "url": "https://www.abt.com/JBL-Junior-470NC-Kids-Wireless-Noise-Cancelling-Over-Ear-Headphones-in-White-JBLJR470NCWHTAM/p/218837.html",
    "price": 64.95,
    "image": "https://content.abt.com/image.php/fc0f28f6d745c0baa9dd80e2ea855e5e?image=/images/products/BDP_Images/jbl-over-ear-headphones-JBLJR470NCWHTAM.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL",
    "mpn": "JBLJR470NCWHTAM"
   },
@@ -1471,7 +1471,7 @@
    "url": "https://www.abt.com/Samsung-Galaxy-Buds4-Wireless-Noise-Cancelling-Earbuds-in-Black-SMR540NZKAXAR/p/240643.html",
    "price": 179.99,
    "image": "https://content.abt.com/image.php/0f7df996d64d1a6f43fb012230e91248?image=/images/products/BDP_Images/samsung-headphones-SM-R540NZKAXAR.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "SM-R540NZKAXAR"
   },
@@ -2030,9 +2030,9 @@
    "sku": "238902",
    "title": "Sony LinkBuds Clip Truly Wireless Open Earbuds in Black - WFLC900/B",
    "url": "https://www.abt.com/Sony-LinkBuds-Clip-Truly-Wireless-Open-Earbuds-in-Black-WFLC900B/p/238902.html",
-   "price": 198,
+   "price": 150.51,
    "image": "https://content.abt.com/image.php/4b46783369d597a737be0dec62f20957?image=/images/products/BDP_Images/sony-open-ear-earbuds-WFLC900-B-side-angled.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sony",
    "mpn": "WFLC900/B"
   },
@@ -2365,17 +2365,6 @@
    "inStock": true,
    "brand": "SteelSeries",
    "mpn": "61721"
-  },
-  {
-   "retailer": "us-abt",
-   "sku": "249321",
-   "title": "SteelSeries Arctis Nova Pro Omni Wireless Gaming Headset in Midnight Blue - 61723",
-   "url": "https://www.abt.com/SteelSeries-Arctis-Nova-Pro-Omni-Wireless-Gaming-Headset-in-Midnight-Blue-61723/p/249321.html",
-   "price": 399.99,
-   "image": "https://content.abt.com/image.php/de99fae714bb57fd7aceb187efcebec4?image=/images/products/BDP_Images/steelseries-video-gaming-headsets-61723-front.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": true,
-   "brand": "SteelSeries",
-   "mpn": "61723"
   },
   {
    "retailer": "us-abt",

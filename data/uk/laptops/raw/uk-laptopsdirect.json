@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:26:32.794Z",
+ "scrapedAt": "2026-12-12T10:52:01.163Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -126,7 +126,6 @@
    "title": "Acer Aspire Lite Intel Core 5 8GB RAM 512GB SSD 15.6 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/acer-aspire-lite-intel-core-5-8gb-ram-512gb-ssd-15.6-inch-windows-11-laptop-nx.dg3ek.001/version.asp",
    "price": 649.97,
-   "wasPrice": 699,
    "image": "https://www.laptopsdirect.co.uk/Images/NX.DG3EK.001_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -136,8 +135,20 @@
    "mpn": "NX.DG3EK.003",
    "title": "Acer Aspire Lite Intel Core i7 8GB RAM 512GB SSD 15.6 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/acer-aspire-lite-intel-core-i7-8gb-ram-512gb-ssd-15.6-inch-windows-11-lapto-nx.dg3ek.003/version.asp",
-   "price": 792.97,
+   "price": 786.97,
+   "wasPrice": 862.61,
    "image": "https://www.laptopsdirect.co.uk/Images/NX.DG3EK.003_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2728428",
+   "mpn": "NX.DY6EK.001",
+   "title": "Acer Aspire Spin AMD Ryzen AI 5 16GB RAM 512GB SSD 14 Inch Windows 11 Laptop",
+   "url": "https://www.laptopsdirect.co.uk/acer-aspire-spin-amd-ryzen-ai-5-16gb-ram-512gb-ssd-14-inch-windows-11-lapto-nx.dy6ek.001/version.asp",
+   "price": 699.97,
+   "wasPrice": 849.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NX.DY6EK.001_1_Classic.jpg?v=3",
    "inStock": true
   },
   {
@@ -362,7 +373,7 @@
    "title": "Acer Plus Spin 714 Intel Core Ultra 5 8GB RAM 512GB eMMC 14 Inch Chromebook",
    "url": "https://www.laptopsdirect.co.uk/acer-plus-spin-714-intel-core-ultra-5-8gb-ram-512gb-emmc-14-inch-chromebook-nx.kynek.002/version.asp",
    "price": 649.97,
-   "wasPrice": 798.97,
+   "wasPrice": 779.98,
    "image": "https://www.laptopsdirect.co.uk/Images/NX.KYNEK.002_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -373,7 +384,7 @@
    "title": "Acer Predator Helios 16 Intel Core Ultra 9 64GB RAM 1TB SSD RTX 5090 240Hz 16 Inch Windows 11 Gaming Laptop",
    "url": "https://www.laptopsdirect.co.uk/acer-predator-helios-16-ai-intel-ultra-9-64gb-ram-1tb-ssd-rtx-5090-240hz-16-nh.qw0ek.001/version.asp",
    "price": 3399.97,
-   "wasPrice": 4022.08,
+   "wasPrice": 3936.2,
    "image": "https://www.laptopsdirect.co.uk/Images/NH.QW0EK.001_1_Classic.jpg?v=27",
    "inStock": true
   },
@@ -385,16 +396,6 @@
    "url": "https://www.laptopsdirect.co.uk/acer-predator-helios-18-ai-intel-core-ultra-9-192gb-ram-3tb-ssd-rtx-5090-12-nh.qvwek.007/version.asp",
    "price": 6499.97,
    "image": "https://www.laptopsdirect.co.uk/Images/NH.QVWEK.007_1_Classic.jpg?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2002414",
-   "mpn": "NH.QY1EK.004",
-   "title": "Acer Predator Helios Neo 14 AI Intel Core Ultra 7 32GB RAM 1TB SSD RTX 5070 120Hz 14.5 Inch Windows 11 Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/acer-predator-helios-neo-14-ai-intel-core-ultra-7-32gb-ram-1tb-ssd-rtx-5070-nh.qy1ek.004/version.asp",
-   "price": 2569.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/NH.QY1EK.004_1_Classic.jpg?v=3",
    "inStock": true
   },
   {
@@ -495,6 +496,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2072976",
+   "mpn": "MDH84B/A",
+   "title": "Apple MacBook Air 13 Inch M5 16GB RAM 1TB SSD 2026 - Silver",
+   "url": "https://www.laptopsdirect.co.uk/macbook-air-13-inch-apple-m5-chip-10c-cpu-10c-gpu-16gb-um-1tb-ssd-si-mdh84b-a/version.asp",
+   "price": 1439.97,
+   "wasPrice": 1699,
+   "image": "https://www.laptopsdirect.co.uk/Images/MDH84BA_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2072977",
    "mpn": "MDHJ4B/A",
    "title": "Apple MacBook Air 13 Inch M5 16GB RAM 1TB SSD 2026 - Sky Blue",
@@ -510,7 +522,7 @@
    "mpn": "MDHC4B/A",
    "title": "Apple MacBook Air 13 Inch M5 16GB RAM 1TB SSD 2026 - Starlight",
    "url": "https://www.laptopsdirect.co.uk/new-apple-macbook-air-13-inch-m5-16gb-ram-1tb-ssd-2026-starlight-mdhc4b-a/version.asp",
-   "price": 1452.97,
+   "price": 1439.97,
    "wasPrice": 1599,
    "image": "https://www.laptopsdirect.co.uk/Images/MDHC4BA_1_Classic.jpg?v=1",
    "inStock": true
@@ -533,7 +545,7 @@
    "title": "Apple MacBook Air 13 Inch M5 16GB RAM 512GB SSD 2026 - Silver",
    "url": "https://www.laptopsdirect.co.uk/macbook-air-13-inch-apple-m5-chip-10c-cpu-8c-gpu-16gb-um-512gb-ssd-s-mdh74b-a/version.asp",
    "price": 1169.9,
-   "wasPrice": 1354.85,
+   "wasPrice": 1299,
    "image": "https://www.laptopsdirect.co.uk/Images/MDH74BA_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -616,6 +628,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2072989",
+   "mpn": "MDVT4B/A",
+   "title": "Apple MacBook Air 15 Inch M5 16GB RAM 1TB SSD 2026 - Sky Blue",
+   "url": "https://www.laptopsdirect.co.uk/macbook-air-15-inch-apple-m5-chip-10c-cpu-10c-gpu-16gb-um-1tb-ssd-sk-mdvt4b-a/version.asp",
+   "price": 1674.97,
+   "wasPrice": 1799,
+   "image": "https://www.laptopsdirect.co.uk/Images/MDVT4BA_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2072990",
    "mpn": "MDVE4B/A",
    "title": "Apple MacBook Air 15 Inch M5 16GB RAM 1TB SSD 2026 - Starlight",
@@ -645,6 +668,17 @@
    "price": 1379,
    "wasPrice": 1499,
    "image": "https://www.laptopsdirect.co.uk/Images/MDV94BA_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2072985",
+   "mpn": "MDVQ4B/A",
+   "title": "Apple MacBook Air 15 Inch M5 16GB RAM 512GB SSD 2026 - Sky Blue",
+   "url": "https://www.laptopsdirect.co.uk/macbook-air-15-inch-apple-m5-chip-10c-cpu-8c-gpu-16gb-um-512gb-ssd-s-mdvq4b-a/version.asp",
+   "price": 1369.97,
+   "wasPrice": 1499,
+   "image": "https://www.laptopsdirect.co.uk/Images/MDVQ4BA_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -821,8 +855,7 @@
    "mpn": "MJ2M4B/A",
    "title": "Apple MacBook Pro 14 Inch M5 36GB RAM 2TB SSD with PROLED XDR display - Space Black",
    "url": "https://www.laptopsdirect.co.uk/apple-macbook-pro-14-inch-m5-36gb-ram-2tb-ssd-with-proled-xdr-display-spa-mj2m4b-a/version.asp",
-   "price": 4205.97,
-   "wasPrice": 4499,
+   "price": 4356.97,
    "image": "https://www.laptopsdirect.co.uk/Images/MJ2M4BA_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -846,17 +879,6 @@
    "price": 3387.97,
    "wasPrice": 3699,
    "image": "https://www.laptopsdirect.co.uk/Images/MMF64BA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2073004",
-   "mpn": "MGDQ4B/A",
-   "title": "Apple MacBook Pro 14 Inch M5 Max 36GB RAM 2TB SSD 2026 - Silver",
-   "url": "https://www.laptopsdirect.co.uk/new-apple-macbook-pro-14-inch-m5-max-36gb-ram-2tb-ssd-2026-silver-mgdq4b-a/version.asp",
-   "price": 3579.97,
-   "wasPrice": 4099,
-   "image": "https://www.laptopsdirect.co.uk/Images/MGDQ4BA_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -920,7 +942,7 @@
    "mpn": "MHWX4B/A",
    "title": "Apple MacBook Pro 14 Inch M6 24GB RAM 1TB SSD - Silver",
    "url": "https://www.laptopsdirect.co.uk/apple-macbook-pro-14-inch-m6-24gb-ram-1tb-ssd-silver-mhwx4b-a/version.asp",
-   "price": 2013.97,
+   "price": 2034.97,
    "wasPrice": 2199,
    "image": "https://www.laptopsdirect.co.uk/Images/MHWX4BA_1_Classic.jpg?v=1",
    "inStock": true
@@ -931,7 +953,7 @@
    "mpn": "MHWU4B/A",
    "title": "Apple MacBook Pro 14 Inch M6 24GB RAM 1TB SSD - Space Black",
    "url": "https://www.laptopsdirect.co.uk/apple-macbook-pro-14-inch-m6-24gb-ram-1tb-ssd-space-black-mhwu4b-a/version.asp",
-   "price": 2034.97,
+   "price": 2013.97,
    "wasPrice": 2199,
    "image": "https://www.laptopsdirect.co.uk/Images/MHWU4BA_1_Classic.jpg?v=1",
    "inStock": true
@@ -942,7 +964,7 @@
    "mpn": "MHWY4B/A",
    "title": "Apple MacBook Pro 14 Inch M6 32GB RAM 1TB SSD - Silver",
    "url": "https://www.laptopsdirect.co.uk/apple-macbook-pro-14-inch-m6-32gb-ram-1tb-ssd-silver-mhwy4b-a/version.asp",
-   "price": 2241.97,
+   "price": 2234.97,
    "wasPrice": 2399,
    "image": "https://www.laptopsdirect.co.uk/Images/MHWY4BA_1_Classic.jpg?v=1",
    "inStock": true
@@ -1163,6 +1185,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2002929",
+   "mpn": "CZ1104CM2A-N00124",
+   "title": "ASUS CZ11 MediaTek 4GB RAM 64GB eMMc 11.6 Inch Chromebook",
+   "url": "https://www.laptopsdirect.co.uk/asus-cz11-mediatek-4gb-ram-64gb-emmc-11.6-inch-chromebook-cz1104cm2a-n00124/version.asp",
+   "price": 257.97,
+   "wasPrice": 277.66,
+   "image": "https://www.laptopsdirect.co.uk/Images/CZ1104CM2A-N00016_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2734315",
    "mpn": "A7406CM-U9715X",
    "title": "ASUS ExpertBook A7 Intel Core 7 350 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
@@ -1198,8 +1231,8 @@
    "mpn": "B5605CC-MBU715X",
    "title": "ASUS ExpertBook B5 B5605CC-MBU715X Intel Core Ultra 7 255H 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/asus-expertbook-b5-b5605cc-mbu715x-intel-core-ultra-7-255h-16gb-ram-512gb-s-b5605cc-mbu715x/version.asp",
-   "price": 1129.97,
-   "wasPrice": 1196.38,
+   "price": 1213.97,
+   "wasPrice": 1315.97,
    "image": "https://www.laptopsdirect.co.uk/Images/B5605CC-MBU715X_1_Classic.jpg?v=3",
    "inStock": true
   },
@@ -1278,16 +1311,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2724370",
-   "mpn": "H7407BA-SM083W",
-   "title": "ASUS ProArt NVIDIA RTX Spark 32GB RAM 1TB SSD 120Hz 14 Inch Windows 11 Laptop",
-   "url": "https://www.laptopsdirect.co.uk/asus-proart-nvidia-rtx-spark-32gb-ram-1tb-ssd-120hz-14-inch-windows-11-lapt-h7407ba-sm083w/version.asp",
-   "price": 3199.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/H7407BA-SM083W_1_Classic.jpg?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2724371",
    "mpn": "H7607BA-SR149W",
    "title": "ASUS ProArt NVIDIA RTX Spark 32GB RAM 1TB SSD 120Hz 16 Inch Windows 11 Laptop",
@@ -1360,6 +1383,27 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2712894",
+   "mpn": "G614PR-RV081W",
+   "title": "ASUS ROG Strix G16 AMD Ryzen 9 32GB RAM 1TB SSD NVIDIA GeForce RTX 5070 Ti 165Hz 16 Inch Windows 11 Gaming Laptop",
+   "url": "https://www.laptopsdirect.co.uk/asus-rog-strix-g16-amd-ryzen-9-32gb-ram-1tb-ssd-nvidia-geforce-rtx-5070-ti-g614pr-rv081w/version.asp",
+   "price": 2904.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/G614PR-RV081W_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2723159",
+   "mpn": "G615LW-TS262W",
+   "title": "ASUS ROG Strix G16 Intel Core Ultra 9 16GB RAM 1TB SSD NVIDIA GeForce RTX 5080 300Hz 16 Inch Windows 11 Gaming Laptop",
+   "url": "https://www.laptopsdirect.co.uk/asus-rog-strix-g16-intel-core-ultra-9-16gb-ram-1tb-ssd-nvidia-geforce-rtx-5-g615lw-ts262w/version.asp",
+   "price": 3279.97,
+   "wasPrice": 3846.04,
+   "image": "https://www.laptopsdirect.co.uk/Images/G615LW-TS262W_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2721451",
    "mpn": "G815LR-TT299W",
    "title": "ASUS ROG Strix G18 Intel Core Ultra 9 16GB RAM 1TB SSD NVIDIA GeForce RTX 5070 Ti 300Hz 18 Inch Windows 11 Gaming Laptop",
@@ -1399,17 +1443,6 @@
    "price": 3601.97,
    "wasPrice": 3824.98,
    "image": "https://www.laptopsdirect.co.uk/Images/G835LWG-TQ304W_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2723214",
-   "mpn": "G835LWG-TQ386W",
-   "title": "ASUS ROG Strix Scar 18 Intel Core Ultra 9 32GB RAM NVIDIA RTX 5080 240Hz 18 Inch windows 11 Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/asus-rog-strix-scar-18-intel-core-ultra-9-32gb-ram-nvidia-rtx-5080-240hz-18-g835lwg-tq386w/version.asp",
-   "price": 4099.97,
-   "wasPrice": 4519.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/G835LWG-TQ386W_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -1576,8 +1609,8 @@
    "mpn": "FA808UM-S8013W",
    "title": "ASUS TUF AMD Ryzen 7 16GB RAM 1TB SSD RTX 5060 144Hz 18 Inch Windows 11 Gaming Laptop",
    "url": "https://www.laptopsdirect.co.uk/asus-tuf-a18-amd-ryzen-7-16gb-ram-1tb-ssd-rtx-5060-144hz-18-inch-windows-11-fa808um-s8013w/version.asp",
-   "price": 2094.97,
-   "wasPrice": 2284.97,
+   "price": 2044.97,
+   "wasPrice": 2158.25,
    "image": "https://www.laptopsdirect.co.uk/Images/FA808UM-S8013W_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -1711,17 +1744,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2728377",
-   "mpn": "X1605VA-SH2865W",
-   "title": "ASUS VivoBook 16 Intel Core 9 270H 16GB RAM 1TB SSD 16 Inch Windows 11 Laptop",
-   "url": "https://www.laptopsdirect.co.uk/asus-vivobook-16-intel-core-9-270h-16gb-ram-1tb-ssd-16-inch-windows-11-lapt-x1605va-sh2865w/version.asp",
-   "price": 1499.97,
-   "wasPrice": 1698.07,
-   "image": "https://www.laptopsdirect.co.uk/Images/X1605VA-SH2865W_1_Classic.jpg?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2728387",
    "mpn": "K3607VP-TK129W",
    "title": "ASUS VivoBook 16 Intel Core Ultra 7 32GB RAM 1TB SSD 16 Inch Windows 11 Laptop",
@@ -1833,7 +1855,7 @@
    "mpn": "S3607NA-SH002W",
    "title": "ASUS Vivobook S16 Qualcomm Snapdragon X2E-88-100 16GB RAM 1TB SSD 16 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/asus-vivobook-s16-qualcomm-snapdragon-x2e-88-100-16gb-ram-1tb-ssd-16-inch-w-s3607na-sh002w/version.asp",
-   "price": 1186.97,
+   "price": 1180.97,
    "wasPrice": 1591.19,
    "image": "https://www.laptopsdirect.co.uk/Images/S3607NA-SH002W_1_Classic.jpg?v=3",
    "inStock": true
@@ -1846,6 +1868,17 @@
    "url": "https://www.laptopsdirect.co.uk/asus-zenbook-14-intel-core-ultra-5-16gb-ram-512gb-ssd-14-inch-touchscreen-w-ux3405ca-ql241w/version.asp",
    "price": 1139.97,
    "image": "https://www.laptopsdirect.co.uk/Images/UX3405CA-QL241W_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2728384",
+   "mpn": "UX3480QA-U1160W",
+   "title": "ASUS ZenBook 14 Qualcomm Snapdragon X 8GB RAM 256GB SSD 14 Inch Windows 11 Laptop",
+   "url": "https://www.laptopsdirect.co.uk/asus-zenbook-14-ux3480qa-u1160w-snapdragon-x-x1-26-100-8gb-ram-256gb-ssd-14-ux3480qa-u1160w/version.asp",
+   "price": 644.97,
+   "wasPrice": 694.14,
+   "image": "https://www.laptopsdirect.co.uk/Images/UX3480QA-U1160W_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -1989,6 +2022,17 @@
    "url": "https://www.laptopsdirect.co.uk/dell-latitude-5455-copilot-pc-snapdragon-x1p-42-100-16gb-ram-512gb-ssd-14-2wpf7/version.asp",
    "price": 1164.97,
    "wasPrice": 1242.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/FNVDM_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2075734",
+   "mpn": "FNVDM",
+   "title": "DELL Latitude 5455 Copilot+ PC Snapdragon X1P-64-100 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/dell-latitude-5455-copilot-pc-snapdragon-x1p-64-100-16gb-ram-512gb-ssd-14-fnvdm/version.asp",
+   "price": 1259.97,
+   "wasPrice": 1417.97,
    "image": "https://www.laptopsdirect.co.uk/Images/FNVDM_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -2348,17 +2392,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2076785",
-   "mpn": "FVGRR",
-   "title": "Dell Pro 16 PC16255 AMD Ryzen 5 PRO 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/amd-ryzen-5-pro-230-3.5ghz-16gb-ddr5-sdram-512gb-ssd-16-quot-full-hd-fvgrr/version.asp",
-   "price": 1179,
-   "wasPrice": 1271.98,
-   "image": "https://www.laptopsdirect.co.uk/Images/FVGRR_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2016958",
    "mpn": "GPDYK",
    "title": "Dell Pro 16 Plus Intel Core Ultra 7 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
@@ -2497,7 +2530,7 @@
    "mpn": "PX91H",
    "title": "Dell Pro Max 18 Plus MB18250 Intel Core Ultra 9 32GB RAM 1TB SSD 18 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/intel-core-ultra-9-285hx-36mb-cache-32gb-ddr5-sdram-1000gb-ssd-18-quot-px91h/version.asp",
-   "price": 4229.97,
+   "price": 4319.97,
    "image": "https://www.laptopsdirect.co.uk/Images/PX91H_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -2592,6 +2625,7 @@
    "title": "HP 14a-nm0002sax MediaTek Kompanio 540 8GB RAM 128GB UFS ChromeOS 14 Inch Chromebook",
    "url": "https://www.laptopsdirect.co.uk/hp-14a-nm0002sax-mediatek-kompanio-540-8gb-ram-128gb-ufs-chromeos-14-inch-c-dt5l8ea/version.asp",
    "price": 269.97,
+   "wasPrice": 328.99,
    "image": "https://www.laptopsdirect.co.uk/Images/DT5L8EA_1_Classic.png?v=3",
    "inStock": true
   },
@@ -2749,7 +2783,7 @@
    "title": "HP 250R G10 Intel Core 7 16GB RAM 512GB SSD 15.6 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-250r-g10-intel-core-ultra-7-16gb-ram-512gb-ssd-15.6-inch-windows-11-pro-c38ljat/version.asp",
    "price": 849.97,
-   "wasPrice": 905.98,
+   "wasPrice": 1813.19,
    "image": "https://www.laptopsdirect.co.uk/Images/C38LJAT_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -2941,17 +2975,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2039045",
-   "mpn": "AD4M1ET",
-   "title": "HP EliteBook 6 AMD Ryzen AI 5 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/elitebook-6-g1a-14-inch-notebook-next-gen-ai-pc-14-quot-windows-11-pro-ad4m1et/version.asp",
-   "price": 1459.97,
-   "wasPrice": 1824.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/AD4M1ET_1_Classic.jpg?v=42",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2045804",
    "mpn": "C68QWAT",
    "title": "HP EliteBook 6 G1a AMD Ryzen 5 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
@@ -2973,22 +2996,22 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2721737",
-   "mpn": "D74V7EA",
-   "title": "HP EliteBook 6 G1i 13 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g1i-13-inch-laptop-d74v7ea/version.asp",
-   "price": 1574.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/D74V7EA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2716642",
    "mpn": "AD3L0ET",
    "title": "HP EliteBook 6 G1i AI Intel Core Ultra 7 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g1i-ai-intel-core-ultra-7-255u-laptop-ad3l0et/version.asp",
    "price": 1709.97,
    "image": "https://www.laptopsdirect.co.uk/Images/AD3L0ET_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2721737",
+   "mpn": "D74V7EA",
+   "title": "HP EliteBook 6 G1i Intel Core Ultra 5 225U 16GB RAM 512GB SSD 13 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g1i-13-inch-laptop-d74v7ea/version.asp",
+   "price": 1544.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/D74V7EA_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3040,7 +3063,7 @@
    "mpn": "DW2A2ET",
    "title": "HP EliteBook 6 G2i Intel Core 5 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g2i-14-inch-laptop-dw2a2et/version.asp",
-   "price": 1494.97,
+   "price": 1518.97,
    "wasPrice": 1959.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DW2A2ET_1_Classic.jpg?v=1",
    "inStock": true
@@ -3117,6 +3140,17 @@
    "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g2i-16-ai-pc-intel-core-7-350-laptop-dw2d3et/version.asp",
    "price": 1589.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DW2D3ET_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2721568",
+   "mpn": "DW2B7ET",
+   "title": "HP EliteBook 6 G2i Intel Core 7 32GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-6-g2i-laptop-dw2b7et/version.asp",
+   "price": 1924.97,
+   "wasPrice": 2239.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DW2B7ET_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3233,6 +3267,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2731837",
+   "mpn": "DM4X1EA",
+   "title": "HP EliteBook 8 Flip G2i Intel Core Ultra 7 356H 32GB RAM 1TB SSD 13.3 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-flip-g2i-next-gen-laptop-dm4x1ea/version.asp",
+   "price": 4644.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DM4X1EA_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2721566",
    "mpn": "E04GZET",
    "title": "HP EliteBook 8 Flip G2i Next Gen AI PC Copilot+ PC Intel Core Ultra 7 16GB RAM 512GB SSD 13.3 Inch Windows 11 Pro Touchscreen Laptop",
@@ -3250,26 +3294,6 @@
    "price": 2773.16,
    "wasPrice": 2919.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DE9H9ET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2731837",
-   "mpn": "DM4X1EA",
-   "title": "HP EliteBook 8 Flip G2i Next Gen Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-flip-g2i-next-gen-laptop-dm4x1ea/version.asp",
-   "price": 4644.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DM4X1EA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2743359",
-   "mpn": "DM3X5EA",
-   "title": "HP EliteBook 8 G1i 14 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-g1i-14-inch-laptop-dm3x5ea/version.asp",
-   "price": 3209.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DM3X5EA_2_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -3336,13 +3360,13 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2063138",
-   "mpn": "CJ9J2ET",
-   "title": "HP EliteBook 8 G1i Intel Core Ultra 7 24GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-g1i-intel-core-ultra-7-24gb-ram-512gb-ssd-14-inch-windows-11-cj9j2et/version.asp",
-   "price": 1392.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/CJ8Z9ET_1_17378832_Classic.jpg?v=5",
-   "inStock": false
+   "sku": "2743359",
+   "mpn": "DM3X5EA",
+   "title": "HP EliteBook 8 G1i Intel Core Ultra 7 255H 24GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-g1i-14-inch-laptop-dm3x5ea/version.asp",
+   "price": 3209.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DM3X5EA_2_Classic.jpg?v=5",
+   "inStock": true
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -3393,7 +3417,7 @@
    "mpn": "DG0W5ET",
    "title": "HP EliteBook 8 G2i Intel Core Ultra 5 32GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/elitebook-8-g2i-14-inch-notebook-next-gen-ai-pc-wolf-pro-security-edition-dg0w5et/version.asp",
-   "price": 1865.96,
+   "price": 1874.36,
    "wasPrice": 1991.98,
    "image": "https://www.laptopsdirect.co.uk/Images/DG0W5ET_1_Classic.jpg?v=1",
    "inStock": true
@@ -3487,7 +3511,7 @@
    "mpn": "CK7R0ET",
    "title": "HP EliteBook 8 Intel Core Ultra 7 32GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-elitebook-8-intel-core-ultra-7-32gb-ram-512gb-ssd-14-inch-windows-11-pro-ck7r0et/version.asp",
-   "price": 1754.97,
+   "price": 1794.97,
    "wasPrice": 1919.98,
    "image": "https://www.laptopsdirect.co.uk/Images/CK7R0ET_1_Classic.jpg?v=5",
    "inStock": true
@@ -3522,16 +3546,6 @@
    "price": 4336.76,
    "wasPrice": 4624.97,
    "image": "https://www.laptopsdirect.co.uk/Images/D82PHET_1_Classic.jpg?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2085827",
-   "mpn": "DG3Q2ET",
-   "title": "HP EliteBook X Flip G2i Intel Core Ultra 7 32GB RAM 512GB SSD 14 Inch Windows 11 Pro Touchscreen Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-x-flip-g2i-intel-core-ultra-7-32gb-ram-512gb-ssd-14-inch-windo-dg3q2et/version.asp",
-   "price": 2649.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DG3Q2ET_1_Classic_20900455.jpg?v=5",
    "inStock": true
   },
   {
@@ -3585,16 +3599,6 @@
    "price": 2464.97,
    "wasPrice": 2603.98,
    "image": "https://www.laptopsdirect.co.uk/Images/DE7T3ET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2734410",
-   "mpn": "DM4A9EA",
-   "title": "HP EliteBook X G2i Intel Core Ultra 7 24 RAM 512 SSD 14 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-elitebook-x-g2i-intel-core-ultra-7-24-ram-512-ssd-14-inch-windows-11-pro-dm4a9ea/version.asp",
-   "price": 4894.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DM4A9EA_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3731,8 +3735,38 @@
    "title": "HP ProBook 4 AI AMD Ryzen 7 24GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-ai-pc-amd-ryzen-7-24gb-ram-512gb-ssd-16-inch-windows-11-pro-la-b9yu1et/version.asp",
    "price": 1199,
-   "wasPrice": 1345.4,
+   "wasPrice": 1342.87,
    "image": "https://www.laptopsdirect.co.uk/Images/B9YU1ET_1_Classic.jpg?v=18",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2736731",
+   "mpn": "E47JTES",
+   "title": "HP ProBook 4 AMD Ryzen 3 8GB RAM 256GB SSD 16 Inch Windows 11 Education Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-amd-ryzen-3-8gb-ram-256gb-ssd-16-inch-windows-11-education-lap-e47jtes/version.asp",
+   "price": 1099.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/E47JTES_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2736732",
+   "mpn": "E46NTES",
+   "title": "HP ProBook 4 AMD Ryzen 5 16GB RAM 512GB SSD 14 Inch Windows 11 Education Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-amd-ryzen-5-16gb-ram-512gb-ssd-14-inch-windows-11-education-la-e46ntes/version.asp",
+   "price": 1419.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/E47JTES_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2736733",
+   "mpn": "E46NYES",
+   "title": "HP ProBook 4 AMD Ryzen 5 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-amd-ryzen-5-16gb-ram-512gb-ssd-16-inch-windows-11-pro-laptop-e46nyes/version.asp",
+   "price": 1389.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/E47JTES_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -3779,21 +3813,11 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2738589",
-   "mpn": "AD2R6ET",
-   "title": "HP ProBook 4 G1i 16 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g1i-16-inch-laptop-ad2r6et/version.asp",
-   "price": 1344.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/AD2R6ET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2089326",
    "mpn": "D74TLEA",
    "title": "HP ProBook 4 G1i AI PC Intel Core Ultra 5 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g1i-ai-pc-intel-core-ultra-5-16gb-ram-512gb-ssd-16-inch-window-d74tlea/version.asp",
-   "price": 1244.97,
+   "price": 1274.97,
    "image": "https://www.laptopsdirect.co.uk/Images/D74TLEA_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -3809,12 +3833,33 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2738589",
+   "mpn": "AD2R6ET",
+   "title": "HP ProBook 4 G1i Intel Core Ultra 7 255U 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g1i-16-inch-laptop-ad2r6et/version.asp",
+   "price": 1344.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/AD2R6ET_1_Classic.jpg?v=1",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2100249",
    "mpn": "DZ5Z6AT",
    "title": "HP ProBook 4 G1iR 16 PC Intel Core 5 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g1ir-16-pc-intel-core-5-120u-laptop-dz5z6at/version.asp",
    "price": 1099.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DZ5Z6AT_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2720297",
+   "mpn": "DZ5Z5AT",
+   "title": "HP ProBook 4 G1iR Intel Core 5 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g1ir-14-inch-laptop-dz5z5at/version.asp",
+   "price": 999,
+   "wasPrice": 1049.98,
+   "image": "https://www.laptopsdirect.co.uk/Images/DZ5Z5AT_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3840,22 +3885,22 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2739825",
-   "mpn": "E46QDET",
-   "title": "HP ProBook 4 G2ah 16 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2ah-16-inch-laptop-e46qdet/version.asp",
-   "price": 1339.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/E46QDET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2729701",
    "mpn": "E46Q9ET",
    "title": "HP ProBook 4 G2ah AMD Ryzen 5 16 RAM 512 SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2ah-amd-ryzen-5-16-ram-512-ssd-16-inch-windows-11-pro-laptop-e46q9et/version.asp",
    "price": 1024.97,
    "image": "https://www.laptopsdirect.co.uk/Images/E46Q9ET_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2739825",
+   "mpn": "E46QDET",
+   "title": "HP ProBook 4 G2ah AMD Ryzen 7 217 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2ah-16-inch-laptop-e46qdet/version.asp",
+   "price": 1339.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/E46QDET_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3876,26 +3921,6 @@
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2i-14-ai-pc-intel-core-7-350-laptop-dw1z2et/version.asp",
    "price": 1199.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DW1Z2ET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2736582",
-   "mpn": "E2TQ7EA",
-   "title": "HP ProBook 4 G2i 14 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2i-14-inch-laptop-e2tq7ea/version.asp",
-   "price": 2019.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/E2TQ7EA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2743707",
-   "mpn": "DM9H4EA",
-   "title": "HP ProBook 4 G2i 14\" Business Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2i-14-business-laptop-dm9h4ea/version.asp",
-   "price": 1492.76,
-   "image": "https://www.laptopsdirect.co.uk/Images/DM9H4EA_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -3921,11 +3946,31 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2736582",
+   "mpn": "E2TQ7EA",
+   "title": "HP ProBook 4 G2i Intel Core 7 350 24GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2i-14-inch-laptop-e2tq7ea/version.asp",
+   "price": 2019.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/E2TQ7EA_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2743707",
+   "mpn": "DM9H4EA",
+   "title": "HP ProBook 4 G2i Intel Core Ultra 5 325 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/hp-probook-4-g2i-14-business-laptop-dm9h4ea/version.asp",
+   "price": 1492.76,
+   "image": "https://www.laptopsdirect.co.uk/Images/DM9H4EA_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2736734",
    "mpn": "DW1Y8ET",
    "title": "HP ProBook 4 Intel Core 5 12Gb RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-probook-4-intel-core-5-12gb-ram-512gb-ssd-14-inch-windows-11-pro-laptop-dw1y8et/version.asp",
-   "price": 1253.97,
+   "price": 1234.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DW1Y8ET_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -3938,17 +3983,6 @@
    "price": 949.97,
    "wasPrice": 999.97,
    "image": "https://www.laptopsdirect.co.uk/Images/B3AC5AT_1_Classic.jpg?v=35",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2039635",
-   "mpn": "B3AC8AT",
-   "title": "HP ProBook 4 Intel Core 5 16GB RAM 256GB SSD 16 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/probook-4-g1ir-16-inch-notebook-pc-16-quot-windows-11-pro-intel-core-5-b3ac8at/version.asp",
-   "price": 979.97,
-   "wasPrice": 1061.98,
-   "image": "https://www.laptopsdirect.co.uk/Images/B3AC8AT_1_Classic.jpg?v=37",
    "inStock": true
   },
   {
@@ -4300,7 +4334,7 @@
    "retailer": "uk-laptopsdirect",
    "sku": "2737174",
    "mpn": "E82HMET",
-   "title": "HP ZBook Fury G1i 16 Inch Laptop",
+   "title": "HP ZBook Fury G1i Intel Core Ultra 9 285HX 32GB RAM 1TB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-zbook-fury-g1i-16-inch-laptop-e82hmet/version.asp",
    "price": 3779.97,
    "wasPrice": 3975.44,
@@ -4315,16 +4349,6 @@
    "url": "https://www.laptopsdirect.co.uk/hp-zbook-fury-intel-core-ultra-7-32gb-ram-1tb-ssd-nvidia-provis-rtx-pro-100-e82hnet/version.asp",
    "price": 3551.97,
    "image": "https://www.laptopsdirect.co.uk/Images/E82HNET_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2038664",
-   "mpn": "98M23ET",
-   "title": "HP ZBook Intel Core Ultra 7 32GB RAM 1TB SSD 16 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/zbook-fury-g1i-16-inch-mobile-workstation-pc-data-science-16-quot-win-98m23et/version.asp",
-   "price": 3629.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/98M23ET_1_Classic.jpg?v=21",
    "inStock": true
   },
   {
@@ -4363,7 +4387,7 @@
    "mpn": "98M29ET",
    "title": "HP ZBook Intel Core Ultra 9 64GB RAM 1TB SSD RTX PRO 3000 Blackwell 60Hz 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/zbook-fury-g1i-16-inch-mobile-workstation-pc-data-science-16-quot-win-98m29et/version.asp",
-   "price": 5329.97,
+   "price": 5354.97,
    "image": "https://www.laptopsdirect.co.uk/Images/98M29ET_1_Classic.jpg?v=27",
    "inStock": true
   },
@@ -4430,27 +4454,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2736577",
-   "mpn": "E0EU6EA",
-   "title": "HP ZBook X G2i 16 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-zbook-x-g2i-16-inch-laptop-e0eu6ea/version.asp",
-   "price": 4434.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/E0EU6EA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2739824",
-   "mpn": "E0EU7EA",
-   "title": "HP ZBook X G2i 16 Inch Laptop",
-   "url": "https://www.laptopsdirect.co.uk/hp-zbook-x-g2i-16-inch-laptop-e0eu7ea/version.asp",
-   "price": 5369.96,
-   "wasPrice": 5905.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/E0EU7EA_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2736748",
    "mpn": "E82HHET",
    "title": "HP ZBook X Intel Core Ultra 7 16GB RAM 512GB SSD NVIDIA ProVis RTX Pro 1000 16 Inch Windows 11 Pro Laptop",
@@ -4466,7 +4469,7 @@
    "mpn": "E82HJET",
    "title": "HP ZBook X Intel Core Ultra 7 16GB RAM 512GB SSD NVIDIA ProVis RTX Pro 500 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/hp-zbook-x-intel-core-ultra-7-16gb-ram-512gb-ssd-nvidia-provis-rtx-pro-500-e82hjet/version.asp",
-   "price": 2119.97,
+   "price": 2151.97,
    "wasPrice": 2344.97,
    "image": "https://www.laptopsdirect.co.uk/Images/E82HJET_1_Classic.jpg?v=1",
    "inStock": true
@@ -4571,8 +4574,18 @@
    "mpn": "83JG000BUK",
    "title": "Lenovo LOQ AMD Ryzen 7 16GB RAM 512GB SSD 15.6 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-loq-amd-ryzen-7-16gbbram-512gb-ssd-15.6-inch-windows-11-laptop-83jg000buk/version.asp",
-   "price": 1694.97,
+   "price": 1684.97,
    "image": "https://www.laptopsdirect.co.uk/Images/83JG000BUK_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2077429",
+   "mpn": "21MV00HAUK",
+   "title": "Lenovo ThinkBook 14 AMD Ryzen 5 8GB RAM 256GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/lenovo-v15-amd-ryzen-5-8gb-ram-256gb-ssd-14-inch-windows-11-pro-laptop-21mv00hauk/version.asp",
+   "price": 727,
+   "image": "https://www.laptopsdirect.co.uk/Images/21MV00HAUK_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -4581,7 +4594,7 @@
    "mpn": "21MV00HBUK",
    "title": "Lenovo ThinkBook 14 G7 AMD Ryzen 7 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/-21mv00hbuk/version.asp",
-   "price": 1029.97,
+   "price": 1054.97,
    "image": "https://www.laptopsdirect.co.uk/Images/21MV00HBUK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -4633,7 +4646,8 @@
    "mpn": "21UY0019UK",
    "title": "Lenovo ThinkBook 14 Intel Core i5 16GB RAM 256GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkbook-14-g9-irl-21uy-intel-core-i5-13420h-up-to-4.6-ghz-21uy0019uk/version.asp",
-   "price": 879.97,
+   "price": 799.97,
+   "wasPrice": 879.97,
    "image": "https://www.laptopsdirect.co.uk/Images/21KG00SHUK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -4706,8 +4720,7 @@
    "mpn": "21UR001VUK",
    "title": "Lenovo ThinkBook 16 G9 Intel Core Ultra 5 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/-21ur001vuk/version.asp",
-   "price": 949.97,
-   "wasPrice": 1042.97,
+   "price": 994.97,
    "image": "https://www.laptopsdirect.co.uk/Images/21UX004DUK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -4718,7 +4731,7 @@
    "title": "Lenovo ThinkBook 16 G9 IPL Copilot+ PC Intel Core Ultra 7 355 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/intel-core-ultra-7-355-8c-4p-4lpe-8t-max-turbo-up-to-4.7ghz-12mb-int-21ur002buk/version.asp",
    "price": 1124.97,
-   "wasPrice": 1299.84,
+   "wasPrice": 1270.7,
    "image": "https://www.laptopsdirect.co.uk/Images/21UR002BUK_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -4738,7 +4751,7 @@
    "mpn": "21US000BUK",
    "title": "Lenovo ThinkBook 16 Intel Core i5 16GB RAM 256GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkbook-16-g9-irl-21us-intel-core-i5-13420h-up-to-4.6-ghz-21us000buk/version.asp",
-   "price": 814.97,
+   "price": 799.97,
    "image": "https://www.laptopsdirect.co.uk/Images/21US000BUK_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -4785,13 +4798,12 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2093873",
-   "mpn": "21Y20053UK",
-   "title": "Lenovo ThinkPad E14 Gen 8 Copilot+ PC AMD Ryzen AI 7 445 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkpad-e14-gen-8-copilot-pc-amd-ryzen-ai-7-445-16gb-ram-512gb-ssd-21y20053uk/version.asp",
-   "price": 1249.97,
-   "wasPrice": 1403.99,
-   "image": "https://www.laptopsdirect.co.uk/Images/21Y20053UK_1_Classic.jpg?v=1",
+   "sku": "2093876",
+   "mpn": "21Y2004YUK",
+   "title": "Lenovo ThinkPad E14 Gen 8 Copilot+ PC AMD Ryzen AI 5 430 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkpad-e14-gen-8-copilot-pc-amd-ryzen-ai-5-430-16gb-ram-512gb-ssd-21y2004yuk/version.asp",
+   "price": 1275.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/21Y2004YUK_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -4832,7 +4844,8 @@
    "mpn": "21ST0060UK",
    "title": "Lenovo ThinkPad E16 Gen 3 AMD Ryzen 7 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkpad-e16-gen-3-amd-ryzen-7-16gb-ram-512gb-ssd-16-inch-windows-11-21st0060uk/version.asp",
-   "price": 1159.97,
+   "price": 1184.97,
+   "wasPrice": 1244.98,
    "image": "https://www.laptopsdirect.co.uk/Images/21ST0060UK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -5072,8 +5085,19 @@
    "mpn": "21XE002YUK",
    "title": "Lenovo ThinkPad P16s Gen 5 Intel Core Ultra 7 356H 64GB RAM 1TB SSD 16 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-tp-p16s-g5-u7-356h-rtx1000-64gb-1tb-w11p-21xe002yuk/version.asp",
-   "price": 3464.97,
+   "price": 3459.97,
    "image": "https://www.laptopsdirect.co.uk/Images/21XE002YUK_1_classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2736695",
+   "mpn": "21FE004A-RP-UK",
+   "title": "Lenovo ThinkPad P16v G1 AMD Ryzen 5 PRO 7640HS 16GB RAM 512GB SSD 16 Inch Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkpad-p16v-g1-amd-ryzen-5-pro-7640hs-16gb-ram-512gb-ssd-16-inch-w-21fe004a-rp-uk/version.asp",
+   "price": 1399,
+   "wasPrice": 1799,
+   "image": "https://www.laptopsdirect.co.uk/Images/21FE004M-RP-UK_1_Classic.jpg?v=3",
    "inStock": true
   },
   {
@@ -5191,17 +5215,6 @@
    "price": 849.97,
    "wasPrice": 956.51,
    "image": "https://www.laptopsdirect.co.uk/Images/21R10043UK_1_Classic.png?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2084975",
-   "mpn": "21F8007HUK",
-   "title": "Lenovo ThinkPad T14s AMD Ryzen 5 PRO 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
-   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkpad-t14s-amd-ryzen-5-pro-16gb-ram-512gb-ssd-14-inch-windows-11-21f8007huk/version.asp",
-   "price": 899.97,
-   "wasPrice": 1005.92,
-   "image": "https://www.laptopsdirect.co.uk/Images/21F8007HUK_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -5431,7 +5444,7 @@
    "mpn": "82YT012XUK",
    "title": "Lenovo V14 G4 AMD Ryzen 5 8GB RAM 256GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-yoga-amd-ryzen-5-8gb-ram-256gb-ssd-14-inch-windows-11-pro-laptop-82yt012xuk/version.asp",
-   "price": 529.97,
+   "price": 499.97,
    "wasPrice": 674.38,
    "image": "https://www.laptopsdirect.co.uk/Images/82YT012XUK_1_Classic.jpg?v=5",
    "inStock": true
@@ -5452,7 +5465,8 @@
    "mpn": "83UT000HUK",
    "title": "Lenovo V14 G6 AMD Ryzen 7 16GB RAM 512GB SSD 14 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkbook-16-amd-ryzen-7-16gb-ram-512gb-ssd-16-inch-windows-11-pro-l-83ut000huk/version.asp",
-   "price": 749.97,
+   "price": 719.97,
+   "wasPrice": 775.82,
    "image": "https://www.laptopsdirect.co.uk/Images/83UT000HUK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -5548,7 +5562,7 @@
    "mpn": "83GW00HYUK",
    "title": "Lenovo V15 G5 Intel Core i5 16GB RAM 512GB SSD 15.6 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-v15-intel-core-i5-16gb-ram-512gb-ssd-15.6-inch-windows-11-pro-laptop-83gw00hyuk/version.asp",
-   "price": 709.97,
+   "price": 699.97,
    "wasPrice": 781.18,
    "image": "https://www.laptopsdirect.co.uk/Images/82YY0011UK_1_Classic.jpg?v=5",
    "inStock": true
@@ -5661,7 +5675,7 @@
    "mpn": "83GW00HWUK",
    "title": "Lenovo V15 Intel Core i5 8GB RAM 256GB SSD 15.6 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/lenovo-v15-intel-core-i5-8gb-ram-256gb-ssd-15.6-inch-windows-11-pro-laptop-83gw00hwuk/version.asp",
-   "price": 549.97,
+   "price": 529.97,
    "wasPrice": 777.58,
    "image": "https://www.laptopsdirect.co.uk/Images/83GW00HWUK_1_Classic.jpg?v=10",
    "inStock": true
@@ -5755,7 +5769,6 @@
    "title": "Medion Akoya E15411 Intel Core i3 8GB RAM 256GB SSD 15.6 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/medion-akoya-nb-e15411intel-core-i3-1115g4-8-gb-256-gb-ssd-15.6-fhd-window-30033828/version.asp",
    "price": 399.97,
-   "wasPrice": 419.98,
    "image": "https://www.laptopsdirect.co.uk/Images/30033828_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -5776,7 +5789,7 @@
    "title": "Medion ERAZER Beast 16 X1 AMD Ryzen 9 32GB RAM 1TB SSD RTX 5070 Ti 300Hz 16 Inch Windows 11 Gaming Laptop",
    "url": "https://www.laptopsdirect.co.uk/medion-erazer-beast-16-x1-amd-ryzen-9-32gb-ram-1tb-ssd-rtx-5070-ti-300hz-16-30042529/version.asp",
    "price": 2449,
-   "wasPrice": 2954.09,
+   "wasPrice": 2926.06,
    "image": "https://www.laptopsdirect.co.uk/Images/30042529_1_Classic.png?v=10",
    "inStock": true
   },
@@ -5889,26 +5902,6 @@
    "price": 2119.97,
    "image": "https://www.laptopsdirect.co.uk/Images/30043112_1_Classic.png?v=3",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2098302",
-   "mpn": "30042929-NOS",
-   "title": "Medion Erazer Deputy 15 Intel Core 5 16GB RAM 1TB SSD GeForce RTX 5060 144Hz 15.6 Inch NO OS Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/medion-erazer-deputy-15-intel-core-5-16gb-ram-1tb-ssd-geforce-rtx-5060-144h-30042929-nos/version.asp",
-   "price": 999.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/BUN3003988798889_2_Classic.png?v=15",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1963564",
-   "mpn": "30038641",
-   "title": "Medion ERAZER Deputy P60 Intel Core i7 16GB RAM 1TB SSD RTX 4070 144Hz 15.6 Inch Windows 11 Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/medion-erazer-nb-deputy-p60-intel-core-i7-13620h-16-gb-1tb-rtx-4070-15.6-f-30038641/version.asp",
-   "price": 1199,
-   "image": "https://www.laptopsdirect.co.uk/Images/30038641_1_Classic.png?v=35",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -6087,6 +6080,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2710922",
+   "mpn": "EP2-60217",
+   "title": "Microsoft Surface 8 Qualcomm Snapdragon 16GB RAM 512GB SSD 15 Inch Touchscreen Windows 11 Pro Laptop",
+   "url": "https://www.laptopsdirect.co.uk/microsoft-surface-8-qualcomm-snapdragon-16gb-ram-512gb-ssd-15-inch-touchscr-ep2-60217/version.asp",
+   "price": 1811.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/EP2-60217_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2710921",
    "mpn": "EP2-59141",
    "title": "Microsoft Surface 8 Qualcomm Snapdragon 32GB RAM 256GB SSD 13.8 Inch Touchscreen Windows 11 Pro Laptop",
@@ -6135,16 +6138,6 @@
    "price": 3364.97,
    "image": "https://www.laptopsdirect.co.uk/Images/EP2-50833_1_Classic.png?v=3",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2723832",
-   "mpn": "EP2-60814",
-   "title": "Microsoft Surface 8th Edition Qualcomm Snapdragon X Elite 64GB RAM 1TB SSD 15 Inch Windows 11 Pro Touchscreen Laptop - Platinum",
-   "url": "https://www.laptopsdirect.co.uk/microsoft-surface-8th-edition-qualcomm-snapdragon-x-elite-64gb-ram-1tb-ssd-ep2-60814/version.asp",
-   "price": 3439.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/EP2-50783_1_Classic.png?v=3",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -6232,7 +6225,8 @@
    "mpn": "EP2-22790",
    "title": "Microsoft Surface Intel Core Ultra 7 16GB RAM 512GB SSD 15 Inch Windows 11 Pro Laptop",
    "url": "https://www.laptopsdirect.co.uk/surface-laptop-7-15in-intel-ep2-22790/version.asp",
-   "price": 2208.97,
+   "price": 2071.97,
+   "wasPrice": 2291.98,
    "image": "https://www.laptopsdirect.co.uk/Images/EP2-22790_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -6248,33 +6242,12 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2001485",
-   "mpn": "EP2-22651",
-   "title": "Microsoft Surface Laptop 7 Intel Core Ultra 5 16GB RAM 512GB SSD 15 Inch Windows 11 Pro Touchscreen Laptop",
-   "url": "https://www.laptopsdirect.co.uk/surface-laptop-7-15in-intel-ep2-22651/version.asp",
-   "price": 2065.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/EP2-22651_1_Classic.jpg?v=1",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2000301",
    "mpn": "EP2-22752",
    "title": "Microsoft Surface Laptop 7 Intel Core Ultra 7 16GB RAM 256GB SSD 15 Inch Windows 11 Pro Touchscreen Laptop",
    "url": "https://www.laptopsdirect.co.uk/surface-laptop-for-business-15i-ep2-22752/version.asp",
    "price": 2049.97,
    "image": "https://www.laptopsdirect.co.uk/Images/EP2-22752_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1969923",
-   "mpn": "ZFB-00003",
-   "title": "Microsoft Surface Pro 11 Copilot+ PC Qualcomm Snapdragon 16GB RAM 512GB SSD 13\" Windows 11 Pro Computing Tablet",
-   "url": "https://www.laptopsdirect.co.uk/-zfb-00003/version.asp",
-   "price": 1867.97,
-   "wasPrice": 1999.99,
-   "image": "https://www.laptopsdirect.co.uk/Images/ZFB-00003_5_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -6693,6 +6666,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2728604",
+   "mpn": "9S7-265111-283",
+   "title": "MSI Raider 16 Max HX B2WJ-283UKY Intel Core Ultra 9 32GB RAM 2TB SSD NVIDIA GeForce RTX 5090 240Hz 16 Inch Windows 11 Gaming Laptop",
+   "url": "https://www.laptopsdirect.co.uk/msi-raider-16-max-hx-b2wj-283uky-intel-core-ultra-9-32gb-ram-2tb-ssd-nvidia-9s7-265111-283/version.asp",
+   "price": 4199.98,
+   "image": "https://www.laptopsdirect.co.uk/Images/9S7-265111-283_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2084618",
    "mpn": "9S7-265111-066",
    "title": "MSI Raider 16 Max Intel Core Ultra 9 32GB RAM 1TB SSD GeForce RTX 5090 240Hz 16 Inch Windows 11 Gaming Laptop",
@@ -6725,16 +6708,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2084616",
-   "mpn": "9S7-263111-032",
-   "title": "MSI Stealth 18 AI+ Intel Core Ultra 9 32GB RAM 1TB SSD GeForce RTX 5070 Ti 240Hz 16 Inch Windows 11 Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/msi-stealth-18-ai-intel-core-ultra-9-32gb-ram-1tb-ssd-geforce-rtx-5070-ti-9s7-263111-032/version.asp",
-   "price": 2999.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/9S7-263111-032_1_Classic.png?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "1985031",
    "mpn": "9S7-15FL35-001",
    "title": "MSI Stealth A16 AI+ AMD Ryzen AI 9 64GB RAM 2TB SSD RTX 5090 240Hz 16 Inch Windows 11 Gaming Laptop",
@@ -6760,19 +6733,8 @@
    "mpn": "9S7-13P411-002",
    "title": "MSI Summit E13 AI Intel Evo Core Ultra 7 32GB RAM 1TB SSD 13.3 Inch Windows 11 Pro Touchscreen Laptop",
    "url": "https://www.laptopsdirect.co.uk/msi-summit-e13-ai-evo-intel-core-ultra-7-32gb-ram-1tb-ssd-13.3-inch-windows-9s7-13p411-002/version.asp",
-   "price": 1199.98,
-   "wasPrice": 1299.97,
+   "price": 1339.97,
    "image": "https://www.laptopsdirect.co.uk/Images/9S7-159521-002_1_Classic.png?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2013985",
-   "mpn": "9S7-15M352-403",
-   "title": "MSI Vector 16 HX AI A2XWHG-403UK Intel core Ultra 7 16GB RAM 512GB SSD GeForce RTX 5070 Ti 240Hz 16 Inch Windows 11 Advanced Gaming Laptop",
-   "url": "https://www.laptopsdirect.co.uk/msi-vector-16-hx-ai-a2xwhg-403uk-intel-core-ultra-7-16gb-ram-512gb-ssd-gefo-9s7-15m352-403/version.asp",
-   "price": 1899.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/9S7-182584-004_1_17607931_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -7038,8 +7000,7 @@
    "mpn": "NP750XQB-KA4UK",
    "title": "Samsung Galaxy Book4 Edge Snapdragon X X1-26-100 16GB RAM 256GB eUFS 15.6 Inch Windows 11 Laptop",
    "url": "https://www.laptopsdirect.co.uk/book4-edge-15.6-8c-x-base-16gb-256gb-no-ta-np750xqb-ka4uk/version.asp",
-   "price": 499.97,
-   "wasPrice": 599.98,
+   "price": 479.97,
    "image": "https://www.laptopsdirect.co.uk/Images/NP750XQB-KA4UK_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -7130,6 +7091,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2737893",
+   "mpn": "NP940XJG-KG2UK",
+   "title": "Samsung Galaxy Book6 Pro Intel Core Ultra 5 16GB RAM 512GB SSD 14 Inch Windows 11 Laptop",
+   "url": "https://www.laptopsdirect.co.uk/book6-pro-14-ultra-5-16gb-512gb-no-ta-np940xjg-kg2uk/version.asp",
+   "price": 899.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NP940XJG-KG2UK_7_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2737891",
    "mpn": "NP960XJG-KG2UK",
    "title": "Samsung Galaxy Book6 Pro Intel Core Ultra 5 325 16GB RAM 512GB SSD 16 Inch Windows 11 Laptop",
@@ -7157,7 +7128,7 @@
    "title": "Samsung Galaxy Go Intel N Series 4GB RAM 64 eMMc 14 Inch Chromebook",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-go-intel-n-series-8gb-ram-64-emmc-14-inch-chromebook-xe340xda-ka2uk/version.asp",
    "price": 219.97,
-   "wasPrice": 399,
+   "wasPrice": 239,
    "image": "https://www.laptopsdirect.co.uk/Images/XE340XDA-KA2UK_1_Classic.jpg?v=7",
    "inStock": true
   },

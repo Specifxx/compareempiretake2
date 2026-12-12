@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:06:06.577Z",
+ "scrapedAt": "2026-12-12T10:32:12.275Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -430,7 +430,7 @@
    "price": 299.95,
    "wasPrice": 349.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/harman-kardon-enchant-speaker-wireless-powered-speaker-with-wi-fi-apple-airplay-2-and-bluetooth-product-type-6684000.webp?v=1784741892",
-   "inStock": false,
+   "inStock": true,
    "brand": "Harman Kardon"
   },
   {
@@ -1116,7 +1116,7 @@
    "price": 229.95,
    "wasPrice": 329.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-partybox-encore-essential-2-portable-battery-powered-party-speaker-black-product-type-2274967.jpg?v=1758815626",
-   "inStock": false,
+   "inStock": true,
    "mpn": "JBLPBENCESSEN2.FBA"
   },
   {
@@ -1192,7 +1192,7 @@
    "price": 549,
    "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/jbl-professional-eon715-bluetooth-speaker-system-650-w-rms-1710830.jpg?v=1753292868",
-   "inStock": true,
+   "inStock": false,
    "brand": "JBL PRO",
    "mpn": "JBLEON715.FBA"
   },
@@ -1494,7 +1494,7 @@
    "price": 329.95,
    "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-xtreme-5-waterproof-portable-bluetooth-speaker-product-type-5935568.jpg?v=1777069523",
-   "inStock": false,
+   "inStock": true,
    "mpn": "JBLXTREME5BLK.FBA"
   },
   {
@@ -1793,7 +1793,8 @@
    "sku": "KLPNEWYORK.FBA",
    "title": "Klipsch New York Wireless Bluetooth Party Speaker",
    "url": "https://www.electronicsexpo.com/products/klipsch-new-york-music-city-party-speaker-professional-grade-dual-8-woofers-five-light-show-settings-12-hour-battery-life-trolley-wheels-and-mic-included",
-   "price": 899.99,
+   "price": 599.99,
+   "wasPrice": 899.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/klipsch-new-york-wireless-bluetooth-party-speaker-product-type-5169589.jpg?v=1784741959",
    "inStock": true,
    "brand": "Klipsch"

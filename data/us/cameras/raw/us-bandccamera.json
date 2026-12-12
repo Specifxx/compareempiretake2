@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:04:35.889Z",
+ "scrapedAt": "2026-12-12T10:30:40.144Z",
  "offers": [
   {
    "retailer": "us-bandccamera",
@@ -1201,7 +1201,17 @@
    "url": "https://bandccamera.com/products/leica-8x25-monovid-monocular-black",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/lnshuml1uwdczdgujexe.jpg?v=1776986786",
-   "inStock": false,
+   "inStock": true,
+   "brand": "Leica"
+  },
+  {
+   "retailer": "us-bandccamera",
+   "sku": "96832",
+   "title": "Leica Cardholder Horizontal, Leather, Antique Brown",
+   "url": "https://bandccamera.com/products/leica-cardholder-horizontal-leather-antique-brown",
+   "price": 280,
+   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/ovu57x7blz5fsirvj1ai.png?v=1797026846",
+   "inStock": true,
    "brand": "Leica"
   },
   {
@@ -2037,7 +2047,7 @@
    "price": 4799.95,
    "wasPrice": 5899.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/nikon-z-9-mirrorless-digital-camera-body-only-956377.png?v=1645733286",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon"
   },
   {
@@ -2198,7 +2208,7 @@
    "price": 447.99,
    "wasPrice": 547.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/panasonic-lumix-fz80d-compact-camera-993976.png?v=1719896042",
-   "inStock": false,
+   "inStock": true,
    "brand": "Panasonic",
    "mpn": "DC-FZ80DK"
   },
@@ -2427,7 +2437,7 @@
    "url": "https://bandccamera.com/products/peak-design-capture-camera-clip-v3-kelp-green",
    "price": 79.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/soyggxf5xrdtlfqz5ezo.png?v=1776190410",
-   "inStock": false,
+   "inStock": true,
    "brand": "Peak Design",
    "mpn": "CP-KP-3"
   },
@@ -2660,7 +2670,7 @@
    "url": "https://bandccamera.com/products/sony-a7c-ii-mirrorless-camera-silver",
    "price": 2498,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/sony-a7c-ii-mirrorless-camera-silver-837682.jpg?v=1693745262",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony",
    "mpn": "ILCE7CM2S"
   },
@@ -2779,7 +2789,7 @@
    "price": 3698,
    "wasPrice": 3998,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/sony-alpha-a7s-iii-mirrorless-digital-camera-body-only-602145.png?v=1645825392",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony",
    "mpn": "ILCE7SM3/B"
   },

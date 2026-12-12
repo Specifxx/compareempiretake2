@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:09:57.308Z",
+ "scrapedAt": "2026-12-12T10:36:05.381Z",
  "offers": [
   {
    "retailer": "us-seattlecoffeegear",
@@ -140,7 +140,7 @@
    "url": "https://www.seattlecoffeegear.com/products/ascaso-steel-duo-v2-5-espresso-machine?variant=53750600597811",
    "price": 2095,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/AscasoSteelDuoEspressoMachine3.0new.jpg?v=1790716343",
-   "inStock": true,
+   "inStock": false,
    "brand": "Ascaso",
    "mpn": "ESE929P1500"
   },
@@ -208,7 +208,7 @@
    "price": 399.95,
    "wasPrice": 499.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/bambinoplusblackstainless.png?v=1717530890",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "ESE986N0480"
   },
@@ -268,7 +268,7 @@
    "price": 649.95,
    "wasPrice": 799.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/baristaexpressimpressblackstainless.png?v=1717531005",
-   "inStock": false,
+   "inStock": true,
    "brand": "Breville",
    "mpn": "ESH986N0420"
   },
@@ -280,7 +280,7 @@
    "price": 649.95,
    "wasPrice": 799.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/BREVILLEBARISTAEXPRESSIMPRESSESPRESSOMACHINEnew-3.jpg?v=1711169094",
-   "inStock": false,
+   "inStock": true,
    "brand": "Breville",
    "mpn": "ESH986M0380"
   },
@@ -884,7 +884,8 @@
    "sku": "CDR111N0380",
    "title": "Fellow Aiden Coffee Maker Black",
    "url": "https://www.seattlecoffeegear.com/products/fellow-aiden-coffee-maker?variant=51620490379571",
-   "price": 399.95,
+   "price": 319.95,
+   "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/FellowAidenCoffeeMakernew.jpg?v=1751931484",
    "inStock": true,
    "brand": "Fellow",
@@ -895,7 +896,8 @@
    "sku": "CDR111O0420",
    "title": "Fellow Aiden Coffee Maker Malted Chocolate",
    "url": "https://www.seattlecoffeegear.com/products/fellow-aiden-coffee-maker?variant=53005127876915",
-   "price": 399.95,
+   "price": 319.95,
+   "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/Fellow_Aiden_Coffee_Makernew-7.jpg?v=1773794464",
    "inStock": true,
    "brand": "Fellow",
@@ -906,7 +908,8 @@
    "sku": "CDR111N0400",
    "title": "Fellow Aiden Coffee Maker White",
    "url": "https://www.seattlecoffeegear.com/products/fellow-aiden-coffee-maker?variant=51620490412339",
-   "price": 399.95,
+   "price": 319.95,
+   "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/FellowAidenCoffeeMakernew-3.jpg?v=1769538840",
    "inStock": true,
    "brand": "Fellow",
@@ -963,7 +966,7 @@
    "url": "https://www.seattlecoffeegear.com/products/flair-49-pro-manual-espresso-machine",
    "price": 359,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/Flair49ProManualEspressoMachinenew.jpg?v=1784158630",
-   "inStock": false,
+   "inStock": true,
    "brand": "Flair Espresso",
    "mpn": "ESE356O0140"
   },
@@ -1216,7 +1219,7 @@
    "url": "https://www.seattlecoffeegear.com/products/lelit-anita-espresso-machine",
    "price": 799.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/LELITAnitaEspressoMachinenew.jpg?v=1734652330",
-   "inStock": false,
+   "inStock": true,
    "brand": "LELIT",
    "mpn": "ESH558N0040"
   },
@@ -1282,7 +1285,7 @@
    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?variant=47157186822451",
    "price": 1699.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/LELITMARAXESPRESSOMACHINEnew-9.jpg?v=1754588324",
-   "inStock": false,
+   "inStock": true,
    "brand": "LELIT",
    "mpn": "ESE558L0020"
   },
@@ -1293,7 +1296,7 @@
    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x-espresso-machine?variant=47157186855219",
    "price": 1699.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/LELITMARAXESPRESSOMACHINEnew-11.jpg?v=1711412998",
-   "inStock": false,
+   "inStock": true,
    "brand": "LELIT",
    "mpn": "ESE558L0060"
   },
@@ -1304,7 +1307,7 @@
    "url": "https://www.seattlecoffeegear.com/products/lelit-mara-x3-espresso-machine?variant=53213339681075",
    "price": 1999.95,
    "image": "https://cdn.shopify.com/s/files/1/0831/7573/5603/files/LELITMaraX3EspressoMachinenew.jpg?v=1780531594",
-   "inStock": false,
+   "inStock": true,
    "brand": "LELIT",
    "mpn": "ESE558O0300"
   },

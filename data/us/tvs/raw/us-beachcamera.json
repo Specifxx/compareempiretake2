@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:05:00.701Z",
+ "scrapedAt": "2026-12-12T10:31:10.268Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -157,17 +157,6 @@
   },
   {
    "retailer": "us-beachcamera",
-   "sku": "WALMLGOLED48C5PUA",
-   "title": "LG 48 Inch Class C5 Series OLED evo 4K UHD Smart webOS TV (2025)",
-   "url": "https://www.beachcamera.com/products/lg-48-inch-class-c5-series-oled-evo-4k-uhd-smart-webos-tv-2026",
-   "price": 1199.99,
-   "wasPrice": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1119724_1.jpg?v=1757754309",
-   "inStock": true,
-   "mpn": "WALMLGOLED48C5PUA"
-  },
-  {
-   "retailer": "us-beachcamera",
    "sku": "LGOLED48C6PUA",
    "title": "LG 48 inch OLED evo AI C6 4K Smart webOS TV (2026)",
    "url": "https://www.beachcamera.com/products/lg-48-inch-oled-evo-ai-c6-series",
@@ -208,17 +197,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/365822_1.jpg?v=1752982175",
    "inStock": false,
    "mpn": "LG49UK6300PUE"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "WALMLG50UA7700PUB",
-   "title": "LG 50 Inch UA77 Series LED AI 4K UHD Smart webOS TV (2025)",
-   "url": "https://www.beachcamera.com/products/lg-50-inch-ua77-series-led-ai-4k-uhd-smart-webos-tv-2026",
-   "price": 359.99,
-   "wasPrice": 1896.99,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1157876_1.jpg?v=1770408089",
-   "inStock": true,
-   "mpn": "WALMLG50UA7700PUB"
   },
   {
    "retailer": "us-beachcamera",
@@ -368,7 +346,7 @@
    "price": 1399.99,
    "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1199777_2.png?v=1792778474",
-   "inStock": false,
+   "inStock": true,
    "mpn": "LGOLED65C6PUA"
   },
   {
@@ -502,7 +480,8 @@
    "sku": "LGOLED83C6HUP",
    "title": "LG 83 Inch OLED evo AI C6H 4K Smart webOS TV (2026)",
    "url": "https://www.beachcamera.com/products/lg-83-inch-oled-evo-ai-c6h-4k-tv-1",
-   "price": 3799.99,
+   "price": 3499.99,
+   "wasPrice": 3799.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1199834_1.png?v=1790672644",
    "inStock": true,
    "mpn": "LGOLED83C6HUP"
@@ -569,7 +548,7 @@
    "price": 289.99,
    "wasPrice": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1189051_1.png?v=1790672338",
-   "inStock": true,
+   "inStock": false,
    "mpn": "LG24LB7000PUA"
   },
   {
@@ -580,7 +559,7 @@
    "price": 289.99,
    "wasPrice": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1189122_1_81d40536-3b38-4579-9acd-0729b3f4dcf4.jpg?v=1795792844",
-   "inStock": true,
+   "inStock": false,
    "mpn": "TRGLG24LB7000PUA"
   },
   {
@@ -1723,7 +1702,7 @@
    "price": 3297.99,
    "wasPrice": 3299.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1172057_1.jpg?v=1775502111",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung",
    "mpn": "SAMQN85LS03H"
   },
@@ -3232,7 +3211,7 @@
    "price": 999,
    "wasPrice": 1299.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1216088_1.jpg?v=1789701399",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sony",
    "mpn": "SNK48A60"
   },

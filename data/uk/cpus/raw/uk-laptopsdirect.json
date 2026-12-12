@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-11T10:28:05.335Z",
+ "scrapedAt": "2026-12-12T10:52:43.698Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -10,6 +10,17 @@
    "price": 54.97,
    "wasPrice": 60.71,
    "image": "https://www.laptopsdirect.co.uk/Images/YD3200C5FHBOX_1_Classic.jpg?v=9",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1727832",
+   "mpn": "100-100000510BOX",
+   "title": "AMD Ryzen 3 4100 4 Core AM4 Zen 2 Processor",
+   "url": "https://www.laptopsdirect.co.uk/amd-ryzen-5-5600g-socket-am4-3.8-ghz-radeon-processor-100-100000510box/version.asp",
+   "price": 65.97,
+   "wasPrice": 90.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/100-100000510BOX_1_Classic.jpg?v=7",
    "inStock": true
   },
   {
@@ -51,7 +62,8 @@
    "mpn": "100-100000593WOF",
    "title": "AMD Ryzen 5 7600X 6 Core AM5 Raphael Processor",
    "url": "https://www.laptopsdirect.co.uk/-100-100000593wof/version.asp",
-   "price": 273.97,
+   "price": 275.97,
+   "wasPrice": 296.21,
    "image": "https://www.laptopsdirect.co.uk/Images/100-100000593WOF_1_Classic.jpg?v=24",
    "inStock": true
   },
@@ -61,7 +73,7 @@
    "mpn": "100-100000931BOX",
    "title": "AMD Ryzen 5 8500G 6 Core AM5 Phoenix Processor",
    "url": "https://www.laptopsdirect.co.uk/amd-ryzen-5-8500g-3.7ghz-6-core-am5-processor-12-threads-5.0ghz-boost-radeo-100-100000931box/version.asp",
-   "price": 161.97,
+   "price": 162.97,
    "wasPrice": 176.39,
    "image": "https://www.laptopsdirect.co.uk/Images/100-100000931BOX_1_Classic.png?v=5",
    "inStock": true
@@ -116,7 +128,7 @@
    "title": "AMD Ryzen 7 7700X 8 Core AM5 Zen 4 Processor",
    "url": "https://www.laptopsdirect.co.uk/-100-100000591wof/version.asp",
    "price": 266.97,
-   "wasPrice": 399.59,
+   "wasPrice": 398.39,
    "image": "https://www.laptopsdirect.co.uk/Images/100-100000591WOF_1_Classic.jpg?v=14",
    "inStock": true
   },
@@ -159,7 +171,7 @@
    "mpn": "100-100001084WOF",
    "title": "AMD Ryzen 7 9800X3D 8 Core AM5 Granite Ridge Processor",
    "url": "https://www.laptopsdirect.co.uk/amd-ryzen-7-9800x3d-8-core-am5-granite-ridge-processor-100-100001084wof/version.asp",
-   "price": 353.97,
+   "price": 355.97,
    "wasPrice": 529.99,
    "image": "https://www.laptopsdirect.co.uk/Images/100-100001084WOF_1_Classic.png?v=9",
    "inStock": true
@@ -221,16 +233,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1708052",
-   "mpn": "BX8071512100F",
-   "title": "Intel Core i3 12100F 4 Core LGA 1700 Alder Lake-S Processor",
-   "url": "https://www.laptopsdirect.co.uk/intel-core-i3-12100f-socket-1700-alder-lake-processor-bx8071512100f/version.asp",
-   "price": 86.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/BX8071512100F_1_Classic.jpg?v=7",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "1893615",
    "mpn": "BX8071514100",
    "title": "Intel Core i3 14100 4 Core LGA 1700 Raptor Lake Processor",
@@ -247,7 +249,7 @@
    "title": "Intel Core i3 14100F 4 Core LGA Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i3-14100f-8-core-lga-raptor-lake-processor-bx8071514100f/version.asp",
    "price": 87.97,
-   "wasPrice": 101.63,
+   "wasPrice": 101.15,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514100F_1_Classic.png?v=5",
    "inStock": true
   },
@@ -269,7 +271,7 @@
    "title": "Intel Core i5 12400F 6 Core LGA 1700 Alder Lake-S Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i5-12400f-6-core-lga-1700-alder-lake-processor-bx8071512400f/version.asp",
    "price": 139.97,
-   "wasPrice": 154.79,
+   "wasPrice": 153.59,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512400F_1_Classic.jpg?v=10",
    "inStock": true
   },
@@ -280,7 +282,7 @@
    "title": "Intel Core i5 12500 6 Core LGA 1700 Alder Lake-S Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i5-12500-6-core-lga-1700-alder-lake-processor-bx8071512500/version.asp",
    "price": 206.97,
-   "wasPrice": 226.79,
+   "wasPrice": 225.59,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512500_1_Classic.jpg?v=7",
    "inStock": true
   },
@@ -291,7 +293,7 @@
    "title": "Intel Core i5 12600KF 10 Core LGA 1700 Alder Lake-S Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i5-12600kf-10-core-lga-1700-alder-lake-processor-bx8071512600kf/version.asp",
    "price": 166.97,
-   "wasPrice": 186.9,
+   "wasPrice": 184.79,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512600KF_1_Classic.jpg?v=9",
    "inStock": true
   },
@@ -357,7 +359,7 @@
    "title": "Intel Core i7 12700 12 Core LGA 1700 Alder Lake-S Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i7-12700-12-core-lga-1700-alder-lake-processor-bx8071512700/version.asp",
    "price": 274.97,
-   "wasPrice": 340.79,
+   "wasPrice": 340.8,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512700_1_Classic.jpg?v=10",
    "inStock": true
   },
@@ -379,7 +381,7 @@
    "title": "Intel Core i7 12700KF 12 Core LGA 1700 Alder Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i7-12700kf-12-core-lga-1700-alder-lake-processor-bx8071512700kf/version.asp",
    "price": 234.97,
-   "wasPrice": 316.78,
+   "wasPrice": 317.98,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512700KF_1_Classic.jpg?v=16",
    "inStock": true
   },
@@ -390,7 +392,7 @@
    "title": "Intel Core i7 14700K 20 Core LGA 1700 Raptor Lake-S Refresh Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i7-14700k-20-core-lga-1700-raptor-lake-processor-bx8071514700k/version.asp",
    "price": 352.97,
-   "wasPrice": 392.2,
+   "wasPrice": 389.99,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514700K_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -412,6 +414,7 @@
    "title": "Intel Core i7-14700 20 Core LGA 1700 Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-cpu-core-i7-14700-5.4ghz-lga1700-box-bx8071514700/version.asp",
    "price": 298.97,
+   "wasPrice": 320.98,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514700_1_Classic.jpg?v=7",
    "inStock": true
   },
@@ -422,7 +425,7 @@
    "title": "Intel Core i7-14700F 20 Core LGA 1700 Raptor Lake Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i7-14700f-20-core-lga-1700-raptor-lake-processor-bx8071514700f/version.asp",
    "price": 274.97,
-   "wasPrice": 322.88,
+   "wasPrice": 311.99,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071514700F_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -433,7 +436,7 @@
    "title": "Intel Core i9 12900KF 16 Core LGA 1700 Alder Lake-S Processor",
    "url": "https://www.laptopsdirect.co.uk/intel-core-i9-12900kf-16-core-lga-1700-alder-lake-processor-bx8071512900kf/version.asp",
    "price": 272.97,
-   "wasPrice": 453.59,
+   "wasPrice": 454.79,
    "image": "https://www.laptopsdirect.co.uk/Images/BX8071512900KF_1_Classic.jpg?v=10",
    "inStock": true
   },
