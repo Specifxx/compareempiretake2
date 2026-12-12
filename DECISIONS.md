@@ -2931,3 +2931,18 @@ banner and `PREMIUM_PRICE_LINE` still promised "14 days free", and the page said
 had no trial since 3 Dec. They now name the plan and the one-off passes. The member card: a pass holder sees "Subscribe for
 US$4.99 a month or US$39.99 a year" (the shared service always allowed it; no button existed), and after a repeat purchase the
 page waits for the new end before reloading instead of showing the old one for up to an hour.
+
+## 2026-12-11: The Premium plan card, its passes and the price-rise note are on the first screen
+
+- **Owner, 11 Dec:** "the actual prices and plan and note that premium is increasing is at the very top so people can see it
+  without scrolling … there should also be one off passes - it should look like how riftcompare does it"; "could be another
+  tab here that says one off passes, and also have the note that premium is increasing soon there".
+- **The card** (`PremiumPanel`): the price-rise note first (`PriceRiseNote`: Premium rises to US$5.99/month or US$49.99/year
+  for new subscribers on 1 January 2027, the shared service's decision of 8 Dec, RiftCompare DECISIONS.md; hidden from the
+  cutover, 31 Dec 13:00 UTC, on), then the tabs **Monthly / Yearly / One-off pass**, the price, the button, a "or a one-off
+  pass from US$0.99" link to the tab, then the features. `?plan=passes` opens the tab (the way back from signing in to buy).
+- **The passes** (`PassOffers`) are stacked rows, name and length on the left and one button carrying the price on the right:
+  the three side-by-side cards squashed the price into the name and the button into three lines in the card's column.
+- **The page** puts the card beside a short title on a desktop and straight under it on a phone; the sentence, features and
+  comparison follow it. A member still sees their own card. No trials, passes never renew, Premium keeps ads, the cheapest
+  price is never paywalled.
