@@ -12,15 +12,24 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+const LEDE = "Comparing prices stays free, and so do price alerts and today's deals. Premium is for people who use the site a lot and want alerts that follow them.";
+
 export default function PremiumPage() {
   return (
-    <div className="container-x max-w-3xl pb-16 pt-8 sm:pt-12">
-      <p className="eyebrow">New · one-off passes from US$0.99</p>
-      <h1 className="page-title mt-1">Compare Empire Premium</h1>
-      <p className="page-lede">Comparing prices stays free, and so do price alerts and today&apos;s deals. Premium is for people who use the site a lot and want alerts that follow them.</p>
-      <div className="mt-6">
+    <div className="container-x max-w-5xl pb-16 pt-5 sm:pt-12">
+      {/* THE PLAN IS ON THE FIRST SCREEN (owner, 2026-12-11: "the actual prices and plan and note that premium is increasing is
+          at the very top so people can see it without scrolling … it should look like how riftcompare does it"): the plan card
+          (the price-rise note, Monthly / Yearly / One-off pass, the price and the button) sits beside the title on a desktop and
+          straight under it on a phone, where the sentence follows the card. */}
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,26rem)] lg:gap-10">
+        <div className="lg:pt-6">
+          <p className="eyebrow hidden sm:block">New · one-off passes from US$0.99</p>
+          <h1 className="page-title sm:mt-1">Compare Empire Premium</h1>
+          <p className="page-lede hidden sm:block">{LEDE}</p>
+        </div>
         <PremiumPanel />
       </div>
+      <p className="page-lede sm:hidden">{LEDE}</p>
       <div className="prose-ce mt-10">
         <h2>What you get</h2>
         <ul>
