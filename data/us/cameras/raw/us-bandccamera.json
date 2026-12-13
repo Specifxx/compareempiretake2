@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T10:30:40.144Z",
+ "scrapedAt": "2026-12-13T08:21:46.643Z",
  "offers": [
   {
    "retailer": "us-bandccamera",
@@ -245,7 +245,7 @@
    "price": 679.99,
    "wasPrice": 779.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/canon-eos-r50-mirrorless-camera-body-only-black-979994.png?v=1697576267",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "5811C002"
   },
@@ -373,7 +373,7 @@
    "price": 1299,
    "wasPrice": 1649,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/canon-eos-r8-mirrorless-camera-body-only-772651.png?v=1675975005",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "5803C002"
   },
@@ -420,7 +420,7 @@
    "url": "https://bandccamera.com/products/canon-powershot-elph-360-hs-a-digital-camera-black",
    "price": 379,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/n1chpbjykhezrwvsluvy.jpg?v=1757437938",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "7280C001"
   },
@@ -498,7 +498,7 @@
    "price": 849.99,
    "wasPrice": 1029.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/pkv0fza8lqmtxjjimtpu.png?v=1743008650",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "6390C001"
   },
@@ -587,7 +587,7 @@
    "price": 466,
    "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/dji-osmo-pocket-3-creator-combo-313820.jpg?v=1700008033",
-   "inStock": true,
+   "inStock": false,
    "mpn": "CP.OS.00000302.01"
   },
   {
@@ -803,7 +803,7 @@
    "price": 449.95,
    "wasPrice": 649.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/rf48s3bfjbvyplnysfyy.jpg?v=1747934002",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1145,7 +1145,7 @@
    "url": "https://bandccamera.com/products/hasselblad-x2d-ii-100c-medium-format-mirrorless-camera",
    "price": 7799,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/mctrnw1kkdwv90pfksme.jpg?v=1759782413",
-   "inStock": true,
+   "inStock": false,
    "brand": "Hasselblad",
    "mpn": "CP.HB.00000927.01"
   },
@@ -1662,17 +1662,6 @@
   },
   {
    "retailer": "us-bandccamera",
-   "sku": "fcp200papaya",
-   "title": "Lomography Fisheye No. 2 Papaya Pop 35 mm Camera",
-   "url": "https://bandccamera.com/products/lomography-fisheye-no-2-papaya-pop-35-mm-camera-1",
-   "price": 69,
-   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/lomography-fisheye-no-2-papaya-pop-35-mm-camera-342919.png?v=1729535127",
-   "inStock": false,
-   "brand": "lomography",
-   "mpn": "fcp200papaya"
-  },
-  {
-   "retailer": "us-bandccamera",
    "sku": "HCS135PB",
    "title": "Lomography HYDROCHROME SUTTONS PANORAMIC BELAIR CAMERA",
    "url": "https://bandccamera.com/products/lomography-hydrochrome-suttons-panoramic-belair-camera",
@@ -1758,17 +1747,6 @@
    "inStock": true,
    "brand": "Minolta",
    "mpn": "MND20-BK"
-  },
-  {
-   "retailer": "us-bandccamera",
-   "sku": "MND55-BL",
-   "title": "MINOLTA MND55 64 MP Autofocus / 4K Ultra HD Camera w/WiFi (Blue)",
-   "url": "https://bandccamera.com/products/minolta-mnd55-64-mp-autofocus-4k-ultra-hd-camera-w-wifi-blue",
-   "price": 149,
-   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/minolta-mnd55-64-mp-autofocus-4k-ultra-hd-camera-wwifi-blue-819024.png?v=1728411535",
-   "inStock": false,
-   "brand": "Minolta",
-   "mpn": "MND55-BL"
   },
   {
    "retailer": "us-bandccamera",
@@ -2459,7 +2437,7 @@
    "url": "https://bandccamera.com/products/polaroid-go-gen-3-camera-pokemon-sylveon-edition",
    "price": 99.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/mrimjsg9afqywzenngxc.jpg?v=1792626215",
-   "inStock": false,
+   "inStock": true,
    "brand": "Polaroid"
   },
   {
@@ -2469,7 +2447,7 @@
    "url": "https://bandccamera.com/products/polaroid-now-gen-3-camera-pokemon-edition",
    "price": 139.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/o6zfnnnufqgmpy2knxgj.jpg?v=1792625729",
-   "inStock": false,
+   "inStock": true,
    "brand": "Polaroid"
   },
   {
@@ -2983,7 +2961,7 @@
    "url": "https://bandccamera.com/products/wandrd-camera-cube-pro-21-liter-prvke",
    "price": 109,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/kbz973xlbfanrmzb4bgu.jpg?v=1759770455",
-   "inStock": false,
+   "inStock": true,
    "brand": "WANDRD",
    "mpn": "CCP-BK-2"
   },
@@ -3026,7 +3004,7 @@
    "url": "https://bandccamera.com/products/yashica-city-200-digital-camera-white",
    "price": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/ppluw4kz2vqx3apxdq4h.png?v=1746044723",
-   "inStock": true,
+   "inStock": false,
    "brand": "Yashica",
    "mpn": "YAS-DGC200-WH"
   },

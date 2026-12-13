@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T10:40:30.862Z",
+ "scrapedAt": "2026-12-13T08:31:28.155Z",
  "offers": [
   {
    "retailer": "uk-birminghammuseums",
@@ -137,17 +137,6 @@
   },
   {
    "retailer": "uk-birminghammuseums",
-   "sku": "56611440525692",
-   "title": "LEGO 10463 Dinosaur Spidey-Rex",
-   "url": "https://shop.birminghammuseums.org.uk/products/lego®-10463-dinosaur-spidey-rex",
-   "price": 17.99,
-   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/Lego104631.png?v=1777464647",
-   "inStock": true,
-   "brand": "LEGO",
-   "mpn": "10463"
-  },
-  {
-   "retailer": "uk-birminghammuseums",
    "sku": "56391034470780",
    "title": "LEGO 10471 Blue Police Motorcycle",
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-10471-blue-police-motorcycle",
@@ -266,7 +255,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-11212-kitty-fairys-garden-house",
    "price": 12.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/kitty.webp?v=1797007004",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11212"
   },
@@ -277,7 +266,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-11216-grannies-with-bingo-and-bluey",
    "price": 12.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/grannies.webp?v=1797006966",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11216"
   },
@@ -299,7 +288,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-11382-hubble-space-telescope",
    "price": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/telescope.webp?v=1797007103",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11382"
   },
@@ -343,9 +332,20 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-31377-turtle-with-a-water-lily-flower",
    "price": 8.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/turtle.webp?v=1797007248",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "31377"
+  },
+  {
+   "retailer": "uk-birminghammuseums",
+   "sku": "31379",
+   "title": "LEGO 31379 Fierce Dinosaur",
+   "url": "https://shop.birminghammuseums.org.uk/products/lego®-31379",
+   "price": 19.99,
+   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/dinosaur.webp?v=1797072900",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31379"
   },
   {
    "retailer": "uk-birminghammuseums",
@@ -365,7 +365,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-31381-fierce-shark-with-a-treasure-chest",
    "price": 29.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/shark.webp?v=1797007387",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "31381"
   },
@@ -1082,7 +1082,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-60511-vintage-steam-train",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/train.webp?v=1797007675",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "60511"
   },
@@ -1138,9 +1138,20 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-71851-kais-dragon-mech-battle-pack",
    "price": 8.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/kai.webp?v=1797007854",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "71851"
+  },
+  {
+   "retailer": "uk-birminghammuseums",
+   "sku": "56390824558972",
+   "title": "LEGO 71853 Jay's Dragon Mech Fight",
+   "url": "https://shop.birminghammuseums.org.uk/products/lego®-71853-jays-dragon-mech-fight",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/Lego718531.png?v=1777131410",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71853"
   },
   {
    "retailer": "uk-birminghammuseums",
@@ -1149,7 +1160,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-71862-lloyds-dragon-mech-battle-pack",
    "price": 8.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/lloyd.webp?v=1797068881",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "71862"
   },
@@ -1172,7 +1183,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-72037-mario-kart™-mario-and-standard-kart",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/mario.webp?v=1797069086",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "72037"
   },
@@ -1187,6 +1198,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "72041"
+  },
+  {
+   "retailer": "uk-birminghammuseums",
+   "sku": "72046",
+   "title": "LEGO 72046 Game Boy",
+   "url": "https://shop.birminghammuseums.org.uk/products/72046-game-boy",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/72046_boxprod_v39_en-gb.png?v=1778237174",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72046"
   },
   {
    "retailer": "uk-birminghammuseums",
@@ -1274,7 +1296,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-75443-grogus-homestead",
    "price": 17.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/grogu.webp?v=1797069803",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75443"
   },
@@ -1285,7 +1307,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-75448-clone-shock-trooper™-mech",
    "price": 12.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/clone.webp?v=1797069918",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75448"
   },
@@ -1296,7 +1318,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-75455-boba-fett™",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/boba.webp?v=1797071300",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75455"
   },
@@ -1385,7 +1407,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-76459-hagrid™-harrys-privet-drive-escape",
    "price": 17.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/hagrid.webp?v=1797071517",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "76459"
   },
@@ -1466,7 +1488,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-77079-tomatohead",
    "price": 12.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/tomato_1b1a44d4-b731-4cdb-b5eb-cf8ac4b46bde.webp?v=1797071656",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "77079"
   },
@@ -1477,7 +1499,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-77119-tails-tornado-1",
    "price": 24.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/tails.webp?v=1797071908",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "77119"
   },

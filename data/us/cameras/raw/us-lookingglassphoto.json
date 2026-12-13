@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-12T10:34:22.128Z",
+ "scrapedAt": "2026-12-13T08:25:25.094Z",
  "offers": [
   {
    "retailer": "us-lookingglassphoto",
@@ -368,7 +368,7 @@
    "url": "https://lookingglassphoto.com/products/canon-powershot-g7-x-markiii-crystal-diamond-outfit-silver",
    "price": 1194.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/G7_X_Mark_III_Silver_1.jpg?v=1762357218",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "3638C001_OUTFIT"
   },
@@ -474,7 +474,8 @@
    "sku": "16963137",
    "title": "Fujifilm Instax Mini 13 Clay White",
    "url": "https://lookingglassphoto.com/products/fujifilm-instax-mini-13-clay-white",
-   "price": 89.95,
+   "price": 79.95,
+   "wasPrice": 89.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/FUJIFILMINSTAXMINI13InstantFilmCamera_ClayWhite_1.jpg?v=1785993798",
    "inStock": false,
    "brand": "Fujifilm"
@@ -484,7 +485,8 @@
    "sku": "16963149",
    "title": "Fujifilm Instax Mini 13 Dreamy Purple",
    "url": "https://lookingglassphoto.com/products/fujifilm-instax-mini-13-dreamy-purple",
-   "price": 89.95,
+   "price": 79.95,
+   "wasPrice": 89.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/FUJIFILMINSTAXMINI13InstantFilmCamera_DreamyPurple_1.jpg?v=1785994107",
    "inStock": false,
    "brand": "Fujifilm"
@@ -494,7 +496,8 @@
    "sku": "16963125",
    "title": "Fujifilm Instax Mini 13 Lagoon Green",
    "url": "https://lookingglassphoto.com/products/fujifilm-instax-mini-13-lagoon-green",
-   "price": 89.95,
+   "price": 79.95,
+   "wasPrice": 89.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/FUJIFILMINSTAXMINI13InstantFilmCamera_LagoonGreen_1.jpg?v=1785994767",
    "inStock": false,
    "brand": "Fujifilm"
@@ -504,7 +507,8 @@
    "sku": "16823507",
    "title": "Fujifilm Instax Mini 99 Black",
    "url": "https://lookingglassphoto.com/products/fujifilm-instax-mini-99-black",
-   "price": 234.95,
+   "price": 179.95,
+   "wasPrice": 234.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/FUJIFILMINSTAXMINI99InstantFilmCamera1.jpg?v=1758754451",
    "inStock": false,
    "brand": "Fujifilm"
@@ -514,7 +518,8 @@
    "sku": "5922",
    "title": "Fujifilm INSTAX MINI EVO Hybrid Instant Camera (Black)",
    "url": "https://lookingglassphoto.com/products/fuji-instax-mini-evo-black",
-   "price": 234.95,
+   "price": 199.95,
+   "wasPrice": 234.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/MiniEVOHybridInstantCamera_Black_1.jpg?v=1754693199",
    "inStock": false,
    "brand": "Fujifilm"
@@ -524,7 +529,8 @@
    "sku": "69362",
    "title": "Fujifilm Instax Mini EVO Hybrid Instant Camera (Brown)",
    "url": "https://lookingglassphoto.com/products/fuji-instax-mini-evo-brown",
-   "price": 239.95,
+   "price": 204.95,
+   "wasPrice": 239.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/MiniEVOHybridInstantCamera_Brown_2.jpg?v=1754693245",
    "inStock": true,
    "brand": "Fujifilm"
@@ -735,7 +741,8 @@
    "sku": "16956043",
    "title": "Instax Mini Evo Cinema Hybrid Instant Camera",
    "url": "https://lookingglassphoto.com/products/instax-mini-evo-cinema-hybrid-instant-camera",
-   "price": 409.95,
+   "price": 389.95,
+   "wasPrice": 409.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/FUJIFILMinstaxminiEvoCinemaHybridInstantCamera1.jpg?v=1776467089",
    "inStock": true,
    "brand": "Fujifilm"
