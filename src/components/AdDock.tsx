@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { dockArm } from "@/lib/dock-arm";
+import { NoPopupsForPremium } from "@/components/account/NoPopupsForPremium";
 
 // The phone dock, ported from the sister sites (DexCompare, WargameCompare, KaeYoung; owner 2026-11-06: the side rails' ads "on mobile … in
 // the best way that doesn't interrupt user experience"): the left rail's eBay tiles in a slim bar along the foot of a screen too
@@ -95,7 +96,7 @@ export function DockTile({ img, alt, brand, title, price, cta }: { img: string; 
   );
 }
 
-export function AdDock({ label, items, placement, minWidth, yieldTo = "[data-ad]", buybar = "[data-no-dock]" }: { label: string; items: ReactNode[]; placement: string; minWidth: number; yieldTo?: string; buybar?: string }) {
+function AdDockShown({ label, items, placement, minWidth, yieldTo = "[data-ad]", buybar = "[data-no-dock]" }: { label: string; items: ReactNode[]; placement: string; minWidth: number; yieldTo?: string; buybar?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const list = useRef<HTMLUListElement>(null);
   const [shown, setShown] = useState(false);
@@ -248,5 +249,14 @@ export function AdDock({ label, items, placement, minWidth, yieldTo = "[data-ad]
         </button>
       </div>
     </div>
+  );
+}
+
+/** Never for Premium members (owner, 2026-12-13): see NoPopupsForPremium. */
+export function AdDock(props: Parameters<typeof AdDockShown>[0]) {
+  return (
+    <NoPopupsForPremium>
+      <AdDockShown {...props} />
+    </NoPopupsForPremium>
   );
 }
