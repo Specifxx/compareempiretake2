@@ -1,0 +1,132 @@
+{
+ "account": "empire",
+ "day": "2026-12-14",
+ "format": "gifts",
+ "lookKey": "paper.1|headline|lollipop|plate",
+ "look": {
+  "skin": "paper",
+  "palette": 1,
+  "cover": "headline",
+  "chart": "lollipop",
+  "scene": "plate",
+  "chartScene": true,
+  "tilt": 1,
+  "shape": 3,
+  "key": "paper.1|headline|lollipop|plate"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#efe9dd",
+  "ink": "#10161f",
+  "soft": "#4c5563",
+  "line": "#cfc6b4",
+  "card": "#fbf7ee",
+  "hi": "#1f4fd1"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "14 Dec 2026",
+ "seed": 49810,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#e0454a",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "opcompare.app",
+ "story": {
+  "format": "gifts",
+  "site": {
+   "id": "op",
+   "name": "OP Compare",
+   "topic": "One Piece",
+   "host": "opcompare.app",
+   "accent": "#e0454a",
+   "feed": "https://raw.githubusercontent.com/Specifxx/OpCompare/snapshot/family-feed.json",
+   "tags": "#onepiecetcg #onepiececardgame #onepiece #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Starter Deck 4: Animal Kingdom Pirates",
+    "cents": 1700,
+    "refCents": 2534,
+    "currency": "USD",
+    "store": "Burbank Sportscards",
+    "savingPct": 33,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/288224_in_1000x1000.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Premium Booster - Sleeved Booster Pack",
+    "cents": 4299,
+    "refCents": 6415,
+    "currency": "USD",
+    "store": "Collector Store",
+    "savingPct": 33,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/622980_in_1000x1000.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Starter Deck 29: Egghead",
+    "cents": 2500,
+    "refCents": 3369,
+    "currency": "USD",
+    "store": "Stomping Grounds TCG",
+    "savingPct": 26,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/671479_in_1000x1000.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "Under $50",
+  "head": "One Piece gifts",
+  "sub": "3 in-stock One Piece gifts, cheapest store first",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Starter Deck 4:",
+     "value": 1700,
+     "ref": 2534,
+     "pct": 33
+    },
+    {
+     "label": "Premium Booster",
+     "value": 4299,
+     "ref": 6415,
+     "pct": 33
+    },
+    {
+     "label": "Starter Deck 29",
+     "value": 2500,
+     "ref": 3369,
+     "pct": 26
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Starter Deck 4: Animal Kingdom Pirates: $17 at Burbank Sportscards (TCGplayer market price $25.34)",
+   "2. Premium Booster - Sleeved Booster Pack: $42.99 at Collector Store (TCGplayer market price $64.15)",
+   "3. Starter Deck 29: Egghead: $25 at Stomping Grounds TCG (TCGplayer market price $33.69)"
+  ],
+  "basis": "US store prices",
+  "host": "opcompare.app",
+  "tags": "#onepiecetcg #onepiececardgame #onepiece #tcgdeals"
+ },
+ "endHead": "OP Compare",
+ "endLine": "opcompare.app: every store, compared daily.",
+ "fine": "US store prices, 14 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
