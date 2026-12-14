@@ -1,0 +1,110 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "op",
+ "siteName": "OP Compare",
+ "topic": "One Piece Card Game",
+ "host": "opcompare.app",
+ "accent": "#e0454a",
+ "page": "opcompare.app/movers",
+ "from": "2026-12-07",
+ "to": "2026-12-14",
+ "range": "7 Dec → 14 Dec",
+ "basis": "TCGplayer market price",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "sub": "OP14-EB04: The Azure Sea's Seven",
+   "before": 498,
+   "after": 975,
+   "pct": 96,
+   "image": null,
+   "tile": {
+    "number": "OP14-091",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/mr-2-bon-kurei-bentham-op14-091",
+   "card": true
+  },
+  {
+   "name": "Donquixote Doflamingo · Alternate Art",
+   "sub": "OP14-EB04: The Azure Sea's Seven",
+   "before": 1246,
+   "after": 1878,
+   "pct": 51,
+   "image": null,
+   "tile": {
+    "number": "OP14-069",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/donquixote-doflamingo-op14-069-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Uta · Parallel",
+   "sub": "OP09: Emperors in the New World",
+   "before": 489,
+   "after": 684,
+   "pct": 40,
+   "image": null,
+   "tile": {
+    "number": "OP09-002",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/uta-op09-002-parallel",
+   "card": true
+  }
+ ],
+ "down": [
+  {
+   "name": "Monkey.D.Luffy",
+   "sub": "EB02: Extra Booster Anime 25th Collection",
+   "before": 2851,
+   "after": 1625,
+   "pct": -43,
+   "image": null,
+   "tile": {
+    "number": "EB02-061",
+    "rarity": "SEC"
+   },
+   "link": "https://opcompare.app/card/monkey-d-luffy-eb02-061",
+   "card": true
+  },
+  {
+   "name": "Iceburg · Alternate Art",
+   "sub": "OP18: The Dominance of God",
+   "before": 747,
+   "after": 522,
+   "pct": -30,
+   "image": null,
+   "tile": {
+    "number": "OP18-061",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/iceburg-op18-061-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Franky · Alternate Art",
+   "sub": "OP18: The Dominance of God",
+   "before": 6201,
+   "after": 4415,
+   "pct": -29,
+   "image": null,
+   "tile": {
+    "number": "OP18-021",
+    "rarity": "L"
+   },
+   "link": "https://opcompare.app/card/franky-op18-021-alternate-art",
+   "card": true
+  }
+ ],
+ "fine": "TCGplayer market price, 7 Dec vs 14 Dec 2026. Prices change. Not affiliated with Bandai or Toei Animation."
+}

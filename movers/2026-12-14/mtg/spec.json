@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "mtg",
+ "siteName": "MTG Compare",
+ "topic": "Magic: The Gathering",
+ "host": "mtgcompare.app",
+ "accent": "#e8743b",
+ "page": "mtgcompare.app/us",
+ "from": "2026-12-07",
+ "to": "2026-12-14",
+ "range": "7 Dec → 14 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Nauctis: The Sunken Realm Premium Edition Commander Deck: Terrors of the Abyss",
+   "sub": "Commander Deck",
+   "before": 7997,
+   "after": 12995,
+   "pct": 62,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733592_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/nauctis-the-sunken-realm-premium-edition-commander-deck-terrors-of-the-abyss",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Kamigawa: Neon Dynasty Draft Booster Box",
+   "sub": "Draft Booster Box",
+   "before": 22500,
+   "after": 33000,
+   "pct": 47,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/257557_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/kamigawa-neon-dynasty-draft-booster-box",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Murders at Karlov Manor Bundle",
+   "sub": "Bundle",
+   "before": 4499,
+   "after": 5999,
+   "pct": 33,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/529971_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/murders-at-karlov-manor-bundle",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Nauctis: The Sunken Realm Commander Deck: Terrors of the Abyss",
+   "sub": "Commander Deck",
+   "before": 4997,
+   "after": 3699,
+   "pct": -26,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733585_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/nauctis-the-sunken-realm-commander-deck-terrors-of-the-abyss",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Foundations Commander Deck - Calling All Angels",
+   "sub": "Commander Deck",
+   "before": 4000,
+   "after": 3248,
+   "pct": -19,
+   "stores": 29,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693140_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-calling-all-angels",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Foundations Commander Deck - Reign of Dragons",
+   "sub": "Commander Deck",
+   "before": 3999,
+   "after": 3248,
+   "pct": -19,
+   "stores": 28,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/693143_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/foundations-commander-deck-reign-of-dragons",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 7 Dec vs 14 Dec 2026. Prices change. Unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards."
+}

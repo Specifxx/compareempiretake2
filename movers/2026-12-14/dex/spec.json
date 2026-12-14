@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "dex",
+ "siteName": "DexCompare",
+ "topic": "Pokémon TCG",
+ "host": "dexcompare.app",
+ "accent": "#ffcb05",
+ "page": "dexcompare.app/us/price-moves",
+ "from": "2026-12-07",
+ "to": "2026-12-14",
+ "range": "7 Dec → 14 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Violet ex Japanese Booster Box (SV1V)",
+   "sub": "Japanese Booster Box",
+   "before": 7001,
+   "after": 8999,
+   "pct": 29,
+   "stores": 9,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/565244_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/violet-ex-sv1v-japanese-booster-box",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "White Flare Japanese Booster Box (SV11W)",
+   "sub": "Japanese Booster Box",
+   "before": 10000,
+   "after": 12499,
+   "pct": 25,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/637386_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/white-flare-sv11w-japanese-booster-box",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Team Rocket’s Mewtwo ex Box",
+   "sub": "Collection",
+   "before": 3994,
+   "after": 4975,
+   "pct": 25,
+   "stores": 11,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/625695_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/team-rocket-s-mewtwo-ex-box",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "30th Celebration Figure Collection - Assorted (Mew or Mewtwo)",
+   "sub": "Collection",
+   "before": 7000,
+   "after": 4999,
+   "pct": -29,
+   "stores": 3,
+   "image": "https://cdn.shopify.com/s/files/1/0573/2951/6611/files/hero-assorted-both-versions_192bd4fa-0911-4a8a-ba66-c33448c801bf.jpg?v=1787221372",
+   "link": "https://dexcompare.app/us/p/30th-celebration-figure-collection-assorted-mew-or-mewtwo-pokemon-tcg",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "30th Celebration - Tech Sticker Collection - Lucario",
+   "sub": "Collection",
+   "before": 2995,
+   "after": 2300,
+   "pct": -23,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704146_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-tech-sticker-collection-lucario",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Ascended Heroes - Tech Sticker Collection - Charmander",
+   "sub": "Collection",
+   "before": 2999,
+   "after": 2299,
+   "pct": -23,
+   "stores": 7,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666908_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-tech-sticker-collection-charmander",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 7 Dec vs 14 Dec 2026. Prices change. Not affiliated with Nintendo, The Pokémon Company or Creatures."
+}
