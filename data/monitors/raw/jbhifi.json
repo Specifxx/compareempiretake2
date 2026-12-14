@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-13T06:21:42.978Z",
+ "scrapedAt": "2026-12-14T05:58:22.158Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -116,7 +116,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-27g42e-27-fhd-200hz-gaming-monitor",
    "price": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781927-Product-0-I-639125139002312331.jpg?v=1776926828",
-   "inStock": true,
+   "inStock": false,
    "mpn": "27G42E",
    "brand": "Aoc"
   },
@@ -756,7 +756,7 @@
    "price": 179,
    "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895489-Product-0-I-639112992605671996.jpg?v=1775702525",
-   "inStock": true,
+   "inStock": false,
    "mpn": "SE2726HGS",
    "brand": "Dell"
   },
@@ -828,6 +828,16 @@
    "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919511-Product-0-I-639301336804314990.jpg?v=1794536948",
    "inStock": true,
+   "brand": "Hyper X Omen"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "919515",
+   "title": "HyperX OMEN 27\" FHD 144Hz Gaming Monitor",
+   "url": "https://www.jbhifi.com.au/products/hyperx-omen-27-fhd-144hz-gaming-monitor",
+   "price": 249,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919515-Product-0-I-639301348205442325.jpg?v=1794538085",
+   "inStock": false,
    "brand": "Hyper X Omen"
   },
   {
@@ -995,16 +1005,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "797509",
-   "title": "Lenovo Legion R34w-30 34\" WQHD 180Hz Curved Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/lenovo-legion-r34w-30-34-wqhd-180hz-curved-gaming-monitor",
-   "price": 599,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/797509-Product-0-I-639149176205363751.jpg?v=1779320887",
-   "inStock": true,
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "660803",
    "title": "Lenovo Legion R45W-30 44.5\" Dual QHD 170Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lenovo-legion-r45w-30-44-5-dual-qhd-170hz-gaming-monitor",
@@ -1013,6 +1013,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/660803-Product-0-I-638320638037538774.jpg?v=1696467073",
    "inStock": false,
    "mpn": "R45W-30",
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "660802",
+   "title": "Lenovo Legion Y27QF-30 27\" QHD 240Hz Gaming Monitor",
+   "url": "https://www.jbhifi.com.au/products/lenovo-legion-y27qf-30-27-qhd-240hz-gaming-monitor",
+   "price": 499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660802-Product-0-I-638719817403959734.jpg?v=1736385493",
+   "inStock": true,
+   "mpn": "Y27QF-30",
    "brand": "Lenovo"
   },
   {
@@ -1422,7 +1433,7 @@
    "url": "https://www.jbhifi.com.au/products/philips-242b9t-24-ips-smoothtouch-monitor",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633402-Product-0-I-638330060417048318.jpg?v=1697409317",
-   "inStock": false,
+   "inStock": true,
    "mpn": "242B9T",
    "brand": "Philips"
   },
@@ -1667,6 +1678,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815055-Product-0-I-638905630216794669.jpg?v=1754966293",
    "inStock": true,
    "mpn": "M90SF",
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "777970",
+   "title": "Samsung Odyssey G3 27\" FHD 180Hz Gaming Monitor",
+   "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g3-27-fhd-180hz-gaming-monitor",
+   "price": 259,
+   "wasPrice": 329,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/777970-Product-0-I-638575678804717949.jpg?v=1721971331",
+   "inStock": true,
    "brand": "Samsung"
   },
   {
