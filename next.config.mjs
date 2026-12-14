@@ -140,7 +140,13 @@ const nextConfig = {
     // Australia's pages have no prefix (only its home is /au), so /au/deals, /au/phones/... were 404s for anyone who
     // guessed the pattern from the other regions (review of 19 Nov 2026). Each now 301s to the Australian page it meant.
     const auPrefixed = { source: "/au/:path+", destination: "/:path+", permanent: true };
-    return [www, { source: "/us", destination: "/", permanent: true }, auPrefixed, ...retiredRedirects(), ...[...merged, ...entity, ...retiredGuides].map(([source, destination]) => ({ source, destination, permanent: true }))];
+    return [
+      // The Vercel project alias compareempiretake2.vercel.app 308s to https://compareempire.com (2026-12-14, AEO research: Google listed mtgcompare.vercel.app beside
+      // mtgcompare.app). Only the project's own alias: deployment URLs keep serving for the deploy probes, and /api/* is left
+      // alone so a webhook or eBay POST is never sent through a redirect.
+      { source: "/", has: [{ type: "host", value: "compareempiretake2.vercel.app" }], destination: "https://compareempire.com/", permanent: true },
+      { source: "/:path((?!api/).+)", has: [{ type: "host", value: "compareempiretake2.vercel.app" }], destination: "https://compareempire.com/:path", permanent: true },
+      www, { source: "/us", destination: "/", permanent: true }, auPrefixed, ...retiredRedirects(), ...[...merged, ...entity, ...retiredGuides].map(([source, destination]) => ({ source, destination, permanent: true }))];
   },
   // The shared account's Google and Discord round trip through this site's own address (2026-11-28). Used once the owner registers
   // compareempire.com's callbacks (components/account/OAuthButtons.tsx ON_SITE); harmless until then.
