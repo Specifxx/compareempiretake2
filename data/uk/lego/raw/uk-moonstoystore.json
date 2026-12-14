@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-13T08:43:24.568Z",
+ "scrapedAt": "2026-12-14T09:22:14.493Z",
  "offers": [
   {
    "retailer": "uk-moonstoystore",
@@ -183,7 +183,7 @@
    "url": "https://www.moonstoystore.com/products/lego-botanicals-cosmos-flowers-building-set-11514",
    "price": 13.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/11514_boxprod_v29_sha.jpg?v=1780939478",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11514"
   },
@@ -227,7 +227,7 @@
    "url": "https://www.moonstoystore.com/products/lo10344",
    "price": 24.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/10344_Box1_v29.jpg?v=1756660502",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "10344"
   },
@@ -636,7 +636,7 @@
    "url": "https://www.moonstoystore.com/products/lo60447",
    "price": 19.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/60447_Box1_v29.jpg?v=1756661136",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "60447"
   },
@@ -1162,6 +1162,17 @@
   },
   {
    "retailer": "uk-moonstoystore",
+   "sku": "76331",
+   "title": "LEGO DC Batman v Superman Batmobile Car Toy 76331",
+   "url": "https://www.moonstoystore.com/products/lo76331",
+   "price": 25.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/76331_boxprod_v39_en-gb.png?v=1771929567",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76331"
+  },
+  {
+   "retailer": "uk-moonstoystore",
    "sku": "76332",
    "title": "LEGO DC The Batman Batmobile Car Toy for Kids 76332",
    "url": "https://www.moonstoystore.com/products/lo76332",
@@ -1469,7 +1480,7 @@
    "url": "https://www.moonstoystore.com/products/10471",
    "price": 9.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/10471_boxprod_v29_sha.jpg?v=1768137326",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "10471"
   },
@@ -1696,6 +1707,17 @@
   },
   {
    "retailer": "uk-moonstoystore",
+   "sku": "43022",
+   "title": "LEGO Editions Scuderia Ferrari HP Lewis Hamilton Helmet Set 43022",
+   "url": "https://www.moonstoystore.com/products/lego-editions-scuderia-ferrari-hp-lewis-hamilton-helmet-43022",
+   "price": 79.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/43022_boxprod_v39.png?v=1777730857",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43022"
+  },
+  {
+   "retailer": "uk-moonstoystore",
    "sku": "71049",
    "title": "LEGO F1 Collectible Race Cars Vehicle Kit 71049",
    "url": "https://www.moonstoystore.com/products/71049",
@@ -1712,7 +1734,7 @@
    "url": "https://www.moonstoystore.com/products/lego-festive-gingerbread-house-building-set-40809",
    "price": 36.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/40809_boxprod_v39_en-gb.png?v=1788000586",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "40809"
   },
@@ -1749,17 +1771,6 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "42668"
-  },
-  {
-   "retailer": "uk-moonstoystore",
-   "sku": "42698",
-   "title": "LEGO Friends Advent Calendar 2026 Building Set 42698",
-   "url": "https://www.moonstoystore.com/products/lego-friends-advent-calendar-2026-building-set-42698",
-   "price": 23.99,
-   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/bltecc1c309cb684314-42698_boxprod_v29.png?v=1788001114",
-   "inStock": false,
-   "brand": "LEGO",
-   "mpn": "42698"
   },
   {
    "retailer": "uk-moonstoystore",
@@ -1983,7 +1994,7 @@
    "url": "https://www.moonstoystore.com/products/76461",
    "price": 25.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/76461_boxprod_v29_sha.jpg?v=1767910628",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "76461"
   },
@@ -1994,9 +2005,20 @@
    "url": "https://www.moonstoystore.com/products/lego-harry-potter-dobby-the-house-elf-building-set-76469",
    "price": 30.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/blt46c340d866ff0c2f-76469_boxprod_v29.png?v=1781285393",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "76469"
+  },
+  {
+   "retailer": "uk-moonstoystore",
+   "sku": "76475",
+   "title": "LEGO Harry Potter Forbidden Forest Expecto Patronum Building Set 76475",
+   "url": "https://www.moonstoystore.com/products/lego-harry-potter-forbidden-forest-expecto-patronum-building-set-76475",
+   "price": 25.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/76475_boxprod_v29_sha.jpg?v=1780939687",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76475"
   },
   {
    "retailer": "uk-moonstoystore",
@@ -2159,7 +2181,7 @@
    "url": "https://www.moonstoystore.com/products/10368",
    "price": 24.88,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/10368_Box1_v29.jpg?v=1723025470",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "10368"
   },
@@ -2214,7 +2236,7 @@
    "url": "https://www.moonstoystore.com/products/lego-icons-mayor-manor-building-set-11383",
    "price": 104.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/blt21fb8295f9caaf81-11383_boxprod_v29.png?v=1788004228",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11383"
   },
@@ -2397,6 +2419,17 @@
   },
   {
    "retailer": "uk-moonstoystore",
+   "sku": "77982",
+   "title": "LEGO Jurassic World Spinosaurus Dinosaur Escape Building Set 77982",
+   "url": "https://www.moonstoystore.com/products/lego-jurassic-world-spinosaurus-dinosaur-escape-building-set-77982",
+   "price": 60.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/77982_boxprod_v29_sha.jpg?v=1784918950",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "77982"
+  },
+  {
+   "retailer": "uk-moonstoystore",
    "sku": "77981",
    "title": "LEGO Jurassic World Velociraptor, Stegosaurus & Pteranodon Rescue Building Set 77981",
    "url": "https://www.moonstoystore.com/products/lego-jurassic-world-velociraptor-stegosaurus-pteranodon-rescue-building-set-77981",
@@ -2557,7 +2590,7 @@
    "url": "https://www.moonstoystore.com/products/lego-mclaren-mastercard-f1®-team-oscar-piastri-helmet-43017",
    "price": 80.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/bltab4a10ed7b29fa28-43017_boxprod_v29.png?v=1781012427",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "43017"
   },
@@ -2579,7 +2612,7 @@
    "url": "https://www.moonstoystore.com/products/21585",
    "price": 19.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/21585_boxprod_v29_sha.jpg?v=1768136671",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "21585"
   },
@@ -2590,7 +2623,7 @@
    "url": "https://www.moonstoystore.com/products/lego-minecraft-chicken-jockey-desert-attack-building-set-21592",
    "price": 20.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/21592_boxprod_v29_sha.jpg?v=1780939477",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "21592"
   },
@@ -2624,7 +2657,7 @@
    "url": "https://www.moonstoystore.com/products/lego-minecraft-first-night-adventure-building-set-21593",
    "price": 25.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/21593_boxprod_v29_sha.jpg?v=1780939478",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "21593"
   },
@@ -2763,6 +2796,17 @@
   },
   {
    "retailer": "uk-moonstoystore",
+   "sku": "21587",
+   "title": "LEGO Minecraft Zombie Dungeon Building Toy 21587",
+   "url": "https://www.moonstoystore.com/products/21587",
+   "price": 25.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/21587_boxprod_v29_sha.jpg?v=1768136671",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21587"
+  },
+  {
+   "retailer": "uk-moonstoystore",
    "sku": "30686",
    "title": "LEGO My First Flower & Bee 30686",
    "url": "https://www.moonstoystore.com/products/lego-my-first-flower-bee-30686",
@@ -2856,7 +2900,7 @@
    "url": "https://www.moonstoystore.com/products/lego-ninjago-lloyds-dragon-mech-battle-building-set-71862",
    "price": 9.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/71862_boxprod_v29_sha.jpg?v=1780939614",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "71862"
   },
@@ -2900,7 +2944,7 @@
    "url": "https://www.moonstoystore.com/products/71849",
    "price": 9.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/71849_boxprod_v29_sha.jpg?v=1768075557",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "71849"
   },
@@ -3479,6 +3523,17 @@
   },
   {
    "retailer": "uk-moonstoystore",
+   "sku": "75448",
+   "title": "LEGO Star Wars Clone Shock Trooper Mech Set 75448",
+   "url": "https://www.moonstoystore.com/products/75448",
+   "price": 13.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/75448_boxprod_v29_sha.jpg?v=1768075557",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75448"
+  },
+  {
+   "retailer": "uk-moonstoystore",
    "sku": "75437",
    "title": "LEGO Star Wars Cobb Vanth’s Speeder Toy 75437",
    "url": "https://www.moonstoystore.com/products/75437",
@@ -3518,7 +3573,7 @@
    "url": "https://www.moonstoystore.com/products/lego-star-wars-grogu™-mandalorian-apprentice-building-toy-star-wars-decoration-75446",
    "price": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/blta8d62a90e62e020c-75446_boxprod_v29.png?v=1777629486",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75446"
   },
@@ -3658,17 +3713,6 @@
   },
   {
    "retailer": "uk-moonstoystore",
-   "sku": "75389",
-   "title": "LEGO Star Wars The Dark Falcon Building Toy 75389",
-   "url": "https://www.moonstoystore.com/products/75389",
-   "price": 161.88,
-   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/75389_Box1_v29.jpg?v=1723044782",
-   "inStock": false,
-   "brand": "LEGO",
-   "mpn": "75389"
-  },
-  {
-   "retailer": "uk-moonstoystore",
    "sku": "75414",
    "title": "LEGO Star Wars The Force Burner Snowspeeder 75414",
    "url": "https://www.moonstoystore.com/products/lo75414",
@@ -3710,6 +3754,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "75328"
+  },
+  {
+   "retailer": "uk-moonstoystore",
+   "sku": "75416",
+   "title": "LEGO Star Wars: Ahsoka Chopper (C1-10P) Astromech Droid Set 75416",
+   "url": "https://www.moonstoystore.com/products/75416",
+   "price": 96.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/75416_Box1_v29.jpg?v=1756656997",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75416"
   },
   {
    "retailer": "uk-moonstoystore",
@@ -3931,6 +3986,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "42213"
+  },
+  {
+   "retailer": "uk-moonstoystore",
+   "sku": "42236",
+   "title": "LEGO Technic Ford Mustang GT Custom Garage Building Set 42236",
+   "url": "https://www.moonstoystore.com/products/lego-technic-ford-mustang-gt-custom-garage-building-set-42236",
+   "price": 80.99,
+   "image": "https://cdn.shopify.com/s/files/1/0880/5646/3624/files/42236_boxprod_v29_sha.jpg?v=1784918844",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42236"
   },
   {
    "retailer": "uk-moonstoystore",
