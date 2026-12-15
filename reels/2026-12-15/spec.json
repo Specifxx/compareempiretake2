@@ -1,0 +1,132 @@
+{
+ "account": "empire",
+ "day": "2026-12-15",
+ "format": "deals",
+ "lookKey": "clean.0|split|pairs|ticket",
+ "look": {
+  "skin": "clean",
+  "palette": 0,
+  "cover": "split",
+  "chart": "pairs",
+  "scene": "ticket",
+  "chartScene": true,
+  "tilt": -4,
+  "shape": 2,
+  "key": "clean.0|split|pairs|ticket"
+ },
+ "fonts": {
+  "head": "Archivo",
+  "body": "InterV",
+  "num": "Archivo"
+ },
+ "palette": {
+  "bg": "#ffffff",
+  "ink": "#0e1116",
+  "soft": "#5a6270",
+  "line": "#e6e8ec",
+  "card": "#f4f6f8",
+  "hi": "#1f6feb"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "15 Dec 2026",
+ "seed": 20780,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#a978ff",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "ygocompare.com",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "ygo",
+   "name": "YGO Compare",
+   "topic": "Yu-Gi-Oh!",
+   "host": "ygocompare.com",
+   "accent": "#a978ff",
+   "feed": "https://raw.githubusercontent.com/Specifxx/ygocompare/main/data/public/family/family-feed.json",
+   "tags": "#yugioh #yugiohtcg #tcgdeals"
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Fire Kings Structure Deck Display [1st Edition]",
+    "cents": 8000,
+    "refCents": 13995,
+    "currency": "USD",
+    "store": "Unplugged Gaming",
+    "savingPct": 43,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/516552_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "Battles of Legend: Chapter 1 Box Display",
+    "cents": 4500,
+    "refCents": 7258,
+    "currency": "USD",
+    "store": "Unplugged Gaming",
+    "savingPct": 38,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/529790_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Quarter Century Stampede Booster Box",
+    "cents": 12000,
+    "refCents": 15713,
+    "currency": "USD",
+    "store": "Cosmic Games",
+    "savingPct": 24,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/605103_200w.jpg",
+    "refLabel": "TCGplayer market price",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "43% off",
+  "head": "Same box.",
+  "sub": "3 real Yu-Gi-Oh! deals in today's US stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Fire Kings Stru",
+     "value": 8000,
+     "ref": 13995,
+     "pct": 43
+    },
+    {
+     "label": "Battles of Lege",
+     "value": 4500,
+     "ref": 7258,
+     "pct": 38
+    },
+    {
+     "label": "Quarter Century",
+     "value": 12000,
+     "ref": 15713,
+     "pct": 24
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Fire Kings Structure Deck Display [1st Edition]: $80 at Unplugged Gaming (TCGplayer market price $139.95)",
+   "2. Battles of Legend: Chapter 1 Box Display: $45 at Unplugged Gaming (TCGplayer market price $72.58)",
+   "3. Quarter Century Stampede Booster Box: $120 at Cosmic Games (TCGplayer market price $157.13)"
+  ],
+  "basis": "US store prices",
+  "host": "ygocompare.com",
+  "tags": "#yugioh #yugiohtcg #tcgdeals"
+ },
+ "endHead": "YGO Compare",
+ "endLine": "ygocompare.com: every store, compared daily.",
+ "fine": "US store prices, 15 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
