@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T05:49:36.655Z",
+ "scrapedAt": "2026-12-15T12:09:43.449Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -1572,7 +1572,7 @@
    "url": "https://www.jbhifi.com.au/products/garmin-fenix-9-pro-inreach-47mm-carbon-grey-dlc-titanium-with-black-pebble-grey-silicone-band",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/911651-Product-0-I-639234082205182478.jpg?v=1787811486",
-   "inStock": true,
+   "inStock": false,
    "brand": "Garmin"
   },
   {
@@ -1687,7 +1687,7 @@
    "price": 999,
    "wasPrice": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781498-Product-0-I-638596422005967512.jpg?v=1724045478",
-   "inStock": false,
+   "inStock": true,
    "brand": "Garmin"
   },
   {
@@ -1817,6 +1817,17 @@
    "price": 349,
    "wasPrice": 429,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/889205-Product-0-I-639064597804174896.jpg?v=1770863047",
+   "inStock": true,
+   "brand": "Garmin"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "521878",
+   "title": "Garmin Forerunner 55 Sports Watch (Black)",
+   "url": "https://www.jbhifi.com.au/products/garmin-forerunner-55-sports-watch-black",
+   "price": 247,
+   "wasPrice": 349,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/521878-Product-0-I-637602224301162434.jpg?v=1624589702",
    "inStock": true,
    "brand": "Garmin"
   },
@@ -2424,7 +2435,7 @@
    "url": "https://www.jbhifi.com.au/products/google-pixel-watch-5-45mm-polished-silver-fog-active-band-2nd-gen",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907345-Product-0-I-639216534004603619.jpg?v=1786056664",
-   "inStock": false,
+   "inStock": true,
    "brand": "Google"
   },
   {
@@ -2474,6 +2485,17 @@
    "url": "https://www.jbhifi.com.au/products/huawei-watch-gt-5-pro-46mm-titanium-case-smartwatch-black-strap",
    "price": 469,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/792215-Product-0-I-638675180408414794.jpg?v=1731921316",
+   "inStock": true,
+   "brand": "Huawei"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "895783",
+   "title": "Huawei Watch GT 6 41mm  (Purple Fluoroelastomer Strap)",
+   "url": "https://www.jbhifi.com.au/products/huawei-watch-gt-6-41mm-purple-fluoroelastomer-strap",
+   "price": 197,
+   "wasPrice": 249,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895783-Product-0-I-639119127605095074.jpg?v=1776381308",
    "inStock": true,
    "brand": "Huawei"
   },
@@ -3033,16 +3055,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "815308",
-   "title": "Samsung Galaxy Watch Ultra 47mm (Titanium Silver) [2025]",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch-ultra-47mm-titanium-silver-2025",
-   "price": 1299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815308-Product-0-I-638874465003872031.jpg?v=1751849767",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "754663",
    "title": "Samsung Galaxy Watch Ultra LTE 47mm (White) [2024]",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch-ultra-lte-47mm-white-2024",
@@ -3080,16 +3092,6 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch4-44mm-lte-silver",
    "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/531817-Product-0-I-637647125901534317.jpg?v=1791256041",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "531826",
-   "title": "Samsung Galaxy Watch4 Classic 42mm LTE (Silver)",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch4-classic-42mm-lte-silver",
-   "price": 649,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/531826-Product-0-I-637647122903923660.jpg?v=1791256040",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -3355,31 +3357,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10103989",
-   "title": "Spigen Apple Watch Series 12 46mm Athlex Air Pro Case (Active Black Grey)",
-   "url": "https://www.jbhifi.com.au/products/spigen-apple-watch-series-12-46mm-athlex-air-pro-case-active-black-grey",
-   "price": 32.99,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/a7fb7c07deed4cdfbf81ff03d882c549.jpg?v=1794464432",
-   "inStock": true,
-   "brand": "Spigen"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "10103947",
    "title": "Spigen Apple Watch Series 12 46mm Athlex Air Pro Case (Active Black Orange)",
    "url": "https://www.jbhifi.com.au/products/spigen-apple-watch-series-12-46mm-athlex-air-pro-case-active-black-orange",
    "price": 32.99,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/a9fd91e6c1254c87b17e62064edcc1c0.jpg?v=1794464421",
-   "inStock": true,
-   "brand": "Spigen"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10103785",
-   "title": "Spigen Apple Watch Ultra 4/3/2/1 49mm Athlex Air Pro Case (Active Black Grey)",
-   "url": "https://www.jbhifi.com.au/products/spigen-apple-watch-ultra-4-3-2-1-49mm-athlex-air-pro-case-active-black-grey",
-   "price": 34.99,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/cf5e9d51a26c44198758d8bf596e3cd6.jpg?v=1794464431",
    "inStock": true,
    "brand": "Spigen"
   },
@@ -3453,6 +3435,16 @@
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/672420-Product-0-I-638380216806440472.jpg?v=1702424959",
    "inStock": false,
+   "brand": "Withings"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "356527",
+   "title": "Withings Steel HR Sport Smart Watch (Black/Black)",
+   "url": "https://www.jbhifi.com.au/products/withings-steel-hr-sport-smart-watch-black-black",
+   "price": 339,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/356527-Product-0-I.jpg?v=1572321977",
+   "inStock": true,
    "brand": "Withings"
   }
  ]

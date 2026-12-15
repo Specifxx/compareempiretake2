@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T05:38:33.830Z",
+ "scrapedAt": "2026-12-15T11:59:43.971Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -238,7 +238,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-macbook-air-15-inch-with-m5-chip-512gb-16gb-sky-blue",
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807730-Product-0-I-639081657002250303.jpg?v=1772573479",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -248,7 +248,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-macbook-air-15-inch-with-m5-chip-512gb-16gb-starlight",
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/673382-Product-0-I-639081655303813456.jpg?v=1790762984",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -608,7 +608,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-macbook-pro-16-inch-proled-xdr-display-with-m5-pro-chip-1tb-48gb-space-black",
    "price": 6399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913087-Product-0-I-639288175804277254.jpg?v=1793220846",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -670,6 +670,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/673380-Product-0-I-639081688202933806.jpg?v=1790762985",
    "inStock": true,
    "brand": "Apple"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "807413",
+   "title": "Asus CX14 14\" Full HD Chromebook (Intel Core 3)[128GB/8GB]",
+   "url": "https://www.jbhifi.com.au/products/asus-cx14-14-full-hd-chromebook-intel-core-3128gb-8gb",
+   "price": 749,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807413-Product-0-I-639144090005337174.jpg?v=1778812267",
+   "inStock": true,
+   "brand": "Asus"
   },
   {
    "retailer": "jbhifi",
@@ -838,6 +848,16 @@
    "url": "https://www.jbhifi.com.au/products/asus-tuf-gaming-f16-16-wuxga-144hz-gaming-laptop-intel-core-i7-14650hxgeforce-rtx-5060",
    "price": 3699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/900332-Product-0-I-639250415405372085.jpg?v=1789444806",
+   "inStock": true,
+   "brand": "Asus"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "807745",
+   "title": "Asus UM3406 Zenbook 14\" WUXGA Touchscreen Laptop (Ryzen AI 5)[1TB/16GB]",
+   "url": "https://www.jbhifi.com.au/products/asus-um3406-zenbook-14-wuxga-touchscreen-laptop-ryzen-ai-51tb-16gb",
+   "price": 1739,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807745-Product-0-I-639144085204861348.jpg?v=1778811881",
    "inStock": true,
    "brand": "Asus"
   },
@@ -1113,16 +1133,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "832091",
-   "title": "Dell 15 DC15250 15.6\" Full HD Laptop (Intel Core i7)[512GB]",
-   "url": "https://www.jbhifi.com.au/products/dell-15-dc15250-15-6-full-hd-laptop-intel-core-i7512gb",
-   "price": 1699,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/832091-Product-0-I-639144207001976735.jpg?v=1779169345",
-   "inStock": true,
-   "brand": "Dell"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "829793",
    "title": "Dell 15 DC15255 15.6\" FHD 120Hz Laptop (Ryzen 3)[512GB/8GB]",
    "url": "https://www.jbhifi.com.au/products/dell-15-dc15255-15-6-fhd-120hz-laptop-ryzen-3512gb-8gb",
@@ -1275,6 +1285,26 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "840520",
+   "title": "HP 15-fc0786au 15.6\" Full HD Laptop (Athlon Silver)[256GB/8GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-fc0786au-15-6-full-hd-laptop-athlon-silver256gb-8gb",
+   "price": 799,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840520-Product-0-I-639227822411583658.jpg?v=1787185506",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "840510",
+   "title": "HP 15-fc0820AU 15.6\" Full HD Laptop (Ryzen 5)[512GB/8GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-fc0820au-15-6-full-hd-laptop-ryzen-5512gb-8gb",
+   "price": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840510-Product-0-I-639227822412124459.jpg?v=1787185507",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "897360",
    "title": "HP 15-fd0758TU 15.6\" Full HD Laptop (Intel Core i5-1334U)[256GB/8GB]",
    "url": "https://www.jbhifi.com.au/products/hp-15-fd0758tu-15-6-full-hd-laptop-intel-core-i5-1334u256gb-8gb",
@@ -1285,11 +1315,62 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "840548",
+   "title": "HP 15-fd0943tu 15.6\" Full HD Laptop (Intel N150)[128GB/4GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-fd0943tu-15-6-full-hd-laptop-intel-n150128gb-4gb",
+   "price": 699,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840548-Product-0-I-639143989203211489.jpg?v=1778802191",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "840513",
+   "title": "HP 15-fd1265TU 15.6\" Full HD Laptop (Intel Core 5)[256GB/8GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-fd1265tu-15-6-full-hd-laptop-intel-core-5256gb-8gb",
+   "price": 799,
+   "wasPrice": 1599,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840513-Product-0-I-639144123002590549.jpg?v=1778815567",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "840514",
+   "title": "HP 15-fd1539TU 15.6\" Full HD Laptop (Intel Core 5)[512GB/16GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-fd1539tu-15-6-full-hd-laptop-intel-core-5512gb-16gb",
+   "price": 1799,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840514-Product-0-I-639093859808584090.jpg?v=1773789246",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "806058",
    "title": "HP 15-fd2021TU 15.6\" FHD AI PC Laptop (Intel Core Ultra 7-255U)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-15-fd2021tu-15-6-fhd-ai-pc-laptop-intel-core-ultra-7-255u512gb-16gb",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/806058-Product-0-I-639190629604002089.jpg?v=1783488409",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "912936",
+   "title": "HP 15.6\" Full HD Laptop (AMD Ryzen 7-7730U)[256GB/16GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-6-full-hd-laptop-amd-ryzen-7-7730u256gb-16gb",
+   "price": 999,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912936-Product-0-I-639252942003117732.jpg?v=1789697465",
+   "inStock": true,
+   "brand": "Hp"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "912935",
+   "title": "HP 15.6\" Full HD Laptop (Intel Core i5-1334U)[256GB/16GB]",
+   "url": "https://www.jbhifi.com.au/products/hp-15-6-full-hd-laptop-intel-core-i5-1334u256gb-16gb",
+   "price": 899,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912935-Product-0-I-639252939603342717.jpg?v=1789697225",
    "inStock": true,
    "brand": "Hp"
   },
@@ -1315,16 +1396,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "840520",
-   "title": "HP Laptop 15-fc0786au 15.6\" Full HD Laptop (Athlon Silver)[256GB/8GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fc0786au-15-6-full-hd-laptop-athlon-silver256gb-8gb",
-   "price": 799,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840520-Product-0-I-639227822411583658.jpg?v=1787185506",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "840512",
    "title": "HP Laptop 15-fc0816AU 15.6\" Full HD Laptop (Ryzen 7)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fc0816au-15-6-full-hd-laptop-ryzen-7512gb-16gb",
@@ -1335,72 +1406,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "840510",
-   "title": "HP Laptop 15-fc0820AU 15.6\" Full HD Laptop (Ryzen 5)[512GB/8GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fc0820au-15-6-full-hd-laptop-ryzen-5512gb-8gb",
-   "price": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840510-Product-0-I-639227822412124459.jpg?v=1787185507",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "840548",
-   "title": "HP Laptop 15-fd0943tu 15.6\" Full HD Laptop (Intel N150)[128GB/4GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fd0943tu-15-6-full-hd-laptop-intel-n150128gb-4gb",
-   "price": 699,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840548-Product-0-I-639143989203211489.jpg?v=1778802191",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "840513",
-   "title": "HP Laptop 15-fd1265TU 15.6\" Full HD Laptop (Intel Core 5)[256GB/8GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fd1265tu-15-6-full-hd-laptop-intel-core-5256gb-8gb",
-   "price": 799,
-   "wasPrice": 1599,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840513-Product-0-I-639144123002590549.jpg?v=1778815567",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "840514",
-   "title": "HP Laptop 15-fd1539TU 15.6\" Full HD Laptop (Intel Core 5)[512GB/16GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fd1539tu-15-6-full-hd-laptop-intel-core-5512gb-16gb",
-   "price": 1799,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840514-Product-0-I-639093859808584090.jpg?v=1773789246",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "806057",
    "title": "HP Laptop 15-fd2080TU 15.6\" FHD Copilot+ AI PC Laptop (Intel Core Ultra 5-225U)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-laptop-15-fd2080tu-15-6-fhd-copilot-ai-pc-laptop-intel-core-ultra-5-225u512gb-16gb",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/806057-Product-0-I-639190629603707548.jpg?v=1783480030",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "912936",
-   "title": "HP Laptop 15.6\" Full HD Laptop (AMD Ryzen 7-7730U)[256GB/16GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-6-full-hd-laptop-amd-ryzen-7-7730u256gb-16gb",
-   "price": 999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912936-Product-0-I-639252942003117732.jpg?v=1789697465",
-   "inStock": true,
-   "brand": "Hp"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "912935",
-   "title": "HP Laptop 15.6\" Full HD Laptop (Intel Core i5-1334U)[256GB/16GB]",
-   "url": "https://www.jbhifi.com.au/products/hp-laptop-15-6-full-hd-laptop-intel-core-i5-1334u256gb-16gb",
-   "price": 899,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912935-Product-0-I-639252939603342717.jpg?v=1789697225",
    "inStock": true,
    "brand": "Hp"
   },
@@ -1636,7 +1646,6 @@
    "title": "HP OmniBook 5 NG AI PC 14\" WUXGA OLED Copilot+ AI PC Touch Laptop (Snapdragon X Plus)[512GB/32GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnibook-5-ng-ai-pc-14-wuxga-oled-copilot-ai-pc-touch-laptop-snapdragon-x-plus512gb-32gb",
    "price": 1699,
-   "wasPrice": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814588-Product-0-I-638875466417617255.jpg?v=1751949910",
    "inStock": true,
    "brand": "Hp"
@@ -1648,7 +1657,7 @@
    "url": "https://www.jbhifi.com.au/products/hp-omnibook-ultra-14-3k-oled-ai-pc-laptop-snapdragon-x2-elite1tb-32gb",
    "price": 4299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840527-Product-0-I-639153697206580022.jpg?v=1779773679",
-   "inStock": true,
+   "inStock": false,
    "brand": "Hp"
   },
   {
@@ -2776,6 +2785,16 @@
    "url": "https://www.jbhifi.com.au/products/msi-prestige-13-ai-evo-13-3-2-8k-oled-next-level-copilot-ai-pc-laptop-intel-core-ultra-5-226v1tb-16gb",
    "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/806023-Product-0-I-638840740247172181.jpg?v=1748477302",
+   "inStock": true,
+   "brand": "Msi"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "781885",
+   "title": "MSI Prestige 13 AI+ Evo 13.3\" 2.8K OLED Ultra-Lightweight Laptop (Intel Core Ultra 7)[1TB/32GB]",
+   "url": "https://www.jbhifi.com.au/products/msi-prestige-13-ai-evo-13-3-2-8k-oled-ultra-lightweight-laptop-intel-core-ultra-71tb-32gb",
+   "price": 1998,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781885-Product-0-I-638609190033985206.jpg?v=1725881734",
    "inStock": true,
    "brand": "Msi"
   },

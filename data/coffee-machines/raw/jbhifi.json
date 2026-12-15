@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T06:03:39.482Z",
+ "scrapedAt": "2026-12-15T12:22:40.732Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -171,7 +171,8 @@
    "sku": "918174",
    "title": "Breville The Barista Luxe Collection (Black Truffle)",
    "url": "https://www.jbhifi.com.au/products/breville-the-barista-luxe-collection-black-truffle",
-   "price": 149,
+   "price": 128,
+   "wasPrice": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918174-Product-0-I-639282432604138885.jpg?v=1792646526",
    "inStock": true,
    "brand": "Breville"
@@ -181,7 +182,8 @@
    "sku": "918175",
    "title": "Breville The Barista Luxe Collection (Sea Salt)",
    "url": "https://www.jbhifi.com.au/products/breville-the-barista-luxe-collection-sea-salt",
-   "price": 149,
+   "price": 128,
+   "wasPrice": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918175-Product-0-I-639282435003468161.jpg?v=1792646766",
    "inStock": true,
    "brand": "Breville"
@@ -305,7 +307,8 @@
    "sku": "517956",
    "title": "Breville the Dual Boiler Coffee Machine",
    "url": "https://www.jbhifi.com.au/products/breville-the-dual-boiler-coffee-machine",
-   "price": 1222,
+   "price": 1179,
+   "wasPrice": 1222,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/517956-Product-0-I_922c2142-656d-40f7-9e98-1343f32e509f.jpg?v=1721972950",
    "inStock": true,
    "brand": "Breville"
@@ -315,7 +318,8 @@
    "sku": "799177",
    "title": "Breville the Dual Boiler Coffee Machine (Sea Salt)",
    "url": "https://www.jbhifi.com.au/products/breville-the-dual-boiler-coffee-machine-sea-salt",
-   "price": 1222,
+   "price": 1179,
+   "wasPrice": 1222,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/799177-Product-0-I-638772609620979283.jpg?v=1741664226",
    "inStock": true,
    "brand": "Breville"
@@ -575,6 +579,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "527446",
+   "title": "De'Longhi La Specialista Arte Manual Pump Coffee Machine",
+   "url": "https://www.jbhifi.com.au/products/delonghi-la-specialista-arte-manual-pump-coffee-machine",
+   "price": 497,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/527446-Product-0-I-637649820153229964.jpg?v=1791233158",
+   "inStock": true,
+   "brand": "Delonghi"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "902227",
    "title": "De'Longhi La Specialista Arte Manual Pump Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/delonghi-la-specialista-arte-manual-pump-coffee-machine-black",
@@ -685,6 +699,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "677021",
+   "title": "De'Longhi Rivelia Fully Automatic Coffee Machine (Pebble Grey)",
+   "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-fully-automatic-coffee-machine-pebble-grey",
+   "price": 1028,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/677021-Product-0-I-638469280245574870.jpg?v=1793911535",
+   "inStock": true,
+   "brand": "Delonghi"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "906409",
    "title": "De'Longhi Rivelia Start Fully Automatic Coffee Machine (Beige)",
    "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-start-fully-automatic-coffee-machine-beige",
@@ -700,7 +724,7 @@
    "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-start-fully-automatic-coffee-machine-jade-green",
    "price": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/921596-Product-0-I-639319413603981238.jpg?v=1796344626",
-   "inStock": false,
+   "inStock": true,
    "brand": "Delonghi"
   },
   {
@@ -841,16 +865,6 @@
    "price": 2295,
    "wasPrice": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906400-Product-0-I-639195905407833364.jpg?v=1783993806",
-   "inStock": true,
-   "brand": "Jura"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "746868",
-   "title": "Jura E8 Fully Automatic Coffee Machine (Piano Black)",
-   "url": "https://www.jbhifi.com.au/products/jura-e8-fully-automatic-coffee-machine-piano-black-1",
-   "price": 1684,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/746868-Product-0-I-638531424004161300.jpg?v=1794981018",
    "inStock": true,
    "brand": "Jura"
   },
@@ -1047,21 +1061,21 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "916955",
-   "title": "Philips 8000 Series Café Aromis Latte Pro Fully Automatic Espresso Machine",
-   "url": "https://www.jbhifi.com.au/products/philips-8000-series-cafe-aromis-latte-pro-fully-automatic-espresso-machine",
-   "price": 1799,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/916955-Product-0-I-639289176603892177.jpg?v=1793320926",
-   "inStock": true,
-   "brand": "Philips"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "886203",
    "title": "Philips Baristina Compact Bean-to-Cup Espresso Coffee Machine (Silhouette Black)",
    "url": "https://www.jbhifi.com.au/products/philips-baristina-compact-bean-to-cup-espresso-coffee-machine-silhouette-black",
    "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/886203-Product-0-I-639225366608453822.jpg?v=1786939945",
+   "inStock": true,
+   "brand": "Philips"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "916955",
+   "title": "Philips Café Aromis Fully Automatic Coffee Machine Series 8000",
+   "url": "https://www.jbhifi.com.au/products/philips-cafe-aromis-fully-automatic-coffee-machine-series-8000",
+   "price": 1799,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/916955-Product-0-I-639289176603892177.jpg?v=1793320926",
    "inStock": true,
    "brand": "Philips"
   },
