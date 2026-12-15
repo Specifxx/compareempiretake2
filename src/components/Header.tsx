@@ -11,7 +11,7 @@ import { HOME_PATH, isNeutralPath, REGIONS, withRegion, type RegionId } from "@/
 import { rememberRegion, useRegion } from "@/lib/use-region";
 import { Flag } from "./Flag";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
-import { AccountHeaderLink } from "./account/AccountHeaderLink";
+import { AccountHeaderLink, PremiumHeaderLink } from "./account/AccountHeaderLink";
 
 const AU_NAV = [
   { href: "/deals", label: "Deals" },
@@ -85,6 +85,8 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
             </Link>
             {/* The cart list (components/cart, owner 2026-11-06): every width, with its count. */}
             <CartHeaderLink className="shrink-0 text-ink-soft hover:text-ink" />
+            {/* Premium (owner, 2026-12-15: "more visible … like Rift Compare and Dex Compare"): the gold pill, the star alone on phones. */}
+            <PremiumHeaderLink word="hidden sm:inline" className="mx-0.5" />
             {/* Accounts (owner, 2026-11-28): a quiet door to /account, never a prompt. */}
             <AccountHeaderLink />
             {regions.length > 1 && <RegionSwitcher regions={regions} nav={nav} />}
