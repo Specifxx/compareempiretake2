@@ -1,6 +1,6 @@
 {
   "publisherId": 3144410,
-  "checkedAt": "2026-12-13T07:06:10.946Z",
+  "checkedAt": "2026-12-15T13:31:17.061Z",
   "promotions": [
     {
       "id": 4206181,
@@ -731,6 +731,16 @@
       "regions": "all"
     },
     {
+      "id": 4209249,
+      "advertiserId": 3326,
+      "type": "promotion",
+      "title": "Christmas Storage Made Easy",
+      "description": "Keep Your Favourite Decorations Organised",
+      "start": "2026-12-15T09:57:00.000Z",
+      "end": "2027-01-31T09:55:00.000Z",
+      "regions": "all"
+    },
+    {
       "id": 2998744,
       "advertiserId": 3326,
       "type": "voucher",
@@ -792,6 +802,138 @@
       "start": "2026-09-22T14:42:00.000Z",
       "end": "2027-04-30T20:59:00.000Z",
       "regions": "all"
+    },
+    {
+      "id": 4116949,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Beauty of Joeson Sale: Extra 18% OFF",
+      "description": "Member Exclusive: 18% off on Beauty of Joeson items| 14% off on rest on €59+",
+      "start": "2026-09-17T03:54:00.000Z",
+      "end": "2026-12-31T03:53:00.000Z",
+      "regions": "all",
+      "code": "AFFBOJ25"
+    },
+    {
+      "id": 4195823,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "-18% sur les Soins Cheveux & Mains dès 85€",
+      "description": "18% off on Hair & Hand Care items on €85+ | 12% off on rest items (No min spend)",
+      "start": "2026-12-02T10:51:00.000Z",
+      "end": "2026-12-31T09:51:00.000Z",
+      "regions": "all",
+      "code": "AFFHC18"
+    },
+    {
+      "id": 4195829,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Offre Membres : -18% sur les Soins Bain & Corps dès 85€",
+      "description": "Member Exclusive: 18% off on Bath & Body Care items on €85+ | 12% off on rest items (No min spend)",
+      "start": "2026-12-02T10:53:00.000Z",
+      "end": "2026-12-31T15:53:00.000Z",
+      "regions": "all",
+      "code": "AFFBC18"
+    },
+    {
+      "id": 4197228,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Offre Membres : -18% sur les Hydratants & Crèmes dès 69€",
+      "description": "18% off on Moisturizer & Cream on EUR69+ , 14% off rest | 14% off no MOV",
+      "start": "2026-12-06T16:00:00.000Z",
+      "end": "2026-12-31T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFDEC26"
+    },
+    {
+      "id": 3890801,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "New Customer only: 18% off",
+      "description": "Member exclusive: New Customer only: 18% off on €59+",
+      "start": "2026-05-14T07:05:00.000Z",
+      "end": "2026-12-31T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFMEMBER20"
+    },
+    {
+      "id": 3890799,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Extra 18% off on Best Selling K-Beauty Brands",
+      "description": "Member exclusive: 18% off on on Beauty of Joseon, COSRX, Haruharu Wonder, Round Lab and Numbuz:n items |14% off on rest items on €59+",
+      "start": "2026-05-14T07:03:00.000Z",
+      "end": "2026-12-31T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFF24BDMIX"
+    },
+    {
+      "id": 3890797,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Cream and Serum 18% off",
+      "description": "Members exclusive: 18% off on Cream and Serum + 15% on rest on €59+",
+      "start": "2026-05-14T07:01:00.000Z",
+      "end": "2026-12-31T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFCOZY24"
+    },
+    {
+      "id": 4116887,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Pyunkang yul Sale: 18% off on Pyunkang yul items",
+      "description": "Pyunkang yul Sale: 18% off on Pyunkang yul items + 14% off on rest items on €59+ (Members only)",
+      "start": "2026-09-21T07:25:00.000Z",
+      "end": "2027-01-01T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFPKYUL"
+    },
+    {
+      "id": 4116881,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "MISSHA Sale: 18% off on MISSHA items",
+      "description": "MISSHA Sale: 18% off on MISSHA items + 14% off on rest items on €59+ (Members only)",
+      "start": "2026-09-21T07:25:00.000Z",
+      "end": "2027-01-01T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFMISSHA"
+    },
+    {
+      "id": 4033811,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "New Customer Offer!",
+      "description": "New Member Exclusive: 18% off on 59€+",
+      "start": "2026-07-30T06:54:00.000Z",
+      "end": "2027-01-01T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFWELCOME"
+    },
+    {
+      "id": 3988385,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Extra 18% off on Selected Brands",
+      "description": "Member exclusive: 18% off on SKIN1004, Beauty of Joseon, ANUA, iUNIK, Mary&May, Purito, Hince, centenlian 24 | 14% off on rest brands on 59€+",
+      "start": "2026-07-06T03:17:00.000Z",
+      "end": "2027-01-01T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFFJUL22B"
+    },
+    {
+      "id": 4205979,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Offre Membres : -18 % sur les Soins Cheveux, Mains, Bain & Corps dès 65 €",
+      "description": "Members only: 18% off on hair & hand care items, bath & body care items on EUR65+, rest 12% off on no mov;",
+      "start": "2026-12-11T09:19:00.000Z",
+      "end": "2027-01-31T15:15:00.000Z",
+      "regions": "all",
+      "code": "AFFCARE18"
     },
     {
       "id": 4129879,
@@ -1220,17 +1362,6 @@
       "code": "AFFJUL22B"
     },
     {
-      "id": 4197640,
-      "advertiserId": 35221,
-      "type": "voucher",
-      "title": "Stumptown 15% off Holiday sale",
-      "description": "Stumptown 15% off sale on orders above $75",
-      "start": "2026-12-08T05:01:00.000Z",
-      "end": "2026-12-15T04:59:00.000Z",
-      "regions": "all",
-      "code": "HOLIDAY15"
-    },
-    {
       "id": 3656342,
       "advertiserId": 35221,
       "type": "promotion",
@@ -1261,6 +1392,17 @@
       "end": "2027-12-31T22:59:00.000Z",
       "regions": "all",
       "code": "SAVE30"
+    },
+    {
+      "id": 4197678,
+      "advertiserId": 35273,
+      "type": "voucher",
+      "title": "Intelligentsia Coffee Holiday Offer: 20% off",
+      "description": "20% off single origins and seasonal blends, Dec 15th - Dec 18th",
+      "start": "2026-12-15T05:01:00.000Z",
+      "end": "2026-12-19T04:59:00.000Z",
+      "regions": "all",
+      "code": "Holiday26"
     },
     {
       "id": 4192042,
