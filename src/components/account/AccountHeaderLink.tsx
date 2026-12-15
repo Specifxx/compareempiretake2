@@ -27,3 +27,23 @@ export function AccountHeaderLink() {
     </Link>
   );
 }
+
+/** "Premium" in the header for everyone who is not a member yet (owner, 2026-12-15: "make the premium button more visible … like Rift
+ * Compare and Dex Compare"): the gold pill the card sites use, the star alone where the row is tight (`word`). Plain link, no pop-up. */
+export function PremiumHeaderLink({ className = "", word = "" }: { className?: string; word?: string }) {
+  const v = usePremium();
+  if (v.status === "member") return null;
+  return (
+    <Link
+      prefetch={false}
+      href="/premium"
+      aria-label="Premium"
+      title="See Premium"
+      data-premium-link
+      className={`inline-flex h-9 min-w-9 shrink-0 items-center justify-center gap-1 rounded-full bg-gradient-to-r from-[#fcd34d] to-[#f59e0b] px-2.5 text-sm font-bold text-[#3b2400] shadow-sm transition-opacity hover:opacity-90 sm:px-3.5 ${className}`}
+    >
+      <span aria-hidden>★</span>
+      <span className={word}>Premium</span>
+    </Link>
+  );
+}
