@@ -1,12 +1,12 @@
 {
- "scrapedAt": "2026-12-14T09:00:07.384Z",
+ "scrapedAt": "2026-12-15T15:01:04.632Z",
  "offers": [
   {
    "retailer": "us-abt",
    "sku": "248150",
    "title": "Dyson R1 Nurovi Dry Robot Vacuum in Silver/Vinca - 664870-01",
    "url": "https://www.abt.com/Dyson-R1-Nurovi-Dry-Robot-Vacuum-in-Silver-Vinca-66487001/p/248150.html",
-   "price": 449.99,
+   "price": 449,
    "image": "https://content.abt.com/image.php/566d52281e144c0205157c9e085db161?image=/images/products/BDP_Images/dyson-nurovi-vacuum-664870-01.jpg&ck=2&width=165&height=150&canvas",
    "inStock": true,
    "brand": "Dyson",
@@ -113,6 +113,17 @@
   },
   {
    "retailer": "us-abt",
+   "sku": "223168",
+   "title": "iRobot Roomba Plus 505 Combo Robot + AutoWash Dock - N185020",
+   "url": "https://www.abt.com/iRobot-Roomba-Plus-505-Combo-Robot-AutoWash-Dock-N185020/p/223168.html",
+   "price": 849.99,
+   "image": "https://content.abt.com/image.php/29ffddaba70046f79bb9c834243a08e5?image=/images/products/BDP_Images/irobot-robotic-vacuum-N185020.jpg&ck=2&width=165&height=150&canvas",
+   "inStock": true,
+   "brand": "iRobot",
+   "mpn": "N185020"
+  },
+  {
+   "retailer": "us-abt",
    "sku": "248823",
    "title": "iRobot Roomba Plus 505 Combo Robot Vacuum with AutoWash Dock in White - N185220",
    "url": "https://www.abt.com/iRobot-Roomba-Plus-505-Combo-Robot-Vacuum-with-AutoWash-Dock-in-White-N185220/p/248823.html",
@@ -151,7 +162,7 @@
    "url": "https://www.abt.com/Roborock-Q10-Series-Robot-Vacuum-and-Mop-with-Auto-Empty-Dock-in-White-Q10VFPLUS/p/248671.html",
    "price": 399,
    "image": "https://content.abt.com/image.php/f32617aa1a69646a638edacab27ad109?image=/images/products/BDP_Images/roborock-vacuum-Q10VFPLUS.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": false,
+   "inStock": true,
    "brand": "Roborock",
    "mpn": "Q10VFPLUS"
   },

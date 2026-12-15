@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T08:39:11.265Z",
+ "scrapedAt": "2026-12-15T14:41:56.698Z",
  "offers": [
   {
    "retailer": "alternativebrewing",
@@ -819,7 +819,7 @@
    "url": "https://www.alternativebrewing.com.au/products/breville-barista-express-coffee-machine?variant=46445832601799",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/breville_barista_express_coffee_machine_black_truffle.jpg?v=1776994900",
-   "inStock": false,
+   "inStock": true,
    "brand": "Breville",
    "mpn": "BES870BTR4IAN1"
   },
@@ -1410,8 +1410,7 @@
    "sku": "ecm-classika",
    "title": "ECM Classika PID Coffee Machine",
    "url": "https://www.alternativebrewing.com.au/products/ecm-classika-pid-coffee-machine",
-   "price": 2699,
-   "wasPrice": 3099.9,
+   "price": 3099.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/products/ECM-Classika-PID-Coffee-Machine.jpg?v=1666063571",
    "inStock": true,
    "brand": "ECM Coffee Machines"
@@ -2025,7 +2024,7 @@
    "price": 999,
    "wasPrice": 1099.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Gaggia-Classic-Pro-E24-Espresso-Machine-Orange.jpg?v=1772414072",
-   "inStock": false,
+   "inStock": true,
    "brand": "Gaggia",
    "mpn": "E24-I9481/LBSTR"
   },
@@ -2901,7 +2900,7 @@
    "url": "https://www.alternativebrewing.com.au/products/moccamaster-select?variant=46722089451719",
    "price": 549.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Moccamaster-Select-Coffee-Maker-Dutch-Coco.jpg?v=1783045953",
-   "inStock": false,
+   "inStock": true,
    "brand": "Moccamaster"
   },
   {
@@ -3782,9 +3781,10 @@
    "sku": "RatioSix–White",
    "title": "Ratio Six Coffee Maker White",
    "url": "https://www.alternativebrewing.com.au/products/ratio-six-coffee-maker",
-   "price": 549,
+   "price": 299,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/products/Ratio-Automatic-Coffee-Brewer-White.jpg?v=1645584622",
-   "inStock": false,
+   "inStock": true,
    "brand": "Ratio Six"
   },
   {
@@ -4117,7 +4117,7 @@
    "url": "https://www.alternativebrewing.com.au/products/varia-orbi-coffee-maker?variant=46978735046855",
    "price": 799.9,
    "image": "https://cdn.shopify.com/s/files/1/0542/1344/3783/files/Varia-Orbi-Pro-Coffee-Maker-Silver.jpg?v=1789011226",
-   "inStock": true,
+   "inStock": false,
    "brand": "Varia"
   },
   {

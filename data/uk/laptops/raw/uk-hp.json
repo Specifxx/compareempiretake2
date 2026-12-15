@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:19:15.939Z",
+ "scrapedAt": "2026-12-15T15:20:19.739Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -646,7 +646,7 @@
    "price": 2435.99,
    "wasPrice": 2927.72,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/l/a/lampas_16_elitebook_8_g2i_glaciersilver_wlan_nonrj45_fpr_catalog_front_6477884_1__cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1434,7 +1434,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 15\" Gaming Laptop, Intel Core i5, 16GB, 1TB, NVIDIA GeForce RTX 5050 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-15-inch-gaming-laptop-pc-15-ga0001na-d2ya6ea-abu",
-   "price": 1499,
+   "price": 1649,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/x/hx_omen_15_70w_iridblack_nonir_ips_4zone_win11_coreset_set_front_7044407_cus_1.jpg?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1505,7 +1505,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN 15\" Gaming Laptop, Intel Core i9, 24GB, 1TB, NVIDIA GeForce RTX 5070 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-15-inch-gaming-laptop-pc-15-ga0407na-e41t7ea-abu",
-   "price": 1799,
+   "price": 1999,
    "wasPrice": 2399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/8/78e40fdf-0c9a-4631-b520-d0056642b2dd.png?store=gb-en&image-type=small_image",
    "inStock": false
@@ -1544,7 +1544,7 @@
    "price": 2799,
    "wasPrice": 3799.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/4/f/4fec377c-fb6f-4650-959a-55934682ce5f.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1625,7 +1625,7 @@
    "brand": "HP",
    "title": "HP HyperX OMEN MAX 16\" Gaming Laptop, Intel Core Ultra 7, 32GB, 1TB, NVIDIA GeForce RTX 5080, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ah1402na-e41t9ea-abu",
-   "price": 3249,
+   "price": 2299,
    "wasPrice": 3700,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/d/ad2f6d07-d8ae-4539-bf43-bdd9d0de75d1.png?store=gb-en&image-type=small_image",
    "inStock": false
@@ -1827,7 +1827,7 @@
    "brand": "HP",
    "title": "HP OMEN Transcend 14\" Gaming Laptop, Intel Core Ultra 7, 32GB, 1TB, NVIDIA GeForce RTX 5060 8GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-transcend-laptop-14-fb1403na-e41u5ea-abu",
-   "price": 1799,
+   "price": 2299,
    "wasPrice": 2699.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/4/24c1_omen_voco_14_shadow-black_nt_ir-cam_nonfpr_4-zone_sot_core-set_front_4164337_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1850,7 +1850,7 @@
    "brand": "HP",
    "title": "HP OMEN Transcend 14\" Gaming Laptop, Intel Core Ultra 9, 32GB, 2TB, NVIDIA GeForce RTX 5070 8GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-transcend-laptop-14-fb1405na-e41u7ea-abu",
-   "price": 2799,
+   "price": 2899,
    "wasPrice": 3499.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/4/24c1_omen_voco_14_shadow-black_nt_ir-cam_nonfpr_4-zone_sot_core-set_front_4164337_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1874,7 +1874,7 @@
    "brand": "HP",
    "title": "HP OMEN Transcend 14\" Gaming Laptop, Intel Core Ultra 9, 64GB, 2TB, NVIDIA GeForce RTX 5070 8GB, OLED Display, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/omen-transcend-laptop-14-fb1407na-e41sqea-abu",
-   "price": 2999,
+   "price": 3399,
    "wasPrice": 4000,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/4/24c1_omen_voco_14_shadow-black_nt_ir-cam_nonfpr_4-zone_sot_core-set_front_4164337_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1900,7 +1900,7 @@
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-16-bu0007nax-dq8k3ea-abu",
    "price": 1099,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-16-inch-laptop-pc-bantiea-glacier-silver-front_1__cus.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1960,6 +1960,18 @@
    "price": 699,
    "wasPrice": 1099,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-17.3-inch-laptop-next-gen-ai-pc-costaa-glacier-silver-front_cus.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DQ8P4EA#ABU",
+   "mpn": "DQ8P4EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 3 17\" Next Gen AI Laptop, AMD Ryzen AI 7, 16GB, 512GB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-next-gen-ai-17-dm0001nax-dq8p4ea-abu",
+   "price": 899,
+   "wasPrice": 1099,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-3-17.3-inch-laptop-next-gen-ai-pc-costaa-glacier-silver-front_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
   {
@@ -2104,7 +2116,7 @@
    "price": 679,
    "wasPrice": 880,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/u/kudle_omnibook_14_cs_peonypink_tnt_bl_win11_catalog_front_8110609_cus_4.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2867,7 +2879,7 @@
    "price": 1223.99,
    "wasPrice": 1317,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-probook-4-g1a-14-naturalsilver-frontopen_cus_6.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2915,7 +2927,7 @@
    "price": 1807.97,
    "wasPrice": 2163.58,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_probook_4_14_inch_g1i_rainbowcake14_front_cus_1_10.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -3366,7 +3378,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, AMD Ryzen 7, 16GB, 1TB, NVIDIA GeForce RTX 3050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fb3010na-c53n1ea-abu",
-   "price": 1169,
+   "price": 1199,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/8/b8a7e1a0-c060-4aa7-99b4-e0be05de5698.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -3412,8 +3424,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, AMD Ryzen 7, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fb3007na-c0se9ea-abu",
-   "price": 1049,
-   "wasPrice": 1200,
+   "price": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/8/b8a7e1a0-c060-4aa7-99b4-e0be05de5698.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -3460,7 +3471,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 3050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2401na-e41ssea-abu",
-   "price": 1199,
+   "price": 1299,
    "wasPrice": 1300,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3484,7 +3495,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2300na-c17whea-abu",
-   "price": 1149,
+   "price": 1229,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/3/3/33e7f06e-6362-4fe3-a55a-ecec129010b5.jpg?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -3495,8 +3506,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i5, 16GB, 512GB, NVIDIA GeForce RTX 4050 6GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2402na-e41stea-abu",
-   "price": 1259,
-   "wasPrice": 1299,
+   "price": 1339,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -3507,7 +3517,7 @@
    "brand": "HP",
    "title": "HP Victus 15\" Gaming Laptop, Intel Core i7, 16GB, 512GB, NVIDIA GeForce RTX 5050 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/laptops/victus-gaming-laptop-15-fa2403na-e41svea-abu",
-   "price": 1499,
+   "price": 1599,
    "wasPrice": 1600,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/5/b5d15096-c009-4696-89f5-45702047b24b.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -3617,7 +3627,7 @@
    "price": 2747.99,
    "wasPrice": 3623.36,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_zbook_lampas_14_g2a_wlan_fpr_nonrj45_nonai_meteorsilver_pdm_catalog_front_6644102_cus_3.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -3749,7 +3759,7 @@
    "price": 2903.99,
    "wasPrice": 3930.7,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/9/e/9e8739f8-ece5-4320-a79e-47d29f942325.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -3952,7 +3962,7 @@
    "price": 5531.99,
    "wasPrice": 6193.43,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-zbook-fury-g1i-18-inch-mobile-workstation-gemtree18-frontopen_1__cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -4056,7 +4066,7 @@
    "price": 5639.99,
    "wasPrice": 5845.44,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/s/u/sundae_zbook_ultra_16_nb_eclipsegray_t_oled_fps_wlan_aec_coreset_front_7793123_cus_2.jpg?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -4128,7 +4138,7 @@
    "price": 3611.99,
    "wasPrice": 4493.71,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/4/74bb923f-c9f7-4617-bfe8-dddb95c96ee0.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",

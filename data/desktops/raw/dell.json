@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-13T08:05:10.192Z",
+ "scrapedAt": "2026-12-15T14:45:08.636Z",
  "offers": [
   {
    "retailer": "dell",
@@ -96,6 +96,17 @@
    "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellcreatoreditiondesktopdm1273",
    "price": 11160.51,
    "image": "https://i.dell.com/assetlink/img/global/micro-desktop-dm1273-black-gallery-1-dl12wbaz-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1587&qlt=100,0&resMode=sharp2&size=1587,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "dell",
+   "sku": "precision7960tower",
+   "brand": "Dell",
+   "title": "Dell Precision 7960 Tower Workstation",
+   "url": "https://www.dell.com/en-au/shop/workstation/spd/precision7960tower",
+   "price": 10488.5,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/precision-t7690/media-gallery/tower/desktop-precision-7960-t-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=595&qlt=100,0&resMode=sharp2&size=595,804",
    "inStock": true,
    "fromPrice": true
   },

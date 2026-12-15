@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:05:58.196Z",
+ "scrapedAt": "2026-12-15T15:07:10.781Z",
  "offers": [
   {
    "retailer": "us-skullcandy",
@@ -91,7 +91,7 @@
    "url": "https://www.skullcandy.com/products/crusher-540-active?variant=44402118524985",
    "price": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusher-active_concrete.png?v=1768499616",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6EVW-T993"
   },
@@ -185,7 +185,7 @@
    "price": 119.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26B_Crusher_720_True_Black_S6CEW-T740_Web_Buy_Boxes_1.png?v=1782329625",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6CEW-T740"
   },
@@ -221,7 +221,7 @@
    "price": 149.99,
    "wasPrice": 239.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/CrusherANC2_Drab_1.png?v=1768502305",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S6CAW-T020"
   },
@@ -327,6 +327,18 @@
    "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S6EVW-S951"
+  },
+  {
+   "retailer": "us-skullcandy",
+   "sku": "45242474037305",
+   "title": "Crusher® Evo Chill Grey",
+   "url": "https://www.skullcandy.com/products/crusher-evo-sensory-bass-headphones-with-personal-sound?variant=45242474037305",
+   "price": 99.99,
+   "wasPrice": 209.99,
+   "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/CrusherEvoChillGreyBuyBox1.png?v=1768942094",
+   "inStock": true,
+   "brand": "Skullcandy",
+   "mpn": "S6EVW-N744"
   },
   {
    "retailer": "us-skullcandy",
@@ -763,7 +775,7 @@
    "price": 59.99,
    "wasPrice": 99.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_iconANC-black.png?v=1768951066",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S5IOW-S740"
   },

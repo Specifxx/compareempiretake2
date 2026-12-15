@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:06:15.721Z",
+ "scrapedAt": "2026-12-15T15:07:28.427Z",
  "offers": [
   {
    "retailer": "us-samsung",
@@ -10,7 +10,7 @@
    "url": "https://www.samsung.com/us/monitors/curved/24-inch-essential-monitor-s3-s36gd-fhd-sku-ls24d368ganxza",
    "price": 139.99,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls24d368ganxza/gallery/us-curved-ls24d368ganxza----inch-essential-monitor-s--s--gd-black-552141848",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "us-samsung",
@@ -219,7 +219,7 @@
    "url": "https://www.samsung.com/us/monitors/high-resolution/27-s80pb-series-sku-ls27b804pxnxgo",
    "price": 569.99,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls27b804pxnxgo/gallery/us-s80pb-s8-27-ls27b804pxnxgo-551574153",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-samsung",
@@ -234,6 +234,17 @@
   },
   {
    "retailer": "us-samsung",
+   "sku": "LS32HG802ESXZA",
+   "mpn": "LS32HG802ESXZA",
+   "brand": "Samsung",
+   "title": "Samsung 32 Inch Odyssey G8 G80HS 6K Gaming Monitor (2026) LS32HG802ESXZA",
+   "url": "https://www.samsung.com/us/monitors/gaming/32-inch-odyssey-g8-g80hs-6k-gaming-monitor-sku-ls32hg802esxza",
+   "price": 1599.99,
+   "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls32hg802esxza/gallery/us-odyssey-g8-g80hs-ls32hg802esxza-552548843",
+   "inStock": true
+  },
+  {
+   "retailer": "us-samsung",
    "sku": "LS32HG732SNXZA",
    "mpn": "LS32HG732SNXZA",
    "brand": "Samsung",
@@ -241,17 +252,6 @@
    "url": "https://www.samsung.com/us/monitors/gaming/32-inch-odyssey-oled-g7-g73sh-4k-gaming-monitor-sku-ls32hg732snxza",
    "price": 1099.99,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls32hg732snxza/gallery/us-odyssey-oled-g7-g73sh-ls32hg732snxza-552623805",
-   "inStock": true
-  },
-  {
-   "retailer": "us-samsung",
-   "sku": "LS32HG802SNXZA",
-   "mpn": "LS32HG802SNXZA",
-   "brand": "Samsung",
-   "title": "Samsung 32 Inch Odyssey OLED G8 G80SH 4K Gaming Monitor (2026) LS32HG802SNXZA",
-   "url": "https://www.samsung.com/us/monitors/gaming/32-inch-odyssey-oled-g8-g80sh-4k-gaming-monitor-sku-ls32hg802snxza",
-   "price": 1299.99,
-   "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls32hg802snxza/gallery/us-odyssey-oled-g8-g80sh-ls32hg802snxza-552787597",
    "inStock": true
   },
   {
@@ -351,7 +351,7 @@
    "url": "https://www.samsung.com/us/monitors/high-resolution/34-inch-viewfinity-s6-s65uc-sku-ls34c650uanxgo",
    "price": 649.99,
    "image": "https://images.samsung.com/is/image/samsung/p6pim/us/ls34c650uanxgo/gallery/us-high-resolution-ls34c650uanxgo-viewfinity-s--s--uc-ultra-wqhd-usb-c-monitor-black-551934786",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-samsung",

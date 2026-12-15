@@ -1,16 +1,27 @@
 {
- "scrapedAt": "2026-12-14T09:20:51.695Z",
+ "scrapedAt": "2026-12-15T15:21:49.264Z",
  "offers": [
   {
    "retailer": "uk-insidetech",
    "sku": "GRASR-R9700CT32G",
    "title": "ASRock AMD Radeon AI PRO R9700 Creator RDNA 4 32GB Professional Graphics Card",
    "url": "https://inside-tech.co.uk/pc-graphics-cards/asrock-amd-radeon-ai-pro-r9700-creator-rdna-4-32gb-professional-graphics-card-4096-streams-single-fan-4x-displayport/",
-   "price": 1830.27,
+   "price": 1960.3,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2026/12/Radeon20AI20PRO20R970020Creator2032GB28L129.png",
    "inStock": true,
    "brand": "Asrock",
    "mpn": "GRASR-R9700CT32G"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "GRGIG-RAI9700TOP",
+   "title": "Gigabyte AMD Radeon AI PRO R9700 AI TOP RDNA 4 32GB Professional Graphics Card",
+   "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-amd-radeon-ai-pro-r9700-ai-top-rdna-4-32gb-professional-graphics-card-4096-streams-single-fan-3x-displayports-1x-hdmi-port/",
+   "price": 2101.95,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/12/grgig-rai9700top.jpg",
+   "inStock": true,
+   "brand": "Gigabyte",
+   "mpn": "GRGIG-RAI9700TOP"
   },
   {
    "retailer": "uk-insidetech",
@@ -22,17 +33,6 @@
    "inStock": true,
    "brand": "Gigabyte",
    "mpn": "GRGIG-R76GOC"
-  },
-  {
-   "retailer": "uk-insidetech",
-   "sku": "GRGIG-R906XGOI16",
-   "title": "Gigabyte AMD Radeon RX 9060 XT GAMING ICE OC 16GB GDDR6 Graphics Card",
-   "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-amd-radeon-rx-9060-xt-gaming-ice-oc-16gb-gddr6-graphics-card-2048-streams-3320-mhz-boost-clock-triple-fan-rgb-2x-displayports-1x-hdmi-port/",
-   "price": 1202.49,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/grgig-r906xgoi16-lg.jpg",
-   "inStock": true,
-   "brand": "Gigabyte",
-   "mpn": "GRGIG-R906XGOI16"
   },
   {
    "retailer": "uk-insidetech",
@@ -91,17 +91,6 @@
   },
   {
    "retailer": "uk-insidetech",
-   "sku": "GRGIG-GVN506TW16",
-   "title": "Gigabyte NVIDIA GeForce RTX 5060 Ti WINDFORCE MAX OC 16GB GDDR7 Graphics Card",
-   "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-max-oc-16gb-gddr7-graphics-card-4608-cuda-cores-2587-mhz-core-clock-dual-fan-3x-displayports-1x-hdmi-port/",
-   "price": 856.46,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/12/grgig-gvn506tw16-lg.jpg",
-   "inStock": true,
-   "brand": "Gigabyte",
-   "mpn": "GRGIG-GVN506TW16"
-  },
-  {
-   "retailer": "uk-insidetech",
    "sku": "GRGIG-GVN506TWF2",
    "title": "Gigabyte NVIDIA GeForce RTX 5060 Ti WINDFORCE OC 16GB GDDR7 Graphics Card",
    "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-nvidia-geforce-rtx-5060-ti-windforce-oc-16gb-gddr7-graphics-card-4608-cuda-cores-2587-mhz-core-clock-dual-fan-3x-displayports-1x-hdmi-port/",
@@ -110,6 +99,28 @@
    "inStock": true,
    "brand": "Gigabyte",
    "mpn": "GRGIG-GVN506TWF2"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "GRGIG-N5080IFWD",
+   "title": "Gigabyte NVIDIA GeForce RTX 5080 AORUS INFINITY WOOD 16GB GDDR7 Graphics Card",
+   "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-nvidia-geforce-rtx-5080-aorus-infinity-wood-16gb-gddr7-graphics-card-10752-cuda-cores-2805-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port/",
+   "price": 2083.08,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/12/grgig-n5080ifwd.jpg",
+   "inStock": true,
+   "brand": "Gigabyte",
+   "mpn": "GRGIG-N5080IFWD"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "GRGIG-N5080AM",
+   "title": "Gigabyte NVIDIA GeForce RTX 5080 AORUS MASTER 16GB GDDR7 Graphics Card",
+   "url": "https://inside-tech.co.uk/pc-graphics-cards/gigabyte-nvidia-geforce-rtx-5080-aorus-master-16gb-gddr7-graphics-card-10752-cuda-cores-2805-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port/",
+   "price": 1927.84,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/grgig-n5080am-lg.jpg",
+   "inStock": true,
+   "brand": "Gigabyte",
+   "mpn": "GRGIG-N5080AM"
   },
   {
    "retailer": "uk-insidetech",
@@ -171,7 +182,7 @@
    "sku": "217689",
    "title": "NVIDIA RTX 5060 8GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/nvidia-rtx-5060-8gb/",
-   "price": 499,
+   "price": 554,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia"
@@ -181,7 +192,7 @@
    "sku": "215432",
    "title": "NVIDIA RTX 5060 TI 16GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/nvidia-rtx-5060-ti-16gb/",
-   "price": 756,
+   "price": 820,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia"
@@ -191,7 +202,7 @@
    "sku": "9770",
    "title": "NVIDIA RTX 5060TI 8GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/nvidia-rtx-4060ti-8gb/",
-   "price": 554,
+   "price": 612,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia"
@@ -291,7 +302,7 @@
    "sku": "218484",
    "title": "White – NVIDIA RTX 5060 8GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/configuration-gpu/white-nvidia-rtx-5060-8gb/",
-   "price": 499,
+   "price": 594,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia (White)"
@@ -301,7 +312,7 @@
    "sku": "217911",
    "title": "White – NVIDIA RTX 5060 Ti 16GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/white-nvidia-rtx-5060-ti-16gb/",
-   "price": 783,
+   "price": 860,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia (White)"
@@ -311,7 +322,7 @@
    "sku": "217925",
    "title": "White – NVIDIA RTX 5060 Ti 8GB",
    "url": "https://inside-tech.co.uk/components/graphics-cards/configuration-gpu/white-nvidia-rtx-5060-ti-8gb/",
-   "price": 569,
+   "price": 652,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/09/Nvidia.png",
    "inStock": true,
    "brand": "Nvidia (White)"

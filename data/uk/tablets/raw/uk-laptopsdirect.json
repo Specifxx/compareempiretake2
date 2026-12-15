@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:23:41.681Z",
+ "scrapedAt": "2026-12-15T15:27:07.479Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -9,7 +9,7 @@
    "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-blue-128gb-wi-fi-tablet-md4a4kn-a/version.asp",
    "price": 409.97,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4A4KNA_1_Classic.jpg?v=5",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -17,8 +17,7 @@
    "mpn": "MD4H4KN/A",
    "title": "Apple iPad 2025 11\" Blue 256GB Wi-Fi Tablet",
    "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-blue-256gb-wi-fi-tablet-md4h4kn-a/version.asp",
-   "price": 499.97,
-   "wasPrice": 529,
+   "price": 514.97,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4A4KNA_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -28,7 +27,7 @@
    "mpn": "MD3Y4KN/A",
    "title": "Apple iPad 2025 11\" Silver 128GB Wi-Fi Tablet",
    "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-silver-128gb-wi-fi-tablet-md3y4kn-a/version.asp",
-   "price": 391.97,
+   "price": 409.97,
    "wasPrice": 508,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4G4KNA_1_Classic.jpg?v=9",
    "inStock": true
@@ -42,16 +41,6 @@
    "price": 499.97,
    "wasPrice": 529,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4G4KNA_1_Classic.jpg?v=9",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1996689",
-   "mpn": "MD4D4KN/A",
-   "title": "Apple iPad 2025 11\" Yellow 128GB Wi-Fi Tablet",
-   "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-yellow-128gb-wi-fi-tablet-md4d4kn-a/version.asp",
-   "price": 409.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/MD4D4KNA_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -164,7 +153,6 @@
    "title": "Samsung Galaxy Tab A11 8.7\" Grey 128GB 4G Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-a11-8.7-grey-128gb-4g-tablet-sm-x135fzaeeub/version.asp",
    "price": 199,
-   "wasPrice": 269.96,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X130NZAAEUB_1_Classic.png?v=5",
    "inStock": true
   },
@@ -185,7 +173,6 @@
    "title": "Samsung Galaxy Tab A11 8.7\" Grey 64GB 4G Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-a11-8.7-grey-64gb-4g-tablet-sm-x135fzaaeub/version.asp",
    "price": 199,
-   "wasPrice": 289,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X130NZAAEUB_1_Classic.png?v=5",
    "inStock": true
   },
@@ -196,7 +183,6 @@
    "title": "Samsung Galaxy Tab A11 8.7\" Grey 64GB Wi-Fi Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-a11-8.7-grey-64gb-wi-fi-tablet-sm-x130nzaaeub/version.asp",
    "price": 129,
-   "wasPrice": 169,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X130NZAAEUB_1_Classic.png?v=5",
    "inStock": true
   },
@@ -244,17 +230,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1793499",
-   "mpn": "SM-T636BZKEEEA",
-   "title": "Samsung Galaxy Tab Active4 Pro 10.1\" Black 128GB Wi-Fi & Cellular Tablet",
-   "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-active4-pro-10.1-black-128gb-5g-tablet-sm-t636bzkeeea/version.asp",
-   "price": 625.16,
-   "wasPrice": 749,
-   "image": "https://www.laptopsdirect.co.uk/Images/SM-T636BZKEEEA_1_Classic.jpg?v=29",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "1896084",
    "mpn": "SM-X306BZGAEEA",
    "title": "Samsung Galaxy Tab Active5 Enterprise Edition 8\" Black/Green 128GB Wi-Fi & Cellular Tablet",
@@ -273,6 +248,16 @@
    "price": 699,
    "wasPrice": 769,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X356BZGEEEB_1_Classic.png?v=24",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2002224",
+   "mpn": "SM-X526BZAREUB",
+   "title": "Samsung Galaxy Tab S10 FE 5G 10.9\" Grey 128GB 5G Tablet",
+   "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-s10-fe-10.9-grey-128-5g-tablet-sm-x526bzareub/version.asp",
+   "price": 639.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/A1SM-X626BZAREUB_1_Classic.jpg?v=9",
    "inStock": true
   },
   {

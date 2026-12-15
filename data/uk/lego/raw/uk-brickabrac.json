@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:11:52.784Z",
+ "scrapedAt": "2026-12-15T15:13:14.364Z",
  "offers": [
   {
    "retailer": "uk-brickabrac",
@@ -3163,7 +3163,7 @@
    "price": 32.99,
    "wasPrice": 69.99,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/42664_boxprod_v39_en-gb.jpg?v=1764003688",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "42664"
   },
@@ -4775,7 +4775,7 @@
    "url": "https://www.brickabrac.co.uk/products/lego-playstation-72306-playstation",
    "price": 139.99,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/72306_1_box.png?v=1794404477",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "72306"
   },
@@ -4961,7 +4961,8 @@
    "sku": "40746",
    "title": "LEGO Seasonal 40746 Santa's Delivery Truck",
    "url": "https://www.brickabrac.co.uk/products/lego-seasonal-40746-santas-delivery-truck",
-   "price": 17,
+   "price": 12.99,
+   "wasPrice": 17,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/40746_Box1_v39_png.jpg?v=1787322131",
    "inStock": true,
    "brand": "LEGO",
@@ -4972,7 +4973,8 @@
    "sku": "40809",
    "title": "LEGO Seasonal 40809 Festive Gingerbread House",
    "url": "https://www.brickabrac.co.uk/products/lego-seasonal-40809-festive-gingerbread-house",
-   "price": 34.99,
+   "price": 26.99,
+   "wasPrice": 34.99,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/40809_boxprod_v39_en-gb.png?v=1791310488",
    "inStock": true,
    "brand": "LEGO",
@@ -5415,7 +5417,8 @@
    "sku": "40806",
    "title": "LEGO Star Wars 40806 Gingerbread AT-AT Walker",
    "url": "https://www.brickabrac.co.uk/products/lego-star-wars-40806-gingerbread-at-at-walker",
-   "price": 54.99,
+   "price": 41.99,
+   "wasPrice": 54.99,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/40806_Box1_v39.png?v=1791314065",
    "inStock": true,
    "brand": "LEGO",
@@ -5964,7 +5967,7 @@
    "url": "https://www.brickabrac.co.uk/products/lego-super-heroes-30653-batman-1992-polybag",
    "price": 3.49,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/files/PhotoRoom-20230531_112338.png?v=1742159832",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "30653"
   },
@@ -5986,7 +5989,7 @@
    "url": "https://www.brickabrac.co.uk/products/lego-super-mario-30389-fuzzy-mushroom-platform-polybag",
    "price": 3.49,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/products/30389_alt1.jpg?v=1742160150",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "30389"
   },
@@ -6366,7 +6369,7 @@
    "url": "https://www.brickabrac.co.uk/products/lego-the-batman-30455-batmobile-polybag",
    "price": 3.49,
    "image": "https://cdn.shopify.com/s/files/1/0209/2978/products/30455-1.jpg?v=1729064465",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "30455"
   },

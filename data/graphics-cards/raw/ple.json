@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T08:47:01.890Z",
+ "scrapedAt": "2026-12-15T14:49:58.599Z",
  "offers": [
   {
    "retailer": "ple",
@@ -104,7 +104,7 @@
    "price": 1299,
    "wasPrice": 1399,
    "image": "https://plecom.imgix.net/iil-427714-674806.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -220,17 +220,6 @@
    "price": 1649,
    "image": "https://plecom.imgix.net/iil-434519-676588.jpg?w=600&h=600",
    "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "672349",
-   "title": "ASUS GeForce RTX 5070 Ti TUF Gaming 16GB GDDR7",
-   "brand": "ASUS",
-   "mpn": "TUF-RTX5070TI-16G-GAMING",
-   "url": "https://www.ple.com.au/products/672349/asus-geforce-rtx-5070-ti-tuf-gaming-16gb-gddr7",
-   "price": 2449,
-   "image": "https://plecom.imgix.net/iil-418380-672349.jpg?w=600&h=600",
-   "inStock": true
   },
   {
    "retailer": "ple",
@@ -480,7 +469,7 @@
    "url": "https://www.ple.com.au/products/675235/gigabyte-geforce-rtx-5060-ti-eagle-oc-ice-8gb-gddr7-white-",
    "price": 1019,
    "image": "https://plecom.imgix.net/iil-427624-675235.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -491,7 +480,7 @@
    "url": "https://www.ple.com.au/products/678237/gigabyte-geforce-rtx-5060-ti-windforce-max-oc-8gb-gddr7",
    "price": 979,
    "image": "https://plecom.imgix.net/iil-442963-678237.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -572,7 +561,18 @@
    "url": "https://www.ple.com.au/products/672373/gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7",
    "price": 2299,
    "image": "https://plecom.imgix.net/iil-418435-672373.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "672386",
+   "title": "Gigabyte GeForce RTX 5070 Ti Windforce OC SFF 16GB GDDR7",
+   "brand": "Gigabyte",
+   "mpn": "GV-N507TWF3OC-16GD",
+   "url": "https://www.ple.com.au/products/672386/gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16gb-gddr7",
+   "price": 2439,
+   "image": "https://plecom.imgix.net/iil-418427-672386.jpg?w=600&h=600",
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -583,7 +583,7 @@
    "url": "https://www.ple.com.au/products/672387/gigabyte-geforce-rtx-5070-windforce-oc-sff-12gb-gddr7",
    "price": 1719,
    "image": "https://plecom.imgix.net/iil-418426-672387.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -594,7 +594,7 @@
    "url": "https://www.ple.com.au/products/686207/gigabyte-geforce-rtx-5080-aorus-infinity-16gb-gddr7",
    "price": 3999,
    "image": "https://plecom.imgix.net/iil-475428-686207.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -667,6 +667,18 @@
   },
   {
    "retailer": "ple",
+   "sku": "672363",
+   "title": "Gigabyte GeForce RTX 5090 AORUS MASTER ICE 32GB GDDR7 (White)",
+   "brand": "Gigabyte",
+   "mpn": "GV-N5090AORUSM ICE-32GD",
+   "url": "https://www.ple.com.au/products/672363/gigabyte-geforce-rtx-5090-aorus-master-ice-32gb-gddr7-white",
+   "price": 11999,
+   "wasPrice": 16999,
+   "image": "https://plecom.imgix.net/iil-416537-672363.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "680222",
    "title": "Gigabyte Radeon R9700 Ai Top 32GB GDDR6",
    "brand": "Gigabyte",
@@ -685,7 +697,7 @@
    "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
    "price": 949,
    "image": "https://plecom.imgix.net/iil-471506-685112.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -718,7 +730,7 @@
    "url": "https://www.ple.com.au/products/663144/msi-geforce-gt-1030-4gb-ddr4-aero-itx-oc",
    "price": 195,
    "image": "https://plecom.imgix.net/iil-360981-663144.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -974,7 +986,7 @@
    "price": 3499,
    "wasPrice": 4999,
    "image": "https://plecom.imgix.net/iil-462567-682958.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1056,6 +1068,17 @@
    "url": "https://www.ple.com.au/products/688803/palit-geforce-rtx-3060-infinity-2-oc-12gb-gddr6",
    "price": 689,
    "image": "https://plecom.imgix.net/iil-488339-688803.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "677002",
+   "title": "Palit GeForce RTX 5070 Infinity 3 12GB GDDR7",
+   "brand": "Palit",
+   "mpn": "NE75070019K9-GB2050S",
+   "url": "https://www.ple.com.au/products/677002/palit-geforce-rtx-5070-infinity-3-12gb-gddr7",
+   "price": 1459,
+   "image": "https://plecom.imgix.net/iil-436028-677002.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -1249,7 +1272,7 @@
    "price": 1699,
    "wasPrice": 1719,
    "image": "https://plecom.imgix.net/iil-441698-678053.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1413,23 +1436,12 @@
   },
   {
    "retailer": "ple",
-   "sku": "674980",
-   "title": "ZOTAC Gaming GeForce RTX 5060 Ti Twin Edge OC 16GB GDDR7",
-   "brand": "Zotac",
-   "mpn": "ZT-B50620H-10M",
-   "url": "https://www.ple.com.au/products/674980/zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-16gb-gddr7",
-   "price": 1399,
-   "image": "https://plecom.imgix.net/iil-428015-674980.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
    "sku": "674983",
    "title": "ZOTAC Gaming GeForce RTX 5060 Ti Twin Edge OC 8GB GDDR7",
    "brand": "Zotac",
    "mpn": "ZT-B50610H-10M",
    "url": "https://www.ple.com.au/products/674983/zotac-gaming-geforce-rtx-5060-ti-twin-edge-oc-8gb-gddr7",
-   "price": 829,
+   "price": 999,
    "image": "https://plecom.imgix.net/iil-428007-674983.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1451,7 +1463,7 @@
    "brand": "Zotac",
    "mpn": "ZT-B50600Q-10M",
    "url": "https://www.ple.com.au/products/685909/zotac-gaming-geforce-rtx-5060-twin-edge-oc-8gb-gddr7-white",
-   "price": 749,
+   "price": 889,
    "image": "https://plecom.imgix.net/iil-474586-685909.jpg?w=600&h=600",
    "inStock": true
   },

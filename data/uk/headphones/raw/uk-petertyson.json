@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:23:57.505Z",
+ "scrapedAt": "2026-12-15T15:25:20.880Z",
  "offers": [
   {
    "retailer": "uk-petertyson",
@@ -32,7 +32,7 @@
    "retailer": "uk-petertyson",
    "sku": "57262",
    "title": "Audeze LCD-2 Padauk Wired Open-back Headphones (Leather)",
-   "url": "https://petertyson.co.uk/audeze-lcd-2-padauk-leather",
+   "url": "https://petertyson.co.uk/audeze-lcd-2-padauk",
    "price": 995,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/c/lcd2padaukl_2026_1.webp",
    "inStock": true
@@ -184,7 +184,7 @@
    "url": "https://petertyson.co.uk/austrian-audio-the-composer",
    "price": 2199,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/c/o/composer_peter_tyson_main.webp",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-petertyson",
@@ -459,7 +459,7 @@
    "retailer": "uk-petertyson",
    "sku": "59085",
    "title": "FiiO FT15 Wired Planar Headphones",
-   "url": "https://petertyson.co.uk/fiio-ft15",
+   "url": "https://petertyson.co.uk/fiio-ft15-black",
    "price": 529,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/f/t/ft15black_peter_tyson_av_3.webp",
    "inStock": true
@@ -615,7 +615,7 @@
    "sku": "56638",
    "title": "Grado Classic Series GS1000 Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-classic-series-gs1000",
-   "price": 1069,
+   "price": 1015,
    "wasPrice": 1195,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/g/s/gs1000class_peter_tyson_3.webp",
    "inStock": false
@@ -625,17 +625,17 @@
    "sku": "56879",
    "title": "Grado Classic Series GS3000 Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-classic-series-gs3000",
-   "price": 1799,
+   "price": 1695,
    "wasPrice": 1995,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/g/s/gs3000class_peter_tyson_4.webp",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-petertyson",
    "sku": "56881",
    "title": "Grado Classic Series Hemp Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-classic-series-hemp",
-   "price": 449,
+   "price": 419,
    "wasPrice": 495,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/e/hempclassic_peter_tyson_1.webp",
    "inStock": true
@@ -645,7 +645,8 @@
    "sku": "56883",
    "title": "Grado Classic Series RS1 Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-classic-series-rs1",
-   "price": 749,
+   "price": 637,
+   "wasPrice": 749,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/r/s/rs1classic_peter_tyson_main.webp",
    "inStock": true
   },
@@ -654,7 +655,7 @@
    "sku": "56885",
    "title": "Grado Classic Series SR325 Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-classic-series-sr325",
-   "price": 329,
+   "price": 297,
    "wasPrice": 349,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/r/sr325classic_peter_tyson_main.webp",
    "inStock": true
@@ -684,7 +685,7 @@
    "sku": "37156",
    "title": "Grado GW100x Wireless Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-gw100x",
-   "price": 228,
+   "price": 209,
    "wasPrice": 249,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/g/r/grado_gw100x.1.webp",
    "inStock": true
@@ -713,8 +714,7 @@
    "sku": "55568",
    "title": "Grado Signature S550 Wired Open-back Headphones",
    "url": "https://petertyson.co.uk/grado-signature-s550",
-   "price": 989,
-   "wasPrice": 995,
+   "price": 995,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/5/s550_peter_tyson_3.webp",
    "inStock": false
   },
@@ -896,7 +896,7 @@
    "url": "https://petertyson.co.uk/hifiman-he1000-wifi",
    "price": 2609,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/e/he1000wifi_peter_tyson_av_main.webp",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-petertyson",
@@ -957,7 +957,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "56537",
-   "title": "JBL Endurance Zone In-ear Wireless Earbuds",
+   "title": "JBL Endurance Zone Wireless Earbuds",
    "url": "https://petertyson.co.uk/jbl-endurance-zone",
    "price": 99,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/j/b/jblendzonblu_peter_tyson_main.webp",
@@ -966,7 +966,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "57380",
-   "title": "JBL Live 680NC On-Ear Wireless ANC Headphones",
+   "title": "JBL Live 680NC Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/jbl-live-680nc",
    "price": 69,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/live680ncorg_peter_tyson_main_1.webp",
@@ -975,7 +975,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "56286",
-   "title": "JBL Live 780NC Over Ear Wireless ANC Headphones",
+   "title": "JBL Live 780NC Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/jbl-live-780nc",
    "price": 99,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/live780ncpur_peter_tyson_main.webp",
@@ -984,7 +984,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "56553",
-   "title": "JBL Live Beam 4 In-ear Wireless ANC Earbuds",
+   "title": "JBL Live Beam 4 Wireless Noise-cancelling Earbuds",
    "url": "https://petertyson.co.uk/jbl-live-beam-4",
    "price": 129,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/livebeam4grn_peter_tyson_main_1.webp",
@@ -993,7 +993,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54528",
-   "title": "JBL Live Flex 3 In-ear Wireless ANC Earbuds - Black",
+   "title": "JBL Live Flex 3 Wireless Noise-cancelling Earbuds - Black",
    "url": "https://petertyson.co.uk/jbl-live-flex-3-black",
    "price": 179,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/liveflex3blk_2026_1.webp",
@@ -1002,7 +1002,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54529",
-   "title": "JBL Live Flex 3 In-ear Wireless ANC Earbuds - Blue",
+   "title": "JBL Live Flex 3 Wireless Noise-cancelling Earbuds - Blue",
    "url": "https://petertyson.co.uk/jbl-live-flex-3-blue",
    "price": 179,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/liveflex3blu_2026_1.webp",
@@ -1011,7 +1011,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54530",
-   "title": "JBL Live Flex 3 In-ear Wireless ANC Earbuds - Purple",
+   "title": "JBL Live Flex 3 Wireless Noise-cancelling Earbuds - Purple",
    "url": "https://petertyson.co.uk/jbl-live-flex-3-purple",
    "price": 179,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/liveflex3pur_2026_1.webp",
@@ -1020,7 +1020,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54531",
-   "title": "JBL Live Flex 3 In-ear Wireless ANC Earbuds - Silver",
+   "title": "JBL Live Flex 3 Wireless Noise-cancelling Earbuds - Silver",
    "url": "https://petertyson.co.uk/jbl-live-flex-3-silver",
    "price": 179,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/i/liveflex3sil_2026_1.webp",
@@ -1029,7 +1029,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54907",
-   "title": "JBL Quantum 650 Over Ear Wireless Gaming Headset",
+   "title": "JBL Quantum 650 Wireless Gaming Headset",
    "url": "https://petertyson.co.uk/jbl-quantum-650",
    "price": 129,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/q/u/quantum650bk_2026_1.webp",
@@ -1038,7 +1038,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "53328",
-   "title": "JBL Quantum 910P Over-Ear Wireless ANC Gaming Headset for Playstation",
+   "title": "JBL Quantum 910P Wireless Noise-cancelling Gaming Headset for Playstation",
    "url": "https://petertyson.co.uk/jbl-quantum-910p-black",
    "price": 159,
    "wasPrice": 219,
@@ -1048,7 +1048,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54901",
-   "title": "JBL Quantum 950 Over Ear Wireless ANC Gaming Headset",
+   "title": "JBL Quantum 950 Wireless Noise-cancelling Gaming Headset",
    "url": "https://petertyson.co.uk/jbl-quantum-950",
    "price": 229,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/q/u/quantum950bk_2026_1.webp",
@@ -1057,7 +1057,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "56543",
-   "title": "JBL Soundgear Clips In-ear Wireless Earphones",
+   "title": "JBL Soundgear Clips Wireless Earphones",
    "url": "https://petertyson.co.uk/jbl-soundgear-clips",
    "price": 79,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/j/b/jblsgclipblk_peter_tyson_main.webp",
@@ -1066,7 +1066,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "47432",
-   "title": "JBL Tour Pro 3 True Adaptive Noise Cancelling Earbuds - Black",
+   "title": "JBL Tour Pro 3 Noise-cancelling Earbuds - Black",
    "url": "https://petertyson.co.uk/jbl-tour-pro-3-black",
    "price": 299,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/t/o/tourpro3blk_1_1.webp",
@@ -1075,7 +1075,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "47433",
-   "title": "JBL Tour Pro 3 True Adaptive Noise Cancelling Earbuds - Latte",
+   "title": "JBL Tour Pro 3 Noise-cancelling Earbuds - Latte",
    "url": "https://petertyson.co.uk/jbl-tour-pro-3-latte",
    "price": 299,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/t/o/tourpro3latt_1_1.webp",
@@ -1084,7 +1084,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54918",
-   "title": "JBL Tune 780NC Over Ear Wireless ANC Headphones",
+   "title": "JBL Tune 780NC Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/jbl-tune-780nc",
    "price": 49,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/t/u/tune780ncblk_2026_1.webp",
@@ -1093,7 +1093,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "36605",
-   "title": "KEF Mu7 Over-ear Wireless ANC Headphones - Charcoal",
+   "title": "KEF Mu7 Wireless Noise-cancelling Headphones - Charcoal",
    "url": "https://petertyson.co.uk/kef-mu7-charcoal",
    "price": 349,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/m/u/mu7_charcoal_1.webp",
@@ -1102,7 +1102,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "36606",
-   "title": "KEF Mu7 Over-ear Wireless ANC Headphones - Silver",
+   "title": "KEF Mu7 Wireless Noise-cancelling Headphones - Silver",
    "url": "https://petertyson.co.uk/kef-mu7-silver",
    "price": 349,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/m/u/mu7_grey_1.webp",
@@ -1111,7 +1111,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "54949",
-   "title": "km5 Hp1 On Ear Wireless Headphones",
+   "title": "km5 Hp1 Wireless Headphones",
    "url": "https://petertyson.co.uk/km5-hp1",
    "price": 179,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/p/hp1white_2026_1_1.webp",
@@ -1120,7 +1120,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "52577",
-   "title": "Loewe Leo Over-ear Wireless ANC Headphones - Moonlight Blue",
+   "title": "Loewe Leo Wireless Noise-cancelling Headphones - Moonlight Blue",
    "url": "https://petertyson.co.uk/loewe-leo-over-ear-anc-wireless-headphones-moonlight-blue",
    "price": 1499,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/e/leoblue_6_2025.webp",
@@ -1129,7 +1129,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "56858",
-   "title": "Marshall Milton On-ear Wireless ANC Headphones",
+   "title": "Marshall Milton Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/marshall-milton",
    "price": 149,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/m/i/miltonblack_peter_tyson_main.webp",
@@ -1137,18 +1137,17 @@
   },
   {
    "retailer": "uk-petertyson",
-   "sku": "56860",
-   "title": "Marshall Milton On-ear Wireless ANC Headphones - Brown",
-   "url": "https://petertyson.co.uk/marshall-milton-brown",
-   "price": 149,
-   "wasPrice": 179,
-   "image": "https://petertyson.co.uk/media/converted/catalog/product/placeholder/default/image_placeholder_1.webp",
+   "sku": "53293",
+   "title": "Noble AGIS II Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-agis-ii-in-ear-monitors-with-detachable-cable",
+   "price": 1599,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/a/g/agisii_2025_2_-_copy.webp",
    "inStock": true
   },
   {
    "retailer": "uk-petertyson",
    "sku": "57459",
-   "title": "Noble Artemis Over-Ear Wireless ANC Headphones - Black",
+   "title": "Noble Artemis Wireless Noise-cancelling Headphones - Black",
    "url": "https://petertyson.co.uk/noble-artemis-black",
    "price": 699,
    "wasPrice": 799,
@@ -1158,17 +1157,16 @@
   {
    "retailer": "uk-petertyson",
    "sku": "53289",
-   "title": "Noble FoKus Amadeus In-Ear Monitor Wireless ANC Earbuds",
+   "title": "Noble FoKus Amadeus Wireless Noise-cancelling In-ear Monitors",
    "url": "https://petertyson.co.uk/noble-fokus-amadeus-in-ear-wireless-cvc-noise-cancelling-earbuds",
-   "price": 249,
-   "wasPrice": 319,
+   "price": 319,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/a/m/amadeus_2025_1_-_copy.webp",
    "inStock": true
   },
   {
    "retailer": "uk-petertyson",
    "sku": "53302",
-   "title": "Noble FoKus Apollo Over-Ear Wireless ANC Headphones",
+   "title": "Noble FoKus Apollo Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/noble-fokus-apollo-over-ear-wireless-active-noise-cancelling-headphones",
    "price": 549,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/n/o/nobleapollo_2025_1.webp",
@@ -1177,7 +1175,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "60318",
-   "title": "Noble FoKus Astrid In-Ear Wireless ANC Earbuds",
+   "title": "Noble FoKus Astrid Wireless Noise-cancelling In-ear Monitors",
    "url": "https://petertyson.co.uk/noble-fokus-astrid",
    "price": 499,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/a/s/astrid_peter_tyson_av_main_1.webp",
@@ -1186,7 +1184,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "57991",
-   "title": "Noble FoKus Prestige Encore In-ear Monitor Wireless ANC Earbuds - Black",
+   "title": "Noble FoKus Prestige Encore Wireless Noise-cancelling In-ear Monitors - Black",
    "url": "https://petertyson.co.uk/noble-fokus-prestige-encore-black",
    "price": 559,
    "wasPrice": 669,
@@ -1196,7 +1194,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "53786",
-   "title": "Noble FoKus Prestige Encore In-ear Monitor Wireless ANC Earbuds - Blue",
+   "title": "Noble FoKus Prestige Encore Wireless Noise-cancelling In-ear Monitors - Blue",
    "url": "https://petertyson.co.uk/noble-fokus-prestige-encore-blue",
    "price": 559,
    "wasPrice": 669,
@@ -1206,7 +1204,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "53291",
-   "title": "Noble FoKus Rex5 In-ear Wireless ANC Earbuds - Black",
+   "title": "Noble FoKus Rex5 Wireless Noise-cancelling Earbuds - Black",
    "url": "https://petertyson.co.uk/noble-fokus-rex5-black",
    "price": 329,
    "wasPrice": 419,
@@ -1216,7 +1214,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "53292",
-   "title": "Noble FoKus Rex5 In-ear Wireless ANC Earbuds - Green",
+   "title": "Noble FoKus Rex5 Wireless Noise-cancelling Earbuds - Green",
    "url": "https://petertyson.co.uk/noble-fokus-rex5-green",
    "price": 329,
    "wasPrice": 419,
@@ -1225,8 +1223,54 @@
   },
   {
    "retailer": "uk-petertyson",
+   "sku": "59005",
+   "title": "Noble Iris Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-iris",
+   "price": 649,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/i/r/iris_peter_tyson_av_4.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "53295",
+   "title": "Noble Knight Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-knight-in-ear-monitors",
+   "price": 219,
+   "wasPrice": 279,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/k/n/knight_2025_1_-_copy.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "53296",
+   "title": "Noble KRONOS Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-kronos-in-ear-monitors-with-detachable-cable",
+   "price": 4099,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/k/r/kronos_2025_1_-_copy.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "58620",
+   "title": "Noble Kublai Khan Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-kublai-khan",
+   "price": 2399,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/k/u/kublaikhan_peter_tyson_av_main.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "53298",
+   "title": "Noble ONYX Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-onyx-in-ear-monitors-with-detachable-cable",
+   "price": 2899,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/n/o/nobleonyx_2025_1_-_copy.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
    "sku": "57012",
-   "title": "Noble Osprey Hybrid Dual-Driver True Wireless Earbuds - Blue",
+   "title": "Noble Osprey Wireless In-ear Monitors",
    "url": "https://petertyson.co.uk/noble-osprey-hybrid-dual-driver-true-wireless-earbuds-blue",
    "price": 159,
    "wasPrice": 199,
@@ -1235,8 +1279,100 @@
   },
   {
    "retailer": "uk-petertyson",
+   "sku": "53299",
+   "title": "Noble Shogun Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-shogun-in-ear-monitors-with-detachable-cable",
+   "price": 3549,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/n/o/nobleshogun_2025_1.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "59002",
+   "title": "Noble Spartacus Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-spartacus",
+   "price": 1649,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/p/spartacus_peter_tyson_av_main.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "53300",
+   "title": "Noble Stage 3 Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-stage-3-in-ear-monitors",
+   "price": 529,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/n/o/noblestage3_2025_1.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "53301",
+   "title": "Noble Van Gogh Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-van-gogh-in-ear-monitors-with-detachable-cable",
+   "price": 649,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/v/a/vangogh_2025_1.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "59004",
+   "title": "Noble Vanguard Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-vanguard",
+   "price": 299,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/v/a/vanguard_peter_tyson_av_main.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "59003",
+   "title": "Noble Viking Ragnar Wired In-ear Monitors",
+   "url": "https://petertyson.co.uk/noble-viking-ragnar",
+   "price": 3649,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/v/i/vikingragnar_peter_tyson_av_main.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "44561",
+   "title": "Sennheiser HD 620S Wired Headphones",
+   "url": "https://petertyson.co.uk/sennheiser-hd-620s-closed-back-headphones",
+   "price": 299,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/d/hd620s.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "38683",
+   "title": "Sennheiser HD 660S2 Wired Open-back Headphones",
+   "url": "https://petertyson.co.uk/sennheiser-hd-660s2-wired-headphones",
+   "price": 399,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/d/hd660s2.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "35508",
+   "title": "Sennheiser HD 800 S Wired Open-back Headphones",
+   "url": "https://petertyson.co.uk/sennheiser-hd-800s-headphones",
+   "price": 1099,
+   "wasPrice": 1499,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/3/1/316386_1de4.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "35511",
+   "title": "Sennheiser HD 820 Wired Headphones",
+   "url": "https://petertyson.co.uk/sennheiser-hd820-headphones",
+   "price": 1299,
+   "wasPrice": 1799,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/4/0/403441_9ca6.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
    "sku": "59143",
-   "title": "Sennheiser HDB 630 Over-ear Wireless ANC Headphones",
+   "title": "Sennheiser HDB 630 Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/sennheiser-hdb-630-config",
    "price": 369,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/h/d/hdb630lunar_peter_tyson_av_main_1.webp",
@@ -1244,18 +1380,74 @@
   },
   {
    "retailer": "uk-petertyson",
-   "sku": "44739",
-   "title": "Sonos Ace Over-ear Wireless ANC Headphones - Black",
-   "url": "https://petertyson.co.uk/sonos-ace-headphones",
-   "price": 199,
-   "wasPrice": 349,
-   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/a/c/aceblack_2026_1.webp",
+   "sku": "38681",
+   "title": "Sennheiser IE 200 Wired Earphones",
+   "url": "https://petertyson.co.uk/sennheiser-ie-200-in-ear-headphones",
+   "price": 99,
+   "wasPrice": 129,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/i/e/ie2002.webp",
    "inStock": true
   },
   {
    "retailer": "uk-petertyson",
+   "sku": "36609",
+   "title": "Sennheiser IE 600 Wired Earphones",
+   "url": "https://petertyson.co.uk/sennheiser-ie600-earphones",
+   "price": 399,
+   "wasPrice": 499,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/i/e/ie600-1.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "35503",
+   "title": "Sennheiser IE 900 Wired Earphones",
+   "url": "https://petertyson.co.uk/sennheiser-ie-900-earphones",
+   "price": 849,
+   "wasPrice": 999,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/i/sinnheiser-ie-900-6.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "50712",
+   "title": "Shanling HW600 Wired Open-back Planar Headphones",
+   "url": "https://petertyson.co.uk/shanling-hw600-high-end-planar-wired-headphones-black",
+   "price": 1099,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/h/shanling-hw600-high-end-planar-wired-headphones-1.webp",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "52818",
+   "title": "SIVGA Luan Wired Open-back Headphones",
+   "url": "https://petertyson.co.uk/sivga-luan-over-ear-wired-open-back-dynamic-headphones-with-detachable-cable-brown",
+   "price": 349,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/u/luanbrown_1_2025.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "52820",
+   "title": "SIVGA Nightingale Wired Planar Magnetic In-ear Monitors",
+   "url": "https://petertyson.co.uk/sivga-nightingale-in-ear-iem-wired-pnc-planar-magnetic-earphones-with-detachable-cable",
+   "price": 269,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/n/i/nightingale_1_2025.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
+   "sku": "52814",
+   "title": "SIVGA SV023 Wired Open-back Headphones",
+   "url": "https://petertyson.co.uk/sivga-sv023-over-ear-wired-open-back-dynamic-headphones-with-detachable-cable",
+   "price": 499,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/v/sv023_1_2025.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
    "sku": "58748",
-   "title": "Sonos Ace Ultra Over-ear Wireless ANC Headphones",
+   "title": "Sonos Ace Ultra Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/sonos-ace-ultra",
    "price": 359,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/a/c/aceultrablk_peter_tyson_av_main.webp",
@@ -1263,8 +1455,17 @@
   },
   {
    "retailer": "uk-petertyson",
+   "sku": "28931",
+   "title": "T+A Solitaire P-SE Wired Open-back Headphones",
+   "url": "https://petertyson.co.uk/t-a-solitaire-p-se-headphones",
+   "price": 2999,
+   "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/l/a/largesolitairepse202102191437306011.webp",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-petertyson",
    "sku": "51488",
-   "title": "T+A Solitaire T Over-ear Wireless ANC Headphones",
+   "title": "T+A Solitaire T Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/t-a-solitaire-t-bluetooth-headphones-cognac-white",
    "price": 1349,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/o/solitaire_t_slider_solitaire_t_cognac-scaled.webp",
@@ -1273,7 +1474,7 @@
   {
    "retailer": "uk-petertyson",
    "sku": "37626",
-   "title": "T+A Solitaire T Over-Ear Wireless Passive & Active Noise Cancellation Headphones",
+   "title": "T+A Solitaire T Wireless Noise-cancelling Headphones",
    "url": "https://petertyson.co.uk/t-a-solitaire-t-headphones-black",
    "price": 1289,
    "image": "https://petertyson.co.uk/media/converted/catalog/product/cache/1560f9f57c87298a85ac6f8f3352f5a7/s/o/solitairet-black_1.webp",

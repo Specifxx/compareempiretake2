@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:00:29.999Z",
+ "scrapedAt": "2026-12-15T15:01:28.655Z",
  "offers": [
   {
    "retailer": "us-bloomaudio",
@@ -854,6 +854,17 @@
   },
   {
    "retailer": "us-bloomaudio",
+   "sku": "CFA-ANDRO-5",
+   "title": "Campfire Audio Andromeda 5 | Balanced Armature Universal IEMs New",
+   "url": "https://bloomaudio.com/products/campfire-audio-andromeda-5",
+   "price": 799,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/andromeda-5-thumb-one.webp?v=1796912732",
+   "inStock": true,
+   "brand": "Campfire Audio",
+   "mpn": "CFA-ANDRO-5"
+  },
+  {
+   "retailer": "us-bloomaudio",
    "sku": "IEM-CFA-AST",
    "title": "Campfire Audio Astrolith | Dual Planar Magnetic Universal IEMs",
    "url": "https://bloomaudio.com/products/campfire-audio-astrolith-universal",
@@ -1084,6 +1095,16 @@
    "price": 1799,
    "wasPrice": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/campfire-audio-solaris-2023-3-thumbnail.jpg?v=1676655210",
+   "inStock": true,
+   "brand": "Campfire Audio"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "CFA-SOL-ECLIP",
+   "title": "Campfire Audio Solaris: Eclipse | Hybrid Universal IEMs New",
+   "url": "https://bloomaudio.com/products/campfire-audio-solaris-eclipse",
+   "price": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/solaris-eclipse-thumb.webp?v=1796915673",
    "inStock": true,
    "brand": "Campfire Audio"
   },
@@ -1479,7 +1500,7 @@
    "url": "https://bloomaudio.com/products/dan-clark-stealth?variant=39496832516171",
    "price": 4499,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/Dan-Clark-Stealth-Closed-Back-Planar-Magnetic-Headphones.jpg?v=1629492332",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dan Clark Audio"
   },
   {
@@ -1629,7 +1650,7 @@
    "price": 209.99,
    "wasPrice": 249.99,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/dunu-142-thumb.webp?v=1763755427",
-   "inStock": false,
+   "inStock": true,
    "brand": "DUNU",
    "mpn": "DUN-142"
   },
@@ -2115,13 +2136,24 @@
   {
    "retailer": "us-bloomaudio",
    "sku": "DX10000CL-CE",
-   "title": "Final Audio DX10000 CL Collectors Edition | Closed-Back Dynamic Headphones New",
-   "url": "https://bloomaudio.com/products/final-audio-dx10000-cl-collectors-edition",
+   "title": "Final Audio DX10000 CL Collectors Edition | Closed-Back Dynamic Headphones",
+   "url": "https://bloomaudio.com/products/final-audio-dx10000-cl-collectors-edition?variant=42898370461771",
    "price": 8999,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/final-dx10k-cl-thumb.webp?v=1784133387",
    "inStock": true,
    "brand": "Final Audio",
    "mpn": "DX10000CL-CE"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "DX10000CL",
+   "title": "Final Audio DX10000 CL Collectors Edition | Closed-Back Dynamic Headphones Standard Version",
+   "url": "https://bloomaudio.com/products/final-audio-dx10000-cl-collectors-edition?variant=67888711401547",
+   "price": 8499,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/final-dx10k-cl-thumb.webp?v=1784133387",
+   "inStock": true,
+   "brand": "Final Audio",
+   "mpn": "DX10000CL"
   },
   {
    "retailer": "us-bloomaudio",
@@ -3821,7 +3853,7 @@
    "url": "https://bloomaudio.com/products/moondrop-gm01-pro",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/gm01-pro-thumb.webp?v=1792423992",
-   "inStock": true,
+   "inStock": false,
    "brand": "MoonDrop",
    "mpn": "MD-GM01-PRO"
   },
@@ -4376,7 +4408,7 @@
    "price": 999,
    "wasPrice": 1450,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/Noble-Audio-Zephyr-Hybrid-Universal-IEMs_10131d05-253b-4757-b9b3-32ff0b740108.jpg?v=1631831290",
-   "inStock": true,
+   "inStock": false,
    "brand": "Noble"
   },
   {
@@ -4823,7 +4855,7 @@
    "sku": "SH-MTW4-BLK",
    "title": "Sennheiser Momentum 4 | Wireless Hi-Fi Headphones Black",
    "url": "https://bloomaudio.com/products/sennheiser-momentum-4-wireless?variant=39898105839691",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/MTW4_isofront_v1_blk.jpg?v=1668082820",
    "inStock": true,
@@ -4835,7 +4867,7 @@
    "sku": "SH-MTW4-BRN",
    "title": "Sennheiser Momentum 4 | Wireless Hi-Fi Headphones Brown",
    "url": "https://bloomaudio.com/products/sennheiser-momentum-4-wireless?variant=41702648774731",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/sennheiser-mt4-brn-thumb.webp?v=1755787413",
    "inStock": true,
@@ -4847,7 +4879,7 @@
    "sku": "SH-MTW4-WH",
    "title": "Sennheiser Momentum 4 | Wireless Hi-Fi Headphones White",
    "url": "https://bloomaudio.com/products/sennheiser-momentum-4-wireless?variant=39898105872459",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/MTW4_isofront_v1_wht.jpg?v=1668082825",
    "inStock": true,

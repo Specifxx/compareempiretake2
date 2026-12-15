@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:02:04.327Z",
+ "scrapedAt": "2026-12-15T15:03:00.675Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -30,6 +30,7 @@
    "title": "AKG Pro Audio K361 Over-Ear, Closed-Back, Foldable Studio Headphones",
    "url": "https://www.electronicsexpo.com/products/akg-pro-audio-k361-over-ear-closed-back-foldable-studio-headphones-akgk361",
    "price": 99,
+   "wasPrice": 149,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/akg-pro-audio-k361-over-ear-closed-back-foldable-studio-headphones-product-type-9728419.jpg?v=1762646733",
    "inStock": false,
    "mpn": "AKGK361.FBA"
@@ -50,8 +51,9 @@
    "title": "AKG Pro Audio K371 Over Ear, Closed-Back, Foldable Studio Headphones",
    "url": "https://www.electronicsexpo.com/products/akg-pro-audio-k371-over-ear-closed-back-foldable-studio-headphones-akgk371",
    "price": 149,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/akg-pro-audio-k371-over-ear-closed-back-foldable-studio-headphones-3719027.jpg?v=1753293149",
-   "inStock": false,
+   "inStock": true,
    "mpn": "AKGK371.FBA"
   },
   {
@@ -70,7 +72,7 @@
    "title": "AKG Pro Audio K72 Over Ear, Closed-Back, Studio Headphones",
    "url": "https://www.electronicsexpo.com/products/akg-pro-audio-k72-over-ear-closed-back-studio-headphones-matte-black-akgk72",
    "price": 39,
-   "wasPrice": 65,
+   "wasPrice": 79,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/akg-pro-audio-k72-over-ear-closed-back-studio-headphones-1305233.jpg?v=1753293152",
    "inStock": true,
    "mpn": "AKGK72.FBA"
@@ -201,7 +203,7 @@
    "price": 89,
    "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/audio-technica-ath-m40x-closed-back-monitor-headphones-product-type-6066089.png?v=1776809654",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio Technica",
    "mpn": "AUDATHM40X.FBA"
   },
@@ -467,7 +469,7 @@
    "title": "Beyerdynamic DT 70 IE Mixing & Critical Listening Headphones",
    "url": "https://www.electronicsexpo.com/products/beyerdynamic-dt-70-ie-mixing-critical-listening-headphones",
    "price": 449.99,
-   "wasPrice": 499.99,
+   "wasPrice": 579.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/beyerdynamic-dt-70-ie-mixing-critical-listening-headphones-6832218.jpg?v=1753289063",
    "inStock": false,
    "brand": "Beyerdynamic",
@@ -491,7 +493,7 @@
    "title": "Beyerdynamic DT 71 IE In-Ear Monitor Headphones",
    "url": "https://www.electronicsexpo.com/products/beyerdynamic-dt-71-ie-in-ear-monitor-headphones",
    "price": 449.99,
-   "wasPrice": 499.99,
+   "wasPrice": 579.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/beyerdynamic-dt-71-ie-in-ear-monitor-headphones-5535734.webp?v=1753289058",
    "inStock": true,
    "brand": "Beyerdynamic",
@@ -503,7 +505,7 @@
    "title": "Beyerdynamic DT 72 IE In-Ear Monitor Headphones",
    "url": "https://www.electronicsexpo.com/products/beyerdynamic-dt-72-ie-in-ear-monitor-headphones",
    "price": 449.99,
-   "wasPrice": 499.99,
+   "wasPrice": 579.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/beyerdynamic-dt-72-ie-in-ear-monitor-headphones-1458908.webp?v=1753289043",
    "inStock": true,
    "brand": "Beyerdynamic",
@@ -900,6 +902,17 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "FOCBATHYSGG.FBA",
+   "title": "Focal Bathys MG Bluetooth ANC Headphones with Magnesium Drivers - Graphen Grey",
+   "url": "https://www.electronicsexpo.com/products/focal-bathys-mg-bluetooth-anc-headphones-with-magnesium-drivers-graphen-grey",
+   "price": 1349,
+   "wasPrice": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/1774737.jpg?v=1793987730",
+   "inStock": true,
+   "brand": "Focal"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "FOCBATHYS.FBA",
    "title": "Focal Bathys Over-Ear Wireless Bluetooth Noise-Canceling Headphones",
    "url": "https://www.electronicsexpo.com/products/focal-bathys-hi-fi-bluetooth-wireless-headphones-with-active-noise-cancelation",
@@ -980,7 +993,7 @@
    "url": "https://www.electronicsexpo.com/products/jbl-endurance-peak-3-dust-and-waterproof-true-wireless-active-earbuds?variant=42498796486831",
    "price": 109.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-endurance-peak-3-dust-and-waterproof-true-wireless-active-earbuds-1863159.jpg?v=1753292455",
-   "inStock": true,
+   "inStock": false,
    "mpn": "JBLENDURPE3BLK.FBA"
   },
   {
@@ -1102,6 +1115,17 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "JBLENDURRUN3C.FBA",
+   "title": "JBL Endurance Run 3 USB-C - Wired Sport Headphones - Black / Gray",
+   "url": "https://www.electronicsexpo.com/products/jbl-endurance-run-3-usb-c-wired-sport-headphones-black-gray",
+   "price": 29.95,
+   "wasPrice": 34.95,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/1750314.jpg?v=1793987908",
+   "inStock": true,
+   "mpn": "JBLENDURRUN3C.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "JBLENDUZONEBLK.FBA",
    "title": "JBL Endurance Zone True Wireless Open-Ear Sport Headphones Black",
    "url": "https://www.electronicsexpo.com/products/jbl-endurance-zone-true-wireless-open-ear-sport-headphones?variant=46482690867375",
@@ -1159,6 +1183,7 @@
    "title": "JBL Junior 320BT Wireless On-Ear Kids Headphones Blue",
    "url": "https://www.electronicsexpo.com/products/jbl-junior-320bt-wireless-on-ear-kids-headphones-safe-sound-85db-fit-for-kids-parental-control-with-customizable-volume-playtime-and-50hr-battery-life?variant=46772396818607",
    "price": 52.2,
+   "wasPrice": 54.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-junior-320bt-wireless-on-ear-kids-headphones-product-type-6263279.jpg?v=1776288618",
    "inStock": true,
    "mpn": "JBLJR320BTBLU.FBA"
@@ -1180,7 +1205,7 @@
    "title": "JBL Junior 470NC Wireless Over-Ear Noise Cancelling Kids Headphones Safe Sound (White)",
    "url": "https://www.electronicsexpo.com/products/jbl-junior-470nc-wireless-over-ear-noise-cancelling-kids-headphones-safe-sound-85db-fit-for-kids-parental-control-with-customizable-volume-playtime-and-50hr-battery-life-white",
    "price": 61.7,
-   "wasPrice": 119.95,
+   "wasPrice": 64.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-junior-470nc-wireless-over-ear-noise-cancelling-kids-headphones-safe-sound-white-3728558.jpg?v=1753289743",
    "inStock": false,
    "mpn": "JBLJR470NCWHT.FBA"
@@ -1580,6 +1605,17 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "JBLQTUM520XBLK.FBA",
+   "title": "JBL Quantum 520X - Wireless multiplatform over-ear gaming headset (Black)",
+   "url": "https://www.electronicsexpo.com/products/jbl-quantum-520x-wireless-multiplatform-over-ear-gaming-headset-black",
+   "price": 109.95,
+   "wasPrice": 129.95,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/1769551.jpg?v=1793987913",
+   "inStock": true,
+   "mpn": "JBLQTUM520XBLK.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "JBLQTUM650XBLK.FBA",
    "title": "JBL Quantum 650X - Wireless Multiplatform Over-Ear Gaming Headset (Black)",
    "url": "https://www.electronicsexpo.com/products/jbl-quantum-650x-wireless-multiplatform-gaming-headset-customizable-through-jbl-quantumengine-50mm-carbon-dynamic-drivers-spatial-sound-dual-wireless-connection-replaceable-components-black",
@@ -1780,7 +1816,8 @@
    "sku": "JBLSNDGEARSBLK.FBA",
    "title": "JBL SOUNDGEAR Sense True Wireless Open-Ear Headphones Black",
    "url": "https://www.electronicsexpo.com/products/jbl-soundgear-sense-true-wireless-open-ear-headphones?variant=43191454498991",
-   "price": 164.95,
+   "price": 79.95,
+   "wasPrice": 164.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-soundgear-sense-true-wireless-open-ear-headphones-4100948.jpg?v=1753291910",
    "inStock": false
   },
@@ -1789,7 +1826,8 @@
    "sku": "JBLSNDGEARSWHT.FBA",
    "title": "JBL SOUNDGEAR Sense True Wireless Open-Ear Headphones White",
    "url": "https://www.electronicsexpo.com/products/jbl-soundgear-sense-true-wireless-open-ear-headphones?variant=43191456563375",
-   "price": 164.95,
+   "price": 79.95,
+   "wasPrice": 164.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-soundgear-sense-true-wireless-open-ear-headphones-5810709.jpg?v=1753291910",
    "inStock": false
   },
@@ -1985,6 +2023,28 @@
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/61s3awZfUfL._AC_SL1500.avif?v=1794256451",
    "inStock": true,
    "mpn": "JBLT530BTWHT.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
+   "sku": "JBLT530CBLK.FBA",
+   "title": "JBL Tune 530C - Wired On-Ear Headphones Black",
+   "url": "https://www.electronicsexpo.com/products/jbl-tune-530c-wired-on-ear-headphones-white?variant=51181449478319",
+   "price": 34.95,
+   "wasPrice": 44.95,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/71xQ0aTwgSL._AC_SL1500.avif?v=1797276869",
+   "inStock": true,
+   "mpn": "JBLT530CBLK.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
+   "sku": "JBLT530CWHT.FBA",
+   "title": "JBL Tune 530C - Wired On-Ear Headphones White",
+   "url": "https://www.electronicsexpo.com/products/jbl-tune-530c-wired-on-ear-headphones-white?variant=51181449445551",
+   "price": 34.95,
+   "wasPrice": 44.95,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/61HKuolq6GL._AC_SL1500.avif?v=1797276857",
+   "inStock": true,
+   "mpn": "JBLT530CWHT.FBA"
   },
   {
    "retailer": "us-electronicsexpo",
@@ -2262,7 +2322,7 @@
    "title": "JBL Tune Buds 2 True Wireless Noise Cancelling Earbuds Black",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds?variant=45258062201007",
    "price": 49.95,
-   "wasPrice": 99.95,
+   "wasPrice": 109.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds-8030261.jpg?v=1753289741",
    "inStock": true,
    "mpn": "JBLTBUDS2BLK.FBA"
@@ -2273,7 +2333,7 @@
    "title": "JBL Tune Buds 2 True Wireless Noise Cancelling Earbuds Teal",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds?variant=45258056859823",
    "price": 49.95,
-   "wasPrice": 99.95,
+   "wasPrice": 109.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds-3928351.jpg?v=1753289746",
    "inStock": true,
    "mpn": "JBLTBUDS2TQE.FBA"
@@ -2284,7 +2344,7 @@
    "title": "JBL Tune Buds 2 True Wireless Noise Cancelling Earbuds White",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds?variant=45258044375215",
    "price": 49.95,
-   "wasPrice": 99.95,
+   "wasPrice": 109.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-tune-buds-2-true-wireless-noise-cancelling-earbuds-4956589.jpg?v=1753289741",
    "inStock": true,
    "mpn": "JBLTBUDS2WHT.FBA"
@@ -2409,7 +2469,7 @@
    "sku": "JBLVBEAM2PIK.FBA",
    "title": "JBL Vibe Beam 2 True Wireless Noise Cancelling Water Resistant Earbuds Pink",
    "url": "https://www.electronicsexpo.com/products/jbl-vibe-beam-2-true-wireless-noise-cancelling-water-resistant-earbuds?variant=45711464988847",
-   "price": 49.95,
+   "price": 39.95,
    "wasPrice": 64.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-vibe-beam-2-true-wireless-noise-cancelling-water-resistant-earbuds-4600654.jpg?v=1753289035",
    "inStock": true,
@@ -2452,7 +2512,7 @@
    "price": 54.95,
    "wasPrice": 59.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/jbl-vibe-beam-true-wireless-headphones-3371723.jpg?v=1753292454",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-electronicsexpo",
@@ -2563,7 +2623,7 @@
    "url": "https://www.electronicsexpo.com/products/meters-ov-1-b-c-over-ear-wireless-headphones-with-active-noise-cancellation?variant=46482959761583",
    "price": 249.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/meters-ov-1-b-c-over-ear-wireless-headphones-with-active-noise-cancellation-product-type-3250293.jpg?v=1768422859",
-   "inStock": true,
+   "inStock": false,
    "brand": "Meters",
    "mpn": "METMOV1BCWHT.FBA"
   },
@@ -2647,6 +2707,16 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "MEZASTRU",
+   "title": "Meze Audio ASTRU Titanium Wired In-Ear Monitors",
+   "url": "https://www.electronicsexpo.com/products/meze-audio-astru-titanium-wired-in-ear-monitors",
+   "price": 899,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/Meze-ASTRU-1500-1.png?v=1794851876",
+   "inStock": true,
+   "brand": "Meze"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "MEZPOET.FBA",
    "title": "Meze Audio Poet Open-Back Over-Ear Headphones",
    "url": "https://www.electronicsexpo.com/products/meze-audio-poet-wired-over-ear-planar-magnetic-open-back-headphones-for-audiophiles-acoustic-metamaterial-tuning-system-detachable-magnetic-earpads-premium-braided-cable-included",
@@ -2670,7 +2740,7 @@
    "sku": "OXSSTORMA2BLK.FBA",
    "title": "OXS Storm A2 Wireless Gaming Headset, Active Noise Cancellation, Over Ear Headphone Black",
    "url": "https://www.electronicsexpo.com/products/oxs-storm-a2-wireless-gaming-headset-active-noise-cancellation-over-ear-headphone?variant=50881009287343",
-   "price": 109.99,
+   "price": 99.99,
    "wasPrice": 129.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/OXSStormA2-1.avif?v=1794515190",
    "inStock": true,
@@ -2681,7 +2751,7 @@
    "sku": "OXSSTORMA2WHT.FBA",
    "title": "OXS Storm A2 Wireless Gaming Headset, Active Noise Cancellation, Over Ear Headphone White",
    "url": "https://www.electronicsexpo.com/products/oxs-storm-a2-wireless-gaming-headset-active-noise-cancellation-over-ear-headphone?variant=50881107919023",
-   "price": 109.99,
+   "price": 99.99,
    "wasPrice": 129.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/OXS_Storm_A2_-white.avif?v=1794515981",
    "inStock": true,
@@ -2771,6 +2841,7 @@
    "title": "Sennheiser ACCENTUM Over-Ear Wireless Headphones Black",
    "url": "https://www.electronicsexpo.com/products/sennheiser-accentum-over-ear-wireless-headphones?variant=43071022661807",
    "price": 94.95,
+   "wasPrice": 189.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sennheiser-accentum-over-ear-wireless-headphones-2628336.jpg?v=1753291983",
    "inStock": false,
    "brand": "Sennheiser"
@@ -2792,6 +2863,7 @@
    "title": "Sennheiser ACCENTUM Over-Ear Wireless Headphones White",
    "url": "https://www.electronicsexpo.com/products/sennheiser-accentum-over-ear-wireless-headphones?variant=43071024791727",
    "price": 94.95,
+   "wasPrice": 189.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sennheiser-accentum-over-ear-wireless-headphones-9292425.jpg?v=1753291983",
    "inStock": true,
    "brand": "Sennheiser"
@@ -2802,7 +2874,7 @@
    "title": "Sennheiser Accentum Plus Wireless Active Noise Cancelling Headphones Black",
    "url": "https://www.electronicsexpo.com/products/sennheiser-accentum-plus-wireless-active-noise-cancelling-headphones?variant=43214746452143",
    "price": 129.95,
-   "wasPrice": 229.95,
+   "wasPrice": 249.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sennheiser-accentum-plus-wireless-active-noise-cancelling-headphones-1821962.jpg?v=1753291908",
    "inStock": false,
    "brand": "Sennheiser"
@@ -2813,7 +2885,7 @@
    "title": "Sennheiser Accentum Plus Wireless Active Noise Cancelling Headphones White",
    "url": "https://www.electronicsexpo.com/products/sennheiser-accentum-plus-wireless-active-noise-cancelling-headphones?variant=43214753136815",
    "price": 129.95,
-   "wasPrice": 229.95,
+   "wasPrice": 249.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sennheiser-accentum-plus-wireless-active-noise-cancelling-headphones-4991440.jpg?v=1753291909",
    "inStock": false,
    "brand": "Sennheiser"
@@ -2943,7 +3015,7 @@
    "price": 299.95,
    "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sennheiser-hd-620s-closed-back-wired-over-ear-headphones-2237970.jpg?v=1753291677",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sennheiser",
    "mpn": "SENHD620S.FBA"
   },
@@ -2989,6 +3061,7 @@
    "title": "Sennheiser HD800S Reference Headphone System",
    "url": "https://www.electronicsexpo.com/products/sennheiser-hd-800-s-open-back-audiophile-reference-headphones",
    "price": 1799.95,
+   "wasPrice": 1999.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/sennheiser-hd800s-reference-headphone-system-8538168.png?v=1753292519",
    "inStock": false,
    "brand": "Sennheiser",
@@ -3434,7 +3507,7 @@
    "price": 249,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/shure-se425-cl-sound-isolating-in-ear-stereo-headphones-clear-product-type-5728611.jpg?v=1793876409",
-   "inStock": true,
+   "inStock": false,
    "brand": "Shure",
    "mpn": "SHUSE425CL.FBA"
   },

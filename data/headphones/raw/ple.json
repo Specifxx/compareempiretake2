@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T08:47:23.859Z",
+ "scrapedAt": "2026-12-15T14:50:22.646Z",
  "offers": [
   {
    "retailer": "ple",
@@ -369,7 +369,7 @@
    "price": 159,
    "wasPrice": 169,
    "image": "https://plecom.imgix.net/iil-488745-688956.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -381,7 +381,7 @@
    "price": 199,
    "wasPrice": 219,
    "image": "https://plecom.imgix.net/iil-488736-688960.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -393,7 +393,7 @@
    "price": 199,
    "wasPrice": 219,
    "image": "https://plecom.imgix.net/iil-488738-688959.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1730,17 +1730,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "678346",
-   "title": "Razer Kraken Kitty V3 X - Wired RGB Gaming Headset (White)",
-   "brand": "Razer",
-   "mpn": "RZ04-05350300",
-   "url": "https://www.ple.com.au/products/678346/razer-kraken-kitty-v3-x-wired-rgb-gaming-headset-white",
-   "price": 99,
-   "image": "https://plecom.imgix.net/iil-444938-678346.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
    "sku": "677679",
    "title": "Razer Kraken V4 - Wireless Gaming Headset (Black)",
    "brand": "Razer",
@@ -1851,7 +1840,8 @@
    "brand": "Sony",
    "mpn": "WFG700NB",
    "url": "https://www.ple.com.au/products/678515/sony-inzone-buds-wireless-earphones",
-   "price": 349,
+   "price": 219,
+   "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-444869-678515.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1862,7 +1852,8 @@
    "brand": "Sony",
    "mpn": "WFG700NV",
    "url": "https://www.ple.com.au/products/683498/sony-inzone-buds-wireless-earphones-purple",
-   "price": 349,
+   "price": 219,
+   "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-467014-683498.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1873,7 +1864,8 @@
    "brand": "Sony",
    "mpn": "IERG900B",
    "url": "https://www.ple.com.au/products/678516/sony-inzone-e9-wired-in-ear-monitor",
-   "price": 209,
+   "price": 129,
+   "wasPrice": 209,
    "image": "https://plecom.imgix.net/iil-444870-678516.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1884,7 +1876,8 @@
    "brand": "Sony",
    "mpn": "IERG900V",
    "url": "https://www.ple.com.au/products/688632/sony-inzone-e9-wired-in-ear-monitor-purple",
-   "price": 209,
+   "price": 129,
+   "wasPrice": 209,
    "image": "https://plecom.imgix.net/iil-487046-688632.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1895,7 +1888,8 @@
    "brand": "Sony",
    "mpn": "MDRG300B",
    "url": "https://www.ple.com.au/products/678513/sony-inzone-h3-wired-gaming-headset-black",
-   "price": 149,
+   "price": 79,
+   "wasPrice": 149,
    "image": "https://plecom.imgix.net/iil-444854-678513.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1906,7 +1900,8 @@
    "brand": "Sony",
    "mpn": "MDRG300W",
    "url": "https://www.ple.com.au/products/678514/sony-inzone-h3-wired-gaming-headset-white",
-   "price": 149,
+   "price": 79,
+   "wasPrice": 149,
    "image": "https://plecom.imgix.net/iil-444859-678514.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1917,7 +1912,8 @@
    "brand": "Sony",
    "mpn": "WHG500B",
    "url": "https://www.ple.com.au/products/678511/sony-inzone-h5-wireless-gaming-headset-black",
-   "price": 299,
+   "price": 149,
+   "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-444831-678511.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1928,9 +1924,10 @@
    "brand": "Sony",
    "mpn": "WHG500W",
    "url": "https://www.ple.com.au/products/678512/sony-inzone-h5-wireless-gaming-headset-white",
-   "price": 299,
+   "price": 149,
+   "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-444847-678512.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1939,7 +1936,8 @@
    "brand": "Sony",
    "mpn": "MDRG600B",
    "url": "https://www.ple.com.au/products/683499/sony-inzone-h6-air-open-back-gaming-headset",
-   "price": 299,
+   "price": 179,
+   "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-467013-683499.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1950,7 +1948,8 @@
    "brand": "Sony",
    "mpn": "WHG910NB",
    "url": "https://www.ple.com.au/products/678509/sony-inzone-h9ii-tri-band-wireless-gaming-headset-black",
-   "price": 499,
+   "price": 279,
+   "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-444842-678509.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1961,7 +1960,8 @@
    "brand": "Sony",
    "mpn": "WHG910NW",
    "url": "https://www.ple.com.au/products/678510/sony-inzone-h9ii-tri-band-wireless-gaming-headset-white",
-   "price": 499,
+   "price": 279,
+   "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-444834-678510.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1972,7 +1972,8 @@
    "brand": "Sony",
    "mpn": "WHG910ND",
    "url": "https://www.ple.com.au/products/688633/sony-inzone-h9ii-wireless-nc-gaming-headset-fnatic-edition",
-   "price": 499,
+   "price": 279,
+   "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-487054-688633.jpg?w=600&h=600",
    "inStock": true
   },
@@ -2116,6 +2117,17 @@
    "wasPrice": 879,
    "image": "https://plecom.imgix.net/iil-470918-684472.jpg?w=600&h=600",
    "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689799",
+   "title": "Thermaltake ISURUS Pro V2 In Ear Gaming Headset",
+   "brand": "Thermaltake",
+   "mpn": "GHT-IST-ANIBBK-34",
+   "url": "https://www.ple.com.au/products/689799/thermaltake-isurus-pro-v2-in-ear-gaming-headset",
+   "price": 69,
+   "image": "https://plecom.imgix.net/iil-492796-689799.jpg?w=600&h=600",
+   "inStock": false
   },
   {
    "retailer": "ple",

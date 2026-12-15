@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:04:08.312Z",
+ "scrapedAt": "2026-12-15T15:05:06.575Z",
  "offers": [
   {
    "retailer": "us-listenup",
@@ -443,7 +443,7 @@
    "price": 69,
    "wasPrice": 89,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/4cefd407-4144-47f1-93d5-ee43e1c23909.jpg?v=1748459905",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audio Technica",
    "mpn": "ATC-ATH-M20XBT-BLK"
   },
@@ -629,7 +629,7 @@
    "url": "https://www.listenup.com/products/bowers-wilkins-pi8-reference-in-ear-true-wireless-earbuds?variant=62730441818271",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/0073eb61-20c9-4ed4-b4c2-6ce9efb818d6.jpg?v=1773931408",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "B&W-PI8-BLK"
   },
@@ -640,7 +640,7 @@
    "url": "https://www.listenup.com/products/bowers-wilkins-pi8-reference-in-ear-true-wireless-earbuds?variant=62730441883807",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/dc6265cf-ff09-494b-a3d7-2073825f5fc4.jpg?v=1773931409",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "B&W-PI8-BUR"
   },
@@ -651,7 +651,7 @@
    "url": "https://www.listenup.com/products/bowers-wilkins-pi8-reference-in-ear-true-wireless-earbuds?variant=62730441851039",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/c8bb24ff-37d4-4bca-a5e1-7bab1456e86e.jpg?v=1773931408",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "B&W-PI8-WHI"
   },
@@ -673,7 +673,7 @@
    "url": "https://www.listenup.com/products/bowers-wilkins-pi8-reference-in-ear-true-wireless-earbuds?variant=62730441752735",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/6a016335-cff2-460e-b3d0-f486f0bf2a98.jpg?v=1773931408",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "B&W-PI8-BLU"
   },
@@ -684,7 +684,7 @@
    "url": "https://www.listenup.com/products/bowers-wilkins-pi8-reference-in-ear-true-wireless-earbuds?variant=62730441785503",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/cc6b7ac1-3c82-44a6-9d03-1380e4199536.jpg?v=1773931409",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "B&W-PI8-PUR"
   },
@@ -878,6 +878,17 @@
   },
   {
    "retailer": "us-listenup",
+   "sku": "CAM-ANDROMEDA5-GRN",
+   "title": "Campfire Audio Andromeda 5 In-Ear Monitors",
+   "url": "https://www.listenup.com/products/campfire-audio-andromeda-5-in-ear-monitors",
+   "price": 799,
+   "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/5d6b7f84-04c6-4a32-96dd-8a60332b932b.jpg?v=1797265361",
+   "inStock": true,
+   "brand": "Campfire Audio",
+   "mpn": "CAM-ANDROMEDA5-GRN"
+  },
+  {
+   "retailer": "us-listenup",
    "sku": "CAM-ASTROLITH-SIL",
    "title": "Campfire Audio Astrolith - Dual Planar IEM",
    "url": "https://www.listenup.com/products/campfire-audio-astrolith-dual-planar-iem",
@@ -1005,6 +1016,16 @@
    "url": "https://www.listenup.com/products/campfire-audio-ponderosa-in-ear-monitors",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/267f8db4-f693-4afd-8afa-1cbde6d03bd4.jpg?v=1766087676",
+   "inStock": true,
+   "brand": "Campfire Audio"
+  },
+  {
+   "retailer": "us-listenup",
+   "sku": "CAM-ECLIPSE-BLK",
+   "title": "Campfire Audio Solaris: Eclipse Hybrid In-Ear Monitors",
+   "url": "https://www.listenup.com/products/campfire-audio-solaris-eclipse-hybrid-in-ear-monitors",
+   "price": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/5e79ff4d-3eda-4b93-89f4-a50b4604c58e.jpg?v=1797265641",
    "inStock": true,
    "brand": "Campfire Audio"
   },
@@ -1732,7 +1753,7 @@
    "sku": "SEN-MOMENTUM4-BLK",
    "title": "Sennheiser Momentum 4 Wireless Headphones Black",
    "url": "https://www.listenup.com/products/sennheiser-momentum-4-wireless-headphones?variant=62613919465631",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/d6c0bc8d-9c83-46e8-a0ea-4e18ea23b884.jpg?v=1765557143",
    "inStock": true,
@@ -1744,7 +1765,7 @@
    "sku": "SEN-MOMENTUM4-BRO",
    "title": "Sennheiser Momentum 4 Wireless Headphones Brown",
    "url": "https://www.listenup.com/products/sennheiser-momentum-4-wireless-headphones?variant=62613919563935",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/380082d7-122c-414d-80a8-69416bcb44d9.jpg?v=1765557143",
    "inStock": true,
@@ -1767,7 +1788,7 @@
    "sku": "SEN-MOMENTUM4-WHI",
    "title": "Sennheiser Momentum 4 Wireless Headphones White",
    "url": "https://www.listenup.com/products/sennheiser-momentum-4-wireless-headphones?variant=62613919531167",
-   "price": 199.95,
+   "price": 179.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/552b16fa-9c9a-4fe9-a536-076f7c077f57.jpg?v=1765557182",
    "inStock": true,
@@ -1942,7 +1963,7 @@
    "sku": "WH1000XX-BLK",
    "title": "SONY 1000X Headphones Black",
    "url": "https://www.listenup.com/products/sony-1000x-headphones?variant=62885202919583",
-   "price": 548,
+   "price": 498,
    "wasPrice": 648,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/775b9158-3071-4e0e-9574-9f5161e1ab61.jpg?v=1791323799",
    "inStock": true,
@@ -1954,7 +1975,7 @@
    "sku": "WH1000XX-WHI",
    "title": "SONY 1000X Headphones White",
    "url": "https://www.listenup.com/products/sony-1000x-headphones?variant=62885202952351",
-   "price": 548,
+   "price": 498,
    "wasPrice": 648,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/3487360b-2eaf-41f8-9771-8f0d73f72b45.jpg?v=1791323798",
    "inStock": true,
@@ -1979,7 +2000,7 @@
    "url": "https://www.listenup.com/products/sony-inzone-h7-wireless-gaming-headset",
    "price": 228,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/products/0b93fe48-e40b-4d5b-a7b6-ddbf026e35f6.jpg?v=1695072717",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sony",
    "mpn": "SON-WH-G700-WHI"
   },

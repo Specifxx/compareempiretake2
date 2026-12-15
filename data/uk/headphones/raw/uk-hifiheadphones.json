@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-14T09:18:43.619Z",
+ "scrapedAt": "2026-12-15T15:19:48.204Z",
  "offers": [
   {
    "retailer": "uk-hifiheadphones",
@@ -637,6 +637,28 @@
   },
   {
    "retailer": "uk-hifiheadphones",
+   "sku": "P003010",
+   "title": "Audeze Maxwell - Wireless Audiophile Gaming Headset PlayStation PC [no Dolby Atmos] Mac Mobile",
+   "url": "https://www.hifiheadphones.co.uk/products/audeze-maxwell-wireless-audiophile-gaming-headphones?variant=43683287630079",
+   "price": 265.83,
+   "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/ADZ_Maxwell_3Qfront-Playstation_1c8dc01e-14e3-4ab8-8373-888b37234b3a.webp?v=1715169628",
+   "inStock": false,
+   "brand": "Audeze",
+   "mpn": "P003010"
+  },
+  {
+   "retailer": "uk-hifiheadphones",
+   "sku": "P003011",
+   "title": "Audeze Maxwell - Wireless Audiophile Gaming Headset Xbox PC Mac Mobile",
+   "url": "https://www.hifiheadphones.co.uk/products/audeze-maxwell-wireless-audiophile-gaming-headphones?variant=43683287662847",
+   "price": 290.83,
+   "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/ADZ_Maxwell_3Qfront-Xbox_7f84686e-f830-4e21-9ede-7f263ddf71df.webp?v=1715169611",
+   "inStock": false,
+   "brand": "Audeze",
+   "mpn": "P003011"
+  },
+  {
+   "retailer": "uk-hifiheadphones",
    "sku": "P004001",
    "title": "Audeze Maxwell 2 - Wireless Audiophile Gaming Headset PlayStation PC [no Dolby Atmos] Mac Mobile",
    "url": "https://www.hifiheadphones.co.uk/products/audeze-maxwell-2-wireless-audiophile-gaming-headset?variant=56620546457983",
@@ -1023,7 +1045,7 @@
    "price": 179.17,
    "wasPrice": 215.83,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/PIC_MMX330PRO_perspective.webp?v=1783601094",
-   "inStock": true,
+   "inStock": false,
    "brand": "Beyerdynamic",
    "mpn": "P004175"
   },
@@ -1277,7 +1299,7 @@
    "url": "https://www.hifiheadphones.co.uk/products/final-ux3000-sv-wireless-active-noise-cancelling-headphones",
    "price": 107.5,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/Final_UX3000SV_1.webp?v=1750780840",
-   "inStock": true,
+   "inStock": false,
    "brand": "Final",
    "mpn": "P003836"
   },
@@ -1398,7 +1420,7 @@
    "url": "https://www.hifiheadphones.co.uk/products/gravastar-sirius-plus-active-noise-cancelling-true-wireless-earphones?variant=54966129721727",
    "price": 74.96,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/GravaStar_Sirius_Plus_Black_2.webp?v=1737373765",
-   "inStock": true,
+   "inStock": false,
    "brand": "GravaStar",
    "mpn": "P003713"
   },
@@ -1671,8 +1693,7 @@
    "sku": "P004145",
    "title": "Noble Osprey - Dual Hybrid Drivers Active Noise Cancelling True Wireless Earphones",
    "url": "https://www.hifiheadphones.co.uk/products/noble-osprey-dual-hybrid-drivers-active-noise-cancelling-true-wireless-earphones",
-   "price": 149.17,
-   "wasPrice": 165.83,
+   "price": 165.83,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/NobleOsprey_1.webp?v=1780499208",
    "inStock": true,
    "brand": "Noble Audio",
@@ -1852,7 +1873,7 @@
    "url": "https://www.hifiheadphones.co.uk/products/soundmagic-e10-in-ear-isolating-earphones?variant=42912936231167",
    "price": 20.82,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/E10_Red_tr2_1e68e45b-a7fa-4b3a-a34f-3ccd8dd05938.webp?v=1781798581",
-   "inStock": false,
+   "inStock": true,
    "brand": "SoundMAGIC",
    "mpn": "P000488"
   },
@@ -1973,7 +1994,7 @@
    "url": "https://www.hifiheadphones.co.uk/products/soundmagic-e80-in-ear-isolating-earphones?variant=45068437160191",
    "price": 20.82,
    "image": "https://cdn.shopify.com/s/files/1/0318/3493/1333/files/E80_Gun_Metal_tr2.webp?v=1781797757",
-   "inStock": false,
+   "inStock": true,
    "brand": "SoundMAGIC",
    "mpn": "P000500"
   },
