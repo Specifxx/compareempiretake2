@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T12:22:40.732Z",
+ "scrapedAt": "2026-12-16T07:54:31.548Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -8,7 +8,7 @@
    "url": "https://www.jbhifi.com.au/products/breville-nespresso-creatista-pro-coffee-machine-black-truffle",
    "price": 949,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/652907-Product-0-I-638252319606003025.jpg?v=1794980985",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nespresso"
   },
   {
@@ -1044,7 +1044,8 @@
    "sku": "815648",
    "title": "Philips 2300 Series LatteGo Fully Auto Espresso Machine",
    "url": "https://www.jbhifi.com.au/products/philips-2300-series-lattego-fully-auto-espresso-machine",
-   "price": 849,
+   "price": 649,
+   "wasPrice": 849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815648-Product-0-I-638893657839680335.jpg?v=1753769260",
    "inStock": false,
    "brand": "Philips"
@@ -1074,7 +1075,8 @@
    "sku": "916955",
    "title": "Philips Café Aromis Fully Automatic Coffee Machine Series 8000",
    "url": "https://www.jbhifi.com.au/products/philips-cafe-aromis-fully-automatic-coffee-machine-series-8000",
-   "price": 1799,
+   "price": 1399,
+   "wasPrice": 1449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/916955-Product-0-I-639289176603892177.jpg?v=1793320926",
    "inStock": true,
    "brand": "Philips"
@@ -1221,16 +1223,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "847690",
-   "title": "Smeg BCC13 Bean to Cup Fully Automatic Coffee Machine with AutoMilk (Matte White)",
-   "url": "https://www.jbhifi.com.au/products/smeg-bcc13-bean-to-cup-fully-automatic-coffee-machine-with-automilk-matte-white",
-   "price": 1199,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847690-Product-0-I-638973965405114476.jpg?v=1761799806",
-   "inStock": false,
-   "brand": "Smeg"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "811254",
    "title": "Smeg Bean to Cup Fully Automatic Coffee Machine (Matte Black)",
    "url": "https://www.jbhifi.com.au/products/smeg-bean-to-cup-fully-automatic-coffee-machine-matte-black",
@@ -1297,6 +1289,16 @@
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802759-Product-0-I-638781254406058540.jpg?v=1742528714",
    "inStock": false,
+   "brand": "Sunbeam"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "802757",
+   "title": "Sunbeam Origins Slimline Espresso Machine (Black)",
+   "url": "https://www.jbhifi.com.au/products/sunbeam-origins-slimline-espresso-machine-black",
+   "price": 244,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802757-Product-0-I-638781234608435973.jpg?v=1742526732",
+   "inStock": true,
    "brand": "Sunbeam"
   }
  ]

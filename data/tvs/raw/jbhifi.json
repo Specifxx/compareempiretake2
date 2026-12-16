@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T12:15:43.685Z",
+ "scrapedAt": "2026-12-16T07:45:36.276Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -18,6 +18,16 @@
    "url": "https://www.jbhifi.com.au/products/ffalcon-32-s55a-hd-smart-tv-2026",
    "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895864-Product-0-I-639178790406614202.jpg?v=1782282609",
+   "inStock": true,
+   "brand": "Ffalcon"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "810886",
+   "title": "FFalcon 40\" S55 Full HD LED Smart TV [2025]",
+   "url": "https://www.jbhifi.com.au/products/ffalcon-40-s55-full-hd-led-smart-tv-2025",
+   "price": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/810886-Product-0-I-638967779406925961.jpg?v=1761181266",
    "inStock": true,
    "brand": "Ffalcon"
   },
@@ -148,7 +158,7 @@
    "url": "https://www.jbhifi.com.au/products/hisense-100-ur8sau-uled-4k-uhd-rgb-mini-led-smart-tv-2026",
    "price": 9995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896079-Product-0-I-639268399803695641.jpg?v=1791243789",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hisense"
   },
   {
@@ -419,7 +429,7 @@
    "url": "https://www.jbhifi.com.au/products/hisense-85-u7sau-mini-led-hi-qled-4k-smart-ai-tv-2026",
    "price": 2995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894737-Product-0-I-639268378205798405.jpg?v=1791241087",
-   "inStock": false,
+   "inStock": true,
    "brand": "Hisense"
   },
   {
@@ -2127,16 +2137,6 @@
    "url": "https://www.jbhifi.com.au/products/tcl-85-c7l-sqd-mini-led-4k-uhd-google-tv-with-gemini-2026",
    "price": 2971,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896058-Product-0-I-639186507003524288.jpg?v=1783053966",
-   "inStock": true,
-   "brand": "Tcl"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "650012",
-   "title": "TCL 85\" C845 4K UHD Mini LED QLED Google TV [2023]",
-   "url": "https://www.jbhifi.com.au/products/tcl-85-c845-4k-uhd-mini-led-qled-google-tv-2023",
-   "price": 1888,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/650012-Product-0-I-638193592832993781_1f2e47b3-227b-459f-b190-a66285860369.jpg?v=1791256252",
    "inStock": true,
    "brand": "Tcl"
   },
