@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T07:42:11.301Z",
+ "scrapedAt": "2026-12-16T22:49:14.447Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -88,16 +88,6 @@
    "url": "https://www.jbhifi.com.au/products/aftershock-dreadnought-supreme-rtx-5090-ryzen-9-9950x3d-64gb-ram-desktop-gaming-pc",
    "price": 25995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/1d1a12106eb34f099ef4eba55021d187.jpg?v=1794439562",
-   "inStock": true,
-   "brand": "Aftershock Pc"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "10102931",
-   "title": "Aftershock Flow Pwr | RTX 5080 OC 16GB | Ryzen 7 7800X3D | 32GB RAM | Desktop Gaming PC",
-   "url": "https://www.jbhifi.com.au/products/aftershock-flow-pwr-rtx-5080-oc-16gb-ryzen-7-7800x3d-32gb-ram-desktop-gaming-pc",
-   "price": 5745,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/f90be1f232c4467ba7d66a2198902cfb.jpg?v=1794439084",
    "inStock": true,
    "brand": "Aftershock Pc"
   },
@@ -576,7 +566,8 @@
    "sku": "890877",
    "title": "Asus NUC 15Pro Slim Mini Desktop PC (Intel Core Ultra 5-225H)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/asus-nuc-15pro-slim-mini-desktop-pc-intel-core-ultra-5-225h1tb-16gb",
-   "price": 1999,
+   "price": 1499,
+   "wasPrice": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890877-Product-0-I-639105997203776381.jpg?v=1775016724",
    "inStock": true,
    "brand": "Asus"
@@ -586,7 +577,8 @@
    "sku": "890878",
    "title": "Asus NUC 15Pro Slim Mini Desktop PC (Intel Core Ultra 7-255H)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/asus-nuc-15pro-slim-mini-desktop-pc-intel-core-ultra-7-255h1tb-16gb",
-   "price": 2199,
+   "price": 1649,
+   "wasPrice": 2199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890878-Product-0-I-639105997209394687.jpg?v=1775016714",
    "inStock": true,
    "brand": "Asus"
@@ -606,7 +598,8 @@
    "sku": "900354",
    "title": "Asus TUF T500 Gaming Desktop (Intel Core 7 - 240H)[GeForce RTX 5060]",
    "url": "https://www.jbhifi.com.au/products/asus-tuf-t500-gaming-desktop-intel-core-7-240hgeforce-rtx-5060",
-   "price": 3699,
+   "price": 2699,
+   "wasPrice": 3699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/900354-Product-0-I-639250430405490695.jpg?v=1789446341",
    "inStock": true,
    "brand": "Asus"
@@ -616,7 +609,8 @@
    "sku": "904566",
    "title": "Asus V470 AIO 27\" Full HD All-in-One PC (Intel Core 5 - 210H)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/asus-v470-aio-27-full-hd-all-in-one-pc-intel-core-5-210h512gb-16gb",
-   "price": 1999,
+   "price": 1599,
+   "wasPrice": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904566-Product-0-I-639184582803777178.jpg?v=1782861547",
    "inStock": true,
    "brand": "Asus"
@@ -626,7 +620,8 @@
    "sku": "904567",
    "title": "ASUS V470 AIO 27\" Full HD All-in-One PC (Intel Core 7 - 240H)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/asus-v470-aio-27-full-hd-all-in-one-pc-intel-core-7-240h512gb-16gb",
-   "price": 2299,
+   "price": 1779,
+   "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904567-Product-0-I-639184582204842033.jpg?v=1782861485",
    "inStock": true,
    "brand": "Asus"
@@ -636,7 +631,8 @@
    "sku": "896804",
    "title": "Asus V500 Compact SFF Desktop PC (Intel Core 7 - 240H)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/asus-v500-compact-sff-desktop-pc-intel-core-7-240h1tb-16gb",
-   "price": 1799,
+   "price": 1349,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896804-Product-0-I-639195088804690348.jpg?v=1783912146",
    "inStock": true,
    "brand": "Asus"
@@ -876,8 +872,7 @@
    "sku": "897358",
    "title": "HP OmniDesk Slim S03-0001a Desktop PC (Intel Core i7 - 14700)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnidesk-slim-s03-0001a-desktop-pc-intel-core-i7-14700512gb-16gb",
-   "price": 1499,
-   "wasPrice": 2399,
+   "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/897358-Product-0-I-639234749408122602.jpg?v=1787878205",
    "inStock": true,
    "brand": "Hp"
@@ -887,7 +882,8 @@
    "sku": "781962",
    "title": "HP OmniDesk Slim S03-0011a Desktop PC (Intel Core i5)[512GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnidesk-slim-s03-0011a-desktop-pc-intel-core-i5512gb",
-   "price": 1999,
+   "price": 1299,
+   "wasPrice": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781962-Product-0-I-639159564003819203.jpg?v=1780359727",
    "inStock": true,
    "brand": "Hp"
@@ -897,8 +893,7 @@
    "sku": "840540",
    "title": "HP OmniStudio 23.8\" Full HD All-in-One Desktop PC (Ryzen 3)[512GB/8GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnistudio-23-8-full-hd-all-in-one-desktop-pc-ryzen-3512gb-8gb",
-   "price": 999,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840540-Product-0-I-639124132804665807.jpg?v=1776816546",
    "inStock": true,
    "brand": "Hp"
@@ -908,7 +903,8 @@
    "sku": "840542",
    "title": "HP OmniStudio 27\" Full HD All-in-One Desktop PC (Intel Core 5)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnistudio-27-full-hd-all-in-one-desktop-pc-intel-core-5512gb-16gb",
-   "price": 2349,
+   "price": 1299,
+   "wasPrice": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840542-Product-0-I-639124136405057425.jpg?v=1776816906",
    "inStock": true,
    "brand": "Hp"
@@ -918,7 +914,8 @@
    "sku": "840543",
    "title": "HP OmniStudio 27\" Full HD All-in-One Desktop PC (Intel Core 7 - 240H)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnistudio-27-full-hd-all-in-one-desktop-pc-intel-core-7-240h512gb-16gb",
-   "price": 2799,
+   "price": 1899,
+   "wasPrice": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840543-Product-0-I-639124139418027201.jpg?v=1780361227",
    "inStock": true,
    "brand": "Hp"
@@ -928,8 +925,7 @@
    "sku": "840541",
    "title": "HP OmniStudio 27\" Full HD All-in-One Desktop PC (Ryzen 5)[512GB/16GB]",
    "url": "https://www.jbhifi.com.au/products/hp-omnistudio-27-full-hd-all-in-one-desktop-pc-ryzen-5512gb-16gb",
-   "price": 1399,
-   "wasPrice": 1849,
+   "price": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840541-Product-0-I-639124139425953180.jpg?v=1776817449",
    "inStock": true,
    "brand": "Hp"
@@ -961,7 +957,8 @@
    "sku": "920284",
    "title": "Lenovo IdeaCentre 27ILL11 27\" Full HD All-in-One PC (Intel Core Ultra 7) [1TB/16]",
    "url": "https://www.jbhifi.com.au/products/lenovo-ideacentre-27ill11-27-full-hd-all-in-one-pc-intel-core-ultra-7-1tb-16",
-   "price": 1999,
+   "price": 1399,
+   "wasPrice": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920284-Product-0-I-639306504005062561.jpg?v=1795053675",
    "inStock": false,
    "brand": "Lenovo"
@@ -1044,7 +1041,8 @@
    "sku": "833036",
    "title": "Lenovo Yoga AIO 27\" QHD All-in-One AI PC (Intel Core Ultra 9-285H)[1TB/32GB]",
    "url": "https://www.jbhifi.com.au/products/lenovo-yoga-aio-27-qhd-all-in-one-ai-pc-intel-core-ultra-9-285h1tb-32gb",
-   "price": 3999,
+   "price": 2999,
+   "wasPrice": 3999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/833036-Product-0-I-638977386086551281.jpg?v=1762141999",
    "inStock": true,
    "brand": "Lenovo"
@@ -1084,7 +1082,7 @@
    "sku": "817479",
    "title": "MSI Cubi NUC AI 1UMG-003AU Mini Desktop PC NUC (Intel Core Ultra 7)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-cubi-nuc-ai-1umg-003au-mini-desktop-pc-nuc-intel-core-ultra-71tb-16gb",
-   "price": 2399,
+   "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817479-Product-0-I-638876266208914733.jpg?v=1752030124",
    "inStock": true,
    "brand": "Msi"
@@ -1094,7 +1092,7 @@
    "sku": "896460",
    "title": "MSI Cubi NUC Copilot+ AI Mini Desktop PC (Intel Core Ultra 5)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-cubi-nuc-copilot-ai-mini-desktop-pc-intel-core-ultra-51tb-16gb",
-   "price": 2049,
+   "price": 1537,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896460-Product-0-I-639124147805167348.jpg?v=1776818045",
    "inStock": true,
    "brand": "Msi"
@@ -1104,7 +1102,7 @@
    "sku": "896585",
    "title": "MSI Modern AM272P 27\" Full HD All-in-One PC (Intel Core 5)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-modern-am272p-27-full-hd-all-in-one-pc-intel-core-51tb-16gb",
-   "price": 2399,
+   "price": 1699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896585-Product-0-I-639134713203636975.jpg?v=1777874586",
    "inStock": true,
    "brand": "Msi"
@@ -1114,7 +1112,7 @@
    "sku": "896583",
    "title": "MSI Modern AM272P 27\" Full HD All-in-One PC (Intel Core 7)[1TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-modern-am272p-27-full-hd-all-in-one-pc-intel-core-71tb-16gb",
-   "price": 2699,
+   "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896583-Product-0-I-639134671805780530.jpg?v=1777870445",
    "inStock": true,
    "brand": "Msi"
@@ -1124,7 +1122,7 @@
    "sku": "896582",
    "title": "MSI Modern AM273QP 27\" WQHD All-in-One AI PC (Intel Core Ultra 5 - 125H)[3TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-modern-am273qp-27-wqhd-all-in-one-ai-pc-intel-core-ultra-5-125h3tb-16gb",
-   "price": 3099,
+   "price": 2479,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896582-Product-0-I-639134716206731708.jpg?v=1777875083",
    "inStock": true,
    "brand": "Msi"
@@ -1134,7 +1132,7 @@
    "sku": "896581",
    "title": "MSI Modern AM273QP 27\" WQHD All-in-One AI PC (Intel Core Ultra 7 - 155H)[3TB/16GB]",
    "url": "https://www.jbhifi.com.au/products/msi-modern-am273qp-27-wqhd-all-in-one-ai-pc-intel-core-ultra-7-155h3tb-16gb",
-   "price": 3399,
+   "price": 2719,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896581-Product-0-I-639134709006378486.jpg?v=1777874165",
    "inStock": true,
    "brand": "Msi"

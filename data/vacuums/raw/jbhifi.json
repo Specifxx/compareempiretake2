@@ -1,12 +1,13 @@
 {
- "scrapedAt": "2026-12-16T07:44:02.828Z",
+ "scrapedAt": "2026-12-16T22:40:49.405Z",
  "offers": [
   {
    "retailer": "jbhifi",
    "sku": "780434",
    "title": "Bissell 3911F Spotclean Turbo Wet Dry Vac",
    "url": "https://www.jbhifi.com.au/products/bissell-3911f-spotclean-turbo-wet-dry-vac",
-   "price": 349,
+   "price": 249,
+   "wasPrice": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/780434-Product-0-I-638624064623794352.jpg?v=1727221873",
    "inStock": true,
    "brand": "Bissell"
@@ -26,7 +27,8 @@
    "sku": "890742",
    "title": "Bissell CrossWave Edge Cordless Multi Surface Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/bissell-crosswave-edge-cordless-multi-surface-vacuum-cleaner",
-   "price": 449,
+   "price": 299,
+   "wasPrice": 449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890742-Product-0-I-639119814606169845.jpg?v=1776384730",
    "inStock": true,
    "brand": "Bissell"
@@ -36,7 +38,8 @@
    "sku": "815460",
    "title": "Bissell PowerClean FurGuard Stick Vac",
    "url": "https://www.jbhifi.com.au/products/bissell-powerclean-furguard-stick-vac",
-   "price": 449,
+   "price": 338,
+   "wasPrice": 449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815460-Product-0-I-638856459605486808.jpg?v=1750049235",
    "inStock": true,
    "brand": "Bissell"
@@ -106,7 +109,7 @@
    "sku": "906951",
    "title": "Dreame T16 Pro Triforce Wet and Dry Vacuum with SaunaClean™ 200°C Steam Sterilisation",
    "url": "https://www.jbhifi.com.au/products/dreame-t16-pro-triforce-wet-and-dry-vacuum-with-saunaclean-200c-steam-sterilisation",
-   "price": 1499,
+   "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906951-Product-0-I-639207175206734045.jpg?v=1785120786",
    "inStock": true,
    "brand": "Dreame"
@@ -127,7 +130,8 @@
    "sku": "894944",
    "title": "Dreame X2 Cordless Stick Vacuum with Multi-Surface Cleaning",
    "url": "https://www.jbhifi.com.au/products/dreame-x2-cordless-stick-vacuum-with-multi-surface-cleaning",
-   "price": 799,
+   "price": 388,
+   "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894944-Product-0-I-639104428205028517.jpg?v=1774846086",
    "inStock": true,
    "brand": "Dreame"
@@ -137,7 +141,7 @@
    "sku": "894948",
    "title": "Dreame X3 Station Cordless Stick Vacuum Cleaner with Auto-Empty Station",
    "url": "https://www.jbhifi.com.au/products/dreame-x3-station-cordless-stick-vacuum-cleaner-with-auto-empty-station",
-   "price": 999,
+   "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894948-Product-0-I-639222726003521240.jpg?v=1789739334",
    "inStock": false,
    "brand": "Dreame"
@@ -178,8 +182,7 @@
    "sku": "888658",
    "title": "Dyson V10 Konical™ + Auto-Empty Dok™",
    "url": "https://www.jbhifi.com.au/products/dyson-v10-konical-auto-empty-dok",
-   "price": 688,
-   "wasPrice": 788,
+   "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888658-Product-0-I-639152841007517288.jpg?v=1779687374",
    "inStock": true,
    "brand": "Dyson"
@@ -189,7 +192,8 @@
    "sku": "888657",
    "title": "Dyson V10 Konical™ Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/dyson-v10-konical-vacuum-cleaner",
-   "price": 799,
+   "price": 478,
+   "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888657-Product-0-I-639095610605827093.jpg?v=1773964425",
    "inStock": true,
    "brand": "Dyson"
@@ -199,7 +203,8 @@
    "sku": "899278",
    "title": "Dyson V15 Detect™ Absolute",
    "url": "https://www.jbhifi.com.au/products/dyson-v15-detect-absolute",
-   "price": 999,
+   "price": 747,
+   "wasPrice": 788,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899278-Product-0-I-639152807405679475.jpg?v=1779684006",
    "inStock": true,
    "brand": "Dyson"
@@ -219,7 +224,8 @@
    "sku": "817756",
    "title": "Dyson V16 Piston Animal Submarine Wet & Dry Stick Vacuum",
    "url": "https://www.jbhifi.com.au/products/dyson-v16-piston-animal-submarine-wet-dry-stick-vacuum",
-   "price": 1088,
+   "price": 988,
+   "wasPrice": 1088,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817756-Product-0-I-638926332003581420_1041e644-a27c-4ee1-ab28-1d092b5d8ce7.jpg?v=1757046786",
    "inStock": true,
    "brand": "Dyson"
@@ -229,28 +235,8 @@
    "sku": "894637",
    "title": "Dyson V8 Advanced + Car Cleaning Kit",
    "url": "https://www.jbhifi.com.au/products/dyson-v8-advanced-car-cleaning-kit",
-   "price": 348,
+   "price": 384,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894637-Product-0-I-639113866205515995.jpg?v=1775789945",
-   "inStock": true,
-   "brand": "Dyson"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "896604",
-   "title": "Dyson V8 Advanced Stick Vacuum",
-   "url": "https://www.jbhifi.com.au/products/dyson-v8-advanced-stick-vacuum",
-   "price": 348,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896604-Product-0-I-639130105806368281.jpg?v=1777413906",
-   "inStock": true,
-   "brand": "Dyson"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "894720",
-   "title": "Dyson V8 Cyclone",
-   "url": "https://www.jbhifi.com.au/products/dyson-v8-cyclone",
-   "price": 649,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894720-Product-0-I-639113837402776091.jpg?v=1775787065",
    "inStock": true,
    "brand": "Dyson"
   },
@@ -280,8 +266,7 @@
    "sku": "597988",
    "title": "Electrolux 2000w UltimateHome 700 Bagless Vacuum",
    "url": "https://www.jbhifi.com.au/products/electrolux-2000w-ultimatehome-700-bagless-vacuum",
-   "price": 349,
-   "wasPrice": 499,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/597988-Product-0-I-638004046640665279.jpg?v=1664768451",
    "inStock": true,
    "brand": "Electrolux"
@@ -291,7 +276,8 @@
    "sku": "829380",
    "title": "Electrolux 500 Pet Bagless Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/electrolux-500-pet-bagless-vacuum-cleaner",
-   "price": 229,
+   "price": 179,
+   "wasPrice": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/829380-Product-0-I-638888303403952482.jpg?v=1753233638",
    "inStock": true,
    "brand": "Electrolux"
@@ -301,7 +287,7 @@
    "sku": "829379",
    "title": "Electrolux 600 Bagged Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/electrolux-600-bagged-vacuum-cleaner",
-   "price": 349,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/829379-Product-0-I-638888293204974529.jpg?v=1753232592",
    "inStock": true,
    "brand": "Electrolux"
@@ -311,7 +297,8 @@
    "sku": "796884",
    "title": "Electrolux 600 Series Cordless Vacuum",
    "url": "https://www.jbhifi.com.au/products/electrolux-600-series-cordless-vacuum",
-   "price": 399,
+   "price": 198,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796884-Product-0-I-638768215203085155.jpg?v=1741224793",
    "inStock": true,
    "brand": "Electrolux"
@@ -321,7 +308,7 @@
    "sku": "904398",
    "title": "Electrolux 700 Cordless Stick Vac",
    "url": "https://www.jbhifi.com.au/products/electrolux-700-cordless-stick-vac",
-   "price": 599,
+   "price": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904398-Product-0-I-639219294605073062.jpg?v=1786332725",
    "inStock": true,
    "brand": "Electrolux"
@@ -331,8 +318,7 @@
    "sku": "904396",
    "title": "Electrolux 700 Silent Bagged Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/electrolux-700-silent-bagged-vacuum-cleaner",
-   "price": 349,
-   "wasPrice": 499,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904396-Product-0-I-639219284403139631.jpg?v=1786331805",
    "inStock": true,
    "brand": "Electrolux"
@@ -342,7 +328,7 @@
    "sku": "910614",
    "title": "Electrolux Ergo Mini Handheld Stick Vac",
    "url": "https://www.jbhifi.com.au/products/electrolux-ergo-mini-handheld-stick-vac",
-   "price": 99,
+   "price": 87,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910614-Product-0-I-639237287406342730.jpg?v=1788132006",
    "inStock": true,
    "brand": "Electrolux"
@@ -352,7 +338,7 @@
    "sku": "503253",
    "title": "Electrolux Pure C9 Origin Vacuum Cleaner (Iron Grey)",
    "url": "https://www.jbhifi.com.au/products/electrolux-pure-c9-origin-vacuum-cleaner-iron-grey-1",
-   "price": 349,
+   "price": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/503253-Product-0-I-637504657147273293.jpg?v=1792702018",
    "inStock": true,
    "brand": "Electrolux"
@@ -362,7 +348,7 @@
    "sku": "904397",
    "title": "Electrolux UltraSilencer Plus Bagged Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/electrolux-ultrasilencer-plus-bagged-vacuum-cleaner",
-   "price": 399,
+   "price": 247,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904397-Product-0-I-639219288610589787.jpg?v=1786332125",
    "inStock": true,
    "brand": "Electrolux"
@@ -372,8 +358,7 @@
    "sku": "503255",
    "title": "Electrolux Well Q7 Reach Stick Vacuum (Indigo Blue)",
    "url": "https://www.jbhifi.com.au/products/electrolux-well-q7-reach-stick-vacuum-indigo-blue",
-   "price": 199,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/503255-Product-0-I-637504675147357186.jpg?v=1790718323",
    "inStock": true,
    "brand": "Electrolux"
@@ -413,7 +398,8 @@
    "sku": "910928",
    "title": "Germanica 1600 RPM Cordless Mattress Vacuum",
    "url": "https://www.jbhifi.com.au/products/germanica-1600-rpm-cordless-mattress-vacuum",
-   "price": 149,
+   "price": 98,
+   "wasPrice": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910928-Product-0-I-639253369208754137.jpg?v=1789740186",
    "inStock": true,
    "brand": "Germanica"
@@ -423,7 +409,8 @@
    "sku": "910927",
    "title": "Germanica 250W Cordless Stick Vacuum with Dust Empty Station",
    "url": "https://www.jbhifi.com.au/products/germanica-250w-cordless-stick-vacuum-with-dust-empty-station",
-   "price": 299,
+   "price": 134,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910927-Product-0-I-639253361405471180.jpg?v=1789739407",
    "inStock": true,
    "brand": "Germanica"
@@ -543,7 +530,7 @@
    "sku": "584218",
    "title": "Miele Boost CX1 Cat & Dog Bagless Vacuum",
    "url": "https://www.jbhifi.com.au/products/miele-boost-cx1-cat-dog-bagless-vacuum",
-   "price": 599,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/584218-Product-0-I-637830159177243832.jpg?v=1647379589",
    "inStock": true,
    "brand": "Miele"
@@ -563,8 +550,7 @@
    "sku": "817465",
    "title": "Miele Guard L1 Cat & Dog Bagged Vacuum Cleaner (Obsidian Black)",
    "url": "https://www.jbhifi.com.au/products/miele-guard-l1-cat-dog-bagged-vacuum-cleaner-obsidian-black",
-   "price": 588,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817465-Product-0-I-638905490404966280.jpg?v=1754952311",
    "inStock": true,
    "brand": "Miele"
@@ -574,8 +560,7 @@
    "sku": "817466",
    "title": "Miele Guard L1 Comfort XL Bagged Vacuum Cleaner (Titanium Pearl Finish)",
    "url": "https://www.jbhifi.com.au/products/miele-guard-l1-comfort-xl-bagged-vacuum-cleaner-titanium-pearl-finish",
-   "price": 799,
-   "wasPrice": 899,
+   "price": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817466-Product-0-I-638904874209999692.jpg?v=1754890705",
    "inStock": true,
    "brand": "Miele"
@@ -585,7 +570,8 @@
    "sku": "887488",
    "title": "Miele Guard S1 Bagged Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/miele-guard-s1-bagged-vacuum-cleaner",
-   "price": 549,
+   "price": 288,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/887488-Product-0-I-639261439209699009.jpg?v=1790547185",
    "inStock": true,
    "brand": "Miele"
@@ -606,7 +592,8 @@
    "sku": "890509",
    "title": "MOVA S70 Pro Roller Wet and Dry Vacuum",
    "url": "https://www.jbhifi.com.au/products/mova-s70-pro-roller-wet-and-dry-vacuum",
-   "price": 2299,
+   "price": 988,
+   "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890509-Product-0-I-639130096804551549.jpg?v=1777413007",
    "inStock": true,
    "brand": "Mova"
@@ -666,7 +653,8 @@
    "sku": "888297",
    "title": "Roborock Edge 2 Pro Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-edge-2-pro-vacuum-cleaner",
-   "price": 2399,
+   "price": 1298,
+   "wasPrice": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888297-Product-0-I-639068982602521321.jpg?v=1771301526",
    "inStock": true,
    "brand": "Roborock"
@@ -686,7 +674,8 @@
    "sku": "906969",
    "title": "Roborock F25 Ultra Wet & Dry Vac (Black)",
    "url": "https://www.jbhifi.com.au/products/roborock-f25-ultra-wet-dry-vac-black",
-   "price": 794,
+   "price": 599,
+   "wasPrice": 794,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906969-Product-0-I-639220104608905034.jpg?v=1786413726",
    "inStock": true,
    "brand": "Roborock"
@@ -734,16 +723,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "677990",
-   "title": "Samsung Jet 65 Pet Stick Vac",
-   "url": "https://www.jbhifi.com.au/products/samsung-jet-65-pet-stick-vac",
-   "price": 294,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/677990-Product-0-I-638458762802925171.jpg?v=1791256394",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "919257",
    "title": "Shark AquaReach Hard Surface Vacuum and Mop System",
    "url": "https://www.jbhifi.com.au/products/shark-aquareach-hard-surface-vacuum-and-mop-system",
@@ -767,7 +746,8 @@
    "sku": "790940",
    "title": "Shark Cordless PowerDetect Clean & Empty System Stick Vac",
    "url": "https://www.jbhifi.com.au/products/shark-cordless-powerdetect-clean-empty-system-stick-vac",
-   "price": 999,
+   "price": 668,
+   "wasPrice": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/790940-Product-0-I-638656875012726951.jpg?v=1730090774",
    "inStock": true,
    "brand": "Shark"
@@ -817,7 +797,8 @@
    "sku": "914651",
    "title": "Shark PowerDetect ELITE Cordless Auto-Empty System (Eclipse)",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-elite-cordless-auto-empty-system-eclipse",
-   "price": 1199,
+   "price": 999,
+   "wasPrice": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914651-Product-0-I-639304015805001991.jpg?v=1794804845",
    "inStock": false,
    "brand": "Shark"
@@ -827,7 +808,8 @@
    "sku": "914652",
    "title": "Shark PowerDetect ELITE Cordless Auto-Empty System (Travertine)",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-elite-cordless-auto-empty-system-travertine",
-   "price": 1199,
+   "price": 999,
+   "wasPrice": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914652-Product-0-I-639304016403114451.jpg?v=1794805085",
    "inStock": true,
    "brand": "Shark"
@@ -837,7 +819,8 @@
    "sku": "902233",
    "title": "Shark PowerDetect Speed Stick Vac",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-speed-stick-vac",
-   "price": 799,
+   "price": 599,
+   "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902233-Product-0-I-639190701008124673.jpg?v=1783473537",
    "inStock": true,
    "brand": "Shark"
@@ -847,7 +830,8 @@
    "sku": "907335",
    "title": "Shark PowerDetect Speed Stick Vac",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-speed-stick-vac-1",
-   "price": 599,
+   "price": 499,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907335-Product-0-I-639210775206101986.jpg?v=1785480786",
    "inStock": true,
    "brand": "Shark"
@@ -867,7 +851,8 @@
    "sku": "914650",
    "title": "Shark PowerDetect UV Reveal 2-In-1 Vac & Mop (Eclipse)",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-uv-reveal-2-in-1-vac-mop-eclipse",
-   "price": 1799,
+   "price": 1199,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914650-Product-0-I-639303973202300888.jpg?v=1794801575",
    "inStock": false,
    "brand": "Shark"
@@ -877,7 +862,8 @@
    "sku": "914648",
    "title": "Shark PowerDetect UV Reveal 2-In-1 Vac & Mop (Travertine)",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-uv-reveal-2-in-1-vac-mop-travertine",
-   "price": 1799,
+   "price": 1199,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914648-Product-0-I-639303938402543211.jpg?v=1794801576",
    "inStock": true,
    "brand": "Shark"
@@ -887,7 +873,8 @@
    "sku": "914647",
    "title": "Shark PowerDetect UV Reveal 2-In-1 Vac & Mop (White)",
    "url": "https://www.jbhifi.com.au/products/shark-powerdetect-uv-reveal-2-in-1-vac-mop-white",
-   "price": 1799,
+   "price": 1199,
+   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914647-Product-0-I-639303930004461484.jpg?v=1794801595",
    "inStock": false,
    "brand": "Shark"
@@ -897,7 +884,8 @@
    "sku": "902234",
    "title": "Shark Powerlite Clean & Empty Stick Vac",
    "url": "https://www.jbhifi.com.au/products/shark-powerlite-clean-empty-stick-vac",
-   "price": 599,
+   "price": 399,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902234-Product-0-I-639190717206398854.jpg?v=1783475223",
    "inStock": true,
    "brand": "Shark"
@@ -907,7 +895,8 @@
    "sku": "816629",
    "title": "Shark PowerPro Cordless Stick Vacuum",
    "url": "https://www.jbhifi.com.au/products/shark-powerpro-cordless-stick-vacuum",
-   "price": 399,
+   "price": 268,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/816629-Product-0-I-638871962404305350.jpg?v=1751599515",
    "inStock": true,
    "brand": "Shark"
@@ -927,7 +916,7 @@
    "sku": "899541",
    "title": "Tefal X-CLEAN 2 GF2251 Cordless Wet & Dry Vac",
    "url": "https://www.jbhifi.com.au/products/tefal-x-clean-2-gf2251-cordless-wet-dry-vac",
-   "price": 599,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899541-Product-0-I-639171853207393784.jpg?v=1781588646",
    "inStock": false,
    "brand": "Tefal"
@@ -937,7 +926,7 @@
    "sku": "889660",
    "title": "Tefal X-CLEAN 7 Cordless Vacuum & Floor Washer",
    "url": "https://www.jbhifi.com.au/products/tefal-x-clean-7-cordless-vacuum-floor-washer",
-   "price": 594,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/889660-Product-0-I-639147614405321313.jpg?v=1779164705",
    "inStock": true,
    "brand": "Tefal"
