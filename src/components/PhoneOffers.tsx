@@ -194,10 +194,11 @@ export function PhoneOffers({
         {colours.length > 1 && (
           <div className="mt-5">
             <div className="eyebrow mb-2">Colour</div>
-            <div className="flex flex-wrap gap-2">
-              <button className={`chip text-xs ${!colour ? "chip-on" : ""}`} onClick={() => { setColour(null); setImg(0); }}>Any colour</button>
+            {/* One sideways row on phones (design pass 2026-12-16): six long colour names wrapped to four rows above the stores. */}
+            <div className="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
+              <button className={`chip shrink-0 whitespace-nowrap text-xs ${!colour ? "chip-on" : ""}`} onClick={() => { setColour(null); setImg(0); }}>Any colour</button>
               {colours.map((c) => (
-                <button key={c} className={`chip text-xs ${colour === c ? "chip-on" : ""}`} onClick={() => { setColour(c); setImg(0); }}>{c}</button>
+                <button key={c} className={`chip shrink-0 whitespace-nowrap text-xs ${colour === c ? "chip-on" : ""}`} onClick={() => { setColour(c); setImg(0); }}>{c}</button>
               ))}
             </div>
           </div>
