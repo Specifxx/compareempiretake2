@@ -1,3 +1,6 @@
+import { brandDirectory } from "@/lib/brand-directory";
+import { productFound } from "@/lib/search-found";
+import { productInSitemap } from "@/lib/indexing";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -91,6 +94,13 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
   if (!c) notFound();
   const id = c.id as CategoryId;
   const products = getSummaries(id, region);
+  const grid = gridProps(products, id, { brands: true, cats: false, src: gridSrc.category(region, id), version: gridVersion(region) });
+  // Show more is client-side. Give the remaining eligible comparisons ordinary
+  // HTML links, using the same regional inventory and thresholds as the sitemap.
+  const directory = products.length > grid.initial.length ? brandDirectory(
+    products, grid.initial, new Set(getProducts(id, region)
+      .filter(p => productInSitemap(p, productFound(p))).map(p => p.slug)),
+  ) : [];
   const stores = activeRetailers(id, region);
   const dept = DEPARTMENTS.find((d) => d.id === c.department)!;
   const live = new Set(activeCategories(region).map((x) => x.id));
@@ -124,8 +134,35 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
       </div>
       <div className="mt-6 sm:mt-8">
         {/* The first page only; the full list is a static file the browser loads (lib/browse.ts). */}
-        <PhoneBrowser key={`${region}/${id}`} {...gridProps(products, id, { brands: true, cats: false, src: gridSrc.category(region, id), version: gridVersion(region) })} category={id} midAd={<InlineAds only="ebay" pos="category-ebay" className="my-2" />} />
+        <PhoneBrowser key={`${region}/${id}`} {...grid} category={id} midAd={<InlineAds only="ebay" pos="category-ebay" className="my-2" />} />
       </div>
+      {directory.length > 0 && (
+        <section aria-labelledby="more-models" className="mt-8">
+          <h2 id="more-models" className="mb-3 text-xl font-bold tracking-tight">More {c.name.toLowerCase()} by brand</h2>
+          <div className="grid items-start gap-2 md:grid-cols-2">
+            {directory.map(([brand, items]) => (
+              <details key={brand} className="card px-4">
+                <summary className="cursor-pointer py-3 font-semibold">
+                  {brand} <span className="text-sm font-normal text-ink-mute">({items.length})</span>
+                </summary>
+                <ul className="divide-y divide-line pb-2">
+                  {items.map(p => (
+                    <li key={p.href}>
+                      <Link href={p.href} prefetch={false} className="flex min-h-12 items-center justify-between gap-3 py-3 text-sm hover:text-brand">
+                        <span className="min-w-0 break-words">{p.name}</span>
+                        <span className="shrink-0 text-right font-semibold tabular-nums">
+                          <span className="block text-xs font-normal text-ink-mute">From</span>
+                          {money(p.bestPrice, region)}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
       <CategoryGuideSection id={id} name={c.name} region={region} products={products} />
       {region === "au" && <CategoryGuides id={id} name={c.name} />}
       <InlineAds only="amazon" pos="category-amazon" />
