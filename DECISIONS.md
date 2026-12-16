@@ -2960,3 +2960,12 @@ granted Premium) never get a pop-up ad. `NoPopupsForPremium` wraps every pop-up 
 pop-up card, the deals pop-up, the floating phone dock) and renders it only once the browser knows the visitor is signed out or
 free. Price rows (eBay, Amazon, partners) and the in-content ad block still show to everyone: the 2026-12-02 "Premium sees all
 ads" rule now excludes pop-ups. /premium lists "No pop-up ads". Ad test reads (takeovers, pop-up arms) now exclude members.
+
+## 2026-12-16: the takeover pop-up, eBay only
+
+Owner, 16 Dec: "apply the optimal recommendation to all our other sites too", "deploy these urgently. All sites should have popups",
+"compareempire only has ebay", "Turn them on - the core update is not important". The shared kit (`lib/takeover-kit.ts`,
+`components/TakeoverKit.tsx`, the same files on every site; DexCompare's 11-16 Dec "h3" rules: every page, 5 s close lock, once more
+45 s after a close, at most 12 a visit, never while typing, never Premium, never Amazon) through `components/SiteTakeover.tsx`, 16 Dec
+to 16 Jan 2027: the rails' eBay tiles for the region (/rails/<region>), tagged `ce-<region>-takeover-ebay-<cat>`. Event `takeover`.
+Off: `SITE_TAKEOVER_ON = false`. (The grid gridProps test failed on the branch before this change.)
