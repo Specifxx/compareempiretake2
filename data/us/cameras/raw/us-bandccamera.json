@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T15:01:22.721Z",
+ "scrapedAt": "2026-12-16T09:18:36.466Z",
  "offers": [
   {
    "retailer": "us-bandccamera",
@@ -420,7 +420,7 @@
    "url": "https://bandccamera.com/products/canon-powershot-elph-360-hs-a-digital-camera-black",
    "price": 379,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/n1chpbjykhezrwvsluvy.jpg?v=1757437938",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "7280C001"
   },
@@ -564,9 +564,10 @@
    "sku": "CP.OS.00000506.02",
    "title": "DJI Osmo Action 6 Adventure Combo",
    "url": "https://bandccamera.com/products/dji-osmo-action-6-adventure-combo",
-   "price": 536,
+   "price": 454,
+   "wasPrice": 536,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/wcgr3mwepej0hn9b07tu.jpg?v=1763495449",
-   "inStock": false,
+   "inStock": true,
    "mpn": "CP.OS.00000506.02"
   },
   {
@@ -791,7 +792,7 @@
    "url": "https://bandccamera.com/products/fujifilm-instax-wide-400-instant-camera",
    "price": 175.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/fujifilm-instax-wide-400-instant-camera-100822.jpg?v=1719026707",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1639,17 +1640,6 @@
   },
   {
    "retailer": "us-bandccamera",
-   "sku": "fcp200gj",
-   "title": "Lomography Fisheye No. 2 Grape Jam 35 mm Camera",
-   "url": "https://bandccamera.com/products/lomography-fisheye-no-2-grape-jam-35-mm-camera",
-   "price": 69,
-   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/lomography-fisheye-no-2-grape-jam-35-mm-camera-295663.png?v=1728006576",
-   "inStock": false,
-   "brand": "lomography",
-   "mpn": "fcp200gj"
-  },
-  {
-   "retailer": "us-bandccamera",
    "sku": "fcp200mer",
    "title": "Lomography Fisheye No. 2 La Mer 35 mm Camera",
    "url": "https://bandccamera.com/products/lomography-fisheye-no-2-la-mer-35-mm-camera",
@@ -2300,7 +2290,8 @@
    "sku": "DC-S9BODYK9",
    "title": "Panasonic Lumix S9 Mirrorless Camera",
    "url": "https://bandccamera.com/products/panasonic-lumix-s9-mirrorless-camera",
-   "price": 1497.99,
+   "price": 1297.99,
+   "wasPrice": 1497.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/panasonic-lumix-s9-mirrorless-camera-855847.png?v=1716446778",
    "inStock": false,
    "brand": "Panasonic",
@@ -3015,7 +3006,7 @@
    "url": "https://bandccamera.com/products/yashica-digimate-digital-camera-black",
    "price": 99.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/yashica-digimate-digital-camera-black-484789.png?v=1737399176",
-   "inStock": true,
+   "inStock": false,
    "brand": "Yashica",
    "mpn": "YAS-DGM100-BK"
   },

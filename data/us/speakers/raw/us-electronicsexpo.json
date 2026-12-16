@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T15:03:00.674Z",
+ "scrapedAt": "2026-12-16T09:20:18.356Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -198,7 +198,7 @@
    "url": "https://www.electronicsexpo.com/products/cerwin-vega-vega-mini-portable-bluetooth-speaker-powerful-bass-portable-wireless-speaker-for-travel-home-and-outdoor-use?variant=46399627460783",
    "price": 129.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/cerwin-vega-vegamini-compact-powerhouse-bluetooth-speaker-product-type-6622965.jpg?v=1765918819",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cerwin Vega"
   },
   {
@@ -972,7 +972,8 @@
    "sku": "JBLGO5YEL.FBA",
    "title": "JBL Go 5 Portable Waterproof Bluetooth Speaker Yellow",
    "url": "https://www.electronicsexpo.com/products/jbl-go-5-ultra-portable-waterproof-drop-proof-speaker-with-jbl-legendary-sound-ambient-edge-lighting-airtouch-instant-stereo-pairing-or-link-multiple-compatible-speakers-via-auracast?variant=47159063380143",
-   "price": 54.95,
+   "price": 49.95,
+   "wasPrice": 54.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-go-5-portable-waterproof-bluetooth-speaker-product-type-1240267.jpg?v=1783702689",
    "inStock": true,
    "mpn": "JBLGO5YEL.FBA"
@@ -1032,10 +1033,9 @@
    "sku": "JBLGRIPWHT.FBA",
    "title": "JBL Grip Waterproof Portable Bluetooth Speaker with Ambient Light White",
    "url": "https://www.electronicsexpo.com/products/jbl-grip-compact-bluetooth-speaker?variant=45877531345071",
-   "price": 69.95,
-   "wasPrice": 99.95,
+   "price": 99.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-grip-waterproof-portable-bluetooth-speaker-with-ambient-light-product-type-4342319.jpg?v=1757714955",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "us-electronicsexpo",
@@ -1054,7 +1054,7 @@
    "url": "https://www.electronicsexpo.com/products/jbl-partybox-130-portable-wireless-speaker?variant=47104690192559",
    "price": 449.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-partybox-130-portable-wireless-speaker-product-type-6361903.jpg?v=1782299656",
-   "inStock": false,
+   "inStock": true,
    "mpn": "JBLPB130WHT.FBA"
   },
   {
@@ -1505,7 +1505,7 @@
    "price": 329.95,
    "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-xtreme-5-waterproof-portable-bluetooth-speaker-product-type-5935568.jpg?v=1777069523",
-   "inStock": true,
+   "inStock": false,
    "mpn": "JBLXTREME5BLK.FBA"
   },
   {
@@ -1964,7 +1964,7 @@
    "url": "https://www.electronicsexpo.com/products/polk-audio-reserve-series-r350-slim-center-channel-speaker-black",
    "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/polk-audio-reserve-r350-multi-purpose-wall-mountable-home-theater-speaker-product-type-7970515.jpg?v=1794469757",
-   "inStock": true,
+   "inStock": false,
    "brand": "Polk Audio",
    "mpn": "POLR350BLACK.FBA"
   },
@@ -2003,6 +2003,17 @@
    "inStock": false,
    "brand": "Sony",
    "mpn": "SONSXV500"
+  },
+  {
+   "retailer": "us-electronicsexpo",
+   "sku": "SONSRSULT900",
+   "title": "Sony ULT TOWER 9 Wireless Party Speaker with Rechargeable Battery (Black)",
+   "url": "https://www.electronicsexpo.com/products/sony-ult-tower-9-wireless-party-speaker-black",
+   "price": 599.99,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sony-ult-tower-9-wireless-party-speaker-black-product-type-8210212.webp?v=1773510984",
+   "inStock": false,
+   "brand": "Sony",
+   "mpn": "SONSRSULT900"
   },
   {
    "retailer": "us-electronicsexpo",

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T14:43:53.472Z",
+ "scrapedAt": "2026-12-16T09:02:10.705Z",
  "offers": [
   {
    "retailer": "brickville",
@@ -41,7 +41,7 @@
    "url": "https://www.brickville.com.au/products/lego-agents-gold-hunt-8630",
    "price": 179.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/61V3eEim-CL.jpg?v=1797026137",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "8630"
   },
@@ -428,7 +428,7 @@
    "url": "https://www.brickville.com.au/products/lego-architecture-skylines-new-york-city-21028",
    "price": 84.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/81zjRzLxf7L.jpg?v=1787521285",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "21028"
   },
@@ -775,7 +775,7 @@
    "title": "LEGO BrickHeadz Disney Spring Festival Mickey Mouse 40673",
    "url": "https://www.brickville.com.au/products/lego-brickheadz-disney-spring-festival-mickey-mouse-40673",
    "price": 29.99,
-   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/images_f8de24d0-2ae3-4e0c-8684-d04d48e6ff63.jpg?v=1796993355",
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/1_1024x_e3e85646-cdab-4b6e-a17f-33cb96302291.webp?v=1737061653",
    "inStock": true,
    "brand": "LEGO",
    "mpn": "40673"
@@ -1526,7 +1526,7 @@
    "url": "https://www.brickville.com.au/products/lego-city-racing-go-karts-and-race-drivers-60400",
    "price": 14.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/47297021116446_b46bac93-dafd-4b46-9bee-48e3c60489ae.jpg?v=1718885360",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "60400"
   },
@@ -2080,7 +2080,7 @@
    "url": "https://www.brickville.com.au/products/lego-creator-expert-elf-clubhouse-10275",
    "price": 219.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/61IiV2HDKYL.jpg?v=1792409365",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "10275"
   },
@@ -2347,7 +2347,7 @@
    "url": "https://www.brickville.com.au/products/lego-creator-winter-market-stall-40602",
    "price": 44.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/download_3966bb3d-cabd-47b0-a85d-13e8503178aa.jpg?v=1701330330",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "40602"
   },
@@ -3406,7 +3406,7 @@
    "url": "https://www.brickville.com.au/products/lego-harry-potter-triwizard-tournament-the-black-lake-76420",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/43989820669982.jpg?v=1694946819",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "76420"
   },
@@ -3682,7 +3682,7 @@
    "url": "https://www.brickville.com.au/products/lego-icons-vespa-125-10298",
    "price": 169.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/products/BTKA_16852489387405136_e1fc5ff8eea2fce71e876adf8b95b2.jpg?v=1687920477",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "10298"
   },
@@ -3796,6 +3796,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "21310"
+  },
+  {
+   "retailer": "brickville",
+   "sku": "10302",
+   "title": "LEGO Ideas Optimus Prime 10302",
+   "url": "https://www.brickville.com.au/products/lego-ideas-optimus-prime-10302",
+   "price": 329.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/10302_alt1_1200x_4b7cdb54-e596-49db-8076-61ef58a538cd.webp?v=1795216492",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "10302"
   },
   {
    "retailer": "brickville",
@@ -4132,6 +4143,17 @@
   },
   {
    "retailer": "brickville",
+   "sku": "76331",
+   "title": "LEGO Legendary Batmobile Collection Batman v Superman Batmobile 76331",
+   "url": "https://www.brickville.com.au/products/lego-legendary-batmobile-collection-batman-v-superman-batmobile-76331",
+   "price": 44.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/120880938745886.jpg?v=1785754408",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76331"
+  },
+  {
+   "retailer": "brickville",
    "sku": "6369",
    "title": "LEGO LEGOLAND Auto Workshop 6369",
    "url": "https://www.brickville.com.au/products/lego-auto-workshop-6369",
@@ -4300,6 +4322,17 @@
   },
   {
    "retailer": "brickville",
+   "sku": "76338",
+   "title": "LEGO Mech Battle Spider-Man vs. Doc Ock 76338",
+   "url": "https://www.brickville.com.au/products/lego-mech-battle-spider-man-vs-doc-ock-76338",
+   "price": 44.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/images_f0383033-5be6-460b-8ab8-15ddc577cf63.jpg?v=1797388039",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76338"
+  },
+  {
+   "retailer": "brickville",
    "sku": "67656117682493",
    "title": "LEGO Midnight Valley Collection Mayor Manor 11383",
    "url": "https://www.brickville.com.au/products/lego-midnight-valley-collection-mayor-manor-11383",
@@ -4462,7 +4495,7 @@
    "url": "https://www.brickville.com.au/products/lego-modular-buildings-collection-tudor-corner-10350",
    "price": 349.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/10350_Box1_v29_1400x_c35c2729-7f17-424e-bcd3-baa114f7d7de.webp?v=1747462953",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "10350"
   },
@@ -6547,7 +6580,7 @@
    "url": "https://www.brickville.com.au/products/lego-speed-champions-lamborghini-countach-76908",
    "price": 49.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/76908_Box1_v29.jpg?v=1792241974",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "76908"
   },
@@ -6899,7 +6932,7 @@
    "url": "https://www.brickville.com.au/products/lego-speed-champions-toyota-gr-supra-76901",
    "price": 49.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/76901_alt1.webp?v=1796779704",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "76901"
   },
@@ -6999,7 +7032,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-advent-calendar-75279",
    "price": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/81YCqtLl07L.jpg?v=1787263070",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75279"
   },
@@ -7013,6 +7046,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "75366"
+  },
+  {
+   "retailer": "brickville",
+   "sku": "75200",
+   "title": "LEGO Star Wars Ahch-To Island Training 75200",
+   "url": "https://www.brickville.com.au/products/lego-star-wars-ahch-to-island-training-75200",
+   "price": 74.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/products/BTKA_16852544942649431_0877936af75c170e3616527a990713.jpg?v=1687914641",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75200"
   },
   {
    "retailer": "brickville",
@@ -7122,7 +7166,7 @@
    "price": 99.99,
    "wasPrice": 109.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/71AZpAgTqxL._AC_UF894_1000_QL80.jpg?v=1701078821",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75139"
   },
@@ -7223,7 +7267,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-buildable-c-3po-75398",
    "price": 229.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/WebsitePics_3_cd7af5af-95e9-45b3-b0a3-283b4ae92d7b.avif?v=1797074525",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75398"
   },
@@ -7346,7 +7390,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-captain-rex-y-wing-microfighter-75391",
    "price": 27.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/49514013425694.jpg?v=1736243759",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75391"
   },
@@ -7439,6 +7483,28 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "10188"
+  },
+  {
+   "retailer": "brickville",
+   "sku": "75229",
+   "title": "LEGO Star Wars Death Star Escape 75229",
+   "url": "https://www.brickville.com.au/products/lego-star-wars-death-star-escape-75229",
+   "price": 119.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/5dd374335fa0b260045865.jpg?v=1696159120",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75229"
+  },
+  {
+   "retailer": "brickville",
+   "sku": "75202",
+   "title": "LEGO Star Wars Defense of Crait 75202",
+   "url": "https://www.brickville.com.au/products/lego-star-wars-defense-of-crait-75202",
+   "price": 179.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/11586386-4544533778653036.jpg?v=1688903463",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75202"
   },
   {
    "retailer": "brickville",
@@ -8092,6 +8158,17 @@
   },
   {
    "retailer": "brickville",
+   "sku": "75270",
+   "title": "LEGO Star Wars Obi-Wan's Hut 75270",
+   "url": "https://www.brickville.com.au/products/lego-star-wars-obi-wans-hut-75270",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/71yJ0OZSNYL.jpg?v=1700956033",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75270"
+  },
+  {
+   "retailer": "brickville",
    "sku": "75135",
    "title": "LEGO Star Wars Obi-Wan's Jedi Interceptor 75135",
    "url": "https://www.brickville.com.au/products/lego-star-wars-obi-wans-jedi-interceptor-75135",
@@ -8253,7 +8330,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-rogue-one-at-st-walker-75153",
    "price": 169.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/61kcRdUpDQL.jpg?v=1690352122",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75153"
   },
@@ -8432,7 +8509,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-solo-imperial-conveyex-transport-75217",
    "price": 369.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/81muqx2YLbL.jpg?v=1732012643",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75217"
   },
@@ -8568,7 +8645,7 @@
    "url": "https://www.brickville.com.au/products/lego-star-wars-the-clone-wars-yodas-jedi-starfighter-75168",
    "price": 89.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/61HN9WXpFOL.jpg?v=1722736875",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "75168"
   },
@@ -9360,7 +9437,7 @@
    "url": "https://www.brickville.com.au/products/lego-technic-the-batman-batmobile-42127",
    "price": 189.99,
    "image": "https://cdn.shopify.com/s/files/1/0666/0230/3805/files/42127.png?v=1703758923",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "42127"
   },

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-15T14:44:41.031Z",
+ "scrapedAt": "2026-12-16T09:02:57.174Z",
  "offers": [
   {
    "retailer": "d1store",
@@ -29,7 +29,7 @@
    "url": "https://www.d1store.com.au/products/freewell-wide-angle-lens-kit-for-osmo-pocket-4p",
    "price": 75,
    "image": "https://cdn.shopify.com/s/files/1/0693/6448/2209/files/PRODUCT-THUMB-FW-OP4P-WAKIT-01.jpg?v=1787804112",
-   "inStock": false,
+   "inStock": true,
    "brand": "Freewell",
    "mpn": "FW-OP4P-WAKIT"
   },
@@ -42,6 +42,15 @@
    "image": "https://cdn.shopify.com/s/files/1/0693/6448/2209/files/PRODUCT-THUMB-HB-H-XHC-01.jpg?v=1781493418",
    "inStock": true,
    "brand": "Hasselblad"
+  },
+  {
+   "retailer": "d1store",
+   "sku": "HB-XCD-65",
+   "title": "Hasselblad XCD 65E f/1.7",
+   "url": "https://www.d1store.com.au/products/hasselblad-xcd-65e-f-1-7",
+   "price": 7699,
+   "inStock": true,
+   "mpn": "HB-XCD-65"
   },
   {
    "retailer": "d1store",

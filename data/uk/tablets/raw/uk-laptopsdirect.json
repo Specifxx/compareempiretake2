@@ -1,23 +1,14 @@
 {
- "scrapedAt": "2026-12-15T15:27:07.479Z",
+ "scrapedAt": "2026-12-16T09:44:26.445Z",
  "offers": [
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1996686",
-   "mpn": "MD4A4KN/A",
-   "title": "Apple iPad 2025 11\" Blue 128GB Wi-Fi Tablet",
-   "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-blue-128gb-wi-fi-tablet-md4a4kn-a/version.asp",
-   "price": 409.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/MD4A4KNA_1_Classic.jpg?v=5",
-   "inStock": false
-  },
   {
    "retailer": "uk-laptopsdirect",
    "sku": "1996690",
    "mpn": "MD4H4KN/A",
    "title": "Apple iPad 2025 11\" Blue 256GB Wi-Fi Tablet",
    "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-blue-256gb-wi-fi-tablet-md4h4kn-a/version.asp",
-   "price": 514.97,
+   "price": 499.97,
+   "wasPrice": 608,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4A4KNA_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -41,6 +32,16 @@
    "price": 499.97,
    "wasPrice": 529,
    "image": "https://www.laptopsdirect.co.uk/Images/MD4G4KNA_1_Classic.jpg?v=9",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1996689",
+   "mpn": "MD4D4KN/A",
+   "title": "Apple iPad 2025 11\" Yellow 128GB Wi-Fi Tablet",
+   "url": "https://www.laptopsdirect.co.uk/apple-ipad-2025-11-yellow-128gb-wi-fi-tablet-md4d4kn-a/version.asp",
+   "price": 409.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/MD4D4KNA_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -203,7 +204,6 @@
    "title": "Samsung Galaxy Tab A11+ 11\" Grey 128GB 5G Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-a11-11-grey-128gb-5g-tablet-sm-x236bzareub/version.asp",
    "price": 249,
-   "wasPrice": 352.79,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X236BZAREUB_1_Classic.jpg?v=10",
    "inStock": true
   },
@@ -224,8 +224,18 @@
    "title": "Samsung Galaxy Tab A11+ 11\" Grey 256GB Wi-Fi Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-a11-11-grey-256gb-wi-fi-tablet-sm-x230nzapeub/version.asp",
    "price": 299,
-   "wasPrice": 359,
    "image": "https://www.laptopsdirect.co.uk/Images/SM-X236BZAREUB_1_Classic.jpg?v=10",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1793499",
+   "mpn": "SM-T636BZKEEEA",
+   "title": "Samsung Galaxy Tab Active4 Pro 10.1\" Black 128GB Wi-Fi & Cellular Tablet",
+   "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-active4-pro-10.1-black-128gb-5g-tablet-sm-t636bzkeeea/version.asp",
+   "price": 625.16,
+   "wasPrice": 749,
+   "image": "https://www.laptopsdirect.co.uk/Images/SM-T636BZKEEEA_1_Classic.jpg?v=29",
    "inStock": true
   },
   {
@@ -256,7 +266,7 @@
    "mpn": "SM-X526BZAREUB",
    "title": "Samsung Galaxy Tab S10 FE 5G 10.9\" Grey 128GB 5G Tablet",
    "url": "https://www.laptopsdirect.co.uk/samsung-galaxy-tab-s10-fe-10.9-grey-128-5g-tablet-sm-x526bzareub/version.asp",
-   "price": 639.97,
+   "price": 638.97,
    "image": "https://www.laptopsdirect.co.uk/Images/A1SM-X626BZAREUB_1_Classic.jpg?v=9",
    "inStock": true
   },
