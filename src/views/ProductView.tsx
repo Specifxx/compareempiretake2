@@ -20,7 +20,7 @@ import { CATEGORY_GUIDES } from "@/lib/category-guides";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { camCompareFor } from "@/lib/family";
 import { amazonFor } from "@/lib/amazon-live";
-import { cleanedSlug, productDescription, productIndexable, productTitle } from "@/lib/indexing";
+import { cleanedSlug, searchOffer, productDescription, productIndexable, productTitle } from "@/lib/indexing";
 import { productFound } from "@/lib/search-found";
 import { guidesForCategory } from "@/lib/guides";
 import { categoryPosition, priceMove } from "@/lib/product-facts";
@@ -78,16 +78,28 @@ export async function productMetadata(params: ProductParams, region: RegionId): 
   if (!p) return {};
   const R = REGIONS[region];
   const $ = (n: number) => money(n, region);
-  const cheapest = p.variants.flatMap((v) => v.offers).filter((o) => o.inStock && o.price === p.bestPrice)[0];
+  const pick = searchOffer(p);
+  const cheapest = pick?.offer;
   const store = cheapest ? RETAILERS[cheapest.retailer].name : "";
-  const title = productTitle({ name: nameFor(p, region), place: ({ au: "Australia", us: "the US", uk: "the UK", ca: "Canada", sg: "Singapore" } as const)[region], price: $(p.bestPrice), store, stores: p.retailerCount });
+  const name = nameFor(p, region);
+  const variant = pick?.label && !/^standard$/i.test(pick.label) && !name.toLowerCase().includes(pick.label.toLowerCase()) ? pick.label : "";
   // The next cheapest stores after the headline one, by their lowest in-stock price (lib/indexing.ts productDescription).
   const byStore = new Map<RetailerId, number>();
-  for (const o of p.variants.flatMap((v) => v.offers)) if (o.inStock && o.kind !== "plan") byStore.set(o.retailer, Math.min(byStore.get(o.retailer) ?? Infinity, o.price));
+  for (const o of p.variants.flatMap((v) => v.offers)) if (o.inStock && o.kind !== "plan" && Number.isFinite(o.price) && o.price > 0) byStore.set(o.retailer, Math.min(byStore.get(o.retailer) ?? Infinity, o.price));
   const others = [...byStore].filter(([r]) => r !== cheapest?.retailer).sort((a, b) => a[1] - b[1]).map(([r]) => RETAILERS[r]?.name).filter((n): n is string => !!n && n !== store);
-  const description = productDescription({ name: nameFor(p, region), price: $(p.bestPrice), store, others: [...new Set(others)], stores: p.retailerCount, adjective: R.adjective, variants: p.variants.map((v) => v.label).filter(Boolean) });
+  const place = ({ au: "Australia", us: "the US", uk: "the UK", ca: "Canada", sg: "Singapore" } as const)[region];
+  const title = cheapest
+    ? productTitle({ name, variant, place, price: $(cheapest.price), store, stores: byStore.size })
+    : `${name} availability in ${place}`;
+  const description = cheapest
+    ? productDescription({
+        name: variant ? `${name} ${variant}` : name, price: $(cheapest.price), store,
+        others: variant ? [] : [...new Set(others)], stores: byStore.size, adjective: R.adjective,
+        variants: [], acrossOptions: p.variants.length > 1,
+      })
+    : `Check ${name} availability and price history in ${place}. No in-stock outright offer is listed right now.`;
   return {
-    title,
+    title: title.length + " · Compare Empire".length <= 70 ? title : { absolute: title },
     description,
     // One-store and sold-out pages stay live and linked but out of the index (lib/indexing.ts).
     ...(productIndexable(p, productFound(p)) ? {} : { robots: { index: false, follow: true } }),

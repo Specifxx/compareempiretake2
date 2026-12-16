@@ -2,7 +2,7 @@
 // sitemap, each page's real lastmod, and the clean slug an entity-mangled URL redirects to.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { brandIndexable, cleanedSlug, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productTitle, SITEMAP_MIN_STORES } from "../src/lib/indexing";
+import { brandIndexable, cleanedSlug, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productTitle, searchOffer, SITEMAP_MIN_STORES } from "../src/lib/indexing";
 import { cleanTitle } from "../scripts/lib/http";
 import type { Phone } from "../src/lib/types";
 
@@ -115,4 +115,17 @@ test("a product's search snippet names the cheapest store and the next ones by p
   assert.equal(solo, "Google Pixel 11 from £699 at Currys. Compare 1 UK store. Price history and whether today's price is a good one.");
   const long = productDescription({ name: "Samsung Galaxy Tab S9 Ultra 14.6 inch Wi-Fi Tablet 12GB 256GB Graphite Edition Bundle", price: "£899", store: "Argos", others: ["Currys", "John Lewis", "Very"], stores: 4, adjective: "UK", variants: ["256GB", "512GB"] });
   assert.ok(long.length <= 160, long);
+});
+
+test("the quoted price belongs to the available outright variant only", () => {
+  const variants = [
+    { label: "128GB", offers: [{ price: 20, kind: "plan", inStock: true }, { price: 499, inStock: false }] },
+    { label: "256GB · Wi-Fi", offers: [{ price: 1400, inStock: true }, { price: 1289.99, inStock: true }] },
+  ] as unknown as Phone["variants"];
+  const pick = searchOffer({ variants });
+  assert.equal(pick?.label, "256GB · Wi-Fi");
+  assert.equal(pick?.offer.price, 1289.99);
+  assert.equal(searchOffer({ variants: variants.slice(0, 1) }), null);
+  const title = productTitle({ name: 'Apple iPad Pro 11" (M5)', variant: pick?.label, place: "the UK", price: "£1,289.99", store: "Direct Computers", stores: 2 });
+  assert.ok(title.length <= 70 && title.includes("256GB · Wi-Fi") && title.includes("£1,289.99"));
 });

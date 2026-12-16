@@ -86,17 +86,27 @@ export function cleanedSlug(slug: string): string | undefined {
   return clean !== slug ? clean : undefined;
 }
 
+// A variant's fallback price can be sold out. Only quote an available
+// outright offer and keep its exact variant with it.
+export function searchOffer(p: Pick<Phone, "variants">) {
+  return p.variants.flatMap(v => v.offers
+    .filter(o => o.inStock && o.kind !== "plan" && Number.isFinite(o.price) && o.price > 0)
+    .map(offer => ({ offer, label: v.label })))
+    .sort((a, b) => a.offer.price - b.offer.price)[0] ?? null;
+}
+
 /**
  * The search result's title (Search Console, 2026-11-05: product pages at positions 4–9 drew 0.2% of their
  * impressions). It says the price, the store and how many stores were compared, longest form first, each kept
  * within 70 characters; a long product name falls back to the plain form.
  */
-export function productTitle(d: { name: string; place: string; price: string; store: string; stores: number }): string {
+export function productTitle(d: { variant?: string; name: string; place: string; price: string; store: string; stores: number }): string {
   const n = d.stores;
   const at = d.store ? ` at ${d.store}` : "";
   const head = `${d.name} price in ${d.place}: `;
   return (
     [
+      ...(d.variant ? [`${d.name} ${d.variant} price in ${d.place}: ${d.price}`] : []),
       ...(n >= 2 ? [`${head}${d.price}${at}, ${n} stores compared`, `${head}${d.price}, ${n} stores compared`] : []),
       `${head}${d.price}${at}`,
       `${head}from ${d.price}`,
@@ -110,11 +120,11 @@ export function productTitle(d: { name: string; place: string; price: string; st
  * norman", "dji mini 5 pro harvey norman"). It names the cheapest store and the next stores by price, then what the
  * page has, longest form first, kept within 160 characters so Google shows all of it.
  */
-export function productDescription(d: { name: string; price: string; store: string; others: string[]; stores: number; adjective: string; variants: string[] }): string {
+export function productDescription(d: { acrossOptions?: boolean; name: string; price: string; store: string; others: string[]; stores: number; adjective: string; variants: string[] }): string {
   const lead = `${d.name} from ${d.price}${d.store ? ` at ${d.store}` : ""}.`;
   const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
   const storeWord = d.stores === 1 ? "store" : "stores";
-  const sizes = d.variants.length > 1 ? ` in ${list(d.variants)}` : "";
+  const sizes = d.acrossOptions ? " across configurations" : d.variants.length > 1 ? ` in ${list(d.variants)}` : "";
   const tails = [" Price history and whether today's price is a good one.", " With price history.", ""];
   const candidates: string[] = [];
   for (let k = Math.min(3, d.others.length); k >= 0; k--) {
