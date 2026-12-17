@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:08:08.042Z",
+ "scrapedAt": "2026-12-17T01:06:11.245Z",
  "offers": [
   {
    "retailer": "ple",
@@ -137,7 +137,7 @@
    "brand": "ASUS",
    "mpn": "T1-RTX5060TI-O8G-GAMING",
    "url": "https://www.ple.com.au/products/684790/asus-geforce-rtx-5060-ti-oc-8gb-gddr7-t1-edition",
-   "price": 799,
+   "price": 749,
    "wasPrice": 979,
    "image": "https://plecom.imgix.net/iil-473858-684790.jpg?w=600&h=600",
    "inStock": true
@@ -161,7 +161,7 @@
    "brand": "ASUS",
    "mpn": "PRIME-RTX5060TI-O8G",
    "url": "https://www.ple.com.au/products/674700/asus-geforce-rtx-5060-ti-prime-oc-8gb-gddr7",
-   "price": 999,
+   "price": 949,
    "wasPrice": 1029,
    "image": "https://plecom.imgix.net/iil-427734-674700.jpg?w=600&h=600",
    "inStock": true
@@ -232,6 +232,17 @@
    "price": 1649,
    "image": "https://plecom.imgix.net/iil-434519-676588.jpg?w=600&h=600",
    "inStock": false
+  },
+  {
+   "retailer": "ple",
+   "sku": "672349",
+   "title": "ASUS GeForce RTX 5070 Ti TUF Gaming 16GB GDDR7",
+   "brand": "ASUS",
+   "mpn": "TUF-RTX5070TI-16G-GAMING",
+   "url": "https://www.ple.com.au/products/672349/asus-geforce-rtx-5070-ti-tuf-gaming-16gb-gddr7",
+   "price": 2449,
+   "image": "https://plecom.imgix.net/iil-418380-672349.jpg?w=600&h=600",
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -385,7 +396,8 @@
    "brand": "ASUS",
    "mpn": "TUF-RX9070XT-O16G-ONIMUSHA",
    "url": "https://www.ple.com.au/products/689386/asus-radeon-rx-9070-xt-tuf-gaming-oc-onimusha-edition-16gb-gddr6",
-   "price": 2049,
+   "price": 1999,
+   "wasPrice": 2049,
    "image": "https://plecom.imgix.net/iil-490634-689386.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1329,7 +1341,7 @@
    "price": 1699,
    "wasPrice": 1709,
    "image": "https://plecom.imgix.net/iil-441694-678052.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1352,7 +1364,7 @@
    "url": "https://www.ple.com.au/products/680621/xfx-radeon-ai-pro-r9700-blower-32gb-gddr6",
    "price": 3449,
    "image": "https://plecom.imgix.net/iil-453616-680621.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",

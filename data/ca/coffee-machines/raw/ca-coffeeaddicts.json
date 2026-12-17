@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:48:40.316Z",
+ "scrapedAt": "2026-12-17T01:45:58.976Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -265,7 +265,7 @@
    "price": 1999.99,
    "wasPrice": 2499.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BaristaTouchImpress-OliveTapenadeBrass.jpg?v=1746152274",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881OLB1BNA1"
   },
@@ -517,7 +517,7 @@
    "url": "https://coffeeaddicts.ca/products/cafelat-robot-manual-espresso-maker?variant=38079312691390",
    "price": 659,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/cafelatrobotblue.jpg?v=1746152126",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cafelat"
   },
   {
@@ -547,7 +547,7 @@
    "url": "https://coffeeaddicts.ca/products/cafelat-robot-manual-espresso-maker?variant=38079312625854",
    "price": 659,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/cafelatrobotgreen.jpg?v=1746152126",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cafelat"
   },
   {
@@ -804,7 +804,7 @@
    "url": "https://coffeeaddicts.ca/products/gaggia-brera-super-automatic-espresso-machine?variant=46272230981884",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Brerasilver.jpg?v=1746150953",
-   "inStock": false,
+   "inStock": true,
    "brand": "Gaggia"
   },
   {
@@ -912,7 +912,7 @@
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-up?variant=67671062380796",
    "price": 1299,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/GaggiaUPblack.jpg?v=1791897393",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gaggia"
   },
   {
@@ -1213,67 +1213,12 @@
   },
   {
    "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go2-Black",
-   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Black",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578169596",
-   "price": 1799,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0black.jpg?v=1795805260",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "Prof-Go2-Black"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go2-Blue",
-   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Blue",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578267900",
-   "price": 1849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-blue.jpg?v=1796057557",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "Prof-Go2-Blue"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go2-Red",
-   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Red",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578235132",
-   "price": 1849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0red.jpg?v=1795805260",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "Prof-Go2-Red"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go2-SS",
-   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Stainless Steel",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578202364",
-   "price": 1849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-stainless.jpg?v=1796057557",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "Prof-Go2-SS"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go2-Yellow",
-   "title": "PRE-ORDER Profitec Go 2.0 Espresso Machine Yellow",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578300668",
-   "price": 1849,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-yellow.jpg?v=1796057557",
-   "inStock": true,
-   "brand": "Profitec",
-   "mpn": "Prof-Go2-Yellow"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
    "sku": "Prof-DRIVE-BK",
    "title": "Profitec Drive Espresso Machine Black",
    "url": "https://coffeeaddicts.ca/products/profitec-drive-espresso-machine?variant=51023356592380",
    "price": 5029,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecdriveblack2.jpg?v=1787921314",
-   "inStock": false,
+   "inStock": true,
    "brand": "Profitec"
   },
   {
@@ -1285,6 +1230,61 @@
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecdrivefrontangled.jpg?v=1746151192",
    "inStock": true,
    "brand": "Profitec"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Black",
+   "title": "Profitec Go 2.0 Espresso Machine Black",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578169596",
+   "price": 1799,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0black.jpg?v=1795805260",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Black"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Blue",
+   "title": "Profitec Go 2.0 Espresso Machine Blue",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578267900",
+   "price": 1849,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-blue.jpg?v=1796057557",
+   "inStock": false,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Blue"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Red",
+   "title": "Profitec Go 2.0 Espresso Machine Red",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578235132",
+   "price": 1849,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGO2.0red.jpg?v=1795805260",
+   "inStock": true,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Red"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-SS",
+   "title": "Profitec Go 2.0 Espresso Machine Stainless Steel",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578202364",
+   "price": 1849,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-stainless.jpg?v=1796057557",
+   "inStock": false,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-SS"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Go2-Yellow",
+   "title": "Profitec Go 2.0 Espresso Machine Yellow",
+   "url": "https://coffeeaddicts.ca/products/profitec-go-2-0-espresso-machine?variant=51343578300668",
+   "price": 1849,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-go-2-0-espresso-machine-yellow.jpg?v=1796057557",
+   "inStock": false,
+   "brand": "Profitec",
+   "mpn": "Prof-Go2-Yellow"
   },
   {
    "retailer": "ca-coffeeaddicts",
@@ -1385,7 +1385,7 @@
    "url": "https://coffeeaddicts.ca/products/profitec-ride-espresso-machine?variant=51023349514492",
    "price": 3739,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecrideblack.jpg?v=1787920972",
-   "inStock": false,
+   "inStock": true,
    "brand": "Profitec"
   },
   {

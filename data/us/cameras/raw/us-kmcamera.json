@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:22:19.442Z",
+ "scrapedAt": "2026-12-17T01:20:48.382Z",
  "offers": [
   {
    "retailer": "us-kmcamera",
@@ -756,7 +756,7 @@
    "price": 449,
    "wasPrice": 649,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/916e33b0-3f5f-4dc9-9e8d-633ea9490b9c.jpg?v=1747919916",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm",
    "mpn": "FUJ16954112-MAIN"
   },
@@ -768,7 +768,7 @@
    "price": 449,
    "wasPrice": 649,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/53d4b573-a1a7-4349-816e-1b0a950bb1a7.jpg?v=1747919928",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm",
    "mpn": "FUJ16954095-MAIN"
   },
@@ -1046,7 +1046,7 @@
    "url": "https://kmcamera.com/products/kodc1br",
    "price": 89.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/413bb292-c9af-41b4-9251-7051070fc022.jpg?v=1784745616",
-   "inStock": false,
+   "inStock": true,
    "brand": "Kodak",
    "mpn": "KODC1BR-MAIN"
   },
@@ -1116,7 +1116,7 @@
    "url": "https://kmcamera.com/products/kodfz55bk",
    "price": 139.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/95d15816-ac57-46df-b3a4-6fa3d79ff67c.jpg?v=1784749834",
-   "inStock": false,
+   "inStock": true,
    "brand": "Kodak",
    "mpn": "KODFZ55BK-MAIN"
   },
@@ -2227,6 +2227,17 @@
   },
   {
    "retailer": "us-kmcamera",
+   "sku": "RIC01524-MAIN",
+   "title": "Ricoh GR IV Digital Camera (30th Anniversary Edition Kit)",
+   "url": "https://kmcamera.com/products/ric01524-main",
+   "price": 1799.95,
+   "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/69633584-d37c-4584-b3b8-73f410a53d7e.jpg?v=1797450437",
+   "inStock": true,
+   "brand": "Ricoh",
+   "mpn": "RIC01524-MAIN"
+  },
+  {
+   "retailer": "us-kmcamera",
    "sku": "RIC01568-MAIN",
    "title": "Ricoh GR IV HDF Digital Camera",
    "url": "https://kmcamera.com/products/ric01568-main",
@@ -2906,7 +2917,7 @@
    "url": "https://kmcamera.com/products/yasdgcmtkpn",
    "price": 99.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/d16cb0e2-4b91-4b3d-b07a-a439e5812a06.jpg?v=1784839104",
-   "inStock": true,
+   "inStock": false,
    "brand": "YASHICA"
   },
   {

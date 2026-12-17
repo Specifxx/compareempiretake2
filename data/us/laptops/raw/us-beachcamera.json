@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:19:10.777Z",
+ "scrapedAt": "2026-12-17T01:17:36.854Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -80,7 +80,7 @@
    "price": 1174.99,
    "wasPrice": 1471.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1160254_1.jpg?v=1793611968",
-   "inStock": true,
+   "inStock": false,
    "brand": "Acer",
    "mpn": "ACENXJM5AA003"
   },
@@ -223,7 +223,7 @@
    "price": 765,
    "wasPrice": 898.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1161004_1.jpg?v=1793613583",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DEL372N9"
   },
@@ -448,7 +448,7 @@
    "url": "https://www.beachcamera.com/products/dell-16-pro-16-plus-laptop-in-aluminum-693n6",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1160826_1.jpg?v=1793613799",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DEL693N6"
   },
@@ -469,7 +469,8 @@
    "sku": "DEL8089X",
    "title": "Dell 16\" Pro 16 Plus Laptop in Silver - 8089X",
    "url": "https://www.beachcamera.com/products/dell-16-pro-16-plus-laptop-in-silver-8089x",
-   "price": 2399,
+   "price": 2039.99,
+   "wasPrice": 2398.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1160846_1.jpg?v=1793613674",
    "inStock": true,
    "brand": "Dell",
@@ -480,10 +481,10 @@
    "sku": "DEL8N04V",
    "title": "Dell 16\" Pro 16 Plus Laptop in Silver - 8N04V",
    "url": "https://www.beachcamera.com/products/dell-16-pro-16-plus-laptop-in-silver-8n04v",
-   "price": 3300,
+   "price": 3199,
    "wasPrice": 3387.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1161460_1.jpg?v=1793613821",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dell",
    "mpn": "DEL8N04V"
   },
@@ -886,7 +887,7 @@
    "sku": "HP14HZ0588NR",
    "title": "Hewlett Packard OmniBook 3 14\" 2K OLED Snapdragon X 16GB/256GB Next Gen AI PC Laptop",
    "url": "https://www.beachcamera.com/products/hewlett-packard-14-qc-sd-x-16g-256gb-nt-1",
-   "price": 484.99,
+   "price": 489.99,
    "wasPrice": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1225880_1.jpg?v=1793690143",
    "inStock": true,
@@ -1097,7 +1098,7 @@
    "url": "https://www.beachcamera.com/products/lenovo-slim-7i-14-u7-16g-1t-w11h",
    "price": 1889.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1109846_1.jpg?v=1755533956",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lenovo",
    "mpn": "LEN83MC0001US"
   },
@@ -1311,7 +1312,7 @@
    "price": 2309.98,
    "wasPrice": 2771.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1165386_1.jpg?v=1793620634",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lenovo",
    "mpn": "LN21QG0007US"
   },
@@ -1641,6 +1642,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1011204_1.jpg?v=1752975883",
    "inStock": false,
    "mpn": "LG15Z90SHADB8U1"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "LG15Z90THAAB4U1",
+   "title": "LG gram 15.6\" Intel Ultra 7 255H 16GB, 1TB Touch Laptop with Intel Evo AI",
+   "url": "https://www.beachcamera.com/products/lg-gram-15-6-intel-ultra-7-255h-16gb-1tb-touch-laptop-with-intel-evo-ai",
+   "price": 1299.99,
+   "wasPrice": 1599.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1158634_1.jpg?v=1772470998",
+   "inStock": false,
+   "mpn": "LG15Z90THAAB4U1"
   },
   {
    "retailer": "us-beachcamera",

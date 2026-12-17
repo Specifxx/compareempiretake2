@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:18:43.016Z",
+ "scrapedAt": "2026-12-17T01:17:10.572Z",
  "offers": [
   {
    "retailer": "us-bloomaudio",
@@ -268,7 +268,7 @@
    "url": "https://bloomaudio.com/products/7th-acoustics-supernova?variant=40924323184715",
    "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/7th-acoustics-supernova-blk-thumb.webp?v=1755005248",
-   "inStock": false,
+   "inStock": true,
    "brand": "7th Acoustics",
    "mpn": "7A-SUPERNOVA-PB"
   },
@@ -1818,6 +1818,72 @@
   },
   {
    "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-CHAR-CL",
+   "title": "écoute audio TH2 | Closed-Back Headphones Charcoal Cloth",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905713995851",
+   "price": 999,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_Charcoal_Fabric.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-CHAR-CL"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-CHAR-LTH",
+   "title": "écoute audio TH2 | Closed-Back Headphones Charcoal Leather",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905714028619",
+   "price": 1099,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_2027_Charcoal_Leather.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-CHAR-LTH"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-GUN-CL",
+   "title": "écoute audio TH2 | Closed-Back Headphones Gunmetal Cloth",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905713930315",
+   "price": 999,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_Gunmetal_Fabric.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-GUN-CL"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-GUN-LTH",
+   "title": "écoute audio TH2 | Closed-Back Headphones Gunmetal Leather",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905713963083",
+   "price": 1099,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_Gunmetal_Leather.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-GUN-LTH"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-NIC-CL",
+   "title": "écoute audio TH2 | Closed-Back Headphones Nickel Cloth",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905713864779",
+   "price": 999,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_Nickel_Fabric.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-NIC-CL"
+  },
+  {
+   "retailer": "us-bloomaudio",
+   "sku": "EC-TH2-NIC-LTH",
+   "title": "écoute audio TH2 | Closed-Back Headphones Nickel Leather",
+   "url": "https://bloomaudio.com/products/ecoute-audio-th2?variant=67905713897547",
+   "price": 1099,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/TH2_Nickel_Leather.webp?v=1797350681",
+   "inStock": true,
+   "brand": "écoute audio",
+   "mpn": "EC-TH2-NIC-LTH"
+  },
+  {
+   "retailer": "us-bloomaudio",
    "sku": "EA-ANH-PRIME",
    "title": "Effect Audio Annihilator Prime | Tribrid Universal IEMs New",
    "url": "https://bloomaudio.com/products/effect-audio-annihilator-prime",
@@ -2371,8 +2437,7 @@
    "sku": "FE-AEGIS",
    "title": "FlipEars Aegis | Hybrid Universal IEMs New",
    "url": "https://bloomaudio.com/products/flipears-aegis?variant=41812137672779",
-   "price": 383,
-   "wasPrice": 479,
+   "price": 479,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/flipears-aegis-main-thumb.webp?v=1742494534",
    "inStock": true,
    "brand": "FlipEars"
@@ -2382,8 +2447,7 @@
    "sku": "FE-AISHA",
    "title": "FlipEars Aisha Electri | Tribrid Universal IEMS New",
    "url": "https://bloomaudio.com/products/flipears-aisha-electri?variant=42096676175947",
-   "price": 559,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/fe-aisha-electri-thumb.webp?v=1769616364",
    "inStock": true,
    "brand": "FlipEars"
@@ -2436,8 +2500,7 @@
    "sku": "FE-LEGION",
    "title": "FlipEars Legion | Tribrid Universal IEMs New",
    "url": "https://bloomaudio.com/products/flipears-legion?variant=41737536700491",
-   "price": 679,
-   "wasPrice": 849,
+   "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/flipears-legion-thumb-one.webp?v=1741366214",
    "inStock": true,
    "brand": "FlipEars"
@@ -2738,7 +2801,7 @@
   {
    "retailer": "us-bloomaudio",
    "sku": "ANANDA-STEALTH",
-   "title": "HiFiMAN ANANDA Stealth Magnets Version | Planar Magnetic Headphones New",
+   "title": "HiFiMAN ANANDA Stealth Magnets Version | Planar Magnetic Headphones Original",
    "url": "https://bloomaudio.com/products/hifiman-ananda-stealth?variant=42551688560715",
    "price": 249,
    "wasPrice": 399,
@@ -2824,7 +2887,7 @@
   {
    "retailer": "us-bloomaudio",
    "sku": "EDITION-XS",
-   "title": "HIFIMAN Edition XS | Planar Magnetic Open-Back Headphones New",
+   "title": "HIFIMAN Edition XS | Planar Magnetic Open-Back Headphones Original",
    "url": "https://bloomaudio.com/products/hifiman-edition-xs?variant=42096827859019",
    "price": 209,
    "wasPrice": 449,
@@ -3001,7 +3064,7 @@
   {
    "retailer": "us-bloomaudio",
    "sku": "SUNDARA",
-   "title": "HIFIMAN SUNDARA (Latest Revision) | Planar Magnetic Open-Back Headphones New",
+   "title": "HIFIMAN SUNDARA (Latest Revision) | Planar Magnetic Open-Back Headphones Original",
    "url": "https://bloomaudio.com/products/hifiman-sundara-planar-magnetic-open-back-headphones?variant=41911295115339",
    "price": 179,
    "wasPrice": 349,

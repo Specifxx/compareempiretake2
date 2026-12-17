@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:19:10.774Z",
+ "scrapedAt": "2026-12-17T01:17:36.850Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -56,17 +56,6 @@
    "inStock": false,
    "brand": "Audio-Technica",
    "mpn": "ATHR50X"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "ATHR70XA",
-   "title": "Audio-Technica ATH-R70xa Professional Open-Back Reference Headphones, Black",
-   "url": "https://www.beachcamera.com/products/audio-technica-professional-flagship-open-back-ref-hp",
-   "price": 379,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1154607_1.jpg?v=1768982476",
-   "inStock": false,
-   "brand": "Audio-Technica",
-   "mpn": "ATHR70XA"
   },
   {
    "retailer": "us-beachcamera",
@@ -209,9 +198,10 @@
    "sku": "BOSQCUEDP",
    "title": "Bose QuietComfort Ultra Earbuds (2nd Gen) - Deep Plum",
    "url": "https://www.beachcamera.com/products/bose-quietcomfort-ultra-earbuds-2nd-gen-deep-plum",
-   "price": 299,
+   "price": 269,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1209760_1.jpg?v=1788192518",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -222,7 +212,7 @@
    "price": 269,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1209757_5.jpg?v=1788192496",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -233,7 +223,7 @@
    "price": 269,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1209767_1.jpg?v=1788192539",
-   "inStock": false,
+   "inStock": true,
    "brand": "Bose"
   },
   {
@@ -279,7 +269,7 @@
    "price": 349,
    "wasPrice": 449,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1210524_1_bb1385b3-0929-4820-bc3b-d4934be954d0.jpg?v=1789692505",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bose",
    "mpn": "BOSQCUH2DS"
   },
@@ -641,7 +631,7 @@
    "price": 89.99,
    "wasPrice": 98.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1149378_1.jpg?v=1793623973",
-   "inStock": true,
+   "inStock": false,
    "brand": "Logitech Core",
    "mpn": "LOG939002062"
   },
@@ -1202,42 +1192,6 @@
    "inStock": true,
    "brand": "Turtle Beach",
    "mpn": "TBS700G"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "ZLJZXHP0012",
-   "title": "Zildjian ALCHEM-E Perfect Tune Over Ear Wireless Headphones, Black",
-   "url": "https://www.beachcamera.com/products/zildjian-alchem-e-perfect-tune-over-ear-wireless-headphones-black",
-   "price": 399.95,
-   "wasPrice": 480,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1120392_1.jpg?v=1757756007",
-   "inStock": false,
-   "brand": "Zildjian",
-   "mpn": "ZLJZXHP0012"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "ZLJZXHP0022",
-   "title": "Zildjian ALCHEM-E Perfect Tune Over Ear Wireless Headphones, Midnight",
-   "url": "https://www.beachcamera.com/products/zildjian-alchem-e-perfect-tune-over-ear-wireless-headphones-midnight",
-   "price": 399.95,
-   "wasPrice": 480,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1120401_1.jpg?v=1757756022",
-   "inStock": false,
-   "brand": "Zildjian",
-   "mpn": "ZLJZXHP0022"
-  },
-  {
-   "retailer": "us-beachcamera",
-   "sku": "ZLJZXHP0032",
-   "title": "Zildjian ALCHEM-E Perfect Tune Over Ear Wireless Headphones, Sandstorm",
-   "url": "https://www.beachcamera.com/products/zildjian-alchem-e-perfect-tune-over-ear-wireless-headphones-sandstorm",
-   "price": 197,
-   "wasPrice": 480,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1120410_1.jpg?v=1757756037",
-   "inStock": false,
-   "brand": "Zildjian",
-   "mpn": "ZLJZXHP0032"
   }
  ]
 }

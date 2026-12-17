@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:39:48.638Z",
+ "scrapedAt": "2026-12-17T01:37:38.128Z",
  "offers": [
   {
    "retailer": "uk-insidetech",
@@ -23,6 +23,16 @@
   },
   {
    "retailer": "uk-insidetech",
+   "sku": "PRAMD-4500",
+   "title": "AMD Ryzen 5 4500 6 Core AM4 Processor, 12 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-4500-6-core-am4-processor-12-threads-3-6ghz-up-to-4-1ghz-boost-11mb-cache-65w-with-wraith-stealth-cooler-no-graphics/",
+   "price": 86.73,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-4500-lg.jpg",
+   "inStock": true,
+   "mpn": "PRAMD-4500"
+  },
+  {
+   "retailer": "uk-insidetech",
    "sku": "PRAMD-5500GT",
    "title": "AMD Ryzen 5 5500GT 3.6GHz 6 Core AM4 Processor, 12 Threads",
    "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-5500gt-3-6ghz-6-core-am4-processor-12-threads-3-6ghz-up-to-4-4ghz-boost-19mb-cache-65w-with-wraith-stealth-cooler-radeon-graphics/",
@@ -30,6 +40,26 @@
    "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-5500gt-lg.jpg",
    "inStock": true,
    "mpn": "PRAMD-5500GT"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "PRAMD-5600",
+   "title": "AMD Ryzen 5 5600 6 Core AM4 Processor, 12 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-5600-6-core-am4-processor-12-threads-3-5ghz-up-to-4-4ghz-boost-32mb-cache-65w-with-wraith-stealth-cooler-no-graphics/",
+   "price": 143.34,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-5600-lg.jpg",
+   "inStock": true,
+   "mpn": "PRAMD-5600"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "PRAMD-5600X",
+   "title": "AMD Ryzen 5 5600X 6 Core AM4 Processor, 12 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-5600x-6-core-am4-processor-12-threads-3-7ghz-up-to-4-6ghz-boost-35mb-cache-65w-with-wraith-stealth-cooler-no-graphics/",
+   "price": 187.2,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-5600x-lg.jpg",
+   "inStock": true,
+   "mpn": "PRAMD-5600X"
   },
   {
    "retailer": "uk-insidetech",
@@ -216,7 +246,7 @@
    "sku": "216868",
    "title": "AMD Ryzen Threadripper 7970X – 32 Cores, 4.0GHz",
    "url": "https://inside-tech.co.uk/components/processors/amd-ryzen-threadripper-7970x-32-cores-4-0ghz/",
-   "price": 2099,
+   "price": 2120,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600.jpg",
    "inStock": true
   },
@@ -307,17 +337,6 @@
    "inStock": true,
    "brand": "Intel",
    "mpn": "PRINT-I512400"
-  },
-  {
-   "retailer": "uk-insidetech",
-   "sku": "PRINT-I5-14400",
-   "title": "Intel Core i5 14400 10 Core Processor 16 Threads",
-   "url": "https://inside-tech.co.uk/pc-processors/intel-core-i5-14400-10-core-processor-16-threads-3-5ghz-up-to-4-7ghz-turbo-raptor-lake-refresh-socket-lga-1700-20mb-cache-65w-maximum-turbo-power-148w-intel-uhd-730-graphics/",
-   "price": 201.5,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-i5-14400-lg.jpg",
-   "inStock": true,
-   "brand": "Intel",
-   "mpn": "PRINT-I5-14400"
   },
   {
    "retailer": "uk-insidetech",
@@ -508,17 +527,6 @@
   },
   {
    "retailer": "uk-insidetech",
-   "sku": "PRINT-U9-285K",
-   "title": "Intel Core Ultra 9 285K 24 Core, 24 Threads",
-   "url": "https://inside-tech.co.uk/pc-processors/intel-core-ultra-9-285k-24-core-24-threads-3-7ghz-up-to-5-7ghz-arrow-lake-processor-lga-1851-36mb-cache-125w-250w-maximum-turbo-power-arc-xe2-graphics-64eu-no-cooler/",
-   "price": 586.79,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-u9-285k-lg.jpg",
-   "inStock": true,
-   "brand": "Intel",
-   "mpn": "PRINT-U9-285K"
-  },
-  {
-   "retailer": "uk-insidetech",
    "sku": "SBLOG-NC-G513",
    "title": "LOGIX Intel Core i5-1335U 4.6GHz 10 Core CPU, 1 x DDR4 16GB SO-DIMM",
    "url": "https://inside-tech.co.uk/system-builds/logix-intel-core-i5-1335u-4-6ghz-10-core-cpu-1-x-ddr4-16gb-so-dimm-500gb-kingston-nvme-wireless-ax-bluetooth-5-2-windows-11-pro-pre-built/",
@@ -555,7 +563,7 @@
    "sku": "200916",
    "title": "Ryzen 3 3200g – 4 Cores, 4.0GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-3-3200g-4-cores-4-0ghz/",
-   "price": 58,
+   "price": 59,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/03/AMD-RY3-3200G.jpg",
    "inStock": true
   },
@@ -564,7 +572,7 @@
    "sku": "190564",
    "title": "Ryzen 5 4500 – 6 Cores, 4.1GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-4500-6-cores-4-1ghz/",
-   "price": 54,
+   "price": 55,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-Ryzen-5-5500-6-Cores-4.2GHz.jpg",
    "inStock": true
   },
@@ -573,7 +581,7 @@
    "sku": "190579",
    "title": "Ryzen 5 5500 – 6 Cores, 4.2GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-5500-6-cores-4-2ghz/",
-   "price": 66,
+   "price": 67,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY5-5500.jpg",
    "inStock": true
   },
@@ -582,7 +590,7 @@
    "sku": "201023",
    "title": "Ryzen 5 5500GT – 6 Cores – 4.4GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-5500gt-6-cores-4-4ghz/",
-   "price": 110,
+   "price": 112,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-Ryzen-5-5500-6-Cores-4.2GHz.jpg",
    "inStock": true
   },
@@ -591,7 +599,7 @@
    "sku": "201040",
    "title": "Ryzen 5 5600G – 6 Cores – 4.4GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-5600g-6-cores-4-4ghz/",
-   "price": 128,
+   "price": 130,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-Ryzen-5-5500-6-Cores-4.2GHz.jpg",
    "inStock": true
   },
@@ -600,7 +608,7 @@
    "sku": "201039",
    "title": "Ryzen 5 5600GT – 6 Cores – 4.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-5600gt-6-cores-4-6ghz/",
-   "price": 120,
+   "price": 122,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-Ryzen-5-5500-6-Cores-4.2GHz.jpg",
    "inStock": true
   },
@@ -609,7 +617,7 @@
    "sku": "190583",
    "title": "Ryzen 5 5600X – 6 Cores, 4.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-5600x-6-cores-4-6ghz/",
-   "price": 117,
+   "price": 119,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY5-5600X.jpg",
    "inStock": true
   },
@@ -618,7 +626,7 @@
    "sku": "216069",
    "title": "Ryzen 5 7500F – 6 Cores, 5.0GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-7500f-6-cores-5-0ghz/",
-   "price": 131,
+   "price": 133,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600.jpg",
    "inStock": true
   },
@@ -627,7 +635,7 @@
    "sku": "240623",
    "title": "Ryzen 5 7500X3D – 6 Cores, 4.5GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-7500x3d-6-cores-4-5ghz/",
-   "price": 215,
+   "price": 218,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600.jpg",
    "inStock": true
   },
@@ -636,7 +644,7 @@
    "sku": "10109",
    "title": "Ryzen 5 7600 – 6 Cores, 5.1GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-7600-6-cores-5-1ghz/",
-   "price": 155,
+   "price": 157,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600.jpg",
    "inStock": true
   },
@@ -645,7 +653,7 @@
    "sku": "10115",
    "title": "Ryzen 5 7600X – 6 Cores, 5.3GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-7600x-6-cores-5-3ghz/",
-   "price": 160,
+   "price": 162,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600X.jpg",
    "inStock": true
   },
@@ -654,7 +662,7 @@
    "sku": "220053",
    "title": "Ryzen 5 8400F – 6 Cores, 4.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-8400f-6-cores-4-7ghz/",
-   "price": 94,
+   "price": 95,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600.jpg",
    "inStock": true
   },
@@ -663,7 +671,7 @@
    "sku": "10107",
    "title": "Ryzen 5 8500G – 6 Cores, 5.0GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-8500g-6-cores-5-0ghz/",
-   "price": 125,
+   "price": 127,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-8500G.jpg",
    "inStock": true
   },
@@ -672,7 +680,7 @@
    "sku": "10117",
    "title": "Ryzen 5 8600G – 6 Cores, 5.0GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-8600g-6-cores-5-0ghz/",
-   "price": 165,
+   "price": 167,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-8600G.jpg",
    "inStock": true
   },
@@ -681,7 +689,7 @@
    "sku": "197297",
    "title": "Ryzen 5 9600X – 6 Cores, 5.4GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-5-9600x-6-cores-5-4ghz/",
-   "price": 181,
+   "price": 183,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY5-7600X.jpg",
    "inStock": true
   },
@@ -690,7 +698,7 @@
    "sku": "201043",
    "title": "Ryzen 7 5700G – 8 Cores – 4.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-5700g-8-cores-4-6ghz/",
-   "price": 190,
+   "price": 192,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/02/amd-ryzen-7-3700x-cpu.jpg",
    "inStock": true
   },
@@ -699,7 +707,7 @@
    "sku": "197324",
    "title": "Ryzen 7 5700X – 8 Cores, 4.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-5700x-8-cores-4-6ghz/",
-   "price": 181,
+   "price": 183,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY7-5800X.jpg",
    "inStock": true
   },
@@ -708,7 +716,7 @@
    "sku": "190590",
    "title": "Ryzen 7 5800X3D – 8 Cores, 4.1GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-5800x3d-8-cores-4-1ghz/",
-   "price": 340,
+   "price": 344,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY7-5700X3D.jpg",
    "inStock": true
   },
@@ -717,7 +725,7 @@
    "sku": "10123",
    "title": "Ryzen 7 7700X – 8 Cores, 5.4GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-7700x-8-cores-5-4ghz/",
-   "price": 200,
+   "price": 202,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7700X.jpg",
    "inStock": true
   },
@@ -726,7 +734,7 @@
    "sku": "10127",
    "title": "Ryzen 7 7800X3D – 8 Cores, 5GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-7800x3d-8-cores-5ghz/",
-   "price": 339,
+   "price": 343,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7800X3D.jpg",
    "inStock": true
   },
@@ -735,7 +743,7 @@
    "sku": "10119",
    "title": "Ryzen 7 8700F – 8 Cores, 5GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-8700f-8-cores-5ghz/",
-   "price": 140,
+   "price": 142,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7700.jpg",
    "inStock": true
   },
@@ -744,7 +752,7 @@
    "sku": "10125",
    "title": "Ryzen 7 8700G – 8 Cores, 5.2GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-8700g-8-cores-5-2ghz/",
-   "price": 233,
+   "price": 236,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-8700G.jpg",
    "inStock": true
   },
@@ -753,7 +761,7 @@
    "sku": "197294",
    "title": "Ryzen 7 9700X – 8 Cores, 5.5GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-9700x-8-cores-5-5ghz/",
-   "price": 228,
+   "price": 231,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7700X.jpg",
    "inStock": true
   },
@@ -762,7 +770,7 @@
    "sku": "197296",
    "title": "Ryzen 7 9800X3D – 8 Cores, 4.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-9800x3d-8-cores-4-7ghz/",
-   "price": 409,
+   "price": 414,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7800X3D.jpg",
    "inStock": true
   },
@@ -771,7 +779,7 @@
    "sku": "355179",
    "title": "Ryzen 7 9850X3D – 8 Cores, 4.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-7-9850x3d-8-cores-4-7ghz/",
-   "price": 420,
+   "price": 425,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY7-7800X3D.jpg",
    "inStock": true
   },
@@ -780,7 +788,7 @@
    "sku": "190588",
    "title": "Ryzen 9 5900X – 12 Cores, 4.8GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-5900x-12-cores-4-8ghz/",
-   "price": 255,
+   "price": 258,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY9-5900X.jpg",
    "inStock": true
   },
@@ -789,7 +797,7 @@
    "sku": "190592",
    "title": "Ryzen 9 5950X – 16 Cores, 4.9GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-5950x-16-cores-4-9ghz/",
-   "price": 311,
+   "price": 315,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2025/01/AMD-RY9-5950X.jpg",
    "inStock": true
   },
@@ -798,7 +806,7 @@
    "sku": "10131",
    "title": "Ryzen 9 7900 – 12 Cores, 5.4GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-7900-12-cores-5-4ghz/",
-   "price": 299,
+   "price": 302,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7900.jpg",
    "inStock": true
   },
@@ -807,7 +815,7 @@
    "sku": "10133",
    "title": "Ryzen 9 7900X – 12 Cores, 5.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-7900x-12-cores-5-6ghz/",
-   "price": 275,
+   "price": 278,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X.jpg",
    "inStock": true
   },
@@ -816,7 +824,7 @@
    "sku": "197295",
    "title": "Ryzen 9 9900X – 12 Cores, 5.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-9900x-12-cores-5-6ghz/",
-   "price": 339,
+   "price": 343,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X.jpg",
    "inStock": true
   },
@@ -825,7 +833,7 @@
    "sku": "225139",
    "title": "Ryzen 9 9900X3D – 12 Cores, 5.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-9900x3d-12-cores-5-6ghz/",
-   "price": 560,
+   "price": 566,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X.jpg",
    "inStock": true
   },
@@ -834,7 +842,7 @@
    "sku": "197298",
    "title": "Ryzen 9 9950X – 16 Cores, 5.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-9950x-16-cores-5-7ghz/",
-   "price": 419,
+   "price": 424,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X-1.jpg",
    "inStock": true
   },
@@ -843,7 +851,7 @@
    "sku": "214700",
    "title": "Ryzen 9 9950X3D – 16 Cores, 5.7GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-9950x3d-16-cores-5-7ghz/",
-   "price": 560,
+   "price": 566,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X-1.jpg",
    "inStock": true
   },
@@ -852,7 +860,7 @@
    "sku": "361250",
    "title": "Ryzen 9 9950X3D2 – 16 Cores, 5.6GHz",
    "url": "https://inside-tech.co.uk/components/processors/ryzen-9-9950x3d2-16-cores-5-6ghz/",
-   "price": 787,
+   "price": 795,
    "image": "https://inside-tech.co.uk/wp-content/uploads/2024/10/AMD-RY9-7950X-1.jpg",
    "inStock": true
   }

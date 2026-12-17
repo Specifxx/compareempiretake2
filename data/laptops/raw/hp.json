@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T09:06:43.223Z",
+ "scrapedAt": "2026-12-17T01:04:52.228Z",
  "offers": [
   {
    "retailer": "hp",
@@ -142,7 +142,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-elitebook-6-g1i-14-inch-notebook-ai-pc-c86m5pa.html",
    "price": 2599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-eli_2_1_5.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -285,7 +285,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-elitebook-8-g1i-16-inch-notebook-next-gen-ai-pc-c86mlpa.html",
    "price": 3249,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_elitebook_8_16_g1i_machu16n_front_4.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -938,17 +938,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "D79TRPA",
-   "mpn": "D79TRPA",
-   "brand": "HP",
-   "title": "HP OmniBook X Flip 2-in-1 14 inch Laptop Next Gen AI 14-kb0061TU, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0061tu-d79trpa.html",
-   "price": 2699,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent-touchicon.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "D78FKPA",
    "mpn": "D78FKPA",
    "brand": "HP",
@@ -1305,21 +1294,10 @@
    "mpn": "DB3C8PT",
    "brand": "HP",
    "title": "HP ZBook Power 16 inch G11 A Mobile Workstation PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-db3c8pt-2.html",
+   "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-db3c8pt.html",
    "price": 3299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/z/b/zbook_power_1_2_1.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "D9CL5PT",
-   "mpn": "D9CL5PT",
-   "brand": "HP",
-   "title": "HP ZBook Power 16 inch G11 A Mobile Workstation PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-d9cl5pt-1.html",
-   "price": 2339,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/z/b/zbook_power_1_2.png",
-   "inStock": false
   },
   {
    "retailer": "hp",
@@ -1330,6 +1308,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-c25l1at.html",
    "price": 3239,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/z/b/zbook_power_1.png",
+   "inStock": false
+  },
+  {
+   "retailer": "hp",
+   "sku": "D9CL5PT",
+   "mpn": "D9CL5PT",
+   "brand": "HP",
+   "title": "HP ZBook Power 16 inch G11 A Mobile Workstation PC, Silver",
+   "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-d9cl5pt.html",
+   "price": 2339,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/z/b/zbook_power_1_2.png",
    "inStock": false
   },
   {
