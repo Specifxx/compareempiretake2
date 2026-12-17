@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-16T22:51:15.468Z",
+ "scrapedAt": "2026-12-17T19:36:42.653Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -748,7 +748,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-256gb-wi-fi-purple",
    "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807700-Product-0-I-639080827805404646.jpg?v=1772486045",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -1259,7 +1259,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-256gb-wi-fi-silverm5",
    "price": 1999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807500-Product-0-I-638961723603746433.jpg?v=1760631368",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1289,7 +1289,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-256gb-wi-fi-cellular-space-blackm5",
    "price": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807498-Product-0-I-638961724202241463.jpg?v=1760575686",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -1399,7 +1399,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-cellular-silverm5",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747995-Product-0-I-638961726002598106.jpg?v=1760591406",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1664,23 +1664,23 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "920741",
+   "title": "Legion Tab Gen 5 QC SD 8Elite 12GB 256GB 8.8\" 3K Gaming Tablet",
+   "url": "https://www.jbhifi.com.au/products/legion-tab-gen-5-qc-sd-8elite-12gb-256gb-8-8-3k-gaming-tablet",
+   "price": 999,
+   "wasPrice": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920741-Product-0-I-639313563006483841.jpg?v=1795759581",
+   "inStock": true,
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "920740",
    "title": "Legion Tab Gen 5 QC SD 8Elite 16GB 512GB 8.8\" 3K Gaming Tablet",
    "url": "https://www.jbhifi.com.au/products/legion-tab-gen-5-qc-sd-8elite-16gb-512gb-8-8-3k-gaming-tablet",
    "price": 1199,
    "wasPrice": 1699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920740-Product-0-I-639313563003311425.jpg?v=1795759582",
-   "inStock": true,
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "920741",
-   "title": "Legion Tab Gen 5 QC SD 8Elite 8GB 256GB 8.8\" 3K Gaming Tablet",
-   "url": "https://www.jbhifi.com.au/products/legion-tab-gen-5-qc-sd-8elite-8gb-256gb-8-8-3k-gaming-tablet",
-   "price": 999,
-   "wasPrice": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920741-Product-0-I-639313563006483841.jpg?v=1795759581",
    "inStock": true,
    "brand": "Lenovo"
   },
