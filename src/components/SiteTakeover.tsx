@@ -7,6 +7,7 @@
 import { useRegion } from "@/lib/use-region";
 import { NoPopupsForPremium } from "@/components/account/NoPopupsForPremium";
 import { TakeoverKit, type KitConfig, type KitTile } from "./TakeoverKit";
+import { trackPremium } from "@/lib/premium-member";
 import type { Rails } from "@/lib/side-rails";
 
 export const SITE_TAKEOVER_ON = true;
@@ -43,6 +44,8 @@ function Takeover() {
     siteName: "Compare Empire",
     what: "tech",
     allHref: () => more || "https://www.ebay.com/",
+    // One RiftCompare Premium covers every site of the network (owner, 2026-12-17; lib/popup-upsell.ts).
+    premium: { href: "/premium", onClick: () => trackPremium("premium_cta", { surface: "popup-upsell" }) },
   };
   return (
     <TakeoverKit

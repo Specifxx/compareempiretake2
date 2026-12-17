@@ -4,6 +4,8 @@
 // ask what it is worth (it re-reads the account every time, so nothing about a membership is copied here). Our own server checks the
 // same token against the service's public key for the member's price alerts (lib/member-token.ts, /api/alerts/mine), which stay in
 // Compare Empire's own table. The visitor never leaves this site to sign in by email; nothing names another site. DECISIONS.md, 2026-11-28.
+import { popupUpsellFunnel } from "./popup-upsell";
+
 export const PREMIUM_SERVICE = "https://riftcompare.com";
 /** Compare Empire's own Google sign-in client, if it ever gets one (public by design). Empty: Google goes through OAuthButtons. */
 export const GOOGLE_CLIENT_ID = process.env.NEXT_PUBLIC_CE_GOOGLE_CLIENT_ID || "";
@@ -208,4 +210,6 @@ export function trackPremium(event: string, params: Record<string, unknown> = {}
   } catch {
     /* analytics is best-effort */
   }
+  // A checkout the pop-up's Premium line started also reads in the pop-up's own funnel (lib/popup-upsell.ts).
+  popupUpsellFunnel(event, params);
 }
