@@ -1,0 +1,133 @@
+{
+ "account": "empire",
+ "day": "2026-12-17",
+ "format": "deals",
+ "lookKey": "paper.1|split|columns|ticket",
+ "look": {
+  "skin": "paper",
+  "palette": 1,
+  "cover": "split",
+  "chart": "columns",
+  "scene": "ticket",
+  "chartScene": false,
+  "tilt": 6,
+  "shape": 1,
+  "key": "paper.1|split|columns|ticket"
+ },
+ "fonts": {
+  "head": "Serif",
+  "body": "InterV",
+  "num": "Serif"
+ },
+ "palette": {
+  "bg": "#efe9dd",
+  "ink": "#10161f",
+  "soft": "#4c5563",
+  "line": "#cfc6b4",
+  "card": "#fbf7ee",
+  "hi": "#1f4fd1"
+ },
+ "season": {
+  "id": "christmas",
+  "kicker": "Christmas gift ideas",
+  "deco": "snow"
+ },
+ "dateLabel": "17 Dec 2026",
+ "seed": 9275,
+ "brand": {
+  "name": "Compare Empire",
+  "color": "#2fbf8f",
+  "logo": "<svg viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#5B3DF5\"/><path d=\"M14 44V22l9 8 9-12 9 12 9-8v22z\" fill=\"#fff\"/><rect x=\"14\" y=\"47\" width=\"36\" height=\"5\" rx=\"2.5\" fill=\"#fff\" opacity=\".7\"/></svg>",
+  "hat": false
+ },
+ "host": "camcompare.app",
+ "story": {
+  "format": "deals",
+  "site": {
+   "id": "cam",
+   "name": "CamCompare",
+   "topic": "Cameras",
+   "host": "camcompare.app",
+   "accent": "#2fbf8f",
+   "feed": "https://raw.githubusercontent.com/Specifxx/Camcompare/main/data/family/family-feed.json",
+   "tags": "#camera #photography #cameragear #techdeals",
+   "thing": "Same camera."
+  },
+  "region": "US",
+  "items": [
+   {
+    "title": "Canon EOS 5D Mark IV",
+    "cents": 150796,
+    "refCents": 349900,
+    "currency": "USD",
+    "store": "Focus Camera",
+    "savingPct": 57,
+    "imgUrl": "https://www.camcompare.app/products/canon-eos-5d-mark-iv.webp",
+    "refLabel": "RRP",
+    "imgFile": "img/0.jpg"
+   },
+   {
+    "title": "RED KOMODO-X",
+    "cents": 499500,
+    "refCents": 999500,
+    "currency": "USD",
+    "store": "Focus Camera",
+    "savingPct": 50,
+    "imgUrl": "https://www.camcompare.app/products/red-komodo-x.webp",
+    "refLabel": "RRP",
+    "imgFile": "img/1.jpg"
+   },
+   {
+    "title": "Sony α7R III",
+    "cents": 163886,
+    "refCents": 319900,
+    "currency": "USD",
+    "store": "Focus Camera",
+    "savingPct": 49,
+    "imgUrl": "https://www.camcompare.app/products/sony-a7r-iii.webp",
+    "refLabel": "RRP",
+    "imgFile": "img/2.jpg"
+   }
+  ],
+  "big": "57% off",
+  "head": "Same camera.",
+  "sub": "3 real Cameras deals in today's US stores",
+  "chart": {
+   "kind": "deals",
+   "unit": "money",
+   "currency": "USD",
+   "items": [
+    {
+     "label": "Canon EOS 5D Ma",
+     "value": 150796,
+     "ref": 349900,
+     "pct": 57
+    },
+    {
+     "label": "RED KOMODO-X",
+     "value": 499500,
+     "ref": 999500,
+     "pct": 50
+    },
+    {
+     "label": "Sony α7R III",
+     "value": 163886,
+     "ref": 319900,
+     "pct": 49
+    }
+   ]
+  },
+  "captionLines": [
+   "1. Canon EOS 5D Mark IV: $1,507.96 at Focus Camera (RRP $3,499)",
+   "2. RED KOMODO-X: $4,995 at Focus Camera (RRP $9,995)",
+   "3. Sony α7R III: $1,638.86 at Focus Camera (RRP $3,199)"
+  ],
+  "basis": "US store prices",
+  "host": "camcompare.app",
+  "tags": "#camera #photography #cameragear #techdeals"
+ },
+ "endHead": "CamCompare",
+ "endLine": "camcompare.app: every store, compared daily.",
+ "fine": "US store prices, 17 Dec 2026, before shipping. Prices change. Independent; not affiliated with any brand shown.",
+ "coverAt": 1.9
+}
