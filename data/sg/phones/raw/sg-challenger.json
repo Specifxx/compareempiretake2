@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T01:47:16.340Z",
+ "scrapedAt": "2026-12-17T23:37:46.661Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -78,7 +78,7 @@
    "url": "https://www.challenger.sg/products/mjrq4x-a-iphone-18-pro-256gb-silver",
    "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPhone_18_Pro_Silver_PDP_Image_Position_1__en-SG.jpg?v=1789096306",
-   "inStock": false,
+   "inStock": true,
    "brand": "APPLE"
   },
   {
@@ -719,7 +719,7 @@
    "sku": "0195950627626",
    "title": "iPhone 17 Pro 256GB Deep Blue",
    "url": "https://www.challenger.sg/products/mg8j4x-a-iphone-17-pro-256gb-deep-blue",
-   "price": 1598,
+   "price": 1549,
    "wasPrice": 1749,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPhone_17_Pro_Deep_Blue_PDP_Image_Position_1_Deep_Blue_Colour__SG-EN.jpg?v=1757581384",
    "inStock": false,
@@ -906,7 +906,8 @@
    "sku": "0195951030579",
    "title": "iPhone 17e 256GB Black",
    "url": "https://www.challenger.sg/products/mhrv4x-a-iphone-17e-256gb-black",
-   "price": 1099,
+   "price": 999,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPhone_17e_Black_PDP_Image_Position_1__SEA-EN.jpg?v=1772590052",
    "inStock": true,
    "brand": "APPLE"
@@ -1002,7 +1003,7 @@
    "price": 689,
    "wasPrice": 729,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/p4a_white_2.jpg?v=1774337107",
-   "inStock": false,
+   "inStock": true,
    "brand": "NOTHING"
   },
   {
@@ -1205,13 +1206,22 @@
   },
   {
    "retailer": "sg-challenger",
-   "sku": "6932169393386",
-   "title": "OPPO Find N6 Blossom Orange 16+512GB 5G",
-   "url": "https://www.challenger.sg/products/oppo-find-n6-blossom-orange-16-512gb-5g",
-   "price": 2199,
-   "wasPrice": 2699,
-   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/n6_oyen_01.jpg?v=1773719709",
-   "inStock": true,
+   "sku": "6942675429707",
+   "title": "OPPO A7 Pro Shine Titanium 6+128GB 5G",
+   "url": "https://www.challenger.sg/products/oppo-a7-pro-shine-titanium-6-128gb-5g",
+   "price": 429,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/DB5_titanium_back.jpg?v=1797475075",
+   "inStock": false,
+   "brand": "OPPO"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "6942675429714",
+   "title": "OPPO A7 Pro Surfing Blue 6+128GB 5G",
+   "url": "https://www.challenger.sg/products/oppo-a7-pro-surfing-blue-6-128gb-5g",
+   "price": 429,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/DB5_blue_back.jpg?v=1797475081",
+   "inStock": false,
    "brand": "OPPO"
   },
   {
@@ -1982,7 +1992,7 @@
    "price": 1588,
    "wasPrice": 1888,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/sm-s942_galaxys26_front_skyblue_251128.jpg?v=1771903662",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -1993,7 +2003,7 @@
    "price": 1588,
    "wasPrice": 1888,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/sm-s942_galaxys26_front_cobaltviolet_251128.jpg?v=1772010316",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
@@ -2048,7 +2058,7 @@
    "price": 1528,
    "wasPrice": 2028,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/sm-s948_galaxys26ultra_front_white_251120.jpg?v=1771905111",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -2081,7 +2091,7 @@
    "price": 1928,
    "wasPrice": 2328,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/sm-s948_galaxys26ultra_front_cobaltviolet_251120.jpg?v=1771905125",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
@@ -2220,7 +2230,7 @@
    "price": 1628,
    "wasPrice": 2078,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/sm-s947_galaxys26plus_front_white_251128.jpg?v=1771905070",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {

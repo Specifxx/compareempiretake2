@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T01:07:14.618Z",
+ "scrapedAt": "2026-12-17T22:59:29.272Z",
  "offers": [
   {
    "retailer": "msy",
@@ -21,6 +21,17 @@
    "url": "https://www.msy.com.au/product/acer-24-5in-fhd-144hz-freesync-ips-gaming-monitor-ek251qp6-95958",
    "price": 89,
    "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Acer-24-5in-FHD-144Hz-FreeSync-IPS-Gaming-Monitor-EK251QP6-5.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
+   "sku": "95959",
+   "title": "Acer 27in FHD 144Hz IPS FreeSync Monitor",
+   "brand": "Acer",
+   "mpn": "EK271P6",
+   "url": "https://www.msy.com.au/product/acer-27in-fhd-144hz-ips-freesync-monitor-ek271p6-95959",
+   "price": 119,
+   "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Acer-27in-FHD-144Hz-IPS-FreeSync-Monitor-EK271P6-2.jpg",
    "inStock": true
   },
   {
@@ -410,17 +421,6 @@
   },
   {
    "retailer": "msy",
-   "sku": "85607",
-   "title": "AOC 27in FHD 120Hz IPS Monitor",
-   "brand": "AOC",
-   "mpn": "27B3HA3",
-   "url": "https://www.msy.com.au/product/aoc-27in-fhd-120hz-ips-monitor-27b3ha3-85607",
-   "price": 159,
-   "image": "https://assets.msy.com.au/newsite/images/202508/thumb_img/Monitors-AOC-27in-FHD-120Hz-IPS-Monitor-27B3HA3-6.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
    "sku": "92758",
    "title": "AOC 27in FHD 144Hz IPS Monitor",
    "brand": "AOC",
@@ -536,7 +536,7 @@
    "brand": "AOC",
    "mpn": "Q27G4SL/WS",
    "url": "https://www.msy.com.au/product/aoc-27in-qhd-320hz-fast-ips-adaptive-sync-gaming-monitor-q27g4sl-ws-90235",
-   "price": 369,
+   "price": 339,
    "image": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Monitors-AOC-27in-QHD-320Hz-Fast-IPS-Adaptive-Sync-Gaming-Monitor-Q27G4SL-WS-9.jpg",
    "inStock": true
   },
@@ -942,7 +942,7 @@
    "brand": "Asus",
    "mpn": "PA329CRV",
    "url": "https://www.msy.com.au/product/asus-proart-display-31-5inch-4k-uhd-ips-professional-monitor-pa329crv-76587",
-   "price": 1039,
+   "price": 1036,
    "image": "https://assets.msy.com.au/newsite/images/202403/thumb_img/Monitors-Asus-ProArt-Display-31-5inch-4K-UHD-IPS-Professional-Monitor-PA329CRV-5.jpg",
    "inStock": true
   },
@@ -1030,7 +1030,7 @@
    "brand": "Asus",
    "mpn": "XG27AQDMES",
    "url": "https://www.msy.com.au/product/asus-rog-strix-27in-qhd-qd-oled-240hz-elmb-gaming-monitor-xg27aqdmes-93446",
-   "price": 799,
+   "price": 779,
    "image": "https://assets.msy.com.au/newsite/images/202604/thumb_img/Monitors-Asus-ROG-Strix-27in-QHD-QD-OLED-240Hz-ELMB-Gaming-Monitor-XG27AQDMES-5.jpg",
    "inStock": true
   },
@@ -1074,7 +1074,7 @@
    "brand": "Asus",
    "mpn": "XG27ACDNG",
    "url": "https://www.msy.com.au/product/asus-rog-strix-oled-27in-qhd-qd-oled-360hz-freesync-premium-pro-gaming-monitor-xg27acdng-91343",
-   "price": 1299,
+   "price": 1249,
    "image": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Monitors-Asus-ROG-Strix-OLED-27in-QHD-QD-OLED-360Hz-FreeSync-Premium-Pro-Gaming-Monitor-XG27ACDNG-5.jpg",
    "inStock": true
   },
@@ -1085,7 +1085,7 @@
    "brand": "Asus",
    "mpn": "XG27AQNGV",
    "url": "https://www.msy.com.au/product/asus-rog-strix-pulsar-27in-qhd-ultrafast-ips-360hz-g-sync-gaming-monitor-xg27aqngv-93328",
-   "price": 1099,
+   "price": 1049,
    "image": "https://assets.msy.com.au/newsite/images/202603/thumb_img/Monitors-Asus-ROG-Strix-Pulsar-27in-QHD-Ultrafast-IPS-360Hz-G-SYNC-Gaming-Monitor-XG27AQNGV-7.jpg",
    "inStock": true
   },
@@ -1140,7 +1140,7 @@
    "brand": "Asus",
    "mpn": "VG27AQM5F",
    "url": "https://www.msy.com.au/product/asus-tuf-27in-qhd-320hz-fast-ips-gaming-monitor-vg27aqm5f-95633",
-   "price": 415,
+   "price": 399,
    "image": "https://assets.msy.com.au/newsite/images/202608/thumb_img/Monitors-Asus-TUF-27in-QHD-320Hz-Fast-IPS-Gaming-Monitor-VG27AQM5F-8.jpg",
    "inStock": true
   },
@@ -1217,7 +1217,7 @@
    "brand": "Asus",
    "mpn": "VG27AQM5A",
    "url": "https://www.msy.com.au/product/asus-tuf-gaming-27in-qhd-fast-ips-300hz-elmb-sync-gaming-monitor-vg27aqm5a-90449",
-   "price": 499,
+   "price": 429,
    "image": "https://assets.msy.com.au/newsite/images/202510/thumb_img/Monitors-Asus-TUF-Gaming-27in-QHD-Fast-IPS-300Hz-ELMB-Sync-Gaming-Monitor-VG27AQM5A-6.jpg",
    "inStock": true
   },
@@ -1377,6 +1377,17 @@
   },
   {
    "retailer": "msy",
+   "sku": "96512",
+   "title": "Dell Pro 24 23.8in FHD IPS 120Hz Business Monitor",
+   "brand": "Dell",
+   "mpn": "E2426H",
+   "url": "https://www.msy.com.au/product/dell-pro-24-23-8in-fhd-ips-120hz-business-monitor-e2426h-96512",
+   "price": 139,
+   "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Dell-Pro-24-23-8in-FHD-IPS-120Hz-Business-Monitor-E2426H-8.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
    "sku": "90504",
    "title": "Dell Pro 27 27in FHD IPS 100Hz USB-C Hub Monitor",
    "brand": "Dell",
@@ -1426,7 +1437,7 @@
    "brand": "Dell",
    "mpn": "E2726DS",
    "url": "https://www.msy.com.au/product/dell-pro-27in-qhd-ips-100hz-monitor-e2726ds-93351",
-   "price": 255,
+   "price": 244,
    "image": "https://assets.msy.com.au/newsite/images/202604/thumb_img/Monitors-Dell-Pro-27in-QHD-IPS-100Hz-Monitor-E2726DS-6.jpg",
    "inStock": true
   },
@@ -1514,7 +1525,7 @@
    "brand": "Dell",
    "mpn": "U3425WE",
    "url": "https://www.msy.com.au/product/dell-ultrasharp-34-14in-uwqhd-ips-120hz-curved-monitor-u3425we-92366",
-   "price": 1239,
+   "price": 1199,
    "image": "https://assets.msy.com.au/newsite/images/202602/thumb_img/Monitors-Dell-UltraSharp-34-14in-UWQHD-IPS-120Hz-Curved-Monitor-U3425WE-7.jpg",
    "inStock": true
   },
@@ -1591,7 +1602,7 @@
    "brand": "Gigabyte",
    "mpn": "M27UP",
    "url": "https://www.msy.com.au/product/gigabyte-27in-4k-uhd-160hz-fhd-320hz-dual-mode-ss-ips-gaming-monitor-m27up-85339",
-   "price": 552,
+   "price": 469,
    "image": "https://assets.msy.com.au/newsite/images/202604/thumb_img/Monitors-Gigabyte-27in-4K-UHD-160Hz-FHD-320Hz-Dual-Mode-SS-IPS-Gaming-Monitor-M27UP-8.jpg",
    "inStock": true
   },
@@ -1619,23 +1630,12 @@
   },
   {
    "retailer": "msy",
-   "sku": "92146",
-   "title": "Gigabyte 27in QHD 200Hz SS IPS Edge Gaming Monitor",
-   "brand": "Gigabyte",
-   "mpn": "M27Q2",
-   "url": "https://www.msy.com.au/product/gigabyte-27in-qhd-200hz-ss-ips-edge-gaming-monitor-m27q2-92146",
-   "price": 258,
-   "image": "https://assets.msy.com.au/newsite/images/202604/thumb_img/Monitors-Gigabyte-27in-QHD-200Hz-SS-IPS-Edge-Gaming-Monitor-M27Q2-12.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
    "sku": "95659",
    "title": "Gigabyte 27in QHD 200Hz/OC 210Hz Edge Ice Gaming Monitor",
    "brand": "Gigabyte",
    "mpn": "M27Q2 QD ICE",
    "url": "https://www.msy.com.au/product/gigabyte-27in-qhd-200hz-oc-210hz-edge-ice-gaming-monitor-m27q2-qd-ice-95659",
-   "price": 359,
+   "price": 339,
    "image": "https://assets.msy.com.au/newsite/images/202608/thumb_img/Monitors-Gigabyte-27in-QHD-200Hz-OC-210Hz-Edge-Ice-Gaming-Monitor-M27Q2-QD-ICE-8.jpg",
    "inStock": true
   },
@@ -1668,7 +1668,7 @@
    "brand": "Gigabyte",
    "mpn": "GS27Q X",
    "url": "https://www.msy.com.au/product/gigabyte-27in-qhd-ss-ips-freesync-premium-monitor-gs27q-x-78269",
-   "price": 337,
+   "price": 299,
    "image": "https://assets.msy.com.au/newsite/images/202406/thumb_img/Monitors-Gigabyte-27in-QHD-SS-IPS-FreeSync-Premium-Monitor-GS27Q-X-6.jpg",
    "inStock": true
   },
@@ -1965,7 +1965,7 @@
    "brand": "LG",
    "mpn": "27U731SA-W",
    "url": "https://www.msy.com.au/product/lg-27in-4k-uhd-ips-smart-monitor-with-webos-and-usb-type-c-27u731sa-w-91530",
-   "price": 439,
+   "price": 389,
    "image": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Monitors-LG-27in-4K-UHD-IPS-Smart-Monitor-with-webOS-and-USB-Type-C-27U731SA-W-6.jpg",
    "inStock": true
   },
@@ -2185,7 +2185,7 @@
    "brand": "LG",
    "mpn": "27US500-W",
    "url": "https://www.msy.com.au/product/lg-ultrafine-27in-4k-uhd-hdr10-ips-60hz-dynamic-action-sync-monitor-27us500-w-80478",
-   "price": 249,
+   "price": 238,
    "image": "https://assets.msy.com.au/newsite/images/202411/thumb_img/Monitors-LG-UltraFine-27in-4K-UHD-HDR10-IPS-60Hz-Dynamic-Action-Sync-Monitor-27US500-W-5.jpg",
    "inStock": true
   },
@@ -2301,6 +2301,17 @@
   },
   {
    "retailer": "msy",
+   "sku": "85131",
+   "title": "LG UltraGear 45in 5K2K WUHD OLED 165Hz/WFHD 330Hz Dual Mode Curved Gaming Monitor",
+   "brand": "LG",
+   "mpn": "45GX950A-B",
+   "url": "https://www.msy.com.au/product/lg-ultragear-45in-5k2k-wuhd-oled-165hz-wfhd-330hz-dual-mode-curved-gaming-monitor-45gx950a-b-85131",
+   "price": 2199,
+   "image": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Monitors-LG-UltraGear-45in-5K2K-WUHD-OLED-165Hz-Dual-Mode-Curved-Gaming-Monitor-45GX950A-B-9.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
    "sku": "84949",
    "title": "LG UltraGear 45in WQHD OLED 240Hz G-Sync Curved Smart Gaming Monitor",
    "brand": "LG",
@@ -2383,7 +2394,7 @@
    "brand": "LG",
    "mpn": "34BA75QE-B",
    "url": "https://www.msy.com.au/product/lg-ultrawide-34in-wqhd-ips-curved-monitor-34ba75qe-b-91526",
-   "price": 655,
+   "price": 558,
    "image": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Monitors-LG-UltraWide-34in-WQHD-IPS-Curved-Monitor-34BA75QE-B-7.jpg",
    "inStock": true
   },
@@ -2416,7 +2427,7 @@
    "brand": "MSI",
    "mpn": "PRO MP165 E6",
    "url": "https://www.msy.com.au/product/msi-15-6in-fhd-ips-portable-monitor-pro-mp165-e6-86989",
-   "price": 139,
+   "price": 135,
    "image": "https://assets.msy.com.au/newsite/images/202509/thumb_img/Monitors-MSI-15-6in-FHD-IPS-Portable-Monitor-PRO-MP165-E6-9.jpg",
    "inStock": true
   },
@@ -2581,7 +2592,7 @@
    "brand": "MSI",
    "mpn": "MAG 275UPD E14",
    "url": "https://www.msy.com.au/product/msi-mag-275upd-e14-27in-uhd-144hz-fhd-288hz-dual-mode-ips-gaming-monitor-mag-275upd-e14-86347",
-   "price": 369,
+   "price": 368,
    "image": "https://assets.msy.com.au/newsite/images/202508/thumb_img/Monitors-MSI-MAG-275UPD-E14-27in-UHD-144Hz-FHD-288Hz-Dual-Mode-IPS-Gaming-Monitor-MAG-275UPD-E14-6.jpg",
    "inStock": true
   },
@@ -2691,7 +2702,7 @@
    "brand": "MSI",
    "mpn": "MAG 274QPF X30MV",
    "url": "https://www.msy.com.au/product/msi-mag-27in-wqhd-rapid-va-with-mini-led-300hz-adaptive-sync-gaming-monitor-mag-274qpf-x30mv-84113",
-   "price": 449,
+   "price": 429,
    "image": "https://assets.msy.com.au/newsite/images/202506/thumb_img/Monitors-MSI-MAG-27in-WQHD-Rapid-VA-with-Mini-LED-300Hz-Adaptive-Sync-Gaming-Monitor-MAG-274QPF-X30MV-6.jpg",
    "inStock": true
   },
@@ -2779,7 +2790,7 @@
    "brand": "MSI",
    "mpn": "MAG 274QRFW X32",
    "url": "https://www.msy.com.au/product/msi-mag-x32-27in-wqhd-rapid-ips-320hz-freesync-premium-gaming-monitor-mag-274qrfw-x32-93334",
-   "price": 329,
+   "price": 325,
    "image": "https://assets.msy.com.au/newsite/images/202603/thumb_img/Monitors-MSI-MAG-X32-27in-WQHD-Rapid-IPS-320Hz-FreeSync-Premium-Gaming-Monitor-MAG-274QRFW-X32-6.jpg",
    "inStock": true
   },
@@ -2789,7 +2800,7 @@
    "title": "MSI MEG X 34in UWQHD QD-OLED FreeSync Premium Pro Curved Gaming Monitor (MEG X)",
    "brand": "MSI",
    "url": "https://www.msy.com.au/product/msi-meg-x-34in-uwqhd-qd-oled-freesync-premium-pro-curved-gaming-monitor-meg-x-97467",
-   "price": 2299,
+   "price": 2199,
    "image": "https://assets.msy.com.au/newsite/images/202611/thumb_img/Monitors-MSI-MEG-X-34in-UWQHD-QD-OLED-FreeSync-Premium-Pro-Curved-Gaming-Monitor-MEG-X-8.jpg",
    "inStock": true
   },
@@ -2866,7 +2877,7 @@
    "brand": "MSI",
    "mpn": "MPG 491CQP QD-OLED",
    "url": "https://www.msy.com.au/product/msi-mpg-49in-dqhd-qd-oled-144hz-curved-gaming-monitor-mpg-491cqp-qd-oled-76616",
-   "price": 1199,
+   "price": 1189,
    "image": "https://assets.msy.com.au/newsite/images/202403/thumb_img/Monitors-MSI-MPG-49in-DQHD-QD-OLED-144Hz-Curved-Gaming-Monitor-MPG-491CQP-QD-OLED-5.jpg",
    "inStock": true
   },
@@ -3042,7 +3053,7 @@
    "brand": "Philips",
    "mpn": "24B2N2200G",
    "url": "https://www.msy.com.au/product/philips-2000-series-23-8in-fhd-ips-144hz-business-monitor-24b2n2200g-94189",
-   "price": 139,
+   "price": 129,
    "image": "https://assets.msy.com.au/newsite/images/202605/thumb_img/Monitors-Philips-2000-Series-23-8in-FHD-IPS-144Hz-Business-Monitor-24B2N2200G-7.jpg",
    "inStock": true
   },
@@ -3119,7 +3130,7 @@
    "brand": "Philips",
    "mpn": "242B9T",
    "url": "https://www.msy.com.au/product/philips-23-8in-fhd-ips-smoothtouch-monitor-242b9t-54071",
-   "price": 489,
+   "price": 469,
    "image": "https://assets.msy.com.au/newsite/images/202002/thumb_img/54071_thumb_G_1582241808355.jpg",
    "inStock": true
   },
@@ -3207,7 +3218,7 @@
    "brand": "Philips",
    "mpn": "27B2N3200J",
    "url": "https://www.msy.com.au/product/philips-27in-fhd-ips-120hz-adaptive-sync-eyesafe-business-monitor-27b2n3200j-96135",
-   "price": 202,
+   "price": 179,
    "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Philips-27in-FHD-IPS-120Hz-Adaptive-Sync-EyeSafe-Business-Monitor-27B2N3200J-2.jpg",
    "inStock": true
   },
@@ -3273,7 +3284,7 @@
    "brand": "Philips",
    "mpn": "27B2N3500J",
    "url": "https://www.msy.com.au/product/philips-27in-qhd-120hz-ips-monitor-27b2n3500j-91382",
-   "price": 249,
+   "price": 229,
    "image": "https://assets.msy.com.au/newsite/images/202512/thumb_img/Monitors-Philips-27in-QHD-120Hz-IPS-Monitor-27B2N3500J-7.jpg",
    "inStock": true
   },
@@ -3284,7 +3295,7 @@
    "brand": "Philips",
    "mpn": "27E1N2600A",
    "url": "https://www.msy.com.au/product/philips-27in-qhd-ips-120hz-adaptive-sync-usb-c-monitor-27e1n2600a-84806",
-   "price": 369,
+   "price": 289,
    "image": "https://assets.msy.com.au/newsite/images/202507/thumb_img/Monitors-Philips-27in-QHD-IPS-120Hz-Adaptive-Sync-USB-C-Monitor-27E1N2600A-5.jpg",
    "inStock": true
   },
@@ -3350,7 +3361,7 @@
    "brand": "Philips",
    "mpn": "34B2U5600C",
    "url": "https://www.msy.com.au/product/philips-34in-wqhd-curved-business-monitor-34b2u5600c-79086",
-   "price": 699,
+   "price": 669,
    "image": "https://assets.msy.com.au/newsite/images/202409/thumb_img/Monitors-Philips-34in-WQHD-Curved-Business-Monitor-34B2U5600C-5.jpg",
    "inStock": true
   },
@@ -3427,7 +3438,7 @@
    "brand": "Philips",
    "mpn": "27B1U3900",
    "url": "https://www.msy.com.au/product/philips-b1-series-27in-uhd-ips-business-monitor-27b1u3900-86354",
-   "price": 349,
+   "price": 319,
    "image": "https://assets.msy.com.au/newsite/images/202508/thumb_img/Monitors-Philips-B1-Series-27in-UHD-IPS-Business-Monitor-27B1U3900-7.jpg",
    "inStock": true
   },
@@ -3493,7 +3504,7 @@
    "brand": "Philips",
    "mpn": "27M2N5800P",
    "url": "https://www.msy.com.au/product/philips-evnia-27in-4k-240hz-fhd-480hz-dual-mode-fast-ips-gaming-monitor-27m2n5800p-90668",
-   "price": 972,
+   "price": 699,
    "image": "https://assets.msy.com.au/newsite/images/202511/thumb_img/Monitors-Philips-Evnia-27in-4K-240Hz-FHD-480Hz-Dual-Mode-Fast-IPS-Gaming-Monitor-27M2N5800P-8.jpg",
    "inStock": true
   },
@@ -3548,7 +3559,7 @@
    "brand": "Philips",
    "mpn": "27M2N3500UK",
    "url": "https://www.msy.com.au/product/philips-evnia-27in-qhd-fast-ips-300hz-g-sync-gaming-monitor-with-circular-polarization-technology-27m2n3500uk-94217",
-   "price": 461,
+   "price": 399,
    "image": "https://assets.msy.com.au/newsite/images/202605/thumb_img/Monitors-Philips-Evnia-27in-QHD-Fast-IPS-300Hz-G-Sync-Gaming-Monitor-with-Circular-Polarization-Technology-27M2N3500UK-6.jpg",
    "inStock": true
   },
@@ -3702,7 +3713,7 @@
    "brand": "Samsung",
    "mpn": "LS27FM500EEXXY",
    "url": "https://www.msy.com.au/product/samsung-m5-m50f-27in-fhd-ips-60hz-smart-monitor-ls27fm500eexxy-97089",
-   "price": 234,
+   "price": 219,
    "image": "https://assets.msy.com.au/newsite/images/202611/thumb_img/Monitors-Samsung-M5-M50F-27in-FHD-IPS-60Hz-Smart-Monitor-LS27FM500EEXXY-8.jpg",
    "inStock": true
   },
@@ -3713,7 +3724,7 @@
    "brand": "Samsung",
    "mpn": "LS32FM500EEXXY",
    "url": "https://www.msy.com.au/product/samsung-m5-m50f-32in-fhd-ips-60hz-smart-monitor-ls32fm500eexxy-97090",
-   "price": 273,
+   "price": 259,
    "image": "https://assets.msy.com.au/newsite/images/202611/thumb_img/Monitors-Samsung-M5-M50F-32in-FHD-IPS-60Hz-Smart-Monitor-LS32FM500EEXXY-8.jpg",
    "inStock": true
   },
@@ -3746,7 +3757,7 @@
    "brand": "Samsung",
    "mpn": "LS27HG612SEXXY",
    "url": "https://www.msy.com.au/product/samsung-odyssey-27in-qhd-oled-240hz-freesync-premium-gaming-monitor-ls27hg612sexxy-95501",
-   "price": 799,
+   "price": 599,
    "image": "https://assets.msy.com.au/newsite/images/202608/thumb_img/Monitors-Samsung-Odyssey-27in-QHD-OLED-240Hz-FreeSync-Premium-Gaming-Monitor-LS27HG612SEXXY-8.jpg",
    "inStock": true
   },
@@ -3966,7 +3977,7 @@
    "brand": "Samsung",
    "mpn": "LS32HG732SEXXY",
    "url": "https://www.msy.com.au/product/samsung-odyssey-g7-g73sh-32in-4k-165hz-fhd-330hz-oled-dual-mode-gaming-monitor-ls32hg732sexxy-94836",
-   "price": 1099,
+   "price": 899,
    "image": "https://assets.msy.com.au/newsite/images/202606/thumb_img/Monitors-Samsung-Odyssey-G7-G73SH-32in-4K-165Hz-FHD-330Hz-OLED-Dual-Mode-Gaming-Monitor-LS32HG732SEXXY-10.jpg",
    "inStock": true
   },
@@ -3988,7 +3999,7 @@
    "brand": "Samsung",
    "mpn": "LS27HG806EFXXY",
    "url": "https://www.msy.com.au/product/samsung-odyssey-g8-g80hf-27in-5k-180-hz-qhd-360-hz-dual-mode-gaming-monitor-ls27hg806efxxy-95594",
-   "price": 1299,
+   "price": 1199,
    "image": "https://assets.msy.com.au/newsite/images/202608/thumb_img/Monitors-Samsung-Odyssey-G8-G80HF-27in-5K-180-Hz-QHD-360-Hz-Dual-Mode-Gaming-Monitor-LS27HG806EFXXY-9.jpg",
    "inStock": true
   },
@@ -3999,7 +4010,7 @@
    "brand": "Samsung",
    "mpn": "LS32HG806ESXXY",
    "url": "https://www.msy.com.au/product/samsung-odyssey-g8-g80hs-32in-6k-165hz-3k-330hz-ips-dual-mode-gaming-monitor-ls32hg806esxxy-95595",
-   "price": 1899,
+   "price": 1499,
    "image": "https://assets.msy.com.au/newsite/images/202608/thumb_img/Monitors-Samsung-Odyssey-G8-G80HS-32in-6K-165Hz-3K-330Hz-IPS-Dual-Mode-Gaming-Monitor-LS32HG806ESXXY-10.jpg",
    "inStock": true
   },
@@ -4115,17 +4126,6 @@
   },
   {
    "retailer": "msy",
-   "sku": "96066",
-   "title": "Samsung VewFinity S5 S55GH 34in UWQHD VA 120Hz FreeSync Premium Curved Monitor",
-   "brand": "Samsung",
-   "mpn": "LS34H550GAEXXY",
-   "url": "https://www.msy.com.au/product/samsung-vewfinity-s5-s55gh-34in-uwqhd-va-120hz-freesync-premium-curved-monitor-ls34h550gaexxy-96066",
-   "price": 299,
-   "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Samsung-VewFinity-S5-S55GH-34in-UWQHD-VA-120Hz-FreeSync-Premium-Curved-Monitor-LS34H550GAEXXY-8.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "msy",
    "sku": "72137",
    "title": "Samsung ViewFinity 34in WQHD 100Hz VA Curved Webcam Business Monitor",
    "brand": "Samsung",
@@ -4133,6 +4133,17 @@
    "url": "https://www.msy.com.au/product/samsung-viewfinity-34in-wqhd-100hz-va-curved-webcam-business-monitor-ls34c650vaexxy-72137",
    "price": 599,
    "image": "https://assets.msy.com.au/newsite/images/202308/thumb_img/Monitors-Samsung-ViewFinity-34in-WQHD-100Hz-VA-Curved-Business-Monitor-LS34C650VAEXXY-5.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
+   "sku": "96066",
+   "title": "Samsung ViewFinity S5 S55GH 34in UWQHD VA 120Hz FreeSync Premium Curved Monitor",
+   "brand": "Samsung",
+   "mpn": "LS34H550GAEXXY",
+   "url": "https://www.msy.com.au/product/samsung-viewfinity-s5-s55gh-34in-uwqhd-va-120hz-freesync-premium-curved-monitor-ls34h550gaexxy-96066",
+   "price": 299,
+   "image": "https://assets.msy.com.au/newsite/images/202609/thumb_img/Monitors-Samsung-VewFinity-S5-S55GH-34in-UWQHD-VA-120Hz-FreeSync-Premium-Curved-Monitor-LS34H550GAEXXY-8.jpg",
    "inStock": true
   },
   {
@@ -4342,6 +4353,17 @@
    "url": "https://www.msy.com.au/product/viewsonic-24in-fhd-100hz-freesync-super-clear-ips-monitor-with-speaker-va2432-mh-68377",
    "price": 129,
    "image": "https://assets.msy.com.au/newsite/images/202401/thumb_img/Monitors-ViewSonic-24in-FHD-100Hz-FreeSync-Super-Clear-IPS-Monitor-with-Speaker-VA2432-MH-15.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "msy",
+   "sku": "75060",
+   "title": "ViewSonic 24in FHD 180Hz Fast IPS Gaming Monitor",
+   "brand": "Viewsonic",
+   "mpn": "VX2428-180",
+   "url": "https://www.msy.com.au/product/viewsonic-24in-fhd-180hz-fast-ips-gaming-monitor-vx2428-180-75060",
+   "price": 139,
+   "image": "https://assets.msy.com.au/newsite/images/202312/thumb_img/Monitors-ViewSonic-24in-FHD-180Hz-Fast-IPS-Gaming-Monitor-VX2428-180Hz-5.jpg",
    "inStock": true
   },
   {

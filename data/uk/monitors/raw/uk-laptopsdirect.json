@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T01:41:18.868Z",
+ "scrapedAt": "2026-12-17T23:30:55.947Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -11,6 +11,16 @@
    "wasPrice": 59.98,
    "image": "https://www.laptopsdirect.co.uk/Images/UM.QX2EE.G02_1_Classic.jpg?v=17",
    "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2047644",
+   "mpn": "UM.HX2EE.605",
+   "title": "Acer KA272 P6 27\" IPS Full HD 144Hz Monitor",
+   "url": "https://www.laptopsdirect.co.uk/acer-ka272-p6-27-ips-full-hd-144hz-monitor-um.hx2ee.605/version.asp",
+   "price": 89.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/UM.HX2EE.605_1_Classic.jpg?v=23",
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -418,17 +428,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2014645",
-   "mpn": "25G4SRE",
-   "title": "AOC G4 25G4SRE 24.5\" IPS Full HD 310Hz 0.3ms Gaming Monitor",
-   "url": "https://www.laptopsdirect.co.uk/aoc-g4-25g4sre-25-ips-full-hd-310hz-0.3ms-gaming-monitor-25g4sre/version.asp",
-   "price": 109.97,
-   "wasPrice": 146.92,
-   "image": "https://www.laptopsdirect.co.uk/Images/25G4SRE_1_Classic.jpg?v=6",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2713966",
    "mpn": "CQ27G4Z2",
    "title": "AOC G4 27\" Fast VA QHD 260Hz 0.3ms Curved Gaming Monitor",
@@ -444,9 +443,8 @@
    "title": "AOC G4 27\" VA Full HD 180Hz 0.5ms Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/aoc-g4-27-va-full-hd-180hz-0.5ms-curved-gaming-monitor-c27g42fe/version.asp",
    "price": 99.97,
-   "wasPrice": 118.97,
    "image": "https://www.laptopsdirect.co.uk/Images/C27G42FE_1_Classic.jpg?v=11",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -497,7 +495,8 @@
    "mpn": "C32G4Z",
    "title": "AOC G4 C32G4Z 32\" VA Full HD 260Hz 0.3ms Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/aoc-g4-c32g4z-32-va-full-hd-260hz-0.3ms-curved-gaming-monitor-c32g4z/version.asp",
-   "price": 179.97,
+   "price": 178.97,
+   "wasPrice": 189,
    "image": "https://www.laptopsdirect.co.uk/Images/C32G4Z_1_Classic.jpg?v=3",
    "inStock": true
   },
@@ -518,6 +517,7 @@
    "title": "AOC G4 Q27G4SRU 27\" Fast IPS QHD 320Hz 0.3ms Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/aoc-g4-q27g4sru-27-fast-ips-qhd-320hz-0.3ms-gaming-monitor-q27g4sru/version.asp",
    "price": 228.97,
+   "wasPrice": 249,
    "image": "https://www.laptopsdirect.co.uk/Images/A1Q27G4SRU_1_Classic.jpg?v=52",
    "inStock": true
   },
@@ -534,13 +534,12 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1891598",
-   "mpn": "Q27G3XMN/BK",
-   "title": "AOC Q27G3XMN 27\" VA QHD 180Hz Gaming Monitor",
-   "url": "https://www.laptopsdirect.co.uk/aoc-q27g3xmn-bk-27-qhd-180hz-va-gaming-monitor-q27g3xmn-bk/version.asp",
-   "price": 228.98,
-   "wasPrice": 289.5,
-   "image": "https://www.laptopsdirect.co.uk/Images/Q27G3XMNBK_1_Classic.png?v=8",
+   "sku": "2064056",
+   "mpn": "Q27B36X",
+   "title": "AOC Q27B36X 27\" IPS QHD 144Hz 0.5ms Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/aoc-q27b36x-27-ips-qhd-144hz-0.5ms-gaming-monitor-q27b36x/version.asp",
+   "price": 109.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/Q27B36X_1_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -604,6 +603,26 @@
    "price": 328.97,
    "image": "https://www.laptopsdirect.co.uk/Images/CU34V5CWBK_1_Classic.jpg?v=7",
    "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2073018",
+   "mpn": "MFF14B/A",
+   "title": "Apple Studio Display 27\" 5K Retina Nano-Texture Glass Tilt-Adjustable Monitor",
+   "url": "https://www.laptopsdirect.co.uk/apple-studio-display-27-5k-retina-nano-texture-glass-tilt-adjustable-monit-mff14b-a/version.asp",
+   "price": 1649.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/MFF14BA_1_Classic.jpg?v=11",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2073013",
+   "mpn": "MFEL4B/A",
+   "title": "Apple Studio Display XDR 27\" 5K Retina Standard Glass Tilt & Height-Adjustable Monitor",
+   "url": "https://www.laptopsdirect.co.uk/apple-studio-display-xdr-27-5k-retina-standard-glass-tilt-height-adjusta-mfel4b-a/version.asp",
+   "price": 2799.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/MFEL4BA_1_Classic.jpg?v=5",
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -681,6 +700,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1997013",
+   "mpn": "9H.LLJLB.QEE",
+   "title": "BenQ Creative Pro PD2706U 27\" IPS 4K UHD Designer Monitor",
+   "url": "https://www.laptopsdirect.co.uk/benq-creative-pro-pd2706u-27-ips-4k-uhd-designer-monitor-9h.lljlb.qee/version.asp",
+   "price": 369.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/9H.LLJLB.QEE_1_Classic.jpg?v=1",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1686654",
    "mpn": "9H.LJXLA.TBE",
    "title": "BenQ Creative Pro PD2725U 27\" IPS 4K UHD Designer Monitor",
@@ -706,7 +735,6 @@
    "title": "BenQ Creative Pro PD2770U 27\" IPS 4K UHD Designer Monitor",
    "url": "https://www.laptopsdirect.co.uk/benq-pd2770u-27-ips-4k-uhd-colour-management-for-graphic-design-video-ed-9h.y0elb.qbe/version.asp",
    "price": 1489.97,
-   "wasPrice": 1599.97,
    "image": "https://www.laptopsdirect.co.uk/Images/9H.Y0ELB.QBE_1_Classic.png?v=5",
    "inStock": true
   },
@@ -730,6 +758,27 @@
    "wasPrice": 1019.98,
    "image": "https://www.laptopsdirect.co.uk/Images/9H.LMVLA.TBE_1_Classic.png?v=5",
    "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2041829",
+   "mpn": "9H.Y01LA.TBE",
+   "title": "BenQ Creative Pro PV3200U 32\" IPS 4K UHD Video Editing USB-C Monitor",
+   "url": "https://www.laptopsdirect.co.uk/benq-pv3200u-32-ips-4k-uhd-video-editing-usb-c-monitor-9h.y01la.tbe/version.asp",
+   "price": 529.97,
+   "wasPrice": 620.45,
+   "image": "https://www.laptopsdirect.co.uk/Images/9H.Y01LA.TBE_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1868251",
+   "mpn": "9H.LLFLB.QBE",
+   "title": "BenQ Creative Pro SW272U 27\" IPS 4K UHD USB-C Photography Monitor",
+   "url": "https://www.laptopsdirect.co.uk/benq-sw272u-27-ips-4k-uhd-adobergb-90w-usb-c-photographer-monitor-9h.llflb.qbe/version.asp",
+   "price": 1199.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/9H.LLFLB.QBE_1_Classic.jpg?v=1",
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -879,7 +928,7 @@
    "title": "BenQ ZOWIE XL2540X+ 24\" Fast TN Full HD 280Hz Esports Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/benq-zowie-xl2540x-24-fast-tn-full-hd-280hz-esports-gaming-monitor-9h.e18lb.qbe/version.asp",
    "price": 284.98,
-   "wasPrice": 326.57,
+   "wasPrice": 329.99,
    "image": "https://www.laptopsdirect.co.uk/Images/9H.E18LB.QBE_1_Classic.png?v=5",
    "inStock": true
   },
@@ -997,7 +1046,6 @@
    "title": "Dell Plus S3425DW 34\" VA UWQHD 120Hz UltraWide Curved Monitor",
    "url": "https://www.laptopsdirect.co.uk/dell-plus-s3425dw-34-va-uwqhd-120hz-ultrawide-monitor-dell-s3425dw/version.asp",
    "price": 309.97,
-   "wasPrice": 355.04,
    "image": "https://www.laptopsdirect.co.uk/Images/DELL-S3425DW_1_Classic.jpg?v=13",
    "inStock": true
   },
@@ -1109,6 +1157,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2075125",
+   "mpn": "DELL-P2726DEV",
+   "title": "Dell Pro P P2726DEV 27\" IPS QHD 100Hz Monitor",
+   "url": "https://www.laptopsdirect.co.uk/dell-pro-p-p2726dev-27-ips-qhd-100hz-monitor-dell-p2726dev/version.asp",
+   "price": 309.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DELL-P2726DEV_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2076641",
    "mpn": "DELL-P2726HE",
    "title": "Dell Pro P P2726HE 27\" IPS Full HD 120Hz USB-C Monitor",
@@ -1141,6 +1199,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2001857",
+   "mpn": "DELL-P2425D",
+   "title": "Dell Pro Plus P2425D 24\" IPS QHD 100Hz USB-C Monitor",
+   "url": "https://www.laptopsdirect.co.uk/dell-p2425d-pro-24-ips-qhd-100hz-usb-c-monitor-dell-p2425d/version.asp",
+   "price": 189.97,
+   "wasPrice": 239.98,
+   "image": "https://www.laptopsdirect.co.uk/Images/DELL-P2425D_1_Classic.jpg?v=13",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2002963",
    "mpn": "DELL-P2725QE",
    "title": "Dell Pro Plus P2725QE 27\" IPS 4K UHD USB-C Monitor",
@@ -1157,7 +1226,7 @@
    "title": "Dell Pro Plus P3225QE 31.5\" IPS 4K UHD USB-C Monitor",
    "url": "https://www.laptopsdirect.co.uk/dell-pro-p3225qe-31.5-ips-4k-uhd-usb-c-monitor-dell-p3225qe/version.asp",
    "price": 429.97,
-   "wasPrice": 479.98,
+   "wasPrice": 464.38,
    "image": "https://www.laptopsdirect.co.uk/Images/DELL-P3225QE_1_Classic.png?v=5",
    "inStock": true
   },
@@ -1399,6 +1468,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2005031",
+   "mpn": "MO32U-EK",
+   "title": "GIGABYTE MO32U 32\" OLED 4K UHD 165Hz 0.03ms Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/gigabyte-mo32u-32-oled-4k-uhd-165hz-0.03ms-gaming-monitor-mo32u-ek/version.asp",
+   "price": 859.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/MO32U-EK_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2056982",
    "mpn": "EB241CJB",
    "title": "HANNspree 23.8\" Hybri Paperlike TN Transflective LCD Full HD Eye-Care USB-C Height-Adjustable Monitor",
@@ -1498,7 +1577,7 @@
    "title": "HP Series 7 Pro 27\" IPS 4K UHD Conferencing USB-C Monitor",
    "url": "https://www.laptopsdirect.co.uk/hp-series-7-pro-27-ips-4k-uhd-conferencing-monitor-8k135aa/version.asp",
    "price": 664.97,
-   "wasPrice": 890.39,
+   "wasPrice": 832.76,
    "image": "https://www.laptopsdirect.co.uk/Images/8K135AA_1_Classic.png?v=5",
    "inStock": true
   },
@@ -1511,6 +1590,16 @@
    "price": 69.97,
    "wasPrice": 74.38,
    "image": "https://www.laptopsdirect.co.uk/Images/G2245HSU-B2_1_Classic.jpg?v=53",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2047837",
+   "mpn": "G2441HSU-B1",
+   "title": "iiyama G-MASTER G2441HSU 24\" IPS Full HD 144Hz 1ms Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/iiyama-g-master-g2441hsu-24-ips-full-hd-144hz-1ms-gaming-monitor-g2441hsu-b1/version.asp",
+   "price": 89.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/G2441HSU-B1_1_Classic.jpg?v=1",
    "inStock": true
   },
   {
@@ -1564,6 +1653,16 @@
    "price": 159.97,
    "image": "https://www.laptopsdirect.co.uk/Images/GB2795HSU-B1_1_Classic.jpg?v=5",
    "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1926331",
+   "mpn": "GCB4580DQSNB1",
+   "title": "iiyama G-MASTER GCB4580DQSN 45\" VA Dual QHD 165Hz 0.8ms Curved Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/iiyama-g-master-gcb4580dqsn-45-va-dual-qhd-165hz-0.8ms-curved-gaming-monit-gcb4580dqsnb1/version.asp",
+   "price": 489.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/GCB4580DQSN-B1_1_Classic.png?v=5",
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -1631,6 +1730,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1999066",
+   "mpn": "T2252MSC-B2AG",
+   "title": "iiyama ProLite T2454MSC 22\" IPS Full HD Capacitive 10-Point Touchscreen Monitor",
+   "url": "https://www.laptopsdirect.co.uk/iiyama-t2454msc-22-ips-full-hd-capacitive-10-point-touchscreen-monitor-t2252msc-b2ag/version.asp",
+   "price": 224.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/T2252MSC-B2AG_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2075139",
    "mpn": "T2455MSC-B2",
    "title": "iiyama ProLite T2455MSC-B2 24\" IPS Full HD 120Hz 10 Point Touchscreen Monitor",
@@ -1660,17 +1769,6 @@
    "price": 109.97,
    "wasPrice": 119.98,
    "image": "https://www.laptopsdirect.co.uk/Images/X2793HSUB1_1_Classic.png?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2064135",
-   "mpn": "X4373UHSU-B2",
-   "title": "iiyama ProLite X4373UHSU 43\" VA 4K UHD USB-C KVM Monitor",
-   "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-x4373uhsu-43-va-4k-uhd-usb-c-kvm-monitor-x4373uhsu-b2/version.asp",
-   "price": 449.97,
-   "wasPrice": 496.79,
-   "image": "https://www.laptopsdirect.co.uk/Images/X4373UHSU-B2_1_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -1752,6 +1850,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2085189",
+   "mpn": "XB2797QSNB1",
+   "title": "iiyama ProLite XB2797QSN 27\" IPS QHD USB-C Height-Adjustable Monitor",
+   "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xb2797qsn-b1-27-ips-qhd-usb-c-height-adjustable-monitor-xb2797qsnb1/version.asp",
+   "price": 178.97,
+   "wasPrice": 215.99,
+   "image": "https://www.laptopsdirect.co.uk/Images/XB2797QSNB1_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2092858",
    "mpn": "XB2797QSNPB1",
    "title": "iiyama ProLite XB2797QSNP 27\" IPS QHD Height-Adjustable Monitor",
@@ -1759,17 +1868,6 @@
    "price": 199.97,
    "wasPrice": 214.78,
    "image": "https://www.laptopsdirect.co.uk/Images/XB2797QSNPB1_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2092101",
-   "mpn": "XB2797QSNPHB1",
-   "title": "iiyama ProLite XB2797QSNPH 27\" IPS QHD USB-C KVM Height-Adjustable Monitor",
-   "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xb2797qsnph-b1-27-ips-qhd-usb-c-kvm-height-adjustable-monit-xb2797qsnphb1/version.asp",
-   "price": 214.97,
-   "wasPrice": 227.99,
-   "image": "https://www.laptopsdirect.co.uk/Images/XB2797QSNPHB1_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -1785,14 +1883,23 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2010667",
+   "mpn": "XCB3497WQSNPHB1",
+   "title": "iiyama ProLite XCB3497WQSNPH 34\" VA UltraWide Quad HD USB-C KVM Height-Adjustable Curved Monitor",
+   "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xcb3497wqsnph-b1-34-va-ultrawide-quad-hd-usb-c-kvm-height-a-xcb3497wqsnphb1/version.asp",
+   "price": 359.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/XCB3497WQSNPHB1_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1926058",
    "mpn": "XCB4594DQSNB1",
    "title": "iiyama ProLite XCB4594DQSN 45\" VA UltraWide QHD USB-C KVM Height-Adjustable Curved Monitor",
    "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xcb4594dqsn-b1-45-va-ultrawide-qhd-usb-c-kvm-height-adjusta-xcb4594dqsnb1/version.asp",
    "price": 484.97,
-   "wasPrice": 519.59,
    "image": "https://www.laptopsdirect.co.uk/Images/XCB4594DQSNB1_1_Classic.jpg?v=5",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -1801,7 +1908,7 @@
    "title": "iiyama ProLite XCB4994DQSU 49\" VA Dual QHD Curved Monitor",
    "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xcb4994dqsu-49-va-dual-qhd-curved-monitor-xcb4994dqsub1/version.asp",
    "price": 499.97,
-   "wasPrice": 547.45,
+   "wasPrice": 551.99,
    "image": "https://www.laptopsdirect.co.uk/Images/XCB4994DQSU-B1_1_Classic.png?v=3",
    "inStock": true
   },
@@ -1839,17 +1946,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1970734",
-   "mpn": "XUB2797UHSNPB1",
-   "title": "iiyama ProLite XUB2797UHSNP 27\" IPS 4K UHD USB-C KVM Height-Adjustable Monitor",
-   "url": "https://www.laptopsdirect.co.uk/iiyama-prolite-xub2797uhsnp-b1-27-ips-4k-uhd-usb-c-kvm-height-adjustable-m-xub2797uhsnpb1/version.asp",
-   "price": 289.97,
-   "wasPrice": 307.18,
-   "image": "https://www.laptopsdirect.co.uk/Images/XUB2797UHSNPB1_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "1849535",
    "mpn": "XUB3293UHSN-B5",
    "title": "iiyama ProLite XUB3293UHSN 32\" IPS 4K UHD USB-C Monitor",
@@ -1866,7 +1962,6 @@
    "title": "Lenovo Legion Pro 27Q-10 27\" QHD OLED 280Hz 0.03ms Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/lenovo-legion-pro-27q-10-27-qhd-oled-280hz-0.03ms-gaming-monitor-68cfgacbuk/version.asp",
    "price": 499.97,
-   "wasPrice": 529.97,
    "image": "https://www.laptopsdirect.co.uk/Images/68CFGACBUK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -1905,6 +2000,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2048104",
+   "mpn": "64CBKAT6UK",
+   "title": "Lenovo ThinkVision S22-4e 22\" IPS Full HD Monitor",
+   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkvision-s22-4e-led-monitor-1920-x-1080-full-hd-1080p--100-64cbkat6uk/version.asp",
+   "price": 69.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/64CBKAT6UK_1_Classic.png?v=27",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2055957",
    "mpn": "64B5KAT1UK",
    "title": "Lenovo ThinkVision S24-4e 24\" IPS Full HD 100Hz Monitor",
@@ -1927,6 +2032,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1956342",
+   "mpn": "24BA450-B.AEKQ",
+   "title": "LG 24BA450 24\" IPS Full HD 100Hz Height-Adjustable Monitor",
+   "url": "https://www.laptopsdirect.co.uk/lg-24ba450-24-ips-full-hd-100hz-monitor-24ba450-b.aekq/version.asp",
+   "price": 99.97,
+   "wasPrice": 154.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/24BA450-B.AEKQ_1_Classic.jpg?v=30",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1987109",
    "mpn": "24BA650-B.AEK",
    "title": "LG 24BA650 24\" IPS Full HD 100Hz USB-C Monitor",
@@ -1945,17 +2061,6 @@
    "price": 219.97,
    "wasPrice": 249.97,
    "image": "https://www.laptopsdirect.co.uk/Images/24BA850-B.AEK_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2097600",
-   "mpn": "24U411B-B.AEK",
-   "title": "LG 24U411B-B 24\" IPS Full HD 144Hz Monitor",
-   "url": "https://www.laptopsdirect.co.uk/lg-24u411b-b-24-ips-full-hd-120hz-monitor-24u411b-b.aek/version.asp",
-   "price": 79.97,
-   "wasPrice": 91.57,
-   "image": "https://www.laptopsdirect.co.uk/Images/24U411B-B.AEK_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -1987,8 +2092,9 @@
    "title": "LG 27U411B-B 27\" IPS Full HD 144Hz Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-27u411b-b-27-ips-full-hd-144hz-monitor-27u411b-b.aek/version.asp",
    "price": 89.98,
+   "wasPrice": 111.92,
    "image": "https://www.laptopsdirect.co.uk/Images/27U411B-B.AEK_1_Classic.png?v=5",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -1999,6 +2105,17 @@
    "price": 139.97,
    "wasPrice": 166.39,
    "image": "https://www.laptopsdirect.co.uk/Images/27U631A-B.AEKQ_1_Classic.jpg?v=9",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1991095",
+   "mpn": "27UP650K-W.AEK",
+   "title": "LG 27UP650K 27\" IPS 4K UHD Height-Adjustable Monitor",
+   "url": "https://www.laptopsdirect.co.uk/lg-27up650k-27-ips-uhd-4k-height-adjustable-monitor-27up650k-w.aek/version.asp",
+   "price": 219.97,
+   "wasPrice": 272.86,
+   "image": "https://www.laptopsdirect.co.uk/Images/27UP650K-W.AEK_1_Classic.jpg?v=7",
    "inStock": true
   },
   {
@@ -2047,28 +2164,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1991090",
-   "mpn": "32U631A-B.AEKQ",
-   "title": "LG 32U631A 32\" IPS QHD 100Hz USB-C Monitor",
-   "url": "https://www.laptopsdirect.co.uk/lg-32u631a-32-ips-qhd-100hz-usb-c-monitor-32u631a-b.aekq/version.asp",
-   "price": 179.98,
-   "wasPrice": 199.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/32U631A-B.AEKQ_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2028241",
-   "mpn": "32U720A-B.AEK",
-   "title": "LG 32U720A 32\" VA 4K UHD USB-C Height-Adjustable Monitor",
-   "url": "https://www.laptopsdirect.co.uk/lg-32u720a-32-va-uhd-4k-usb-c-height-adjustable-monitor-32u720a-b.aek/version.asp",
-   "price": 299.98,
-   "wasPrice": 349.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/32U720A-B.AEK_1_Classic.jpg?v=14",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2047231",
    "mpn": "32U889SA-W.AEK",
    "title": "LG 32U889SA-W 32\" IPS UHD 4K Touch Swing Smart Monitor",
@@ -2085,7 +2180,7 @@
    "title": "LG 34BA75QE 34\" IPS QHD UltraWide Curved USB-C Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-34ba75qe-34-ips-ultrawide-qhd-curved-monitor-34ba75qe-b.aek/version.asp",
    "price": 399.97,
-   "wasPrice": 424.79,
+   "wasPrice": 423.59,
    "image": "https://www.laptopsdirect.co.uk/Images/34BA75QE-B.AEK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2171,7 +2266,7 @@
    "title": "LG UltraFine 32U990A-S 32\" IPS 6K USB-C Thunderbolt 5 Professional Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-32u990a-s-32-ips-6k-usb-c-thunderbolt-5-professional-monitor-32u990a-s.aek/version.asp",
    "price": 1399.97,
-   "wasPrice": 1594.97,
+   "wasPrice": 1549.97,
    "image": "https://www.laptopsdirect.co.uk/Images/32U990A-S.AEK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2228,27 +2323,6 @@
    "wasPrice": 128.98,
    "image": "https://www.laptopsdirect.co.uk/Images/24G414B-B.AEK_1_Classic.jpg?v=6",
    "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2088855",
-   "mpn": "25G523B-B.AEK",
-   "title": "LG UltraGear 25G523B G5 25\" IPS Full HD 200Hz 1ms Gaming Monitor",
-   "url": "https://www.laptopsdirect.co.uk/lg-ultragear-g5-25-ips-full-hd-200hz-1ms-gaming-monitor-25g523b-b.aek/version.asp",
-   "price": 104.98,
-   "wasPrice": 139,
-   "image": "https://www.laptopsdirect.co.uk/Images/25G523B-B.AEK_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2047213",
-   "mpn": "27G411A-B.AEK",
-   "title": "LG UltraGear 27G411A-B 27\" IPS Full HD 144Hz 1ms Gaming Monitor",
-   "url": "https://www.laptopsdirect.co.uk/lg-ultragear-27g411a-b-27-ips-full-hd-144hz-1ms-gaming-monitor-27g411a-b.aek/version.asp",
-   "price": 118.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/27G411A-B.AEK_1_Classic.png?v=5",
-   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -2354,7 +2428,6 @@
    "title": "LG UltraGear 34G630A-B 34\" VA WQHD 240Hz 1ms Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-ultragear-34g630a-b-34-va-wqhd-240hz-1ms-curved-gaming-monitor-34g630a-b.aekq/version.asp",
    "price": 329.98,
-   "wasPrice": 349.97,
    "image": "https://www.laptopsdirect.co.uk/Images/34G630A-B.AEKQ_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2387,7 +2460,7 @@
    "title": "LG UltraGear 45GX950A 45\" 5K2K OLED Dual Mode 5K2K 165Hz WFHD 330Hz 0.03ms UltraWide Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-ultragear-45gx950a-45-oled-dual-mode-5k2k-165hz-330hz-0.03ms-gaming-mon-45gx950a-b.aek/version.asp",
    "price": 1399.97,
-   "wasPrice": 1735.68,
+   "wasPrice": 1732.49,
    "image": "https://www.laptopsdirect.co.uk/Images/45GX950A-B.AEK_1_Classic.jpg?v=25",
    "inStock": true
   },
@@ -2464,7 +2537,7 @@
    "title": "LG UltraGear G6 32G600A 32\" VA QHD 180Hz 1ms Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-ultragear-g6-32g600a-32-va-qhd-180hz-1ms-curved-gaming-monitor-32g600a-b.aekq/version.asp",
    "price": 199.97,
-   "wasPrice": 226.79,
+   "wasPrice": 229.19,
    "image": "https://www.laptopsdirect.co.uk/Images/32G600A-B.AEKQ_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2541,6 +2614,7 @@
    "title": "LG UltraWide 34U620B U6 34\" VA QHD 144Hz Height-Adjustable Curved Monitor",
    "url": "https://www.laptopsdirect.co.uk/lg-ultrawide-u6-34-va-qhd-144hz-height-adjustable-curved-monitor-34u620b-b.aek/version.asp",
    "price": 259.97,
+   "wasPrice": 289.97,
    "image": "https://www.laptopsdirect.co.uk/Images/34U620B-B.AEK_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -2562,7 +2636,7 @@
    "url": "https://www.laptopsdirect.co.uk/mobile-pixels-geminos-x-dual-23.8-ips-qhd-usb-c-portable-monitor-116-1001p02/version.asp",
    "price": 622.97,
    "image": "https://www.laptopsdirect.co.uk/Images/116-1001P02_1_Classic.png?v=17",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -2576,12 +2650,12 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1997630",
-   "mpn": "9S6-3BC21M-045",
-   "title": "MSI MAG 255F E20 25\" IPS Full HD 200Hz 0.5ms Gaming Monitor",
-   "url": "https://www.laptopsdirect.co.uk/msi-mag-255f-e20-24-ips-full-hd-200hz-0.5ms-gaming-monitor-9s6-3bc21m-045/version.asp",
+   "sku": "1997631",
+   "mpn": "9S6-3BB31H-029",
+   "title": "MSI MAG 244C 24\" VA Full HD 180Hz 1ms Curved Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/msi-mag-244c-24-va-full-hd-180hz-1ms-gaming-monitor-9s6-3bb31h-029/version.asp",
    "price": 108.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/9S6-3BC21M-045_3_Classic.png?v=53",
+   "image": "https://www.laptopsdirect.co.uk/Images/9S6-3BB31H-029_1_Classic.jpg?v=7",
    "inStock": true
   },
   {
@@ -2740,7 +2814,7 @@
    "title": "MSI MPG 346CQRF X24 34\" VA UWQHD 240Hz 0.5ms UltraWide Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/msi-mpg-346cqrf-x24-34-va-uwqhd-240hz-0.5ms-ultrawide-curved-gaming-monito-9s6-3dd94m-003/version.asp",
    "price": 288.97,
-   "wasPrice": 359,
+   "wasPrice": 308.98,
    "image": "https://www.laptopsdirect.co.uk/Images/9S6-3DD94M-003_1_Classic.png?v=5",
    "inStock": true
   },
@@ -2798,6 +2872,17 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2733995",
+   "mpn": "9S6-3PF8CA-003",
+   "title": "MSI PRO MAX 271UPX12G 27\" QD-OLED UltraWide Full HD 120Hz 0.03ms Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/msi-pro-max-271upx12g-27-qd-oled-ultrawide-full-hd-120hz-0.03ms-gaming-mon-9s6-3pf8ca-003/version.asp",
+   "price": 548.98,
+   "wasPrice": 598.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/9S6-3PF8CA-003_1_Classic.png?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2733996",
    "mpn": "9S6-3PF9CA-003",
    "title": "MSI PRO MAX 271UPXW12G 27\" QD-OLED UltraWide Full HD 120Hz 0.03ms Gaming White Monitor",
@@ -2842,17 +2927,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2066285",
-   "mpn": "9S6-3PD1CT-013",
-   "title": "MSI PRO MP242 E14A 24\" IPS Full HD 144Hz 1ms Monitor",
-   "url": "https://www.laptopsdirect.co.uk/msi-pro-mp242-e14a-24-ips-full-hd-144hz-1ms-business-monitor-9s6-3pd1ct-013/version.asp",
-   "price": 68.98,
-   "wasPrice": 78.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/9S6-3PD1CT-013_1_Classic.png?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2066286",
    "mpn": "9S6-3PD1CT-036",
    "title": "MSI PRO MP243W E14 24\" IPS Full HD 144Hz 1ms White Monitor",
@@ -2875,12 +2949,13 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2009177",
-   "mpn": "PRO MP245PG",
-   "title": "MSI PRO MP245PG 24\" IPS Full HD Monitor",
-   "url": "https://www.laptopsdirect.co.uk/msi-pro-mp245pg-24-ips-full-hd-monitor-pro-mp245pg/version.asp",
-   "price": 98.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/PRO%20MP245PG_1_Classic.png?v=5",
+   "sku": "2066324",
+   "mpn": "9S6-3PD2CM-051",
+   "title": "MSI PRO MP251 E14L 25\" IPS Full HD 144Hz 1ms Monitor",
+   "url": "https://www.laptopsdirect.co.uk/msi-pro-mp251-e14l-25-ips-full-hd-144hz-1ms-business-monitor-9s6-3pd2cm-051/version.asp",
+   "price": 68.98,
+   "wasPrice": 88.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/9S6-3PD2CM-051_1_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -3015,7 +3090,7 @@
    "title": "Philips 5000 Series 27B2G5601 27\" IPS QHD 100Hz RJ45 Efficiency Business Monitor",
    "url": "https://www.laptopsdirect.co.uk/philips-5000-series-27b2g5601-27-ips-qhd-100hz-rj45-efficiency-business-mo-27b2g5601-00/version.asp",
    "price": 229.97,
-   "wasPrice": 274.14,
+   "wasPrice": 274.79,
    "image": "https://www.laptopsdirect.co.uk/Images/27B2G560100_1_Classic.jpg?v=3",
    "inStock": true
   },
@@ -3057,16 +3132,6 @@
    "url": "https://www.laptopsdirect.co.uk/philips-6000-series-34b2u5600c-34-va-wqhd-120hz-usb-c-curved-monitor-34b2u5600c-00/version.asp",
    "price": 439.97,
    "image": "https://www.laptopsdirect.co.uk/Images/34B2U5600C00_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "1970905",
-   "mpn": "34B2U6603CH/00",
-   "title": "Philips 6000 Series 34B2U6603CH 34\" VA WQHD 120Hz Thunderbolt 4 Curved USB-C Monitor",
-   "url": "https://www.laptopsdirect.co.uk/philips-6000-series-34b2u6603ch-34-va-wqhd-120hz-thunderbolt-4-curved-moni-34b2u6603ch-00/version.asp",
-   "price": 549.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/34B2U6603CH00_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -3184,6 +3249,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1958687",
+   "mpn": "27M2N3201A/00",
+   "title": "Philips Evnia 3000 27M2N3201A 27\" IPS Full HD 180Hz 1ms White Gaming Monitor",
+   "url": "https://www.laptopsdirect.co.uk/philips-evnia-3000-27m2n3201a-27-ips-full-hd-180hz-1ms-white-gaming-monito-27m2n3201a-00/version.asp",
+   "price": 139.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/27M2N3201A00_1_Classic.jpg?v=7",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2027561",
    "mpn": "27M2N3501PA/00",
    "title": "Philips Evnia 3000 27M2N3501PA 27\" Fast IPS QHD 260Hz 0.3ms Gaming Monitor",
@@ -3271,7 +3346,7 @@
    "mpn": "34M2C6500/00",
    "title": "Philips Evnia 6000 34M2C6500 34\" QD-OLED WQHD 175Hz 0.03ms UltraWide Curved Gaming Monitor",
    "url": "https://www.laptopsdirect.co.uk/philips-evnia-34m2c6500-34-qd-oled-wqhd-175hz-0.03ms-curved-gaming-monitor-34m2c6500-00/version.asp",
-   "price": 573.97,
+   "price": 547.97,
    "image": "https://www.laptopsdirect.co.uk/Images/34M2C650000_1_Classic.png?v=5",
    "inStock": true
   },
@@ -3339,34 +3414,13 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1888079",
-   "mpn": "241V8AW/00",
-   "title": "Philips V-Line 241V8AW 24\" IPS Full HD White Monitor",
-   "url": "https://www.laptopsdirect.co.uk/philips-v-line-241v8aw-00-24-full-hd-monitor-241v8aw-00/version.asp",
-   "price": 74.98,
-   "image": "https://www.laptopsdirect.co.uk/Images/241V8AW00_1_Classic.png?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2017439",
-   "mpn": "LS27D406GAUXXU",
-   "title": "Samsung Essential 4 27\" IPS Full HD 100Hz Monitor",
-   "url": "https://www.laptopsdirect.co.uk/samsung-essential-4-27-ips-full-hd-100hz-monitor-ls27d406gauxxu/version.asp",
-   "price": 134.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/LS27D406GAUXXU_1_Classic.png?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2040089",
    "mpn": "LS32FM702UUXXU",
    "title": "Samsung M7 M70F 32\" VA 4K UHD Smart Monitor",
    "url": "https://www.laptopsdirect.co.uk/samsung-m7-m70f-32-va-4k-uhd-smart-monitor-ls32fm702uuxxu/version.asp",
    "price": 289.97,
-   "wasPrice": 329.99,
    "image": "https://www.laptopsdirect.co.uk/Images/LS32FM702UUXXU_1_Classic.jpg?v=3",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",

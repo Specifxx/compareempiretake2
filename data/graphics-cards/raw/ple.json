@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T01:06:11.245Z",
+ "scrapedAt": "2026-12-17T22:57:53.573Z",
  "offers": [
   {
    "retailer": "ple",
@@ -235,17 +235,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "672349",
-   "title": "ASUS GeForce RTX 5070 Ti TUF Gaming 16GB GDDR7",
-   "brand": "ASUS",
-   "mpn": "TUF-RTX5070TI-16G-GAMING",
-   "url": "https://www.ple.com.au/products/672349/asus-geforce-rtx-5070-ti-tuf-gaming-16gb-gddr7",
-   "price": 2449,
-   "image": "https://plecom.imgix.net/iil-418380-672349.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "686285",
    "title": "ASUS GeForce RTX 5080 PRIME EVO OC 16GB GDDR7",
    "brand": "ASUS",
@@ -301,6 +290,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "685015",
+   "title": "ASUS GeForce RTX 5090 ROG Astral 32GB GDDR7 - Edition 20",
+   "brand": "ASUS",
+   "mpn": "ROG-ASTRAL-RTX5090-P32G-EDITION20",
+   "url": "https://www.ple.com.au/products/685015/asus-geforce-rtx-5090-rog-astral-32gb-gddr7-edition-20",
+   "price": 14999,
+   "image": "https://plecom.imgix.net/iil-471568-685015.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "679013",
    "title": "ASUS GeForce RTX 5090 ROG Astral OC 32GB GDDR7 (White)",
    "brand": "ASUS",
@@ -309,7 +309,7 @@
    "price": 12345,
    "wasPrice": 15999,
    "image": "https://plecom.imgix.net/iil-446158-679013.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -554,18 +554,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "687971",
-   "title": "Gigabyte GeForce RTX 5060 Windforce MAX V2 8GB GDDR7",
-   "brand": "Gigabyte",
-   "mpn": "GV-N5060WF2MAXV2-8GD",
-   "url": "https://www.ple.com.au/products/687971/gigabyte-geforce-rtx-5060-windforce-max-v2-8gb-gddr7",
-   "price": 666,
-   "wasPrice": 699,
-   "image": "https://plecom.imgix.net/iil-484715-687971.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "675868",
    "title": "Gigabyte GeForce RTX 5060 Windforce OC 8GB GDDR7",
    "brand": "Gigabyte",
@@ -697,7 +685,7 @@
    "url": "https://www.ple.com.au/products/672365/gigabyte-geforce-rtx-5080-aorus-master-ice-16gb-gddr7-white",
    "price": 3739,
    "image": "https://plecom.imgix.net/iil-416522-672365.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1040,7 +1028,7 @@
    "brand": "NVIDIA",
    "mpn": "900-5G195-2551-000",
    "url": "https://www.ple.com.au/products/678033/nvidia-rtx-pro-2000-blackwell-16gb-gddr7",
-   "price": 1999,
+   "price": 2699,
    "wasPrice": 2799,
    "image": "https://plecom.imgix.net/iil-445950-678033.jpg?w=600&h=600",
    "inStock": true

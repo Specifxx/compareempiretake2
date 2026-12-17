@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T01:18:46.144Z",
+ "scrapedAt": "2026-12-17T23:11:14.711Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -156,7 +156,7 @@
    "price": 49,
    "wasPrice": 59,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/audio-technica-ath-m20x-headphones-white-product-type-8122844.jpg?v=1753981742",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio Technica",
    "mpn": "AUDATHM20XWH.FBA"
   },
@@ -712,7 +712,7 @@
    "price": 159.99,
    "wasPrice": 199.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/beyerdynamic-dt-990-pro-250-ohm-over-ear-studio-headphones-7907537.jpg?v=1753290023",
-   "inStock": true,
+   "inStock": false,
    "brand": "Beyerdynamic",
    "mpn": "BEYDT990PRO.FBA"
   },
@@ -1402,7 +1402,7 @@
    "price": 61.7,
    "wasPrice": 64.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-junior-470nc-wireless-over-ear-noise-cancelling-kids-headphones-safe-sound-white-3728558.jpg?v=1753289743",
-   "inStock": false,
+   "inStock": true,
    "mpn": "JBLJR470NCWHT.FBA"
   },
   {
@@ -2052,6 +2052,7 @@
    "title": "JBL Tour One M3 Smart Tx Wireless ANC Headphones Black",
    "url": "https://www.electronicsexpo.com/products/jbl-tour-one-m3-smart-tx-headphones-case-black?variant=51207072284847",
    "price": 199.99,
+   "wasPrice": 472.45,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/619o3wdRJGL._AC_SL1338.avif?v=1797453923",
    "inStock": true,
    "mpn": "JBLTOM3AVIBLK_EXPOOVEREAR"
@@ -2062,6 +2063,7 @@
    "title": "JBL Tour One M3 Smart Tx Wireless ANC Headphones Mocha",
    "url": "https://www.electronicsexpo.com/products/jbl-tour-one-m3-smart-tx-headphones-case-black?variant=51207072317615",
    "price": 199.99,
+   "wasPrice": 472.45,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/61Ki9RYF4AL._AC_SL1412.avif?v=1797453932",
    "inStock": true,
    "mpn": "JBLTOM3AVILTT_EXPOOVEREAR"
@@ -2515,6 +2517,7 @@
    "title": "JBL Tune 780NC Wireless Noise Cancelling Headphones Blue",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-780nc-wireless-noise-cancelling-headphones-blue-case?variant=51206633455791",
    "price": 94.45,
+   "wasPrice": 157.45,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/61lEJ5kkxRL._AC_SL1500.avif?v=1797451495",
    "inStock": true,
    "mpn": "JBLT780NCBLU_EXPOOVEREAR"
@@ -2525,6 +2528,7 @@
    "title": "JBL Tune 780NC Wireless Noise Cancelling Headphones Lavender",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-780nc-wireless-noise-cancelling-headphones-blue-case?variant=51206753878191",
    "price": 94.45,
+   "wasPrice": 157.45,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/61q1iecgxNL._AC_SL1500.avif?v=1797452562",
    "inStock": true,
    "mpn": "JBLT780NCLAV_EXPOOVEREAR"
@@ -2535,6 +2539,7 @@
    "title": "JBL Tune 780NC Wireless Noise Cancelling Headphones White",
    "url": "https://www.electronicsexpo.com/products/jbl-tune-780nc-wireless-noise-cancelling-headphones-blue-case?variant=51206633488559",
    "price": 94.45,
+   "wasPrice": 157.45,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/51c6eBdzXZL._AC_SL1500.avif?v=1797451508",
    "inStock": true,
    "mpn": "JBLT780NCWHT_EXPOOVEREAR"
@@ -2901,7 +2906,7 @@
    "url": "https://www.electronicsexpo.com/products/meters-ov-1-b-c-over-ear-wireless-headphones-with-active-noise-cancellation?variant=46482959761583",
    "price": 249.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/meters-ov-1-b-c-over-ear-wireless-headphones-with-active-noise-cancellation-product-type-3250293.jpg?v=1768422859",
-   "inStock": false,
+   "inStock": true,
    "brand": "Meters",
    "mpn": "METMOV1BCWHT.FBA"
   },
