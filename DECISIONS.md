@@ -2969,3 +2969,13 @@ Owner, 16 Dec: "apply the optimal recommendation to all our other sites too", "d
 45 s after a close, at most 12 a visit, never while typing, never Premium, never Amazon) through `components/SiteTakeover.tsx`, 16 Dec
 to 16 Jan 2027: the rails' eBay tiles for the region (/rails/<region>), tagged `ce-<region>-takeover-ebay-<cat>`. Event `takeover`.
 Off: `SITE_TAKEOVER_ON = false`. (The grid gridProps test failed on the branch before this change.)
+
+## 2026-12-17 — A member still sees the plans on /premium
+
+Owner, 17 Dec: "for all our sites we should still have the prices and page home despite saying you're premium so people have
+the option to change plans etc". A member saw only their membership card. Now the plan card (Monthly / Yearly / One-off pass,
+today's prices) sits under it, their plan marked "Yours" (read from the shared service's `api/sister-premium/plan`). A member
+checkout would refuse never gets a checkout button: their plan reads "Your current plan", a monthly plan gets "Switch to yearly"
+(an in-place Stripe update through the same route, never a second subscription), anything else opens billing. A pass holder,
+whom checkout accepts, keeps the ordinary buttons and the price-rise note; nobody already paying sees that note. Passes a member
+cannot buy show as prices only. `tests/premium-member-plans.test.ts`; RiftCompare DECISIONS.md, 2026-12-17.
