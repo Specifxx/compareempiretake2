@@ -1,30 +1,30 @@
 {
  "account": "rift",
- "day": "2026-12-02",
+ "day": "2026-12-17",
  "format": "gifts",
- "lookKey": "poster.1|frame|columns|ticket",
+ "lookKey": "sticker.0|stack|pairs|bleed",
  "look": {
-  "skin": "poster",
-  "palette": 1,
-  "cover": "frame",
-  "chart": "columns",
-  "scene": "ticket",
-  "chartScene": false,
+  "skin": "sticker",
+  "palette": 0,
+  "cover": "stack",
+  "chart": "pairs",
+  "scene": "bleed",
+  "chartScene": true,
   "tilt": 1,
   "shape": 3,
-  "key": "poster.1|frame|columns|ticket"
+  "key": "sticker.0|stack|pairs|bleed"
  },
  "fonts": {
-  "head": "Anton",
+  "head": "Bebas",
   "body": "InterV",
-  "num": "Anton"
+  "num": "Bebas"
  },
  "palette": {
-  "bg": "#ff6b4a",
-  "ink": "#120b08",
-  "soft": "#3d1b12",
-  "line": "#120b08",
-  "card": "#ffe3da",
+  "bg": "#ffe8f1",
+  "ink": "#151515",
+  "soft": "#4a3b42",
+  "line": "#151515",
+  "card": "#ffffff",
   "hi": "#2457e0"
  },
  "season": {
@@ -32,8 +32,8 @@
   "kicker": "Christmas gift ideas",
   "deco": "snow"
  },
- "dateLabel": "2 Dec 2026",
- "seed": 88280,
+ "dateLabel": "17 Dec 2026",
+ "seed": 77294,
  "brand": {
   "name": "TCG Prices",
   "color": "#2457e0",
@@ -44,89 +44,89 @@
  "story": {
   "format": "gifts",
   "site": {
-   "id": "op",
-   "name": "OP Compare",
-   "topic": "One Piece",
-   "host": "opcompare.app",
-   "accent": "#e0454a",
-   "feed": "https://raw.githubusercontent.com/Specifxx/OpCompare/snapshot/family-feed.json",
-   "tags": "#onepiecetcg #onepiececardgame #onepiece #tcgdeals"
+   "id": "dex",
+   "name": "DexCompare",
+   "topic": "Pokémon",
+   "host": "dexcompare.io",
+   "accent": "#ffcb05",
+   "feed": "https://raw.githubusercontent.com/Specifxx/CompareEmpire/main/apps/dexcompare-sealed/data/public/family/family-feed.json",
+   "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
   },
   "region": "US",
   "items": [
    {
-    "title": "Starter Deck 34: PURPLE Charlotte Katakuri",
-    "cents": 1000,
-    "refCents": 1852,
+    "title": "Super Electric Breaker Japanese Booster Pack (SV8)",
+    "cents": 499,
+    "refCents": 997,
     "currency": "USD",
-    "store": "Burbank Sportscards",
-    "savingPct": 46,
-    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/704893_in_1000x1000.jpg",
-    "refLabel": "TCGplayer market price",
+    "store": "New Cut - Card N All Gaming",
+    "savingPct": 50,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/587727_in_1000x1000.jpg",
+    "refLabel": "median store price",
     "imgFile": "img/0.jpg"
    },
    {
-    "title": "Starter Deck 4: Animal Kingdom Pirates",
-    "cents": 1700,
-    "refCents": 2713,
+    "title": "Pokémon Card 151 Japanese Booster Pack (SV2a)",
+    "cents": 1199,
+    "refCents": 2199,
     "currency": "USD",
-    "store": "Burbank Sportscards",
-    "savingPct": 37,
-    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/288224_in_1000x1000.jpg",
-    "refLabel": "TCGplayer market price",
+    "store": "CardsHQ",
+    "savingPct": 45,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565242_in_1000x1000.jpg",
+    "refLabel": "median store price",
     "imgFile": "img/1.jpg"
    },
    {
-    "title": "Starter Deck 12: Zoro and Sanji",
-    "cents": 3000,
-    "refCents": 4723,
+    "title": "Shiny Treasure ex Japanese Booster Pack (SV4a)",
+    "cents": 1300,
+    "refCents": 2100,
     "currency": "USD",
-    "store": "Burbank Sportscards",
-    "savingPct": 36,
-    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/536585_in_1000x1000.jpg",
-    "refLabel": "TCGplayer market price",
+    "store": "Lucky Hits Inc",
+    "savingPct": 38,
+    "imgUrl": "https://tcgplayer-cdn.tcgplayer.com/product/565233_in_1000x1000.jpg",
+    "refLabel": "median store price",
     "imgFile": "img/2.jpg"
    }
   ],
   "big": "Under $50",
-  "head": "One Piece gifts",
-  "sub": "3 in-stock One Piece gifts, cheapest store first",
+  "head": "Pokémon gifts",
+  "sub": "3 in-stock Pokémon gifts, cheapest store first",
   "chart": {
    "kind": "deals",
    "unit": "money",
    "currency": "USD",
    "items": [
     {
-     "label": "Starter Deck 34",
-     "value": 1000,
-     "ref": 1852,
-     "pct": 46
+     "label": "Super Electric ",
+     "value": 499,
+     "ref": 997,
+     "pct": 50
     },
     {
-     "label": "Starter Deck 4:",
-     "value": 1700,
-     "ref": 2713,
-     "pct": 37
+     "label": "Pokémon Card 15",
+     "value": 1199,
+     "ref": 2199,
+     "pct": 45
     },
     {
-     "label": "Starter Deck 12",
-     "value": 3000,
-     "ref": 4723,
-     "pct": 36
+     "label": "Shiny Treasure ",
+     "value": 1300,
+     "ref": 2100,
+     "pct": 38
     }
    ]
   },
   "captionLines": [
-   "1. Starter Deck 34: PURPLE Charlotte Katakuri: $10 at Burbank Sportscards (TCGplayer market price $18.52)",
-   "2. Starter Deck 4: Animal Kingdom Pirates: $17 at Burbank Sportscards (TCGplayer market price $27.13)",
-   "3. Starter Deck 12: Zoro and Sanji: $30 at Burbank Sportscards (TCGplayer market price $47.23)"
+   "1. Super Electric Breaker Japanese Booster Pack (SV8): $4.99 at New Cut - Card N All Gaming (median store price $9.97)",
+   "2. Pokémon Card 151 Japanese Booster Pack (SV2a): $11.99 at CardsHQ (median store price $21.99)",
+   "3. Shiny Treasure ex Japanese Booster Pack (SV4a): $13 at Lucky Hits Inc (median store price $21)"
   ],
   "basis": "US store prices",
   "host": "tcgprices.app",
-  "tags": "#onepiecetcg #onepiececardgame #onepiece #tcgdeals"
+  "tags": "#pokemontcg #pokemoncards #pokemon #tcgdeals"
  },
  "endHead": "Every store. One list.",
  "endLine": "Pokémon, Magic, One Piece, Riftbound and more: the cheapest store, checked every day.",
- "fine": "US store prices, 2 Dec 2026, before shipping. Prices change. Independent; not affiliated with any game's publisher.",
+ "fine": "US store prices, 17 Dec 2026, before shipping. Prices change. Independent; not affiliated with any game's publisher.",
  "coverAt": 1.9
 }
