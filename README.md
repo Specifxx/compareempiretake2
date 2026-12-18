@@ -20,6 +20,10 @@ coffee machines, fridges, washing machines and dishwashers). Live at compareempi
    product pages render on their first request and Vercel's CDN keeps them until the next deploy.
    No database for anything public (the price-alert sign-ups are the one private table, DECISIONS.md 2026-11-19).
 
+**Guides (`content/guides/*.md`) always carry a real product photo (owner, 2026-12-18):** give each a `hero:` product (or blocks
+that name products); its thumbnail, header and share card come from `guidePhotos()`. Never a drawn cover or AI art.
+`tests/guide-photos.test.ts`.
+
 `.github/workflows/refresh-prices.yml` runs steps 1–2 every morning and commits the
 data, which triggers one Vercel deploy a day.
 
