@@ -2979,3 +2979,11 @@ checkout would refuse never gets a checkout button: their plan reads "Your curre
 (an in-place Stripe update through the same route, never a second subscription), anything else opens billing. A pass holder,
 whom checkout accepts, keeps the ordinary buttons and the price-rise note; nobody already paying sees that note. Passes a member
 cannot buy show as prices only. `tests/premium-member-plans.test.ts`; RiftCompare DECISIONS.md, 2026-12-17.
+
+## 2026-12-18: Every guide has a real product photo
+
+Owner, 18 Dec: "make sure all the guides we output have an image thumbnail of an actual product or card or item ... a requirement
+for any guide or blog we write in the future". All 13 guides already did: `guidePhotos()` (`src/lib/guides.ts`) takes the `hero:`
+products, the products the blocks name and the top rows of the [[top]] tables, all store product photos from our own data, and
+the guide card, the page header and the share card read it. `tests/guide-photos.test.ts` now fails a guide that resolves to no
+photo, so a new guide needs a `hero:` (or a block that names products). Never a drawn text cover, generic illustration or AI art.
