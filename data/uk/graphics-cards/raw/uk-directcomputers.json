@@ -1,12 +1,13 @@
 {
- "scrapedAt": "2026-12-17T23:24:50.419Z",
+ "scrapedAt": "2026-12-18T23:23:50.082Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
    "sku": "100-506115",
    "title": "AMD Radeon Pro WX 3200 4 GB GDDR5",
    "url": "https://directcomputers.co.uk/products/radeon-pro-wx-3200-4gb",
-   "price": 176.99,
+   "price": 175.99,
+   "wasPrice": 176.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/206fa56633fe7c3ba2300e0c2137a82a.jpg?v=1781341350",
    "inStock": true
   },
@@ -56,6 +57,17 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "GV-N5080AORUS M-16GD",
+   "title": "GIGABYTE AORUS GeForce RTX 5080 MASTER 16G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5080-aorus-master-16g-graphics-card-16gb-gddr7-10752-cuda-cores-2805-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port",
+   "price": 2081.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9dec2015e4243966bb69b8e85a63648b.jpg?v=1754616760",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N5080AORUS M-16GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "GV-N5090AORUS IF-32GD",
    "title": "GIGABYTE AORUS GeForce RTX 5090 INFINITY 32G Graphics Card",
    "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5090-aorus-infinity-32gb-gddr7-graphics-card-21760-cuda-cores-2730-mhz-core-clock-twin-fan-rgb-3x-displayports-1x-hdmi-port",
@@ -86,6 +98,17 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-N5090AORUSX WB-32GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-R9070XTAORUS E-16GD",
+   "title": "GIGABYTE AORUS Radeon RX 9070 XT ELITE 16G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-amd-radeon-rx-9070-xt-elite-16g-graphics-card-16gb-gddr6-4096-streams-tbd-mhz-core-clock-triple-fan-rgb-2x-displayports-2x-hdmi-ports",
+   "price": 1261.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/d5f0f8a3e2935bb5bca6d836f832397b.jpg?v=1772073539",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-R9070XTAORUS E-16GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -133,6 +156,39 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "GV-N5060EAGLEMAX OC-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 EAGLE MAX OC 8G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gv-n5060eaglemax-oc-8gd",
+   "price": 567.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/448a478b2d9d89293b5c676ba21d9eca.jpg?v=1776819016",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N5060EAGLEMAX OC-8GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N5060EAGLEOC ICE-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 EAGLE OC ICE 8G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5060-eagle-oc-ice-8gb-gddr7-graphics-card-3840-cuda-cores-2550-mhz-core-clock-dual-fan-white-3x-displayports-1x-hdmi-port",
+   "price": 567.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/6a779a7b52160e1ab17f6b79fe6ca7dc.jpg?v=1770751704",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N5060EAGLEOC ICE-8GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N5060GAMING OCV2-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 GAMING OC V2 8G Graphics Card - 8GB GDDR7, 128bit, PCI-E 5.0, 2602 MHz Core Clock, 3 x DisplayPort, 1 x HDMI, DLSS 4, GV-N5060GAMING OC V2-8GD",
+   "url": "https://directcomputers.co.uk/products/gigabyte-5060-8gb-gaming-oc-v2",
+   "price": 581.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a74e7566752bd48257654aa6a0de49df5e4b319974443441ed4853ed1cfcc2e8.jpg?v=1791076840",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N5060GAMING OCV2-8GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "GV-N506TEAGLEMAX OC-16GD",
    "title": "GIGABYTE GeForce RTX 5060 Ti EAGLE MAX OC 16G Graphics Card - 16GB GDDR7, 128bit, PCI-E 5.0, 2617MHz Core Clock, 3 x DP, 1 x HDMI, NVIDIA DLSS 4, GV-N506TEAGLEMAX OC-16GD",
    "url": "https://directcomputers.co.uk/products/gigabyte-rtx-5060-ti-16gb-gaming-oc-1",
@@ -153,6 +209,39 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-N506TEAGLEOC ICE-16GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N506TGAMING OC-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 Ti GAMING OC 8G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5060-ti-gaming-oc-8g-graphics-card-8gb-gddr7-4608-cuda-cores-2647-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-ports",
+   "price": 638.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/e647eba4a33c96c4de7cc7d4f8e46044.jpg?v=1751766414",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N506TGAMING OC-8GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N507TAERO OC-16GD",
+   "title": "GIGABYTE GeForce RTX 5070 Ti AERO OC 16G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5070-ti-aero-oc-16g-graphics-card-16gb-gddr7-8960-cuda-cores-2588-mhz-core-clock-triple-fan-white-rgb-3x-displayports-1x-hdmi-port",
+   "price": 1464.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/165b2165ad83efd9f82d9a2c27d0301f.jpg?v=1763175786",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N507TAERO OC-16GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-N507TGAMING OC-16GD",
+   "title": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5070-ti-gaming-oc-16g-graphics-card-16gb-gddr7-8960-cuda-cores-2588-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port",
+   "price": 1432.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/3dcebb120959c0663288f13f17a244e9.jpg?v=1772073532",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-N507TGAMING OC-16GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -179,17 +268,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "GV-N5090WF3OC-32GD",
-   "title": "GIGABYTE GeForce RTX 5090 WINDFORCE OC 32G Graphics Card",
-   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5090-windforce-oc-32g-graphics-card-32gb-gddr7-21760-cuda-cores-2467-mhz-core-clock-triple-fan-3x-displayports-1x-hdmi-port",
-   "price": 9295.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/c21e4339e2eb8ff710146c6cca4f075f.jpg?v=1776818968",
-   "inStock": true,
-   "brand": "GIGABYTE",
-   "mpn": "GV-N5090WF3OC-32GD"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "GV-R9700AI TOP-32GD",
    "title": "GIGABYTE Radeon AI PRO R9700 AI TOP 32G Graphics Card",
    "url": "https://directcomputers.co.uk/products/gigabyte-ai-pro-r9700-32gb-ai-top",
@@ -198,6 +276,17 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-R9700AI TOP-32GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-R907GREGAMING OC-12GD",
+   "title": "GIGABYTE Radeon RX 9070 GRE GAMING OC 12G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-rx-9070-gre-12gb-gaming-oc",
+   "price": 807.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/5a70dfe76ac52ecc1e1b76f35e2f56f2.jpg?v=1782610204",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-R907GREGAMING OC-12GD"
   },
   {
    "retailer": "uk-directcomputers",

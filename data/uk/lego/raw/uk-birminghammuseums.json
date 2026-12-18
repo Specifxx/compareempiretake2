@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T23:19:32.570Z",
+ "scrapedAt": "2026-12-18T23:17:50.697Z",
  "offers": [
   {
    "retailer": "uk-birminghammuseums",
@@ -255,7 +255,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-loki-vs-team-iron-man",
    "price": 44.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/loki.webp?v=1797523528",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11211"
   },
@@ -736,7 +736,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-belle-the-beasts-enchanted-castle",
    "price": 34.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/belle.webp?v=1797523869",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "43289"
   },
@@ -781,7 +781,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-blazes-horse-ranch",
    "price": 44.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/blaze.webp?v=1797524203",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "43304"
   },
@@ -1245,6 +1245,17 @@
   },
   {
    "retailer": "uk-birminghammuseums",
+   "sku": "58447970238844",
+   "title": "LEGO 72537 Derpy Tiger and Sussie Bird",
+   "url": "https://shop.birminghammuseums.org.uk/products/lego®-derpy-tiger-and-sussie-bird",
+   "price": 59.99,
+   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/derpy.webp?v=1797524367",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72537"
+  },
+  {
+   "retailer": "uk-birminghammuseums",
    "sku": "75358",
    "title": "LEGO 75358 Tenoo Jedi Temple",
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-75358-tenoo-jedi-temple",
@@ -1346,12 +1357,23 @@
   },
   {
    "retailer": "uk-birminghammuseums",
+   "sku": "58447972598140",
+   "title": "LEGO 75445 Anzellan Starship",
+   "url": "https://shop.birminghammuseums.org.uk/products/lego®-75445-anzellan-starship",
+   "price": 64.99,
+   "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/ship.webp?v=1797524559",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75445"
+  },
+  {
+   "retailer": "uk-birminghammuseums",
    "sku": "58447980953980",
    "title": "LEGO 75446 Grogu (Mandalorian Apprentice)",
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-75446-grogu™-mandalorian-apprentice",
    "price": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/grogu_c8797413-4748-4b2c-9527-bd2213b5c2aa.webp?v=1797524854",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75446"
   },
@@ -1575,7 +1597,7 @@
    "url": "https://shop.birminghammuseums.org.uk/products/lego®-77080-supply-drop",
    "price": 34.99,
    "image": "https://cdn.shopify.com/s/files/1/2428/5821/files/supply.webp?v=1797525039",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "77080"
   },

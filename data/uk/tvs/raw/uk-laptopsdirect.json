@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T23:31:20.997Z",
+ "scrapedAt": "2026-12-18T23:29:45.346Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -59,16 +59,6 @@
    "url": "https://www.laptopsdirect.co.uk/hisense-43e7stuk-pro-43-inch-4k-qled-smart-tv--ultra-hd-hdr-freely-dolby-43e7stuk-pro/version.asp",
    "price": 429,
    "image": "https://www.laptopsdirect.co.uk/Images/43E7STUK%20PRO_1_Classic.png?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2089125",
-   "mpn": "43Q7STUK",
-   "title": "Hisense 43Q7STUK 43 Inch 4K QLED Smart TV – Ultra HD HDR Freely & Dolby Vision",
-   "url": "https://www.laptopsdirect.co.uk/hisense-43q7stuk-43-inch-4k-qled-smart-tv--ultra-hd-hdr-freely-dolby-vis-43q7stuk/version.asp",
-   "price": 325,
-   "image": "https://www.laptopsdirect.co.uk/Images/43Q7STUK_1_Classic.png?v=3",
    "inStock": true
   },
   {
@@ -182,7 +172,7 @@
    "url": "https://www.laptopsdirect.co.uk/hisense-75q7stuk-75-inch-4k-qled-smart-tv--ultra-hd-hdr-freely-dolby-vis-75q7stuk/version.asp",
    "price": 745,
    "image": "https://www.laptopsdirect.co.uk/Images/75Q7STUK_1_Classic.png?v=3",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -333,7 +323,7 @@
    "mpn": "OLED48C66LB",
    "title": "LG OLED48C66LB 48\" 4K OLED Evo AI Smart TV",
    "url": "https://www.laptopsdirect.co.uk/lg-oled48c66lb-48-4k-oled-evo-ai-smart-tv-oled48c66lb/version.asp",
-   "price": 1199,
+   "price": 1099,
    "image": "https://www.laptopsdirect.co.uk/Images/OLED48C66LB_1_Classic.jpg?v=17",
    "inStock": true
   },
@@ -399,6 +389,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2003843",
+   "mpn": "75QNED85A6C",
+   "title": "LG QNED85A 75 inch MiniLED 4k Smart TV",
+   "url": "https://www.laptopsdirect.co.uk/lg-qned85a-75-inch-miniled-4k-smart-tv-75qned85a6c/version.asp",
+   "price": 1199,
+   "image": "https://www.laptopsdirect.co.uk/Images/75QNED85A6C_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2732275",
    "mpn": "43MRF6000ZUK",
    "title": "Metz 43MRF6000ZUK 43\" 4K UHD Smart TV – DLED Roku & Freely",
@@ -425,7 +425,7 @@
    "mpn": "MRE100R85HUXXU",
    "title": "Samsung MRE100R85HUXXU 100\" Micro RGB 4K Ultra HD Smart TV with Tizen OS Dolby Atmos & 144Hz Gaming TV",
    "url": "https://www.laptopsdirect.co.uk/samsung-mre100r85huxxu-100-micro-rgb-4k-ultra-hd-smart-tv-with-tizen-os-do-mre100r85huxxu/version.asp",
-   "price": 9999,
+   "price": 8999,
    "image": "https://www.laptopsdirect.co.uk/Images/MRE100R85HUXXU_1_Classic.jpg?v=9",
    "inStock": true
   },
@@ -475,7 +475,7 @@
    "mpn": "QE100QN80HUXXU",
    "title": "Samsung QE100QN80HUXXU 100\" Neo QLED 4K Ultra HD Smart TV with Tizen OS Massive Mini LED HDR Gaming TV Dolby Atmos & AI Smart Features",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe100qn80huxxu-100-neo-qled-4k-ultra-hd-smart-tv-with-tizen-os-ma-qe100qn80huxxu/version.asp",
-   "price": 3699,
+   "price": 3299,
    "image": "https://www.laptopsdirect.co.uk/Images/QE100QN80HUXXU_1_Classic.jpg?v=7",
    "inStock": true
   },
@@ -495,7 +495,7 @@
    "mpn": "QE43QN73HAUXXU",
    "title": "Samsung QE43QN73HAUXXU 43\" Neo QLED 4K Ultra HD Smart TV with Tizen OS HDR AI Upscaling & Dolby Atmos Sound TV - super slim TV ideal for wall mounting",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe43qn73hauxxu-43-neo-qled--4k-ultra-hd-smart-tv-with-tizen-os-qe43qn73hauxxu/version.asp",
-   "price": 499,
+   "price": 449,
    "image": "https://www.laptopsdirect.co.uk/Images/QE43QN73HAUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -505,8 +505,8 @@
    "mpn": "QE48S85HAEXXU",
    "title": "Samsung QE48S85HAEXXU 48 Inch 4K OLED Smart TV with Vision AI",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe48s85haexxu-48-inch-4k-oled-smart-tv-with-vision-ai-qe48s85haexxu/version.asp",
-   "price": 899,
-   "wasPrice": 1099,
+   "price": 799,
+   "wasPrice": 899,
    "image": "https://www.laptopsdirect.co.uk/Images/QE48S85HAEXXU_1_Classic.jpg?v=3",
    "inStock": true
   },
@@ -526,8 +526,8 @@
    "mpn": "QE48S95HHEXXU",
    "title": "Samsung QE48S95HHEXXU 48\" OLED 4K Smart TV – Samsung S95H Ultra HD HDR TV with OLED Glare Free Display Dolby Atmos & 165Hz Gaming",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe48s95hhexxu-48-oled-4k-smart-tv--samsung-s95h-ultra-hd-hdr-tv-w-qe48s95hhexxu/version.asp",
-   "price": 1399,
-   "wasPrice": 1499,
+   "price": 1299,
+   "wasPrice": 1399,
    "image": "https://www.laptopsdirect.co.uk/Images/QE48S95HHEXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -537,7 +537,7 @@
    "mpn": "QE50QN73HAUXXU",
    "title": "Samsung QE50QN73HAUXXU 50\" Neo QLED – 4K Ultra HD Smart TV with Tizen OS super slim TV ideal for wall mounting",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe50qn73hauxxu-50-neo-qled--4k-ultra-hd-smart-tv-with-tizen-os-qe50qn73hauxxu/version.asp",
-   "price": 649,
+   "price": 598,
    "image": "https://www.laptopsdirect.co.uk/Images/QE50QN73HAUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -587,7 +587,7 @@
    "mpn": "QE55QN80HAUXXU",
    "title": "Samsung QE55QN80HAUXXU 55\" Neo QLED 4K Ultra HD Smart TV with Tizen OS Mini LED HDR Gaming TV & Dolby Atmos",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe55qn80hauxxu-55-neo-qled-4k-ultra-hd-smart-tv-with-tizen-os-min-qe55qn80hauxxu/version.asp",
-   "price": 799,
+   "price": 849,
    "image": "https://www.laptopsdirect.co.uk/Images/QE55QN80HAUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -597,8 +597,8 @@
    "mpn": "QE55S85HAEXXU",
    "title": "Samsung QE55S85HAEXXU 55 Inch 4K OLED Smart TV with Vision AI",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe55s85haexxu-55-inch-4k-oled-smart-tv-with-vision-ai-qe55s85haexxu/version.asp",
-   "price": 1099,
-   "wasPrice": 1189.19,
+   "price": 999,
+   "wasPrice": 1099,
    "image": "https://www.laptopsdirect.co.uk/Images/QE55S85HAEXXU_1_Classic.jpg?v=3",
    "inStock": true
   },
@@ -618,7 +618,7 @@
    "mpn": "QE55S95HFTXXU",
    "title": "Samsung QE55S95HFTXXU 55\" OLED 4K Smart TV – Samsung S95H Ultra HD HDR TV with Dolby Atmos AI Upscaling Infinity One Design & 165Hz Gaming",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe55s95hftxxu-55-oled-4k-smart-tv--samsung-s95h-ultra-hd-hdr-tv-w-qe55s95hftxxu/version.asp",
-   "price": 1799,
+   "price": 1699,
    "wasPrice": 1899,
    "image": "https://www.laptopsdirect.co.uk/Images/QE55S95HFTXXU_1_Classic.jpg?v=5",
    "inStock": true
@@ -655,17 +655,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2729661",
-   "mpn": "QE65S85HAEXXU",
-   "title": "Samsung QE65S85HAEXXU 65 Inch 4K OLED Smart TV with Vision AI",
-   "url": "https://www.laptopsdirect.co.uk/samsung-qe65s85haexxu-65-inch-4k-oled-smart-tv-with-vision-ai-qe65s85haexxu/version.asp",
-   "price": 1399,
-   "wasPrice": 1999,
-   "image": "https://www.laptopsdirect.co.uk/Images/QE65S85HAEXXU_1_Classic.jpg?v=3",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2085391",
    "mpn": "QE65S90HAEXXU",
    "title": "Samsung QE65S90HAEXXU 65\" OLED 4K Smart TV – Samsung S90H Ultra HD HDR TV with Dolby Atmos AI Upscaling & 165Hz Gaming",
@@ -680,7 +669,7 @@
    "mpn": "QE65S95HFTXXU",
    "title": "Samsung QE65S95HFTXXU 65\" OLED 4K Smart TV – Samsung S95H Ultra HD HDR TV with OLED HDR Pro Dolby Atmos AI Upscaling & 165Hz Gaming",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe65s95hftxxu-65-oled-4k-smart-tv--samsung-s95h-ultra-hd-hdr-tv-w-qe65s95hftxxu/version.asp",
-   "price": 2599,
+   "price": 2499,
    "image": "https://www.laptopsdirect.co.uk/Images/QE65S95HFTXXU_1_Classic.jpg?v=7",
    "inStock": true
   },
@@ -690,7 +679,7 @@
    "mpn": "QE75LS03HWUXXU",
    "title": "Samsung QE75LS03HWUXXU 75\" Neo QLED – 4K Ultra HD Smart TV with Tizen OS",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe75ls03hwuxxu-75-neo-qled--4k-ultra-hd-smart-tv-with-tizen-os-qe75ls03hwuxxu/version.asp",
-   "price": 2399,
+   "price": 2199,
    "image": "https://www.laptopsdirect.co.uk/Images/QE75LS03HWUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -702,6 +691,16 @@
    "url": "https://www.laptopsdirect.co.uk/samsung-qe75qn73hauxxu-75-neo-qled--4k-ultra-hd-smart-tv-with-tizen-os-qe75qn73hauxxu/version.asp",
    "price": 1299,
    "image": "https://www.laptopsdirect.co.uk/Images/QE75QN73HAUXXU_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2085374",
+   "mpn": "QE75QN80HAUXXU",
+   "title": "Samsung QE75QN80HAUXXU 75\" Neo QLED 4K Ultra HD Smart TV with Tizen OS Mini LED HDR Gaming TV Dolby Atmos & AI Smart Features",
+   "url": "https://www.laptopsdirect.co.uk/samsung-qe75qn80hauxxu-75-neo-qled-4k-ultra-hd-smart-tv-with-tizen-os-min-qe75qn80hauxxu/version.asp",
+   "price": 1599,
+   "image": "https://www.laptopsdirect.co.uk/Images/QE75QN80HAUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -732,8 +731,7 @@
    "mpn": "QE77S95HFTXXU",
    "title": "Samsung QE77S95HFTXXU 77\" OLED 4K Smart TV – Samsung S95H Ultra HD HDR TV with OLED HDR Pro Dolby Atmos Infinity One Design & 165Hz Gaming",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe77s95hftxxu-77-oled-4k-smart-tv--samsung-s95h-ultra-hd-hdr-tv-w-qe77s95hftxxu/version.asp",
-   "price": 3699,
-   "wasPrice": 3999,
+   "price": 3599,
    "image": "https://www.laptopsdirect.co.uk/Images/QE77S95HFTXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -753,7 +751,7 @@
    "mpn": "QE85LS03HWUXXU",
    "title": "Samsung QE85LS03HWUXXU 85\" The Frame Pro Neo QLED 4K Ultra HD Smart TV with Tizen OS Glare Free Display Dolby Atmos & Art Mode",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe85ls03hwuxxu-85-the-frame-pro-neo-qled-4k-ultra-hd-smart-tv-with-qe85ls03hwuxxu/version.asp",
-   "price": 2999,
+   "price": 2799,
    "image": "https://www.laptopsdirect.co.uk/Images/QE85LS03HWUXXU_1_Classic.jpg?v=42",
    "inStock": true
   },
@@ -763,7 +761,7 @@
    "mpn": "QE85QN80HAUXXU",
    "title": "Samsung QE85QN80HAUXXU 85\" Neo QLED 4K Ultra HD Smart TV with Tizen OS Mini LED HDR Gaming TV Dolby Atmos & AI Smart Features",
    "url": "https://www.laptopsdirect.co.uk/samsung-qe85qn80hauxxu-85-neo-qled-4k-ultra-hd-smart-tv-with-tizen-os-min-qe85qn80hauxxu/version.asp",
-   "price": 2199,
+   "price": 2099,
    "image": "https://www.laptopsdirect.co.uk/Images/QE85QN80HAUXXU_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -823,7 +821,7 @@
    "mpn": "K43S25M2PB",
    "title": "Sony BRAVIA 2 II K43S25M2PB 43 Inch BRAVIA 4K Ultra HD Smart TV – Google TV Dolby Atmos HDR Voice Control",
    "url": "https://www.laptopsdirect.co.uk/sony-bravia-2-ii-k43s25m2pb-43-inch-bravia-4k-ultra-hd-smart-tv--google-tv-k43s25m2pb/version.asp",
-   "price": 479,
+   "price": 499,
    "image": "https://www.laptopsdirect.co.uk/Images/K43S25M2PB_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -865,6 +863,57 @@
    "url": "https://www.laptopsdirect.co.uk/sony-bravia-2-ii-k65xr8m25b-65-inch-4k-ultra-hd-smart-oled-tv-hdr-dolby-vis-k65xr8m25b/version.asp",
    "price": 2099,
    "image": "https://www.laptopsdirect.co.uk/Images/K65XR8M25B_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2737059",
+   "mpn": "K43XR38M2PB",
+   "title": "Sony BRAVIA 3 II K43XR38M2PB 43 Inch 4K Ultra HD HDR LED Smart Google TV",
+   "url": "https://www.laptopsdirect.co.uk/sony-bravia-3-ii-k43xr38m2pb-43-inch-4k-ultra-hd-hdr-led-smart-google-tv-k43xr38m2pb/version.asp",
+   "price": 629,
+   "image": "https://www.laptopsdirect.co.uk/Images/K100XR38M2PB_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2737058",
+   "mpn": "K50XR38M2PB",
+   "title": "Sony BRAVIA 3 II K50XR38M2PB 50 Inch 4K Ultra HD LED Smart Google TV",
+   "url": "https://www.laptopsdirect.co.uk/sony-bravia-3-ii-k50xr38m2pb-50-inch-4k-ultra-hd-led-smart-google-tv-k50xr38m2pb/version.asp",
+   "price": 699,
+   "image": "https://www.laptopsdirect.co.uk/Images/K100XR38M2PB_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2737057",
+   "mpn": "K55XR38M2PB",
+   "title": "Sony BRAVIA 3 II K55XR38M2PB 55 Inch 4K Ultra HD LED Smart Google TV",
+   "url": "https://www.laptopsdirect.co.uk/sony-bravia-3-ii-k55xr38m2pb-55-inch-4k-ultra-hd-led-smart-google-tv-k55xr38m2pb/version.asp",
+   "price": 799,
+   "image": "https://www.laptopsdirect.co.uk/Images/K100XR38M2PB_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2737055",
+   "mpn": "K75XR38M2PB",
+   "title": "Sony BRAVIA 3 II K75XR38M2PB 75 Inch 4K Ultra HD LED Smart Google TV",
+   "url": "https://www.laptopsdirect.co.uk/sony-bravia-3-ii-k75xr38m2pb-75-inch-4k-ultra-hd-led-smart-google-tv-k75xr38m2pb/version.asp",
+   "price": 1199,
+   "wasPrice": 1299,
+   "image": "https://www.laptopsdirect.co.uk/Images/K100XR38M2PB_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2737054",
+   "mpn": "K85XR38M2PB",
+   "title": "Sony BRAVIA 3 II K85XR38M2PB 85 Inch 4K Ultra HD LED Smart Google TV",
+   "url": "https://www.laptopsdirect.co.uk/sony-bravia-3-ii-k85xr38m2pb-85-inch-4k-ultra-hd-led-smart-google-tv-k85xr38m2pb/version.asp",
+   "price": 1699,
+   "image": "https://www.laptopsdirect.co.uk/Images/K100XR38M2PB_1_Classic.jpg?v=3",
    "inStock": true
   },
   {
@@ -1086,7 +1135,7 @@
    "mpn": "55A400M-UK",
    "title": "TCL 55A400M-UK 55-Inch 4K QD-Mini LED Google TV",
    "url": "https://www.laptopsdirect.co.uk/tcl-55a400m-uk-55-inch-4k-qd-mini-led-google-tv-55a400m-uk/version.asp",
-   "price": 599,
+   "price": 549,
    "image": "https://www.laptopsdirect.co.uk/Images/55A400M-UK_1_Classic.jpg?v=5",
    "inStock": true
   },

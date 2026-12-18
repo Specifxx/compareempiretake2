@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T23:14:09.572Z",
+ "scrapedAt": "2026-12-18T23:11:35.794Z",
  "offers": [
   {
    "retailer": "us-pictureline",
@@ -451,7 +451,8 @@
    "sku": "CP.OS.00000301.01",
    "title": "DJI Osmo Pocket 3",
    "url": "https://www.pictureline.com/products/dji-osmo-pocket-3",
-   "price": 439,
+   "price": 395,
+   "wasPrice": 439,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Osmo-Pocket-3-1.jpg?v=1698335532",
    "inStock": true,
    "mpn": "CP.OS.00000301.01"
@@ -461,7 +462,8 @@
    "sku": "CP.OS.00000302.01",
    "title": "DJI Osmo Pocket 3 Creator Combo",
    "url": "https://www.pictureline.com/products/dji-osmo-pocket-3-creator-combo",
-   "price": 549,
+   "price": 495,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/Osmo-Pocket-3-Creator-Combo-1.jpg?v=1698335721",
    "inStock": true,
    "mpn": "CP.OS.00000302.01"
@@ -845,7 +847,7 @@
    "url": "https://www.pictureline.com/products/gopro-hero13-black",
    "price": 429,
    "image": "https://cdn.shopify.com/s/files/1/0750/1017/files/gopro-hero13-black-gopro-hero13-black-product-gallery-view-1.jpg?v=1788544842",
-   "inStock": true,
+   "inStock": false,
    "brand": "GoPro",
    "mpn": "CHDHX-131-MY"
   },

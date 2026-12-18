@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T23:32:36.710Z",
+ "scrapedAt": "2026-12-18T23:31:27.614Z",
  "offers": [
   {
    "retailer": "uk-rayleighhifi",
@@ -16,7 +16,8 @@
    "sku": "39709",
    "title": "2-Room Set with Era 100 SL",
    "url": "https://www.rayleighhifi.com/product/2-room-set-with-era-100-sl/",
-   "price": 338,
+   "price": 279,
+   "wasPrice": 338,
    "image": "https://www.rayleighhifi.com/app/uploads/2025/06/56b37636b1755c0d2da8b134130b5c0e1e77c68a-1207x1207-1-1.webp",
    "inStock": true
   },
@@ -52,10 +53,22 @@
   },
   {
    "retailer": "uk-rayleighhifi",
+   "sku": "SONOS Era 100",
+   "title": "Sonos Era 100",
+   "url": "https://www.rayleighhifi.com/product/sonos-era-100/",
+   "price": 169,
+   "wasPrice": 199,
+   "image": "https://www.rayleighhifi.com/app/uploads/2025/06/SonosEra100Black.jpg",
+   "inStock": true,
+   "mpn": "SONOS Era 100"
+  },
+  {
+   "retailer": "uk-rayleighhifi",
    "sku": "SONOS Era 100-2",
    "title": "Sonos Era 100 SL",
    "url": "https://www.rayleighhifi.com/product/sonos-era-100-sl/",
-   "price": 169,
+   "price": 149,
+   "wasPrice": 169,
    "image": "https://www.rayleighhifi.com/app/uploads/2026/04/era100sl-black.avif",
    "inStock": true,
    "mpn": "SONOS Era 100-2"
@@ -65,18 +78,42 @@
    "sku": "SONOS Era 300",
    "title": "Sonos Era 300",
    "url": "https://www.rayleighhifi.com/product/sonos-era-300/",
-   "price": 449,
+   "price": 399,
+   "wasPrice": 499,
    "image": "https://www.rayleighhifi.com/app/uploads/2025/06/sonos-era-300-1-600x600-1.jpeg",
    "inStock": true,
    "mpn": "SONOS Era 300"
   },
   {
    "retailer": "uk-rayleighhifi",
-   "sku": "Sonos Roam SL",
-   "title": "Sonos Roam SL",
-   "url": "https://www.rayleighhifi.com/product/sonos-roam-sl/",
-   "price": 159,
-   "image": "https://www.rayleighhifi.com/app/uploads/2025/06/93fed94100dde57c52caa138aa5c68d5d76b885b-2000x2000-copy-scaled-1.png",
+   "sku": "SONOS 5",
+   "title": "Sonos Five",
+   "url": "https://www.rayleighhifi.com/product/sonos-five/",
+   "price": 399,
+   "wasPrice": 549,
+   "image": "https://www.rayleighhifi.com/app/uploads/2025/06/Sonos-Five-Wireless-Multiroom-Speaker-Black_2000x-2-1.jpeg",
+   "inStock": true,
+   "mpn": "SONOS 5"
+  },
+  {
+   "retailer": "uk-rayleighhifi",
+   "sku": "Move 2 Bluetooth &#038; Wifi Portable Speaker",
+   "title": "Sonos Move 2 Bluetooth & Wifi Portable Speaker",
+   "url": "https://www.rayleighhifi.com/product/sonos-move-2-bluetooth-wifi-portable-speaker/",
+   "price": 359,
+   "wasPrice": 449,
+   "image": "https://www.rayleighhifi.com/app/uploads/2025/06/Move-2-1.webp",
+   "inStock": true,
+   "mpn": "Move 2 Bluetooth &#038; Wifi Portable Speaker"
+  },
+  {
+   "retailer": "uk-rayleighhifi",
+   "sku": "Sonos Roam",
+   "title": "Sonos Roam 2",
+   "url": "https://www.rayleighhifi.com/product/sonos-roam-2/",
+   "price": 139,
+   "wasPrice": 169,
+   "image": "https://www.rayleighhifi.com/app/uploads/2025/06/sonos_roam-sl-black_727299_34-0100-0129-copy.jpg",
    "inStock": true
   }
  ]

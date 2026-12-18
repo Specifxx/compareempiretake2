@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T23:18:53.061Z",
+ "scrapedAt": "2026-12-18T23:16:55.251Z",
  "offers": [
   {
    "retailer": "uk-askdirect",
@@ -58,7 +58,7 @@
    "url": "https://askdirect.co.uk/products/lg-oled55c66lb-55-inch-oled-evo-ai-c6-4k-smart-tv",
    "price": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/OLED55C66LB_1.jpg?v=1790077638",
-   "inStock": false,
+   "inStock": true,
    "mpn": "OLED55C66LB"
   },
   {
@@ -113,6 +113,17 @@
   },
   {
    "retailer": "uk-askdirect",
+   "sku": "MRE100R85H",
+   "title": "Samsung MRE100R85H 100\" Micro RGB R85H 4K Vision AI Smart TV",
+   "url": "https://askdirect.co.uk/products/samsung-mre100r85h-100-micro-rgb-r85h-4k-vision-ai-smart-tv",
+   "price": 8999,
+   "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/MRE100R85H-1.jpg?v=1790677130",
+   "inStock": false,
+   "brand": "Samsung",
+   "mpn": "MRE100R85H"
+  },
+  {
+   "retailer": "uk-askdirect",
    "sku": "MRE55R85H",
    "title": "Samsung MRE55R85H 55\" Micro RGB R85H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-mre55r85h-55-micro-rgb-r85h-4k-vision-ai-smart-tv",
@@ -129,7 +140,7 @@
    "url": "https://askdirect.co.uk/products/samsung-mre65r85h-65-micro-rgb-r85h-4k-vision-ai-smart-tv",
    "price": 1399,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/MRE65R85H-1.jpg?v=1790676529",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "MRE65R85H"
   },
@@ -160,7 +171,7 @@
    "sku": "QE100QN80H",
    "title": "Samsung QE100QN80H 100\" Neo QLED QN80H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe100qn80h-100-neo-qled-qn80h-4k-vision-ai-smart-tv",
-   "price": 3699,
+   "price": 3299,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE100QN80H-1.jpg?v=1790678563",
    "inStock": false,
    "brand": "Samsung",
@@ -173,7 +184,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe32ls03cb-32-the-frame-art-mode-qled-hdr-smart-tv",
    "price": 348.99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/32_LS03C_Front_1__54259.1679305762.1280.1280.jpg?v=1712000872",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE32LS03CB"
   },
@@ -184,7 +195,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe32q5f-32-qled-q5f-full-hd-smart-tv",
    "price": 298.99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE32Q5F-1.jpg?v=1790681353",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE32Q5FA"
   },
@@ -195,7 +206,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe42s90h-42-oled-s90h-4k-vision-ai-smart-tv",
    "price": 848,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE42S90H-1.jpg?v=1790673718",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE42S90H"
   },
@@ -292,7 +303,7 @@
    "sku": "QE50QN80H",
    "title": "Samsung QE50QN80H 50\" Neo QLED QN80H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe50qn80h-50-neo-qled-qn80h-4k-vision-ai-smart-tv",
-   "price": 699,
+   "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE50QN80H-1.jpg?v=1790678532",
    "inStock": true,
    "brand": "Samsung",
@@ -303,7 +314,7 @@
    "sku": "QE55QN73H",
    "title": "Samsung QE55QN73H 55\" Neo QLED QN73H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe55qn73h-55-neo-qled-qn73h-4k-vision-ai-smart-tv",
-   "price": 749,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE55QN73H-1.jpg?v=1790677771",
    "inStock": true,
    "brand": "Samsung",
@@ -325,7 +336,7 @@
    "sku": "QE55S85H",
    "title": "Samsung QE55S85H 55\" S85H 4K Samsung Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe55s85h-55-s85h-4k-samsung-vision-ai-smart-tv",
-   "price": 898,
+   "price": 998,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE55S85H-1.jpg?v=1790671569",
    "inStock": true,
    "brand": "Samsung",
@@ -404,7 +415,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe65s90h-65-oled-s90h-4k-vision-ai-smart-tv",
    "price": 1600,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE65S90H-1.jpg?v=1790673870",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE65S90H"
   },
@@ -415,7 +426,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe65s95h-65-oled-s95h-4k-vision-ai-smart-tv",
    "price": 2149,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE65S95H-1_ab66c07d-9eaa-483c-ab04-4f4a6cd96dfe.jpg?v=1790675446",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE65S95H"
   },
@@ -426,7 +437,7 @@
    "url": "https://askdirect.co.uk/products/samsung-qe75qn73h-75-neo-qled-qn73h-4k-vision-ai-smart-tv",
    "price": 1298,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE75QN73H-1.jpg?v=1790677777",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "QE75QN73H"
   },
@@ -435,7 +446,7 @@
    "sku": "QE75QN80H",
    "title": "Samsung QE75QN80H 75\" Neo QLED QN80H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe75qn80h-75-neo-qled-qn80h-4k-vision-ai-smart-tv",
-   "price": 1699,
+   "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE75QN80H-1.jpg?v=1790678555",
    "inStock": true,
    "brand": "Samsung",
@@ -468,7 +479,7 @@
    "sku": "QE77S90H",
    "title": "Samsung QE77S90H 77\" OLED S90H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe77s90h-77-oled-s90h-4k-vision-ai-smart-tv",
-   "price": 2799,
+   "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE77S90H-1.jpg?v=1790673920",
    "inStock": true,
    "brand": "Samsung",
@@ -479,7 +490,7 @@
    "sku": "QE77S95H",
    "title": "Samsung QE77S95H 77\" OLED S95H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe77s95h-77-oled-s95h-4k-vision-ai-smart-tv",
-   "price": 3699,
+   "price": 3599,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE77S95H-1_62618526-281d-4999-9ba7-0c26592c4943.jpg?v=1790675472",
    "inStock": true,
    "brand": "Samsung",
@@ -512,7 +523,7 @@
    "sku": "QE83S90H",
    "title": "Samsung QE83S90H 83\" OLED S90H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe83s90h-83-oled-s90h-4k-vision-ai-smart-tv",
-   "price": 3999,
+   "price": 3799,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE83S90H-1.jpg?v=1790673991",
    "inStock": false,
    "brand": "Samsung",
@@ -523,7 +534,7 @@
    "sku": "QE85QN80H",
    "title": "Samsung QE85QN80H 85\" Neo QLED QN80H 4K Vision AI Smart TV",
    "url": "https://askdirect.co.uk/products/samsung-qe85qn80h-85-neo-qled-qn80h-4k-vision-ai-smart-tv",
-   "price": 2199,
+   "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/QE85QN80H-1.jpg?v=1790678560",
    "inStock": false,
    "brand": "Samsung",
@@ -569,7 +580,7 @@
    "url": "https://askdirect.co.uk/products/samsung-ue43u8020h-43-crystal-uhd-u8020h-4k-vision-ai-smart-tv",
    "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/UE43U8020H-1_1da7164a-3256-471c-afd4-b817fe536a5c.jpg?v=1790689642",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "UE43U8020H"
   },
@@ -591,7 +602,7 @@
    "url": "https://askdirect.co.uk/products/samsung-ue50u8020h-50-crystal-uhd-u8020h-4k-vision-ai-smart-tv",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/UE50U8020H-1_75ee68c0-ab40-4424-b8d2-31efb925c00a.jpg?v=1790689665",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "UE50U8020H"
   },
@@ -613,7 +624,7 @@
    "url": "https://askdirect.co.uk/products/samsung-ue55u8020h-55-crystal-uhd-u8020h-4k-vision-ai-smart-tv",
    "price": 369,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/UE55U8020H-1_735fb0ec-9f1a-4a48-a69b-8834916ae199.jpg?v=1790689680",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "UE55U8020H"
   },
@@ -734,7 +745,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfa43wtbxc-white-customisable-modern-bezel-for-the-frame-43-tv",
    "price": 89,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFA43WTBXC-1.jpg?v=1794236125",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFA43WTBXC"
   },
@@ -756,7 +767,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfc32tkbxc-teak-customisable-modern-bezel-for-the-frame-32-tv",
    "price": 69,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFC32TKBXC-1.avif?v=1794235557",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFC32TKBXC"
   },
@@ -822,7 +833,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scff85tkbxc-teak-customisable-modern-bezel-for-the-frame-85-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFF85TKBXC-1.jpg?v=1794237982",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFF85TKBXC"
   },
@@ -833,7 +844,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scff85wtbxc-white-customisable-modern-bezel-for-the-frame-85-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFF85WTBXC-1.jpg?v=1794237995",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFF85WTBXC"
   },
@@ -844,7 +855,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfh55bwbxc-brown-customisable-modern-bezel-for-the-frame-55-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFH55BWBXC-1.avif?v=1794236488",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFH55BWBXC"
   },
@@ -855,7 +866,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfh55tkbxc-teak-customisable-modern-bezel-for-the-frame-55-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFH55TKBXC-1_bd1fed98-e50c-4eb5-97af-d58bc7c5c4a9.avif?v=1794237070",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFH55TKBXC"
   },
@@ -866,7 +877,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfh55wtbxc-white-customisable-modern-bezel-for-the-frame-55-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFH55WTBXC-1.jpg?v=1794236500",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFH55WTBXC"
   },
@@ -877,7 +888,7 @@
    "url": "https://askdirect.co.uk/products/samsung-vg-scfh65bwbxc-brown-customisable-modern-bezel-for-the-frame-65-tv",
    "price": 99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/VGSCFH65BWBXC-1.avif?v=1794237311",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "VGSCFH65BWBXC"
   },
@@ -1031,7 +1042,7 @@
    "url": "https://askdirect.co.uk/products/sony-k-65xr75m2pb-65-bravia-7-ii-xr75m2-true-rgb-rgb-led-4k-hdr-smart-tv",
    "price": 1648.99,
    "image": "https://cdn.shopify.com/s/files/1/0838/8519/5611/files/English_HeroImage_B7II85in_4320x4320_TV_WebPOP_18d314fa-7df1-4a18-acd6-59fea8cdaf74.jpg?v=1779970324",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony",
    "mpn": "K65XR75M2B"
   },
