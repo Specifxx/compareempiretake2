@@ -30,6 +30,7 @@ const ALLOWED_HOSTS = new Set([
   "scentcompare.app",
   "kaeyoung.com",
   "www.camcompare.app",
+  "figurecompare.com",
 ]);
 
 test("hub compare page exists with a short title, description and canonical", () => {
@@ -45,7 +46,7 @@ test("hub compare page exists with a short title, description and canonical", ()
 test("directory links are planned URLs only, on allowed hosts", () => {
   const s = read(DIR);
   const urls = [...s.matchAll(/compareUrl: "(https:\/\/[^"]+)"/g)].map((m) => m[1]);
-  assert.ok(urls.length >= 14, `expected at least 14 compare links, got ${urls.length}`);
+  assert.ok(urls.length >= 15, `expected at least 15 compare links, got ${urls.length}`);
   for (const u of urls) {
     const host = new URL(u).hostname;
     assert.ok(ALLOWED_HOSTS.has(host), `${u}: host ${host} is not a verified plan domain`);
