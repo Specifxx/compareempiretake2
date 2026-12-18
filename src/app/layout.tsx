@@ -33,6 +33,7 @@ import { BOTTOM_NAV } from "@/lib/bottom-nav";
 import { SideRails } from "@/components/SideRails";
 import { ADFREE_BOOT_SCRIPT } from "@/lib/premium-member";
 import { AdFreeSync } from "@/components/account/AdFreeSync";
+import { AdSeenTracker } from "@/components/AdSeenTracker";
 
 // Self-hosted (OFL, from Fontsource) so builds never depend on fetching Google Fonts.
 // Geist for words and Geist Mono for figures (design language v2 "Ledger", 2026-11-27; OFL, LICENSE-Geist.txt). "optional":
@@ -173,6 +174,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <PhoneDock />
         <AdFreeSync />
         <SiteAnalytics />
+        <AdSeenTracker />
         <XpRoot />
         <ShareArrival />
         {/* The phone bottom nav (components/BottomNav.tsx, lib/bottom-nav.ts): browser only, phones only, BOTTOM_NAV is its switch. */}
