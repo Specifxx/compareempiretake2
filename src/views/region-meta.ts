@@ -39,7 +39,7 @@ export function regionHomeMetadata(region: RegionId): Metadata {
     title: { absolute: title },
     description,
     alternates: { canonical: HOME_PATH[region], languages: homeLanguages() },
-    openGraph: { title, description, images: [{ url: homeCard(region, stores), width: 1200, height: 630 }] },
+    openGraph: { type: "website", siteName: "Compare Empire", title, description, images: [{ url: homeCard(region, stores), width: 1200, height: 630 }] },
   };
 }
 
