@@ -2987,3 +2987,9 @@ for any guide or blog we write in the future". All 13 guides already did: `guide
 products, the products the blocks name and the top rows of the [[top]] tables, all store product photos from our own data, and
 the guide card, the page header and the share card read it. `tests/guide-photos.test.ts` now fails a guide that resolves to no
 photo, so a new guide needs a `hero:` (or a block that names products). Never a drawn text cover, generic illustration or AI art.
+## 2026-12-18: Ad placement impressions (boxes and cases programme, W1)
+
+No placement here sent an impression, so no click rate per placement could be worked out. `lib/ad-seen.ts` (the same file in every
+repo of the programme) watches every element with `data-ad` or `data-place` and sends ONE `ad_seen` {k: placement, w: 5} per page
+view when it is half in view, from 1 page view in 5 (Vercel bills per event; a reader multiplies by w). `AdSeenTracker` in the
+layout starts it on each page view. Hidden placements never count. Rift Compare's placement table reads it beside buy_click.
