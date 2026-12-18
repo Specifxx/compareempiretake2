@@ -1,18 +1,18 @@
 {
  "account": "rift",
- "day": "2026-12-04",
+ "day": "2026-12-18",
  "format": "insight",
- "lookKey": "clean.1|stack|hbars|bleed",
+ "lookKey": "clean.1|split|columns|bleed",
  "look": {
   "skin": "clean",
   "palette": 1,
-  "cover": "stack",
-  "chart": "hbars",
+  "cover": "split",
+  "chart": "columns",
   "scene": "bleed",
-  "chartScene": false,
-  "tilt": -4,
-  "shape": 3,
-  "key": "clean.1|stack|hbars|bleed"
+  "chartScene": true,
+  "tilt": -1,
+  "shape": 1,
+  "key": "clean.1|split|columns|bleed"
  },
  "fonts": {
   "head": "Archivo",
@@ -29,11 +29,11 @@
  },
  "season": {
   "id": "christmas",
-  "kicker": "Christmas gift ideas",
+  "kicker": "Last-minute gifts",
   "deco": "snow"
  },
- "dateLabel": "4 Dec 2026",
- "seed": 39452,
+ "dateLabel": "18 Dec 2026",
+ "seed": 7165,
  "brand": {
   "name": "TCG Prices",
   "color": "#2457e0",
@@ -44,10 +44,10 @@
  "story": {
   "format": "insight",
   "site": null,
-  "hook": "160 store deals worth a look today",
-  "big": "160",
+  "hook": "153 store deals worth a look today",
+  "big": "153",
   "head": "deals worth a look today",
-  "sub": "Store prices 15% or more under the median, across 8 of our sites",
+  "sub": "Store prices 15% or more under the median, across 7 of our sites",
   "stats": [
    {
     "k": "Most deals",
@@ -59,7 +59,7 @@
    },
    {
     "k": "Sites",
-    "v": "8"
+    "v": "7"
    }
   ],
   "chart": {
@@ -72,15 +72,15 @@
     },
     {
      "label": "Pokémon",
-     "value": 41
+     "value": 40
     },
     {
      "label": "Riftbound",
-     "value": 31
+     "value": 32
     },
     {
      "label": "Gundam",
-     "value": 30
+     "value": 24
     },
     {
      "label": "One Piece",
@@ -88,19 +88,18 @@
     },
     {
      "label": "Others",
-     "value": 10
+     "value": 9
     }
    ]
   },
   "captionLines": [
    "Magic (MTG Compare): 42 deals, up to 50% under the median store price",
-   "Pokémon (DexCompare): 41 deals, up to 50% under the median store price",
-   "Riftbound (RiftCompare): 31 deals, up to 50% under the median store price",
-   "Gundam (Gundam Compare): 30 deals, up to 47% under the median store price",
-   "One Piece (OP Compare): 6 deals, up to 48% under the median store price",
-   "Yu-Gi-Oh! (YGO Compare): 5 deals, up to 46% under the median store price",
-   "Disney Lorcana (Lorcana Compare): 3 deals, up to 49% under the median store price",
-   "Cyberpunk TCG (Cyberpunk Compare): 2 deals, up to 28% under the median store price"
+   "Pokémon (DexCompare): 40 deals, up to 50% under the median store price",
+   "Riftbound (RiftCompare): 32 deals, up to 50% under the median store price",
+   "Gundam (Gundam Compare): 24 deals, up to 50% under the median store price",
+   "One Piece (OP Compare): 6 deals, up to 36% under the median store price",
+   "Yu-Gi-Oh! (YGO Compare): 5 deals, up to 43% under the median store price",
+   "Disney Lorcana (Lorcana Compare): 4 deals, up to 35% under the median store price"
   ],
   "basis": "each site's own store prices",
   "host": "tcgprices.app",
@@ -108,6 +107,6 @@
  },
  "endHead": "Every store. One list.",
  "endLine": "Pokémon, Magic, One Piece, Riftbound and more: the cheapest store, checked every day.",
- "fine": "each site's own store prices, 4 Dec 2026, before shipping. Prices change. Independent; not affiliated with any game's publisher.",
+ "fine": "each site's own store prices, 18 Dec 2026, before shipping. Prices change. Independent; not affiliated with any game's publisher.",
  "coverAt": 1.9
 }
