@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T19:42:52.996Z",
+ "scrapedAt": "2026-12-18T19:38:46.405Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -20,7 +20,7 @@
    "price": 1999,
    "wasPrice": 2899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913065-Product-0-I-639240096605070901.jpg?v=1788412925",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dji"
   },
   {
@@ -28,7 +28,7 @@
    "sku": "894714",
    "title": "Dreame Aqua10 Roller AE Robot Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/dreame-aqua10-roller-ae-robot-vacuum-cleaner",
-   "price": 2399,
+   "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894714-Product-0-I-639118158005624393.jpg?v=1776219067",
    "inStock": true,
    "brand": "Dreame"
@@ -41,16 +41,6 @@
    "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840340-Product-0-I-638968608006804684.jpg?v=1761264308",
    "inStock": false,
-   "brand": "Dreame"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "840341",
-   "title": "Dreame Aqua10 Ultra Roller Robot Vacuum Cleaner",
-   "url": "https://www.jbhifi.com.au/products/dreame-aqua10-ultra-roller-robot-vacuum-cleaner",
-   "price": 1694,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840341-Product-0-I-638973746407014577.jpg?v=1761777910",
-   "inStock": true,
    "brand": "Dreame"
   },
   {
@@ -244,10 +234,20 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "782448",
+   "title": "ECOVACS DEEBOT N30 Pro Omni Robot Vacuum (White)",
+   "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-n30-pro-omni-robot-vacuum-white",
+   "price": 494,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/782448-Product-0-I-638640556806932348.jpg?v=1728458953",
+   "inStock": true,
+   "brand": "Ecovacs"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "817467",
    "title": "ECOVACS DEEBOT N50 Omni Robot Vacuum (White)",
    "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-n50-omni-robot-vacuum-white",
-   "price": 1599,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817467-Product-0-I-638881494632370666.jpg?v=1752552735",
    "inStock": true,
    "brand": "Ecovacs"
@@ -652,6 +652,7 @@
    "title": "TP-Link Tapo RV50 Omni Robot Vacuum & Mop + All-in-One Omni Dock",
    "url": "https://www.jbhifi.com.au/products/tp-link-tapo-rv50-omni-robot-vacuum-mop-all-in-one-omni-dock",
    "price": 444,
+   "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914662-Product-0-I-639267477605096039.jpg?v=1791151028",
    "inStock": true,
    "brand": "Tp-Link"

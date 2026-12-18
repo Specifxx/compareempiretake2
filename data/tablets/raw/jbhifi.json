@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T19:36:42.653Z",
+ "scrapedAt": "2026-12-18T19:34:04.957Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -428,7 +428,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-256gb-wi-fi-purple",
    "price": 1449,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807684-Product-0-I-639080821935739711.jpg?v=1772485446",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -858,7 +858,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-512gb-wi-fi-cellular-blue",
    "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748013-Product-0-I-639080816404030073.jpg?v=1791174822",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -1209,7 +1209,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-1tb-wi-fi-cellular-space-blackm5",
    "price": 3399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747999-Product-0-I-638961722402360149.jpg?v=1760575507",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -1379,7 +1379,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-silverm5",
    "price": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807502-Product-0-I-638961725402517089.jpg?v=1760631368",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1399,7 +1399,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-cellular-silverm5",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747995-Product-0-I-638961726002598106.jpg?v=1760591406",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -2396,7 +2396,7 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s12-12-6-5g-256gb-grey",
    "price": 2249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912946-Product-0-I-639282398255342131.jpg?v=1792982587",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung"
   },
   {
@@ -2446,6 +2446,16 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s9-11-wi-fi-128gb-graphite",
    "price": 488,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/655503-Product-0-I-638524496405880100.jpg?v=1791174754",
+   "inStock": true,
+   "brand": "Samsung S9"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "663141",
+   "title": "Samsung Galaxy Tab S9 FE 10.9\" 5G 128GB (Grey)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s9-fe-10-9-5g-128gb-grey",
+   "price": 607,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/663141-Product-0-I-638325895224365135.jpg?v=1791174789",
    "inStock": true,
    "brand": "Samsung S9"
   },

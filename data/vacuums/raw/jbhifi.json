@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-17T19:40:15.204Z",
+ "scrapedAt": "2026-12-18T19:34:47.013Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -149,10 +149,20 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "653478",
+   "title": "Dyson Cyclone V10 Handstick Vacuum",
+   "url": "https://www.jbhifi.com.au/products/dyson-cyclone-v10-handstick-vacuum",
+   "price": 448,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/653478-Product-0-I-638233307405695327.jpg?v=1791256258",
+   "inStock": true,
+   "brand": "Dyson"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "608791",
    "title": "Dyson gen5detect Absolute Cordless Vacuum",
    "url": "https://www.jbhifi.com.au/products/dyson-gen5detect-absolute-cordless-vacuum",
-   "price": 1294,
+   "price": 994,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/608791-Product-0-I-637980648777291598.jpg?v=1791256140",
    "inStock": true,
    "brand": "Dyson"
@@ -225,7 +235,8 @@
    "sku": "896604",
    "title": "Dyson V8 Advanced Stick Vacuum",
    "url": "https://www.jbhifi.com.au/products/dyson-v8-advanced-stick-vacuum",
-   "price": 324,
+   "price": 295,
+   "wasPrice": 324,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896604-Product-0-I-639130105806368281.jpg?v=1777413906",
    "inStock": true,
    "brand": "Dyson"
@@ -235,7 +246,7 @@
    "sku": "894720",
    "title": "Dyson V8 Cyclone",
    "url": "https://www.jbhifi.com.au/products/dyson-v8-cyclone",
-   "price": 324,
+   "price": 295,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894720-Product-0-I-639113837402776091.jpg?v=1775787065",
    "inStock": true,
    "brand": "Dyson"
@@ -929,7 +940,7 @@
    "url": "https://www.jbhifi.com.au/products/shark-stratos-cordless-pet-pro-vacuum-with-clean-sense-iq",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902235-Product-0-I-639190763405201789.jpg?v=1783479607",
-   "inStock": false,
+   "inStock": true,
    "brand": "Shark"
   },
   {
