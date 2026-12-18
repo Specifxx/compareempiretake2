@@ -6,10 +6,11 @@ import { SITE } from "@/lib/site";
  * answer engines stay allowed. RiftCompare's list (owner, 2026-11-02: Vercel spend capped), plus the SEO tools this
  * site already blocked.
  */
+// Meta's AI crawler (meta-externalagent) is no longer blocked (owner's card, 2026-12-18, AEO review); the Vercel firewall still
+// denies it /api/ and image optimisation.
 const BLOCKED = [
   "AhrefsBot", "SemrushBot", "CCBot",
-  "Bytespider", "meta-externalagent", "Meta-ExternalAgent",
-  "MJ12bot", "DotBot", "PetalBot", "DataForSeoBot", "BLEXBot", "Barkrowler", "barkrowler", "serpstatbot", "SeekportBot", "ImagesiftBot", "Timpibot",
+  "Bytespider", "MJ12bot", "DotBot", "PetalBot", "DataForSeoBot", "BLEXBot", "Barkrowler", "barkrowler", "serpstatbot", "SeekportBot", "ImagesiftBot", "Timpibot",
 ];
 
 /**
