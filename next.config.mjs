@@ -164,4 +164,11 @@ const nextConfig = {
     ];
   },
 };
-export default nextConfig;
+// Traffic gate (owner, 19 Dec 2026): ads and pop-ups by consistent daily visitors, read once at build (traffic-gate.cjs).
+import trafficGate from "./traffic-gate.cjs";
+export default async function config() {
+  const env = await trafficGate.trafficGateEnv("ce");
+  return { ...nextConfig, env: { ...(nextConfig.env || {}), ...env } };
+}
+// Tests and scripts that read the config's fields directly (redirects, headers) still find them.
+Object.assign(config, nextConfig);
