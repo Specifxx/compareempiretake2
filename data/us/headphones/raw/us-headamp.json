@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-18T23:09:20.282Z",
+ "scrapedAt": "2026-12-19T22:28:01.917Z",
  "offers": [
   {
    "retailer": "us-headamp",
@@ -1740,7 +1740,7 @@
    "url": "https://www.headamp.com/products/dan-clark-e3?variant=44337401790681",
    "price": 2349.99,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/dan-clark-e3-angle.jpg?v=1701202276",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dan Clark Audio",
    "mpn": "E300 002"
   },
@@ -1751,7 +1751,7 @@
    "url": "https://www.headamp.com/products/dan-clark-e3?variant=44337401692377",
    "price": 2299.99,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/dan-clark-e3-angle.jpg?v=1701202276",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dan Clark Audio",
    "mpn": "E300 005"
   },
@@ -2744,7 +2744,7 @@
   },
   {
    "retailer": "us-headamp",
-   "sku": "IBASSO-EPITOME",
+   "sku": "IBS-EPITOME",
    "title": "iBasso Epitome Flagship Audiophile In-Ear Monitor New",
    "url": "https://www.headamp.com/products/ibasso-epitome?variant=47658737664217",
    "price": 3499,
@@ -2754,7 +2754,7 @@
   },
   {
    "retailer": "us-headamp",
-   "sku": "IBASSO-EXEMPLAR",
+   "sku": "IBS-EXEMPLAR",
    "title": "iBasso Exemplar Hybrid IEMs",
    "url": "https://www.headamp.com/products/ibasso-exemplar",
    "price": 759,
@@ -2764,14 +2764,48 @@
   },
   {
    "retailer": "us-headamp",
-   "sku": "IBASSO-SR3",
+   "sku": "47361716420825",
+   "title": "iBasso IT00 In-Ear Headphones Blue",
+   "url": "https://www.headamp.com/products/ibasso-it00?variant=47361716420825",
+   "price": 39,
+   "wasPrice": 69,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/ibasso-it00-green.jpg?v=1689184353",
+   "inStock": true,
+   "brand": "iBasso"
+  },
+  {
+   "retailer": "us-headamp",
+   "sku": "IBASSO-IT00-GREEN",
+   "title": "iBasso IT00 In-Ear Headphones Green",
+   "url": "https://www.headamp.com/products/ibasso-it00?variant=43984505602265",
+   "price": 39,
+   "wasPrice": 69,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/ibasso-it00-green.jpg?v=1689184353",
+   "inStock": false,
+   "brand": "iBasso",
+   "mpn": "IBASSO-IT00-GREEN"
+  },
+  {
+   "retailer": "us-headamp",
+   "sku": "IBASSO-IT00-VIOLET",
+   "title": "iBasso IT00 In-Ear Headphones Violet",
+   "url": "https://www.headamp.com/products/ibasso-it00?variant=43984505635033",
+   "price": 39,
+   "wasPrice": 69,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/ibasso-it00-violet.jpg?v=1689184354",
+   "inStock": false,
+   "brand": "iBasso",
+   "mpn": "IBASSO-IT00-VIOLET"
+  },
+  {
+   "retailer": "us-headamp",
+   "sku": "SR3",
    "title": "iBasso SR3 Open-Back Dynamic Headphones New",
    "url": "https://www.headamp.com/products/ibasso-sr3?variant=48587736842457",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/ibasso-sr3-main.jpg?v=1737754139",
    "inStock": false,
-   "brand": "iBasso",
-   "mpn": "IBASSO-SR3"
+   "brand": "iBasso"
   },
   {
    "retailer": "us-headamp",
@@ -3048,8 +3082,7 @@
    "sku": "NOBLE-PRESTIGE-ENCORE-BLACK",
    "title": "Noble Audio FoKus Prestige Encore True Wireless Earbuds Black New",
    "url": "https://www.headamp.com/products/noble-prestige-encore?variant=48494981480665",
-   "price": 559,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/noble-prestige-encore-black-main.jpg?v=1775595105",
    "inStock": false,
    "brand": "Noble Audio"
@@ -3059,8 +3092,7 @@
    "sku": "NOBLE-PRESTIGE-ENCORE-BLUE",
    "title": "Noble Audio FoKus Prestige Encore True Wireless Earbuds Blue New",
    "url": "https://www.headamp.com/products/noble-prestige-encore?variant=48494981513433",
-   "price": 559,
-   "wasPrice": 699,
+   "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/noble-fokus-presitge-encore-main.jpg?v=1775595105",
    "inStock": false,
    "brand": "Noble Audio"
@@ -3404,7 +3436,7 @@
    "url": "https://www.headamp.com/products/sennheiser-hd569",
    "price": 179.95,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd569-main.jpg?v=1709053305",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser",
    "mpn": "SENN-HD569"
   },
