@@ -94,20 +94,61 @@ async function main() {
   console.log(`picked ${account} ${story.format}${story.site ? ' ' + story.site.id : ''} ${look.key}`);
 }
 
-// The caption: the hook, the real numbers, one clear next step, the date the prices were read.
+// The caption (owner, 2026-12-19: "a bit spammy"). Short and human: the hook, the real numbers, ONE useful tip, and a
+// soft pointer to the bio link on about half the days. No daily boilerplate block, no daily follow or comment ask, no
+// season kicker on every post, at most three hashtags, and the Cardboard Hero code once a week (Saturday). Every
+// variant is picked from the day's seed, so a rerun of the same day writes the same caption.
+const TIPS = {
+  deals: [
+    'Tip: add shipping before you decide. A cheaper listing can lose to a store that ships free over a small threshold.',
+    'Tip: compare the total with shipping, not just the sticker price.',
+    'Tip: a deal at a store you have never used is worth a look at its shipping page before you pay.',
+  ],
+  insight: [
+    'Tip: a price that has drifted down for weeks is a better sign than one big drop in a single day.',
+    'Tip: if today is near the 30-day low there is less to gain by waiting; if it is well above it, patience can pay.',
+    'Tip: sealed prices tend to move with reprints and new sets, so check what is releasing next before you buy.',
+  ],
+  gifts: [
+    'Tip: check it says sealed and the right language and edition before buying a gift.',
+    'Tip: for a gift, in-stock now beats cheapest if it has to arrive by a date.',
+  ],
+  stores: [
+    'Tip: the cheapest store is not always the one to pick. Look at shipping and whether the stock is really there.',
+    'Tip: when two stores are a dollar apart, take the one you trust.',
+  ],
+};
+const POINTERS = [
+  "Today's prices for every store are at the link in our bio.",
+  'The full list is at the link in our bio.',
+  'Want the full store list? It is at the link in our bio.',
+];
+const ASKS = [
+  'Which product should we look at next?',
+  'Pulled anything good lately? Tell us.',
+  'What are you waiting for the price to drop on?',
+];
+
 export function caption(spec, A) {
   const st = spec.story, s = spec.season;
-  const hook = `${s.kicker ? s.kicker + ': ' : ''}${st.hook || `${st.big}. ${st.head}`}`.replace(/\.\.$/, '.');
-  const cta = spec.account === 'rift'
-    ? `👉 Tap the link in our bio (${A.bio}) for today's cheapest store on every box, in every game. Free, no sign-up.${st.site?.host ? `\n📍 Every ${st.site.topic} price, every day: ${st.site.host}` : ''}\n➕ Follow @tcgprices.app for a new price check every day.`
-    : `👉 Every store compared on ${spec.host}: tap the link in our bio.`;
-  // Cardboard Hero (CA) code, issued 2026-11-24, 5% off, sale items excluded; the owner wants it seen (2026-12-01).
-  // Stops on its own on 2026-12-24, the re-check date, so a lapsed code is never promoted.
-  const codeLine = spec.account === 'rift' && Date.now() < Date.UTC(2026, 11, 24)
-    ? '\n🍁 #ad Canada: 5% off at Cardboard Hero with code COMPEMP5 (sale items excluded; we earn a commission).' : '';
-  const ask = spec.account === 'rift' ? '💬 Which game or box should we price next? Comment it.' : '💬 What should we compare next? Comment it.';
-  const tags = spec.account === 'rift' ? `${st.tags || ''} ${tcg.BRAND.tags}`.trim().split(' ').filter((t, i, a) => a.indexOf(t) === i).join(' ') : `${st.tags || ''} ${empire.BRAND.tags}`.trim();
-  return `${hook}\n${st.sub.replace(/\.$/, "")}:\n\n${st.captionLines.join('\n')}\n\n${cta}${codeLine}\n${ask}\n\nChecked ${spec.dateLabel} (${st.basis}), before shipping; prices move fast.\n\n${tags}`;
+  const r = rng(`${spec.account}:${spec.day}:caption`);
+  const kicker = st.format === 'gifts' && s.kicker ? `${s.kicker}: ` : '';
+  const hook = `${kicker}${st.hook || `${st.big}. ${st.head}`}`.replace(/\.\.$/, '.');
+  const pool = TIPS[st.format] || TIPS.deals;
+  const tip = pool[Math.floor(r() * pool.length)];
+  const pointer = r() < 0.5
+    ? (spec.account === 'rift' ? POINTERS[Math.floor(r() * POINTERS.length)] : `Every store compared on ${spec.host}: link in our bio.`)
+    : '';
+  const ask = r() < 0.2 ? ASKS[Math.floor(r() * ASKS.length)] : '';
+  // Cardboard Hero (CA) code, issued 2026-11-24, 5% off, sale items excluded; the owner wants it seen (2026-12-01), but
+  // not on every post: Saturdays only. Stops on its own on 2026-12-24, the re-check date, so a lapsed code is never promoted.
+  const saturday = new Date(spec.day + 'T00:00:00Z').getUTCDay() === 6;
+  const codeLine = spec.account === 'rift' && saturday && Date.now() < Date.UTC(2026, 11, 24)
+    ? '\n#ad Shopping from Canada? Cardboard Hero takes 5% off with code COMPEMP5 (sale items excluded; we earn a commission).' : '';
+  const brandTags = spec.account === 'rift' ? '#tcg #tcgdeals #tcgprices' : empire.BRAND.tags;
+  const tags = [...new Set(`${st.tags || ''} ${brandTags}`.trim().split(/\s+/).filter(Boolean))].slice(0, 3).join(' ');
+  const body = [`${hook}\n${st.sub.replace(/\.$/, '')}:`, st.captionLines.join('\n'), tip, [pointer, ask].filter(Boolean).join(' ')].filter(Boolean).join('\n\n');
+  return `${body}${codeLine}\n\nPrices read ${spec.dateLabel} (${st.basis}), before shipping.\n\n${tags}`;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) await main();

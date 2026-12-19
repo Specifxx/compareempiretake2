@@ -2993,3 +2993,14 @@ No placement here sent an impression, so no click rate per placement could be wo
 repo of the programme) watches every element with `data-ad` or `data-place` and sends ONE `ad_seen` {k: placement, w: 5} per page
 view when it is half in view, from 1 page view in 5 (Vercel bills per event; a reader multiplies by w). `AdSeenTracker` in the
 layout starts it on each page view. Hidden placements never count. Rift Compare's placement table reads it beside buy_click.
+## 2026-12-19: Instagram less spammy (@tcgprices.app)
+
+Owner, 19 Dec: "the automated Instagram posts are a bit spammy". The account was getting a reel every day from `daily-reel.yml` (and
+the same again on @compareempire), the AI ad reel on top, and every caption carried the same seven-line block (bio-link pitch, "Free,
+no sign-up", site plug, follow ask, the Cardboard Hero #ad line, "Which game or box should we price next?", a "Checked ..." footer)
+plus eight to ten hashtags and the season kicker on every post. Now: reels on Mon, Wed, Fri and Sun only; the AI ad reel only on
+Tue, Thu and Sat, so never two in a day; `caption()` in `social/reels/pick.mjs` writes the hook, the real numbers, ONE tip, a
+bio-link pointer on about half the days, a question on about one day in five, the Cardboard Hero code on Saturdays only (it still
+ends 24 Dec), a one-line price date, and at most three hashtags; the kicker stays on gift reels only. Every variant comes from the
+day's seed, so a rerun writes the same caption. `tests/daily-reel.test.ts` pins it. The goal (1,000 followers by 31 Mar 2027) is
+unchanged: fewer, more useful posts, no spend, no cold DMs.
