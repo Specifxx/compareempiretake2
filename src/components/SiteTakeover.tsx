@@ -1,4 +1,5 @@
 "use client";
+import { POPUPS_ON } from "@/lib/traffic-gate";
 // Compare Empire's takeover pop-up (owner, 2026-12-16: "apply the optimal recommendation to all our other sites too", "All sites
 // should have popups", "compareempire only has ebay"). The rules are lib/takeover-kit.ts, shared with the other sites. eBay only,
 // never Amazon in a pop-up.
@@ -11,7 +12,7 @@ import { trackPremium } from "@/lib/premium-member";
 import type { Rails } from "@/lib/side-rails";
 
 // Off since 19 Dec 2026 (owner: "Tone it down"; the pop-up retention read found weak tile clicks here). Kit k3.
-export const SITE_TAKEOVER_ON = false;
+export const SITE_TAKEOVER_ON = (false) && POPUPS_ON; // traffic gate (owner, 19 Dec 2026)
 /** No core-update quiet switch on this site (owner, 2026-12-16: "the core update is not important"). */
 const QUIET = false;
 

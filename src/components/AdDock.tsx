@@ -1,4 +1,5 @@
 "use client";
+import { ADS_ON } from "@/lib/traffic-gate";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { dockArm } from "@/lib/dock-arm";
@@ -51,7 +52,7 @@ function dismissedThisVisit(): boolean {
  * sites it drew ~0.15% of buy clickers in 28 days (Vercel by placement) while covering the foot of every phone screen.
  * Off means nothing renders and nothing is fetched. `true` brings it back exactly as it was.
  */
-export const PHONE_DOCK_ON = false;
+export const PHONE_DOCK_ON = (false) && ADS_ON; // traffic gate (owner, 19 Dec 2026)
 
 /** Renders its children only on a screen narrower than `minWidth`, once the visitor has scrolled a third of a screen. */
 export function DockGate({ minWidth, children }: { minWidth: number; children: ReactNode }) {
