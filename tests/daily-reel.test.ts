@@ -123,3 +123,24 @@ test("TCG Prices' store spread: every big card game in turn, US stores only, 6+ 
   assert.equal(s.imgUrl, "https://x/10_in_1000x1000.jpg");
   assert.equal(tcg.storesFrom({ catalog, stores, prices: { 1: { 10: { o } } } }, "mtg", "2026-11-29"), null);
 });
+
+// Owner, 2026-12-19: "the automated Instagram posts are a bit spammy". Captions stay short and human.
+test("captions: at most three hashtags, no daily boilerplate, no kicker outside gift reels", async () => {
+  const { caption, ACCOUNTS } = await import("../social/reels/pick.mjs");
+  const mk = (day: string, format: string, account = "rift") => ({
+    account, day, dateLabel: day, host: "tcgprices.app", season: { kicker: "Christmas gift ideas" },
+    story: { format, hook: "48% off. Same box.", sub: "3 real deals today.", captionLines: ["1. Box: $10 at Store"], basis: "US store prices", tags: "#a #b #c #d #e" },
+  });
+  const seen = new Set<string>();
+  for (let d = 1; d <= 28; d++) {
+    const day = `2026-12-${String(d).padStart(2, "0")}`;
+    const c: string = caption(mk(day, "deals") as any, ACCOUNTS.rift);
+    seen.add(c);
+    assert.ok((c.match(/#\w+/g) || []).filter((t) => t !== "#ad").length <= 3, `hashtags on ${day}`);
+    assert.ok(!/Free, no sign-up|Follow @tcgprices\.app|Which game or box should we price next/.test(c), `boilerplate on ${day}`);
+    assert.ok(!c.startsWith("Christmas gift ideas"), "kicker only on gift reels");
+    assert.ok(!c.includes("COMPEMP5") || new Date(day + "T00:00:00Z").getUTCDay() === 6, "Cardboard Hero code only on Saturdays");
+  }
+  assert.ok(seen.size > 10, "captions vary day to day");
+  assert.ok(caption(mk("2026-12-19", "gifts", "empire") as any, ACCOUNTS.empire).startsWith("Christmas gift ideas: "), "gift reels keep their kicker");
+});
