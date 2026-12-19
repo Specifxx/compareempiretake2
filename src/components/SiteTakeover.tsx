@@ -10,7 +10,8 @@ import { TakeoverKit, type KitConfig, type KitTile } from "./TakeoverKit";
 import { trackPremium } from "@/lib/premium-member";
 import type { Rails } from "@/lib/side-rails";
 
-export const SITE_TAKEOVER_ON = true;
+// Off since 19 Dec 2026 (owner: "Tone it down"; the pop-up retention read found weak tile clicks here). Kit k3.
+export const SITE_TAKEOVER_ON = false;
 /** No core-update quiet switch on this site (owner, 2026-12-16: "the core update is not important"). */
 const QUIET = false;
 
