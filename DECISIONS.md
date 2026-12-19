@@ -3004,3 +3004,11 @@ bio-link pointer on about half the days, a question on about one day in five, th
 ends 24 Dec), a one-line price date, and at most three hashtags; the kicker stays on gift reels only. Every variant comes from the
 day's seed, so a rerun writes the same caption. `tests/daily-reel.test.ts` pins it. The goal (1,000 followers by 31 Mar 2027) is
 unchanged: fewer, more useful posts, no spend, no cold DMs.
+
+## 2026-12-19: calmer pop-ups (owner)
+
+A visitor wrote that a site of ours was "really annoying … mandatory pop up ads, with countdown timers … avoid it". The owner: "make
+the pop-ups less mandatory … like 3 seconds". The takeover pop-up now locks its close button for 3 s (was 5), shows at most every
+second page, never comes back on a page after it was closed (the 45-60 s same-page repeat is gone), and shows at most 6 times a visit
+(was 8-12). Holdouts, Premium exclusion and the window are unchanged. Events carry a new settings version so the old and new periods
+read apart.
