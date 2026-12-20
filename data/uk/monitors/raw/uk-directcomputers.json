@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-19T22:41:57.054Z",
+ "scrapedAt": "2026-12-20T22:55:18.280Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
@@ -24,6 +24,18 @@
    "inStock": true,
    "brand": "ACER",
    "mpn": "UM.HK2EE.018"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "UM.HV2EE.202",
+   "title": "Acer NITRO VG2 Nitro VG272UW2 - 27\" Quad HD (2560x1440), 240Hz, 0.5ms, ZeroFrame, HDR400, AMD FreeSync Premium Gaming Monitor",
+   "url": "https://directcomputers.co.uk/products/nitro-vg272uw2bmiipx-27in-240hz-qhd",
+   "price": 209.99,
+   "wasPrice": 213.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/08ab06ee177c96ffca6f800c432d67f0.jpg?v=1778644453",
+   "inStock": true,
+   "brand": "ACER",
+   "mpn": "UM.HV2EE.202"
   },
   {
    "retailer": "uk-directcomputers",
@@ -70,18 +82,6 @@
    "inStock": true,
    "brand": "DELL",
    "mpn": "GAME-AW2524HF"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "GAME-AW2525HM",
-   "title": "Alienware AW2525HM computer monitor 62.2 cm (24.5\") 1920 x 1080 pixels Full HD LCD Black",
-   "url": "https://directcomputers.co.uk/products/aw2525hm-alienware-25-320hz",
-   "price": 213.99,
-   "wasPrice": 233.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/53cee710b1ff343a7be815643acc20e4_0e4481f5-42f6-45fb-802e-6097836df478.jpg?v=1796609210",
-   "inStock": true,
-   "brand": "DELL EMC",
-   "mpn": "GAME-AW2525HM"
   },
   {
    "retailer": "uk-directcomputers",
@@ -525,7 +525,8 @@
    "sku": "90LM0B50-B01371",
    "title": "ASUS ROG Strix OLED XG32UCDS computer monitor 80 cm (31.5\") 3840 x 2160 pixels 4K Ultra HD QD-OLED Black",
    "url": "https://directcomputers.co.uk/products/asus-31-5-oled-mon-rog-strix-xg32ucds",
-   "price": 720.99,
+   "price": 704.99,
+   "wasPrice": 720.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/639d6ba72011639aad5a220e68c8d7346842c36e376fa42f4e4f25d92fd69077_8b4360f5-8854-4fef-ac36-10b7ecbfbaec.jpg?v=1783645849",
    "inStock": true,
    "brand": "ASUS",
@@ -565,17 +566,6 @@
    "inStock": true,
    "brand": "ASUS",
    "mpn": "90LM0BE0-B01171"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "90LM0D12-B01171",
-   "title": "ASUS ROG Strix XG27ACS-W Gen2 (XG27ACSR-W) computer monitor 68.6 cm (27\") 2560 x 1440 pixels Quad HD LCD White",
-   "url": "https://directcomputers.co.uk/products/rog-strix-xg27acsr-w-monitor-27inch",
-   "price": 254.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/86e021a6dadf18e299dc65d7076753f2.jpg?v=1784425710",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM0D12-B01171"
   },
   {
    "retailer": "uk-directcomputers",
@@ -637,17 +627,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "90LM0CY1-B01971",
-   "title": "ASUS ROG Swift OLED PG27UCWM computer monitor 67.3 cm (26.5\") 3840 x 2160 pixels 4K Ultra HD Black",
-   "url": "https://directcomputers.co.uk/products/asus-26-5-oled-mon-rog-swift-pg27ucwm",
-   "price": 1113.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/168c7279ef5df8ae9311b3af677d883afb277dc8d5c0e7297d53d2ba34eee255.jpg?v=1786672477",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM0CY1-B01971"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "90LM0DN0-B01971",
    "title": "ASUS ROG Swift OLED PG32UCWM computer monitor 80 cm (31.5\") 3840 x 2160 pixels 4K Ultra HD Black",
    "url": "https://directcomputers.co.uk/products/asus-rog-swift-oled-pg32ucwm-gaming",
@@ -656,18 +635,6 @@
    "inStock": true,
    "brand": "ASUS",
    "mpn": "90LM0DN0-B01971"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "90LM0CU0-B01971",
-   "title": "ASUS ROG Swift OLED PG34WCDN computer monitor 86.4 cm (34\") 3440 x 1440 pixels Wide Quad HD QD-OLED Black",
-   "url": "https://directcomputers.co.uk/products/asus-34-oled-mon-cur-rog-swift-pg34wcdn",
-   "price": 1224.99,
-   "wasPrice": 1281.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/865b4cbbbe0eb2db9d4b3de04d186ed75205941704b2b693e76f132f1b8fd487.jpg?v=1783646278",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM0CU0-B01971"
   },
   {
    "retailer": "uk-directcomputers",
@@ -694,6 +661,17 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "90LM0BJ0-B01171",
+   "title": "ASUS TUF Gaming VG279QE5A computer monitor 68.6 cm (27\") 1920 x 1080 pixels Full HD LCD Black",
+   "url": "https://directcomputers.co.uk/products/asus-27-ips-monitor-spk-vg279qe5a",
+   "price": 146.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/44198f129359298af7911e6d35bac6a6d8f27fe8fc56ed39ab6bd8c4b51da348.jpg?v=1783645667",
+   "inStock": true,
+   "brand": "ASUS",
+   "mpn": "90LM0BJ0-B01171"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "90LM0D81-B01171",
    "title": "ASUS TUF Gaming VG279QM5F computer monitor 68.6 cm (27\") 1920 x 1080 pixels Full HD LCD Black",
    "url": "https://directcomputers.co.uk/products/tuf-vg279qm5f-monitor-27inch",
@@ -703,18 +681,6 @@
    "inStock": true,
    "brand": "ASUS",
    "mpn": "90LM0D81-B01171"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "90LM0C20-B01171",
-   "title": "ASUS TUF Gaming VG279QML5A computer monitor 68.6 cm (27\") 1920 x 1080 pixels Full HD LCD Black",
-   "url": "https://directcomputers.co.uk/products/asus-27-tuf-gaming-series-5-monitor-vg279qml5a-1920-x-1080-fast-ips-0-3ms-elmb-240hz-gaming-ai-99-srgb-vesa",
-   "price": 200.99,
-   "wasPrice": 204.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/b02303852a50f90a108d38b4c5d2f5ee76ff3b97f0f2a2c172ffbe8edfaf1f4e.jpg?v=1796348488",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM0C20-B01171"
   },
   {
    "retailer": "uk-directcomputers",
@@ -751,38 +717,14 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "90LM02W0-B01171",
-   "title": "ASUS VA249HG computer monitor 60.5 cm (23.8\") 1920 x 1080 pixels Full HD LCD Black",
-   "url": "https://directcomputers.co.uk/products/asus-va249hg-eyecare-24-monitor",
-   "price": 92.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/93e18b907085ab28b30e90dbcba6744faa1aba2c979b50b4adb13538075b84f4.jpg?v=1783733061",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM02W0-B01171"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "90LM04J1-B02371",
    "title": "ASUS VA279HG computer monitor 68.6 cm (27\") 1920 x 1080 pixels Full HD LCD Black",
    "url": "https://directcomputers.co.uk/products/asus-27-ips-monitor-va279hg",
-   "price": 113.99,
-   "wasPrice": 116.99,
+   "price": 116.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/2b691fd5a1d3efc2a19f23aa884a2c27c64f05fcb7a16abb9b6c16341f43926e.jpg?v=1783732719",
    "inStock": true,
    "brand": "ASUS",
    "mpn": "90LM04J1-B02371"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "90LM0BH0-B01171",
-   "title": "ASUS VG249QE5A computer monitor 60.5 cm (23.8\") 1920 x 1080 pixels Full HD LCD Black",
-   "url": "https://directcomputers.co.uk/products/asus-23-8-ips-monitor-spk-vg249qe5a",
-   "price": 113.99,
-   "wasPrice": 116.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/8359e4b8a97a2d8b12b068eb8ab165f9b22a22bee31dafe658fb9fde4f80c2b7.jpg?v=1783732741",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90LM0BH0-B01171"
   },
   {
    "retailer": "uk-directcomputers",
@@ -812,8 +754,8 @@
    "sku": "90LM07D3-B01170",
    "title": "ASUS ZenScreen MB166C computer monitor 39.6 cm (15.6\") 1920 x 1080 pixels Full HD LED Black",
    "url": "https://directcomputers.co.uk/products/asus-15-6-ips-usb-monitor-mb166c",
-   "price": 138.99,
-   "wasPrice": 147.99,
+   "price": 135.99,
+   "wasPrice": 138.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9cab5e13781323bd66d15e3c06c4823a.jpg?v=1775354926",
    "inStock": true,
    "brand": "ASUS",
@@ -836,7 +778,8 @@
    "sku": "90LM0AZ3-B01171",
    "title": "ASUS ZenScreen MB169CK computer monitor 39.6 cm (15.6\") 1920 x 1080 pixels Full HD LCD Black",
    "url": "https://directcomputers.co.uk/products/asus-15-6-ips-monitor-mb169ck",
-   "price": 111.99,
+   "price": 109.99,
+   "wasPrice": 111.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ee7168b3af5283158ffd716c95825f77bc36f7e558efd52bfe4976e35a2f46d4.jpg?v=1783733002",
    "inStock": true,
    "brand": "ASUS",
@@ -1253,6 +1196,18 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "DHI-LM24-A200Q",
+   "title": "Dahua Technology 24'' FHD Monitor",
+   "url": "https://directcomputers.co.uk/products/dahua-23-8-fhd-monitor-dhi-lm24-a200q-1920-x-1080-5ms-vga-hdmi-100hz-vesa",
+   "price": 69.99,
+   "wasPrice": 71.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9571779c454dbd03138419688714bbd9.jpg?v=1782332804",
+   "inStock": true,
+   "brand": "DAHUA",
+   "mpn": "DHI-LM24-A200Q"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "DHI-LM27-A200D",
    "title": "Dahua Technology 27\" FHD VA Monitor",
    "url": "https://directcomputers.co.uk/products/dahua-27-fhd-ips-monitor-lm27-a200d-1920-x-1080-1ms-vga-hdmi-100hz-speakers-vesa",
@@ -1262,6 +1217,17 @@
    "inStock": true,
    "brand": "DAHUA",
    "mpn": "DHI-LM27-A200D"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "DELL-P2425HWOOB",
+   "title": "DELL 24IN MONITOR - P2425H",
+   "url": "https://directcomputers.co.uk/products/dell-24in-monitor-p2425h-1",
+   "price": 130.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/Coming-Soon_e61c9fab-8f63-4671-bbde-507bb34f16cc.jpg?v=1797780862",
+   "inStock": true,
+   "brand": "DELL EMC",
+   "mpn": "DELL-P2425HWOOB"
   },
   {
    "retailer": "uk-directcomputers",
@@ -1334,18 +1300,6 @@
    "inStock": true,
    "brand": "DELL",
    "mpn": "DELL-E2426H"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "DELL-E2426HS",
-   "title": "DELL Pro E2426HS computer monitor 60.5 cm (23.8\") 1920 x 1080 pixels Full HD LCD Black",
-   "url": "https://directcomputers.co.uk/products/dell-pro-24-adjustable-stnd-e2426hs",
-   "price": 113.99,
-   "wasPrice": 131.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/1032ec0890759bddd0ba80e5226524ac7eec15933f6b11dd11e21ab658a18c53.jpg?v=1790473859",
-   "inStock": true,
-   "brand": "DELL",
-   "mpn": "DELL-E2426HS"
   },
   {
    "retailer": "uk-directcomputers",
@@ -1459,7 +1413,7 @@
    "sku": "DELL-U4323QE",
    "title": "DELL UltraSharp U4323QE computer monitor 109.2 cm (43\") 3840 x 2160 pixels 4K Ultra HD LCD Silver",
    "url": "https://directcomputers.co.uk/products/dell-ultrasharp-43-4k-usb-c-hub-1",
-   "price": 923.99,
+   "price": 941.99,
    "wasPrice": 956.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/7f9f3f08bfcdd26e06dca7d40ff31890d37c77022e20ee9ff0f54831023f4b4b_2ac51f45-c3e9-4846-9432-c470b1564b09.jpg?v=1796608911",
    "inStock": true,
@@ -1571,6 +1525,30 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "9U5B0UT#ABU",
+   "title": "HP Series 3 Pro 21.5 inch FHD Monitor - 322pf",
+   "url": "https://directcomputers.co.uk/products/hp-s3-pro-322pf-fhd-monitor",
+   "price": 96.99,
+   "wasPrice": 112.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/bc22b168e49701bc1ec88ea831ead239.jpg?v=1776819052",
+   "inStock": true,
+   "brand": "HEWLETT PACKARD INCORPORATED",
+   "mpn": "9U5B0UT#ABU"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "B0BN7UT#ABU",
+   "title": "HP Series 3 Pro 21.5 inch FHD Monitor 322ph",
+   "url": "https://directcomputers.co.uk/products/hp-s3-pro-322ph-fhd-mntr-uk",
+   "price": 105.99,
+   "wasPrice": 122.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/7b7810060d35f86ab681062c34e513f9.jpg?v=1776818958",
+   "inStock": true,
+   "brand": "HEWLETT PACKARD INCORPORATED",
+   "mpn": "B0BN7UT#ABU"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "9U5J5UT#ABU",
    "title": "HP Series 3 Pro 23.8 inch FHD Monitor - 324pf",
    "url": "https://directcomputers.co.uk/products/hp-series-3-pro-23-8in-fhd",
@@ -1594,8 +1572,7 @@
    "sku": "9D9L6UT#ABU",
    "title": "HP Series 5 Pro 23.8 inch FHD Monitor - 524pf",
    "url": "https://directcomputers.co.uk/products/hp-s5-pro-524pf-fhd-monitor",
-   "price": 147.99,
-   "wasPrice": 148.99,
+   "price": 148.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/18d74539c89dcb306818934f73359040.jpg?v=1776818624",
    "inStock": true,
    "brand": "HEWLETT PACKARD INCORPORATED",
@@ -1625,15 +1602,15 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "9D9S0UT#ABU",
-   "title": "HP Series 5 Pro 27 inch QHD Monitor - 527pq",
-   "url": "https://directcomputers.co.uk/products/hp-s5-pro-527pq-qhd-monitor",
-   "price": 209.99,
-   "wasPrice": 315.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/e2debbe997d0513c3cf7d54a566fe3ec.jpg?v=1776818625",
+   "sku": "9E0Y9UT#ABU",
+   "title": "HP Series 5 Pro 27 inch QHD USB-C Conferencing Monitor - 527pm",
+   "url": "https://directcomputers.co.uk/products/hp-s5-pro-527pm-qhd-usb-c-conf-mntr",
+   "price": 367.99,
+   "wasPrice": 521.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/91b8f8311be44567aff7616a60872530.jpg?v=1776818894",
    "inStock": true,
    "brand": "HEWLETT PACKARD INCORPORATED",
-   "mpn": "9D9S0UT#ABU"
+   "mpn": "9E0Y9UT#ABU"
   },
   {
    "retailer": "uk-directcomputers",
@@ -2014,6 +1991,17 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "626487",
+   "title": "Kensington 2-way Removable Privacy Screen Filter for 24\" Monitors 16:9",
+   "url": "https://directcomputers.co.uk/products/privacy-plg-60-9cm-24in-wide-16-9",
+   "price": 83.99,
+   "wasPrice": 84.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/8a538e82136ee4192ed31103cec13458_dbaf850b-4505-4d3f-af9d-4a0bd42b9ea4.jpg?v=1776222046",
+   "inStock": true,
+   "brand": "KENSINGTON"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "626491",
    "title": "Kensington 2-way Removable Privacy Screen Filter for 27\" Monitors 16:9",
    "url": "https://directcomputers.co.uk/products/privacy-plg-27in-wide-16-9",
@@ -2069,6 +2057,18 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "K52503WW",
+   "title": "Kensington MagPro Magnetic Privacy Screen Filter for Monitors 34” (21:9)",
+   "url": "https://directcomputers.co.uk/products/magpro-privacy-34-monitors-21-9",
+   "price": 232.99,
+   "wasPrice": 235.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/de2f976bad189d884af16410da685add020f72241e6aa5c8c34075302ecb1a1c_b185c134-9fc2-438f-93d7-02a0d516ad3b.jpg?v=1789003275",
+   "inStock": true,
+   "brand": "KENSINGTON",
+   "mpn": "K52503WW"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "VG2409U-2",
    "title": "LED MONITOR VG2409U-2 24IN 16:9",
    "url": "https://directcomputers.co.uk/products/led-monitor-vg2409u-2-24in-16-10",
@@ -2089,18 +2089,6 @@
    "inStock": true,
    "brand": "LENOVO",
    "mpn": "68C4GAC4UK"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "12N8GAT1UK",
-   "title": "Lenovo ThinkCentre Tiny-In-One 22 computer monitor 54.6 cm (21.5\") 1920 x 1080 pixels Full HD LED Black",
-   "url": "https://directcomputers.co.uk/products/tio22-g5-non-touch-21-5in-dp-hdmi-s",
-   "price": 265.99,
-   "wasPrice": 307.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/12c08d2a0ba8fe090b3e57ec52730aeb_023b30b3-49dd-4036-ab5d-de00b4d48512.jpg?v=1796694643",
-   "inStock": true,
-   "brand": "LENOVO",
-   "mpn": "12N8GAT1UK"
   },
   {
    "retailer": "uk-directcomputers",
@@ -2354,6 +2342,17 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "40U990A-W.AEK",
+   "title": "LG 40U990A-W computer monitor 100.8 cm (39.7\") 5120 x 2160 pixels WUHD LCD Black",
+   "url": "https://directcomputers.co.uk/products/40in-ips-5k-2k-curved-5120x2160",
+   "price": 1519.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/f3cba1ac2f136e75a1b085dbc052f76e.jpg?v=1776819280",
+   "inStock": true,
+   "brand": "LG ELECTRONICS",
+   "mpn": "40U990A-W.AEK"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "45GX900A-B.AEK",
    "title": "LG 45GX900A-B computer monitor 113 cm (44.5\") 3440 x 1440 pixels Wide Quad HD OLED Black",
    "url": "https://directcomputers.co.uk/products/45in-oled-uwqhd-gaming-usb-c",
@@ -2466,36 +2465,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "9S6-3CF19T-003",
-   "title": "MSI MAG 271QP QD-OLED X28 computer monitor 67.3 cm (26.5\") 2560 x 1440 pixels Wide Quad HD Black",
-   "url": "https://directcomputers.co.uk/products/msi-mag-271qp-qd-oled-x28",
-   "price": 498.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/fd704a9b550ead56d27786cb1736920c_be2d3a4a-edb6-4e07-a093-5b4bc2203449.jpg?v=1791682151",
-   "inStock": true,
-   "mpn": "9S6-3CF19T-003"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "9S6-3CD79A-042",
-   "title": "MSI MAG 272QPW QD-OLED X28 computer monitor 67.3 cm (26.5\") 2560 x 1440 pixels Wide Quad HD White",
-   "url": "https://directcomputers.co.uk/products/msi-mag-272qpw-qd-oled-x28",
-   "price": 498.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/d5f1c9c784419b423026c04190bfc819_04c83135-ef8d-4cbb-8dd2-943686fde51c.jpg?v=1791682183",
-   "inStock": true,
-   "mpn": "9S6-3CD79A-042"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "9S6-3DE11M-003",
-   "title": "MSI MAG 325QF E18V computer monitor 80 cm (31.5\") 2560 x 1440 pixels Wide Quad HD LED Black",
-   "url": "https://directcomputers.co.uk/products/msi-mag-325qf-e18v",
-   "price": 246.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/00389f6ec27bbcfac277392a77267dab_31c961a5-c6b9-495e-b774-c0717866993f.jpg?v=1777169203",
-   "inStock": true,
-   "mpn": "9S6-3DE11M-003"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "9S6-3DD04T-003",
    "title": "MSI MAG 341CQP QD-OLED computer monitor 86.4 cm (34\") 3440 x 1440 pixels UltraWide Quad HD Black",
    "url": "https://directcomputers.co.uk/products/msi-mag-341cqp-qd-oled",
@@ -2528,17 +2497,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "9S6-3DE29A-003",
-   "title": "MSI MPG 341CQR QD-OLED X36 computer monitor 86.4 cm (34\") 3440 x 1440 pixels UltraWide Quad HD Black",
-   "url": "https://directcomputers.co.uk/products/msi-mpg-341cqr-qd-oled-x36",
-   "price": 1101.99,
-   "wasPrice": 1210.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/0024966e8e58b78ed47ff9b6b28e778e.jpg?v=1776819317",
-   "inStock": true,
-   "mpn": "9S6-3DE29A-003"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "9S6-3FA84T-003",
    "title": "MSI MPG 491CQP QD-OLED computer monitor 124.5 cm (49\") 5120 x 1440 pixels DQHD Black",
    "url": "https://directcomputers.co.uk/products/msi-mpg-491cqp-qd-oled",
@@ -2547,6 +2505,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a4250c89493da6d17685ca2e1c018902.jpg?v=1770850187",
    "inStock": true,
    "mpn": "9S6-3FA84T-003"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "9S6-3PF54H-010",
+   "title": "MSI PRO MAX 271QPHW E14 computer monitor 68.6 cm (27\") 2560 x 1440 pixels Wide Quad HD LCD White",
+   "url": "https://directcomputers.co.uk/products/msi-pro-max-271qphw-e14",
+   "price": 224.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/6b2e3d1ce450ab4992e6964750f2597a1e40754c4ada6d8619586558791553ef.jpg?v=1795138963",
+   "inStock": true,
+   "mpn": "9S6-3PF54H-010"
   },
   {
    "retailer": "uk-directcomputers",
@@ -2569,6 +2537,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/cd2d754b693f15befa7f458ae481626a.jpg?v=1777169268",
    "inStock": true,
    "mpn": "9S6-3PF39M-004"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "9S6-3PD2CM-051",
+   "title": "MSI Pro MP251 E14L computer monitor 62.2 cm (24.5\") 1920 x 1080 pixels Full HD Black",
+   "url": "https://directcomputers.co.uk/products/msi-pro-mp251-e14l",
+   "price": 115.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/480a727cfb6337b58d47343e98ec31bf.jpg?v=1791682161",
+   "inStock": true,
+   "mpn": "9S6-3PD2CM-051"
   },
   {
    "retailer": "uk-directcomputers",
@@ -2600,17 +2578,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a8d0775955ea2c78edf01434d7384e1b31e0b2f3aa2e2e6a1632824825f9b4c0.jpg?v=1783991250",
    "inStock": true,
    "mpn": "9S6-3PE2CH-023"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "780F9AA#ABU",
-   "title": "OMEN by HP 27 inch FHD 165Hz Gaming Monitor - OMEN 27",
-   "url": "https://directcomputers.co.uk/products/omen-27-fhd-165hz-gamingmonitor",
-   "price": 185.99,
-   "wasPrice": 187.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/15b2b5d875cfee416ebb0b92fb1cef36.jpg?v=1776221416",
-   "inStock": true,
-   "mpn": "780F9AA#ABU"
   },
   {
    "retailer": "uk-directcomputers",
@@ -3389,18 +3356,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "LS27DG702EUXXU",
-   "title": "Samsung 27\" G70D 144Hz Odyssey Smart Gaming Monitor",
-   "url": "https://directcomputers.co.uk/products/samsung-27-g70d-odyssey-game-mon",
-   "price": 465.99,
-   "wasPrice": 477.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a151ad0df3c55807e3bd9fccf2f4c143_56bd4d15-0ee4-4d51-bcdf-a995b80b1935.jpg?v=1780537316",
-   "inStock": true,
-   "brand": "SAMSUNG",
-   "mpn": "LS27DG702EUXXU"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "LS27HG806EFXXU",
    "title": "Samsung 27\" Odyssey G8 G80HF Dual Mode 360Hz Gaming Monitor",
    "url": "https://directcomputers.co.uk/products/samsung-odyssey-27in-5k-360hz-g-moni",
@@ -3421,17 +3376,6 @@
    "inStock": true,
    "brand": "SAMSUNG",
    "mpn": "LS27FG810SUXXU"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "LS27H700EAUXXU",
-   "title": "Samsung 27\" ViewFinity S7 S70H 4K UHD Monitor",
-   "url": "https://directcomputers.co.uk/products/samsung-27in-4kuhd-60hz",
-   "price": 186.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/523cc251e9448afce68ed1da528171ff1533076ae036fdf1cd9d006072f505a1.jpg?v=1794102409",
-   "inStock": true,
-   "brand": "SAMSUNG",
-   "mpn": "LS27H700EAUXXU"
   },
   {
    "retailer": "uk-directcomputers",
@@ -3465,6 +3409,18 @@
    "inStock": true,
    "brand": "SAMSUNG",
    "mpn": "LS32H700EAUXXU"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "LS40FG756EUXXU",
+   "title": "Samsung 40\" Odyssey G7 G75F WUHD 180Hz Curved Gaming Monitor",
+   "url": "https://directcomputers.co.uk/products/samsung-40-g75f-wuhd-180hz",
+   "price": 753.99,
+   "wasPrice": 773.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9a547f4f080508164e5b1e5c740e1bb4.jpg?v=1775716463",
+   "inStock": true,
+   "brand": "SAMSUNG",
+   "mpn": "LS40FG756EUXXU"
   },
   {
    "retailer": "uk-directcomputers",

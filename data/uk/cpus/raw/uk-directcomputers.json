@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-19T22:41:57.056Z",
+ "scrapedAt": "2026-12-20T22:55:18.282Z",
  "offers": [
   {
    "retailer": "uk-directcomputers",
@@ -173,15 +173,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "100-000000931",
-   "title": "AMD Ryzen 5 8500G processor 3.5 GHz 16 MB L3 Tray",
-   "url": "https://directcomputers.co.uk/products/8500g-ryzen-5-tray",
-   "price": 186.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/4cc666432e5cd0aea92afaa7716cc7d9.jpg?v=1781283098",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "100-100001405WOF",
    "title": "AMD Ryzen 5 9600X processor 3.9 GHz 38 MB L2 & L3 Box",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-5-9600x-with-radeon-graphics-6-core-am5-processor-12-threads-3-9ghz-up-to-5-4ghz-turbo-32mb-cache-65w-no-fan",
@@ -215,7 +206,8 @@
    "sku": "100-100000651POF",
    "title": "AMD Ryzen 7 5800X3D processor 3.4 GHz 96 MB L3 Box",
    "url": "https://directcomputers.co.uk/products/amd-ryzen-7-5800x3d-am4-ret-wof",
-   "price": 363.99,
+   "price": 351.99,
+   "wasPrice": 363.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/86748ba0e953c03afd34f53e0126494d.jpg?v=1785029841",
    "inStock": true,
    "brand": "AMD RETAIL",
@@ -232,15 +224,6 @@
    "inStock": true,
    "brand": "AMD RETAIL",
    "mpn": "100-100001582WOF"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "100-000000592",
-   "title": "AMD Ryzen 7 7700 processor 3.8 GHz 32 MB L3 Tray",
-   "url": "https://directcomputers.co.uk/products/7700-ryzen-7-tray",
-   "price": 346.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/edbc21b177b48d3a1ca0572654f1491c.jpg?v=1781283088",
-   "inStock": true
   },
   {
    "retailer": "uk-directcomputers",
@@ -442,42 +425,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "CM8071504651012",
-   "title": "Intel Core i3-12100 processor 12 MB Smart Cache Tray",
-   "url": "https://directcomputers.co.uk/products/core-i3-12100-cpu-fc-lga16a-tray",
-   "price": 112.99,
-   "wasPrice": 121.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/5a22c6c2c20f115ad2cac01199cb7da9_d6749628-0f6d-4111-92ae-5f2e7495f58c.jpg?v=1787448261",
-   "inStock": true,
-   "brand": "INTEL",
-   "mpn": "CM8071504651012"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "CM8071505092207",
-   "title": "Intel Core i3-14100F processor 12 MB Smart Cache Tray",
-   "url": "https://directcomputers.co.uk/products/core-i3-cpu-14100f-fc-lga16a-tray",
-   "price": 92.99,
-   "wasPrice": 114.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/5a22c6c2c20f115ad2cac01199cb7da9_6a053efc-f8f4-46f7-95ff-bca12874a924.jpg?v=1784425828",
-   "inStock": true,
-   "brand": "INTEL",
-   "mpn": "CM8071505092207"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "CM8071504650608",
-   "title": "Intel Core i5-12400 processor 18 MB Smart Cache Tray",
-   "url": "https://directcomputers.co.uk/products/core-i5-12400-cpu-fc-lga16a-tray",
-   "price": 165.99,
-   "wasPrice": 219.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/49ab0985d03827daa945b43c330b18066473b78ca56fff05698d985c761178cd_e45e1526-afa1-4228-923f-87d658fb3056.jpg?v=1795052625",
-   "inStock": true,
-   "brand": "INTEL",
-   "mpn": "CM8071504650608"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "BX8071512400F",
    "title": "Intel Core i5-12400F processor 18 MB Smart Cache Box",
    "url": "https://directcomputers.co.uk/products/print-i512400f",
@@ -487,6 +434,17 @@
    "inStock": true,
    "brand": "INTEL",
    "mpn": "BX8071512400F"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "CM8071505093104",
+   "title": "Intel Core i5-14500 processor 24 MB Smart Cache Tray",
+   "url": "https://directcomputers.co.uk/products/intel-core-i5-14500-1700-tray",
+   "price": 248.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/49ab0985d03827daa945b43c330b18066473b78ca56fff05698d985c761178cd_de4924f4-8455-4135-8000-72f7afd3e7d4.jpg?v=1795052585",
+   "inStock": true,
+   "brand": "INTEL",
+   "mpn": "CM8071505093104"
   },
   {
    "retailer": "uk-directcomputers",

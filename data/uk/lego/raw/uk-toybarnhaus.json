@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-19T22:51:06.232Z",
+ "scrapedAt": "2026-12-20T23:05:02.173Z",
  "offers": [
   {
    "retailer": "uk-toybarnhaus",
@@ -74,7 +74,7 @@
    "url": "https://www.toybarnhaus.co.uk/products/lego-botanicals-rocking-plants-artificial-flowers-set-11506",
    "price": 17.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/11506_boxprod_v29_sha.png?v=1775133584",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "11506"
   },
@@ -257,7 +257,7 @@
    "price": 27.99,
    "wasPrice": 34.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/43286_boxprod_v29_sha.png?v=1765541140",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "43286"
   },
@@ -805,7 +805,7 @@
    "url": "https://www.toybarnhaus.co.uk/products/lego-ideas-peanuts-snoopys-doghouse-21368",
    "price": 69.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/21368_boxprod_v29_sha.png?v=1778499586",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "21368"
   },
@@ -1252,7 +1252,7 @@
    "url": "https://www.toybarnhaus.co.uk/products/lego-speed-champions-lightning-mcqueen-77255",
    "price": 22.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/77255_boxprod_v29_sha.png?v=1765381119",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "77255"
   },
@@ -1335,17 +1335,6 @@
   },
   {
    "retailer": "uk-toybarnhaus",
-   "sku": "LEG77243",
-   "title": "LEGO Speed Champions Oracle Red Bull Racing RB20 F1 Race Car (77243)",
-   "url": "https://www.toybarnhaus.co.uk/products/lego-speed-champions-oracle-red-bull-racing-rb20-f1®-race-car-77243",
-   "price": 22.99,
-   "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/77243_boxprod_v29_sha.png?v=1739959426",
-   "inStock": true,
-   "brand": "LEGO",
-   "mpn": "77243"
-  },
-  {
-   "retailer": "uk-toybarnhaus",
    "sku": "77239",
    "title": "LEGO Speed Champions Porsche 911 GT3 RS Super Car (77239)",
    "url": "https://www.toybarnhaus.co.uk/products/lego-speed-champions-porsche-911-gt3-rs-super-car-77239",
@@ -1417,7 +1406,7 @@
    "url": "https://www.toybarnhaus.co.uk/products/lego-speed-champions-ken-blocks-65-ford-mustang-hoonicorn-v1-77262",
    "price": 22.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/77262_boxprod_v29_sha.png?v=1778327340",
-   "inStock": true,
+   "inStock": false,
    "brand": "LEGO",
    "mpn": "77262"
   },
@@ -1572,7 +1561,7 @@
    "url": "https://www.toybarnhaus.co.uk/products/lego-star-wars-ahsokas-jedi-interceptor-75401",
    "price": 39.99,
    "image": "https://cdn.shopify.com/s/files/1/0867/4292/5638/files/75401_boxprod_v39.png?v=1736177855",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "75401"
   },

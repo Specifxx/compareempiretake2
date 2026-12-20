@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-19T22:10:39.471Z",
+ "scrapedAt": "2026-12-20T22:23:31.631Z",
  "offers": [
   {
    "retailer": "godfreys",
@@ -10,16 +10,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/31300356.jpg?v=1755746744",
    "inStock": true,
    "brand": "CleanUp"
-  },
-  {
-   "retailer": "godfreys",
-   "sku": "14110139",
-   "title": "i-Vac FlexiVac Hand Vacuum with Blower Function",
-   "url": "https://www.godfreys.com.au/products/i-vac-flexivac-hand-vacuum-with-blower-function",
-   "price": 69.99,
-   "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14110139.jpg?v=1763518794",
-   "inStock": true,
-   "brand": "i-Vac"
   },
   {
    "retailer": "godfreys",
@@ -36,7 +26,8 @@
    "sku": "14120165",
    "title": "i-Vac Pets S40 Stick Vacuum Cleaner",
    "url": "https://www.godfreys.com.au/products/i-vac-pets-s40-stick-vacuum-cleaner",
-   "price": 279,
+   "price": 149,
+   "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14120165-1.jpg?v=1739495320",
    "inStock": true,
    "brand": "i-Vac"
@@ -66,7 +57,8 @@
    "sku": "11120794",
    "title": "i-Vac Tornado Bagless Vacuum Cleaner",
    "url": "https://www.godfreys.com.au/products/i-vac-tornado-bagless-vacuum-cleaner",
-   "price": 299,
+   "price": 199,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11120794.jpg?v=1755650660",
    "inStock": true,
    "brand": "i-Vac"
@@ -176,8 +168,7 @@
    "sku": "14110115",
    "title": "Sauber Pro 2-in-1 Handheld & Stick Vacuum",
    "url": "https://www.godfreys.com.au/products/sauber-pro-2-in-1-handheld-stick-vacuum",
-   "price": 99,
-   "wasPrice": 199,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14110115-6.jpg?v=1763511235",
    "inStock": true,
    "brand": "Sauber"
@@ -197,7 +188,8 @@
    "sku": "11120842",
    "title": "Sauber Pro Pets Bagless Vacuum Cleaner",
    "url": "https://www.godfreys.com.au/products/sauber-pro-pets-bagless-vacuum-cleaner",
-   "price": 499,
+   "price": 299,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11120842_Sauber-Pro-Pets-Bagless-Vacuum-Cleaner_1.jpg?v=1729824311",
    "inStock": true,
    "brand": "Sauber"
@@ -257,8 +249,7 @@
    "sku": "14120203",
    "title": "Wertheim Slim Stick Vacuum With Empty Station",
    "url": "https://www.godfreys.com.au/products/wertheim-slim-stick-vacuum-with-empty-station",
-   "price": 249,
-   "wasPrice": 499,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/14120203.jpg?v=1770355470",
    "inStock": true,
    "brand": "Wertheim"
@@ -288,7 +279,8 @@
    "sku": "11500266",
    "title": "Work Hero Tradie Wet & Dry Portable Battery Vacuum with Blower Function",
    "url": "https://www.godfreys.com.au/products/work-hero-tradie-wet-dry-portable-vacuum-with-blower-function",
-   "price": 229,
+   "price": 129,
+   "wasPrice": 229,
    "image": "https://cdn.shopify.com/s/files/1/0890/1594/3442/files/11500266_3.jpg?v=1781752748",
    "inStock": true,
    "brand": "Work Hero"
