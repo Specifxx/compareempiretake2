@@ -424,11 +424,10 @@ html[data-bottomnav] [data-dock-stack] { translate: 0 calc(-1 * var(--bn-space) 
   .home-cats > a > .img-tile > img { padding: 0.25rem; }
   .home-cats > a > div:nth-child(2) { margin-top: 0; }
   .home-cats > a > div:nth-child(3) { display: none; }
-  /* Three price drops, three launches, two category shelves after the phones, two guides; each keeps its link to the rest. */
+  /* Three price drops, three launches, two category shelves after the phones (the guides are a sideways row since 2026-12-20); each keeps its link to the rest. */
   .home-deals > :nth-child(n + 4),
   .home-hot .grid > :nth-child(n + 4),
-  .home-cat-shelf ~ .home-cat-shelf ~ .home-cat-shelf,
-  .home-guides > :nth-child(n + 3) { display: none; }
+  .home-cat-shelf ~ .home-cat-shelf ~ .home-cat-shelf { display: none; }
 }
 
 /* Compare Empire on the shared design standard (owner, 2026-11-27: "make Compare Empire look less vibe coded … improve the
