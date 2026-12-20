@@ -3029,3 +3029,9 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
   `&& ADS_ON`, every pop-up switch `&& POPUPS_ON` (`tests/traffic-gate.test.ts`). The gate only turns things off: a switch that
   is false stays false. Paid price rows, buy buttons and Premium are not ads here and are never gated.
 - The site switches on by itself at the first build after it crosses a line. Never hand-edit the JSON to force ads on.
+
+## Guides high on the home page, on phones too (owner, 2026-12-20)
+
+Bill: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The home's
+"Buying guides" section (GuideCard, real product photos) moves from near the bottom to right after "Most compared phones", before
+the launches and category shelves, and shows four guides; on a phone it is a sideways row instead of the first two only.

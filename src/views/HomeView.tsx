@@ -156,6 +156,15 @@ export function HomeView({ region }: { region: RegionId }) {
         </section>
       )}
 
+      {/* The newest guides, high on the page (owner, 2026-12-20: "blogs and guides are our biggest lever to get visitors"): right
+          after the most compared phones, before the launches and shelves; a sideways row on a phone. Was near the bottom. */}
+      <section className="container-x mt-10">
+        <SectionHead title="Buying guides" sub="The year's big launches, best picks and head-to-heads, with live prices." href="/guides" cta="All guides" />
+        <div className="home-guides -mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 lg:grid-cols-4 [&>*]:w-[78vw] [&>*]:shrink-0 [&>*]:snap-start sm:[&>*]:w-auto">
+          {getGuides().slice(0, 4).map((g) => <GuideCard key={g.slug} g={g} />)}
+        </div>
+      </section>
+
       <div className="home-hot mt-10">
         <HotLaunches items={hot} preorders={pre} region={region} />
       </div>
@@ -173,13 +182,6 @@ export function HomeView({ region }: { region: RegionId }) {
       ))}
 
 
-      {/* The newest guides: what search engines and readers come back for. Every region since 2026-11-06. */}
-      <section className="container-x mt-12">
-        <SectionHead title="Buying guides" sub="The year's big launches, best picks and head-to-heads, with live prices." href="/guides" cta="All guides" />
-        <div className="home-guides grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {getGuides().slice(0, 3).map((g) => <GuideCard key={g.slug} g={g} />)}
-        </div>
-      </section>
 
       <div className="container-x"><PartnerOffers region={region} placement="home" /></div>
 
