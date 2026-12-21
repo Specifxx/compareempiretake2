@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T19:17:38.203Z",
+ "scrapedAt": "2026-12-21T22:31:11.065Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -78,7 +78,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-cellular-yellow",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803408-Product-0-I-638767380030020489.jpg?v=1741141269",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -118,7 +118,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-256gb-wi-fi-yellow",
    "price": 949,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803402-Product-0-I-638767391560786862.jpg?v=1741142410",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -228,7 +228,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-512gb-wi-fi-cellular-silver",
    "price": 1549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796192-Product-0-I-638767394442377103.jpg?v=1741142711",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -268,7 +268,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-128gb-wi-fi-purple",
    "price": 1249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807680-Product-0-I-639080812803357965.jpg?v=1772484545",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -618,7 +618,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-128gb-wi-fi-cellular-blue",
    "price": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748019-Product-0-I-639080817603868816.jpg?v=1791174820",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -838,7 +838,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-13-inch-m4-512gb-wi-fi-space-grey",
    "price": 2149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807701-Product-0-I-639080832603345681.jpg?v=1772486525",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -938,16 +938,6 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-512gb-purplea17-pro-chip",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748014-Product-0-I-638646304668163288.jpg?v=1737002783",
-   "inStock": true,
-   "brand": "Apple"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "748010",
-   "title": "Apple iPad mini 8.3-inch Wi-Fi 512GB (Starlight)[A17 Pro Chip]",
-   "url": "https://www.jbhifi.com.au/products/apple-ipad-mini-8-3-inch-wi-fi-512gb-starlighta17-pro-chip",
-   "price": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/748010-Product-0-I-638646304761842613.jpg?v=1737003463",
    "inStock": true,
    "brand": "Apple"
   },
@@ -1358,7 +1348,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-silverm5",
    "price": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807502-Product-0-I-638961725402517089.jpg?v=1760631368",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1378,7 +1368,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-11-inch-512gb-wi-fi-cellular-silverm5",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747995-Product-0-I-638961726002598106.jpg?v=1760591406",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1488,7 +1478,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-13-inch-256gb-wi-fi-space-blackm5",
    "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747976-Product-0-I-638961728404344194.jpg?v=1760631369",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -2182,7 +2172,6 @@
    "title": "Samsung Galaxy Tab S10+ 12.4\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-12-4-wi-fi-256gb-grey",
    "price": 1599,
-   "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/784332-Product-0-I-638641077003797200.jpg?v=1728511996",
    "inStock": true,
    "brand": "Samsung"
@@ -2217,7 +2206,7 @@
    "price": 1549,
    "wasPrice": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831598-Product-0-I-638922939608017939.jpg?v=1756697225",
-   "inStock": true,
+   "inStock": false,
    "brand": "Samsung"
   },
   {
@@ -2270,7 +2259,6 @@
    "title": "Samsung Galaxy Tab S11 Ultra 14.6\" 5G 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-ultra-14-6-5g-256gb-grey",
    "price": 2149,
-   "wasPrice": 2349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831604-Product-0-I-638922934207292449.jpg?v=1756696685",
    "inStock": true,
    "brand": "Samsung"
@@ -2281,7 +2269,6 @@
    "title": "Samsung Galaxy Tab S11 Ultra 14.6\" 5G 512GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-ultra-14-6-5g-512gb-grey",
    "price": 2499,
-   "wasPrice": 2699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831605-Product-0-I-638922934206576872.jpg?v=1756696685",
    "inStock": true,
    "brand": "Samsung"
@@ -2292,7 +2279,6 @@
    "title": "Samsung Galaxy Tab S11 Ultra 14.6\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-ultra-14-6-wi-fi-256gb-grey",
    "price": 1899,
-   "wasPrice": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831601-Product-0-I-638922934248444690.jpg?v=1756696686",
    "inStock": true,
    "brand": "Samsung"
@@ -2303,7 +2289,6 @@
    "title": "Samsung Galaxy Tab S11 Ultra 14.6\" Wi-Fi 512GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s11-ultra-14-6-wi-fi-512gb-grey",
    "price": 2099,
-   "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831602-Product-0-I-638922934803904300.jpg?v=1756696745",
    "inStock": true,
    "brand": "Samsung"

@@ -1,16 +1,6 @@
 {
- "scrapedAt": "2026-12-20T19:09:25.044Z",
+ "scrapedAt": "2026-12-21T22:26:13.890Z",
  "offers": [
-  {
-   "retailer": "jbhifi",
-   "sku": "754744",
-   "title": "Apple AirPods 4",
-   "url": "https://www.jbhifi.com.au/products/apple-airpods-4",
-   "price": 144,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754744-Product-0-I-638616085203652649.jpg?v=1726011853",
-   "inStock": true,
-   "brand": "Apple"
-  },
   {
    "retailer": "jbhifi",
    "sku": "911473",
@@ -204,16 +194,6 @@
    "price": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/829204-Product-0-I-638905692004548393.jpg?v=1754972469",
    "inStock": true,
-   "brand": "Asus"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "906292",
-   "title": "Asus TUF Gaming H1 GEN II Headset Hatsune Miku Edition",
-   "url": "https://www.jbhifi.com.au/products/asus-tuf-gaming-h1-gen-ii-headset-hatsune-miku-edition",
-   "price": 99,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906292-Product-0-I-639219362402643563.jpg?v=1791256863",
-   "inStock": false,
    "brand": "Asus"
   },
   {
@@ -765,6 +745,16 @@
    "url": "https://www.jbhifi.com.au/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-black-gold",
    "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/640432-Product-0-I-638199864004987214.jpg?v=1684389671",
+   "inStock": true,
+   "brand": "Beats"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "640433",
+   "title": "Beats Studio Buds + True Wireless Noise Cancelling Earbuds (Ivory)",
+   "url": "https://www.jbhifi.com.au/products/beats-studio-buds-true-wireless-noise-cancelling-earbuds-ivory",
+   "price": 149,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/640433-Product-0-I-638199864605491443.jpg?v=1684389731",
    "inStock": true,
    "brand": "Beats"
   },
@@ -1906,7 +1896,8 @@
    "sku": "987123",
    "title": "CMF Buds 2A ANC Headphones (Dark Grey)",
    "url": "https://www.jbhifi.com.au/products/cmf-buds-2a-anc-headphones-dark-grey",
-   "price": 79,
+   "price": 69,
+   "wasPrice": 79,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/987123-Product-0-I-638846883604190759.jpg?v=1749091631",
    "inStock": true,
    "brand": "Nothing"
@@ -1916,7 +1907,8 @@
    "sku": "987122",
    "title": "CMF Buds 2A ANC Headphones (Light Grey)",
    "url": "https://www.jbhifi.com.au/products/cmf-buds-2a-anc-headphones-light-grey",
-   "price": 79,
+   "price": 69,
+   "wasPrice": 79,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/987122-Product-0-I-638846890804537261.jpg?v=1749092347",
    "inStock": true,
    "brand": "Nothing"
@@ -1926,7 +1918,8 @@
    "sku": "987124",
    "title": "CMF Buds 2A ANC Headphones (Orange)",
    "url": "https://www.jbhifi.com.au/products/cmf-buds-2a-anc-headphones-orange",
-   "price": 79,
+   "price": 69,
+   "wasPrice": 79,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/987124-Product-0-I-638846895610021271_ddb76cc9-c4bd-4a15-bd45-08940ed9ce8e.jpg?v=1749099352",
    "inStock": true,
    "brand": "Nothing"
@@ -2969,19 +2962,7 @@
    "title": "JBL Quantum 100P Gaming Headset (White)",
    "url": "https://www.jbhifi.com.au/products/jbl-quantum-100p-gaming-headset-white",
    "price": 28,
-   "wasPrice": 59,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/627111-Product-0-I-638676056414853492.jpg?v=1797583745",
-   "inStock": true,
-   "brand": "Jbl"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "627118",
-   "title": "JBL Quantum 100X Gaming Headset (Black/Green)",
-   "url": "https://www.jbhifi.com.au/products/jbl-quantum-100x-gaming-headset-black-green",
-   "price": 28,
-   "wasPrice": 59,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/627118-Product-0-I-638676056404503738.jpg?v=1782358506",
    "inStock": true,
    "brand": "Jbl"
   },
@@ -3022,7 +3003,8 @@
    "sku": "866006",
    "title": "JBL Quantum 250 Gaming Wired Over-Ear Headset (Black)",
    "url": "https://www.jbhifi.com.au/products/jbl-quantum-250-gaming-wired-over-ear-headset-black",
-   "price": 78,
+   "price": 68,
+   "wasPrice": 78,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/866006-Product-0-I-639068018407491869.jpg?v=1771205105",
    "inStock": true,
    "brand": "Jbl"
@@ -3986,7 +3968,7 @@
    "url": "https://www.jbhifi.com.au/products/logitech-g-pro-x-2-lightspeed-wireless-gaming-headset-magenta",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660844-Product-0-I-638282700006179406.jpg?v=1790898814",
-   "inStock": false,
+   "inStock": true,
    "brand": "Logitech-G"
   },
   {
@@ -4309,17 +4291,6 @@
    "price": 17.5,
    "wasPrice": 24.95,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814706-Product-0-I-638871837001991556.jpg?v=1751586971",
-   "inStock": true,
-   "brand": "Marley"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "814705",
-   "title": "Marley Smile Jamaica USB-C In-Ear Headphones (Signature Black)",
-   "url": "https://www.jbhifi.com.au/products/marley-smile-jamaica-usb-c-in-ear-headphones-signature-black",
-   "price": 17.5,
-   "wasPrice": 24.95,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814705-Product-0-I-638871836407093561.jpg?v=1751586912",
    "inStock": true,
    "brand": "Marley"
   },
@@ -4940,7 +4911,8 @@
    "sku": "754554",
    "title": "NOTHING Ear Active Noise Cancelling In-Ear Headphones (Black)",
    "url": "https://www.jbhifi.com.au/products/nothing-ear-active-noise-cancelling-in-ear-headphones-black",
-   "price": 249,
+   "price": 189,
+   "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754554-Product-0-I-638566772407305231.jpg?v=1721084355",
    "inStock": true,
    "brand": "Nothing"
@@ -4950,7 +4922,8 @@
    "sku": "754555",
    "title": "NOTHING Ear Active Noise Cancelling In-Ear Headphones (White)",
    "url": "https://www.jbhifi.com.au/products/nothing-ear-active-noise-cancelling-in-ear-headphones-white",
-   "price": 249,
+   "price": 189,
+   "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754555-Product-0-I-638566773003577774.jpg?v=1721084355",
    "inStock": true,
    "brand": "Nothing"
@@ -4960,7 +4933,8 @@
    "sku": "984647",
    "title": "NOTHING Headphone (1) Over-Ear ANC Headphones (Black)",
    "url": "https://www.jbhifi.com.au/products/nothing-headphone-1-over-ear-anc-headphones-black",
-   "price": 549,
+   "price": 449,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/984647-Product-0-I-638869342803839773.jpg?v=1751337555",
    "inStock": true,
    "brand": "Nothing"
@@ -4970,7 +4944,8 @@
    "sku": "984646",
    "title": "NOTHING Headphone (1) Over-Ear ANC Headphones (White)",
    "url": "https://www.jbhifi.com.au/products/nothing-headphone-1-over-ear-anc-headphones-white",
-   "price": 549,
+   "price": 449,
+   "wasPrice": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/984646-Product-0-I-638869344603832926.jpg?v=1751337735",
    "inStock": true,
    "brand": "Nothing"
@@ -4980,7 +4955,8 @@
    "sku": "892031",
    "title": "NOTHING Headphone (a) Over-Ear ANC Headphones (Black)",
    "url": "https://www.jbhifi.com.au/products/nothing-headphone-a-over-ear-anc-headphones-black",
-   "price": 329,
+   "price": 279,
+   "wasPrice": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892031-Product-0-I-639082881604755492.jpg?v=1772750526",
    "inStock": true,
    "brand": "Nothing"
@@ -4990,7 +4966,8 @@
    "sku": "892032",
    "title": "NOTHING Headphone (a) Over-Ear ANC Headphones (White)",
    "url": "https://www.jbhifi.com.au/products/nothing-headphone-a-over-ear-anc-headphones-white",
-   "price": 329,
+   "price": 279,
+   "wasPrice": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892032-Product-0-I-639082885802911642.jpg?v=1772750526",
    "inStock": true,
    "brand": "Nothing"
@@ -5000,7 +4977,8 @@
    "sku": "892034",
    "title": "NOTHING Headphone (a) Over-Ear ANC Headphones (Yellow)",
    "url": "https://www.jbhifi.com.au/products/nothing-headphone-a-over-ear-anc-headphones-yellow",
-   "price": 329,
+   "price": 279,
+   "wasPrice": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892034-Product-0-I-639082882801986972.jpg?v=1772750527",
    "inStock": true,
    "brand": "Nothing"
@@ -5129,7 +5107,7 @@
    "price": 41.97,
    "wasPrice": 69.95,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/832800-Product-0-I-638918476803542972.jpg?v=1756251065",
-   "inStock": true,
+   "inStock": false,
    "brand": "Philips"
   },
   {
@@ -5649,7 +5627,7 @@
    "url": "https://www.jbhifi.com.au/products/razer-blackshark-v2-x-wired-esports-headset-for-playstation-quartz",
    "price": 89,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814218-Product-0-I-638847727205361659.jpg?v=1749175994",
-   "inStock": false,
+   "inStock": true,
    "brand": "Razer"
   },
   {
@@ -5860,7 +5838,7 @@
    "url": "https://www.jbhifi.com.au/products/razer-kraken-kitty-v3-pro-wireless-rgb-headset-with-kitty-ears-quartz",
    "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835262-Product-0-I-638922798613042444.jpg?v=1756683127",
-   "inStock": true,
+   "inStock": false,
    "brand": "Razer"
   },
   {
@@ -5870,7 +5848,7 @@
    "url": "https://www.jbhifi.com.au/products/razer-kraken-kitty-v3-pro-wireless-rgb-headset-with-kitty-ears-white",
    "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835261-Product-0-I-638922806413613425.jpg?v=1756683907",
-   "inStock": true,
+   "inStock": false,
    "brand": "Razer"
   },
   {
@@ -5962,7 +5940,7 @@
    "url": "https://www.jbhifi.com.au/products/razer-kraken-v4-x-wired-gaming-headset-sylveon-edition",
    "price": 169,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919434-Product-0-I-639328835405211185.jpg?v=1797286805",
-   "inStock": true,
+   "inStock": false,
    "brand": "Razer"
   },
   {
@@ -6875,6 +6853,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "585821",
+   "title": "Shokz OpenRun Wireless Open-Ear Headphones (Blue)",
+   "url": "https://www.jbhifi.com.au/products/shokz-openrun-wireless-open-ear-headphones-blue",
+   "price": 149,
+   "wasPrice": 219,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/585821-Product-0-I-637852913577256088_b5259cbf-3052-48f5-9c55-4eaae01bbf41.jpg?v=1649658627",
+   "inStock": true,
+   "brand": "Shokz"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "585822",
    "title": "Shokz OpenRun Wireless Open-Ear Headphones (Red)",
    "url": "https://www.jbhifi.com.au/products/shokz-openrun-wireless-open-ear-headphones-red",
@@ -7110,7 +7099,7 @@
    "url": "https://www.jbhifi.com.au/products/skullcandy-grom-kids-wired-over-ear-headphones-surf-blue",
    "price": 39.95,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/790200-Product-0-I-638657642405523560.jpg?v=1730167510",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy"
   },
   {
@@ -7251,6 +7240,16 @@
    "price": 69,
    "wasPrice": 99,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/790190-Product-0-I-638657613602809250.jpg?v=1730170094",
+   "inStock": true,
+   "brand": "Skullcandy"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "668770",
+   "title": "Skullcandy Rail True Wireless ANC In-Ear Headphones (Black)",
+   "url": "https://www.jbhifi.com.au/products/skullcandy-rail-true-wireless-anc-in-ear-headphones-black",
+   "price": 109,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/668770-Product-0-I-638332631413080568.jpg?v=1697666414",
    "inStock": true,
    "brand": "Skullcandy"
   },
@@ -8341,6 +8340,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "587836",
+   "title": "SteelSeries Arctis Nova Pro Wireless Gaming Headset",
+   "url": "https://www.jbhifi.com.au/products/steelseries-arctis-nova-pro-wireless-gaming-headset",
+   "price": 435,
+   "wasPrice": 735,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/587836-Product-0-I-638941898405518464.jpg?v=1758702793",
+   "inStock": true,
+   "brand": "Steelseries"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "749722",
    "title": "SteelSeries Arctis Nova Pro Wireless Gaming Headset (White)",
    "url": "https://www.jbhifi.com.au/products/steelseries-arctis-nova-pro-wireless-gaming-headset-white",
@@ -9098,16 +9108,6 @@
    "url": "https://www.jbhifi.com.au/products/xcd-wired-usb-c-over-ear-headphones-with-in-line-mic-black",
    "price": 19,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/754717-Product-0-I-638578122005042716.jpg?v=1722215464",
-   "inStock": true,
-   "brand": "Xcd"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "656627",
-   "title": "XCD XCD23001 True Wireless In-Ear Headphones (Blue)",
-   "url": "https://www.jbhifi.com.au/products/xcd-xcd23001-true-wireless-in-ear-headphones-blue",
-   "price": 18,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/656627-Product-0-I-638278478403337070.jpg?v=1692311828",
    "inStock": true,
    "brand": "Xcd"
   },

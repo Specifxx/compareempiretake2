@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T19:25:56.367Z",
+ "scrapedAt": "2026-12-21T22:36:33.326Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -9,7 +9,7 @@
    "price": 999,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888664-Product-0-I-639081768604284001.jpg?v=1772580185",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dji"
   },
   {
@@ -199,6 +199,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "636909",
+   "title": "Dyson 360 Vis Nav Robot Vacuum",
+   "url": "https://www.jbhifi.com.au/products/dyson-360-vis-nav-robot-vacuum",
+   "price": 447,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/636909-Product-0-I-638197826410221107.jpg?v=1684185914",
+   "inStock": true,
+   "brand": "Dyson"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "906957",
    "title": "Dyson Nurovi™ Dry Robot Vacuum",
    "url": "https://www.jbhifi.com.au/products/dyson-nurovi-dry-robot-vacuum",
@@ -249,16 +259,6 @@
    "price": 398,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/779912-Product-0-I-638574727208501934.jpg?v=1721875996",
-   "inStock": true,
-   "brand": "Ecovacs"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "782448",
-   "title": "ECOVACS DEEBOT N30 Pro Omni Robot Vacuum (White)",
-   "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-n30-pro-omni-robot-vacuum-white",
-   "price": 494,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/782448-Product-0-I-638640556806932348.jpg?v=1728458953",
    "inStock": true,
    "brand": "Ecovacs"
   },
@@ -400,16 +400,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "779876",
-   "title": "Eufy S1 Pro Rolling Mop Robot Vacuum with Uniclean Station",
-   "url": "https://www.jbhifi.com.au/products/eufy-s1-pro-rolling-mop-robot-vacuum-with-uniclean-station",
-   "price": 447,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/779876-Product-0-I-638569599044012069.jpg?v=1721366235",
-   "inStock": true,
-   "brand": "Eufy"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "913313",
    "title": "MOVA E50 Ultra Wet and Dry Robot Vacuum",
    "url": "https://www.jbhifi.com.au/products/mova-e50-ultra-wet-and-dry-robot-vacuum",
@@ -426,26 +416,6 @@
    "url": "https://www.jbhifi.com.au/products/mova-v70-ultra-complete-wet-and-dry-robot-vacuum-white",
    "price": 3299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896984-Product-0-I-639203659203075413.jpg?v=1784769186",
-   "inStock": true,
-   "brand": "Mova"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "811510",
-   "title": "MOVA Z50 Ultra Wet and Dry Robot Vacuum",
-   "url": "https://www.jbhifi.com.au/products/mova-z50-ultra-wet-and-dry-robot-vacuum",
-   "price": 997,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811510-Product-0-I-638810590202036602.jpg?v=1745462298",
-   "inStock": true,
-   "brand": "Mova"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "842257",
-   "title": "MOVA Z60 Ultra Wet & Dry Robot Vacuum",
-   "url": "https://www.jbhifi.com.au/products/mova-z60-ultra-wet-dry-robot-vacuum",
-   "price": 1397,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/842257-Product-0-I-638968698006025559_3f33f904-a4d3-434f-9887-47986f735d13.jpg?v=1762898587",
    "inStock": true,
    "brand": "Mova"
   },
@@ -560,6 +530,16 @@
    "url": "https://www.jbhifi.com.au/products/roborock-f25-wet-and-dry-vacuum",
    "price": 397,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802499-Product-0-I-638754441607577561.jpg?v=1739847428",
+   "inStock": true,
+   "brand": "Roborock"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "781456",
+   "title": "Roborock Q Revo Robot Vacuum with Multifunctional Dock (Black)",
+   "url": "https://www.jbhifi.com.au/products/roborock-q-revo-robot-vacuum-with-multifunctional-dock-black",
+   "price": 1197,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781456-Product-0-I-638587540203772557.jpg?v=1723157284",
    "inStock": true,
    "brand": "Roborock"
   },
