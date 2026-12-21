@@ -1,0 +1,110 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "op",
+ "siteName": "OP Compare",
+ "topic": "One Piece Card Game",
+ "host": "opcompare.app",
+ "accent": "#e0454a",
+ "page": "opcompare.app/movers",
+ "from": "2026-12-13",
+ "to": "2026-12-20",
+ "range": "13 Dec → 20 Dec",
+ "basis": "TCGplayer market price",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Gol.D.Roger · Alternate Art",
+   "sub": "Carrying On His Will",
+   "before": 1089,
+   "after": 2068,
+   "pct": 90,
+   "image": null,
+   "tile": {
+    "number": "OP13-064",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/gol-d-roger-op13-064-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Mr. 1 (Daz.Bonez)",
+   "sub": "Extra Booster Memorial Collection",
+   "before": 1493,
+   "after": 2287,
+   "pct": 53,
+   "image": null,
+   "tile": {
+    "number": "EB01-027",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/mr-1-daz-bonez-eb01-027",
+   "card": true
+  },
+  {
+   "name": "Gin · Alternate Art",
+   "sub": "OP15-EB04: Adventure on Kami's Island",
+   "before": 1107,
+   "after": 1629,
+   "pct": 47,
+   "image": null,
+   "tile": {
+    "number": "OP15-007",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/gin-op15-007-alternate-art",
+   "card": true
+  }
+ ],
+ "down": [
+  {
+   "name": "Nami",
+   "sub": "Extra Booster Anime 25th Collection",
+   "before": 1800,
+   "after": 1064,
+   "pct": -41,
+   "image": null,
+   "tile": {
+    "number": "EB02-017",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/nami-eb02-017",
+   "card": true
+  },
+  {
+   "name": "Tony Tony.Chopper · Alternate Art",
+   "sub": "The Dominance of God",
+   "before": 696,
+   "after": 501,
+   "pct": -28,
+   "image": null,
+   "tile": {
+    "number": "OP18-029",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/tony-tony-chopper-op18-029-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Foxy · Parallel",
+   "sub": "500 Years in the Future",
+   "before": 2349,
+   "after": 1731,
+   "pct": -26,
+   "image": null,
+   "tile": {
+    "number": "OP07-059",
+    "rarity": "L"
+   },
+   "link": "https://opcompare.app/card/foxy-op07-059-parallel",
+   "card": true
+  }
+ ],
+ "fine": "TCGplayer market price, 13 Dec vs 20 Dec 2026. Prices change. Not affiliated with Bandai or Toei Animation."
+}

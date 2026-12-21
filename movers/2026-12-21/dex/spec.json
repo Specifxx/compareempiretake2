@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "dex",
+ "siteName": "DexCompare",
+ "topic": "Pokémon TCG",
+ "host": "dexcompare.app",
+ "accent": "#ffcb05",
+ "page": "dexcompare.app/us/price-moves",
+ "from": "2026-12-14",
+ "to": "2026-12-21",
+ "range": "14 Dec → 21 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Reshiram ex Box",
+   "sub": "Collection",
+   "before": 3500,
+   "after": 4300,
+   "pct": 23,
+   "stores": 4,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666512_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/reshiram-ex-box",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Ascended Heroes - Tech Sticker Collection - Charmander",
+   "sub": "Collection",
+   "before": 2299,
+   "after": 2800,
+   "pct": 22,
+   "stores": 9,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666908_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-tech-sticker-collection-charmander",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Blooming Waters Premium Collection",
+   "sub": "Collection",
+   "before": 27000,
+   "after": 31000,
+   "pct": 15,
+   "stores": 18,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/609597_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/blooming-waters-premium-collection",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Phantasmal Flames Booster Box",
+   "sub": "Booster Box",
+   "before": 34999,
+   "after": 25505,
+   "pct": -27,
+   "stores": 20,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/654137_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/phantasmal-flames-booster-box",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Destined Rivals Booster Box",
+   "sub": "Booster Box",
+   "before": 35999,
+   "after": 26795,
+   "pct": -26,
+   "stores": 63,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/624679_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/destined-rivals-booster-box",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Ascended Heroes - Tech Sticker Collection - Gastly",
+   "sub": "Collection",
+   "before": 2700,
+   "after": 2000,
+   "pct": -26,
+   "stores": 10,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/666909_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-tech-sticker-collection-gastly",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 14 Dec vs 21 Dec 2026. Prices change. Not affiliated with Nintendo, The Pokémon Company or Creatures."
+}

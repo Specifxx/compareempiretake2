@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "mtg",
+ "siteName": "MTG Compare",
+ "topic": "Magic: The Gathering",
+ "host": "mtgcompare.app",
+ "accent": "#e8743b",
+ "page": "mtgcompare.app/us",
+ "from": "2026-12-14",
+ "to": "2026-12-21",
+ "range": "14 Dec → 21 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "Nauctis: The Sunken Realm Premium Edition Commander Deck: Seal the Deal",
+   "sub": "Commander Deck",
+   "before": 7997,
+   "after": 11995,
+   "pct": 50,
+   "stores": 5,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/733590_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/nauctis-the-sunken-realm-premium-edition-commander-deck-seal-the-deal",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Streets of New Capenna Collector Booster Box",
+   "sub": "Collector Booster Box",
+   "before": 24999,
+   "after": 29995,
+   "pct": 20,
+   "stores": 11,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/264767_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/streets-of-new-capenna-collector-booster-box",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Innistrad: Crimson Vow Commander Deck - Vampiric Bloodline",
+   "sub": "Commander Deck",
+   "before": 11800,
+   "after": 13999,
+   "pct": 19,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/246466_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/innistrad-crimson-vow-commander-deck-vampiric-bloodline",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Final Fantasy Collector Booster Box",
+   "sub": "Collector Booster Box",
+   "before": 150000,
+   "after": 79900,
+   "pct": -47,
+   "stores": 6,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/618893_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/final-fantasy-collector-booster-box",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Commander Legends - Arm for Battle Commander Deck",
+   "sub": "Commander Deck",
+   "before": 5899,
+   "after": 5000,
+   "pct": -15,
+   "stores": 3,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/227387_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/commander-legends-arm-for-battle-commander-deck",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Wilds of Eldraine Commander Deck - Fae Dominion",
+   "sub": "Commander Deck",
+   "before": 26800,
+   "after": 24000,
+   "pct": -10,
+   "stores": 4,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/496043_in_1000x1000.jpg",
+   "link": "https://mtgcompare.app/us/p/wilds-of-eldraine-commander-deck-fae-dominion",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 14 Dec vs 21 Dec 2026. Prices change. Unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards."
+}

@@ -4,23 +4,23 @@ Every Monday: a 20-second vertical video (1080×1920, with original music) of th
 RiftCompare, OP Compare and MTG Compare. Free to post on TikTok, Reels and Shorts, with or without your own voice-over. All we ask
 is that the site stays named in the video (it is on the last screen) or in your caption.
 
-Updated 14 Dec 2026.
+Updated 21 Dec 2026.
 
 ### DexCompare: Pokémon TCG
 
-7 Dec → 14 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/dex/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/dex/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/dex/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/dex/links.txt)
+14 Dec → 21 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/dex/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/dex/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/dex/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/dex/links.txt)
 
 ### MTG Compare: Magic: The Gathering
 
-7 Dec → 14 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/mtg/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/mtg/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/mtg/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/mtg/links.txt)
+14 Dec → 21 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/mtg/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/mtg/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/mtg/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/mtg/links.txt)
 
 ### RiftCompare: Riftbound
 
-7 Dec → 14 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/rift/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/rift/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/rift/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/rift/links.txt)
+14 Dec → 21 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/rift/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/rift/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/rift/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/rift/links.txt)
 
 ### OP Compare: One Piece Card Game
 
-7 Dec → 14 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/op/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/op/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/op/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-14/op/links.txt)
+13 Dec → 20 Dec 2026. [Download the video](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/op/movers.mp4) · [cover](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/op/cover.png) · [caption](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/op/caption.txt) · [product links](https://raw.githubusercontent.com/Specifxx/compareempiretake2/reels/movers/2026-12-21/op/links.txt)
 
 ## The numbers
 
