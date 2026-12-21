@@ -2,7 +2,7 @@
 // sitemap, each page's real lastmod, and the clean slug an entity-mangled URL redirects to.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { brandIndexable, cleanedSlug, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productTitle, searchOffer, SITEMAP_MIN_STORES } from "../src/lib/indexing";
+import { brandIndexable, cleanedSlug, indexNowGroups, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productTitle, searchOffer, SITEMAP_MIN_STORES } from "../src/lib/indexing";
 import { cleanTitle } from "../scripts/lib/http";
 import type { Phone } from "../src/lib/types";
 
@@ -128,4 +128,11 @@ test("the quoted price belongs to the available outright variant only", () => {
   assert.equal(searchOffer({ variants: variants.slice(0, 1) }), null);
   const title = productTitle({ name: 'Apple iPad Pro 11" (M5)', variant: pick?.label, place: "the UK", price: "£1,289.99", store: "Direct Computers", stores: 2 });
   assert.ok(title.length <= 70 && title.includes("256GB · Wi-Fi") && title.includes("£1,289.99"));
+});
+
+test("indexNowGroups streams small groups and bounds the run", () => {
+  const urls = Array.from({ length: 120 }, (_, i) => `u${i}`);
+  assert.deepEqual(indexNowGroups(urls, 50, 10).map((g) => g.length), [50, 50, 20]);
+  assert.deepEqual(indexNowGroups(urls, 50, 2).map((g) => g.length), [50, 70]);
+  assert.deepEqual(indexNowGroups([], 50, 2), []);
 });

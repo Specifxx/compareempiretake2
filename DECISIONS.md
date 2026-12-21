@@ -3035,3 +3035,11 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
 Bill: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The home's
 "Buying guides" section (GuideCard, real product photos) moves from near the bottom to right after "Most compared phones", before
 the launches and category shelves, and shows four guides; on a phone it is a sideways row instead of the first two only.
+
+## 2026-12-21 — IndexNow streams in small groups, not one daily batch
+
+Bing Webmaster Tools flagged "IndexNow is in batch mode" (Moderate) for compareempire.com: one POST of ~1,100 URLs a day.
+`scripts/indexnow.ts` now sends the same list (same sitemap tier, `productInIndexNow`, hubs first) in groups of 50, 90 seconds
+apart, for at most 75 minutes (`INDEXNOW_GROUP`, `INDEXNOW_GAP_SEC`, `INDEXNOW_MAX_MIN`); a longer list rides the last group, a 429
+stops the run. No new workflow, no extra deploy and the daily `[deploy]` gate is untouched; the gradual fetches also soften the
+empty-CDN burst the 2026-11-06 entry cut. `indexNowGroups` in `lib/indexing.ts`, `tests/indexing.test.ts`.
