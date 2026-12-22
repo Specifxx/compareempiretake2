@@ -251,7 +251,7 @@ function CategoryGuideSection({ id, name, region, products }: { id: CategoryId; 
         <div className="flex flex-wrap gap-2">
           {brands.map(([b, n]) =>
             region === "au" ? (
-              <Link prefetch={false} key={b} href={`/brands/${b.toLowerCase().replace(/[^a-z0-9]+/g, "-")}?cat=${id}`} className="chip text-xs">{b} <span className="text-ink-mute">{n}</span></Link>
+              <Link prefetch={false} key={b} href={`/brands/${b.toLowerCase().replace(/[^a-z0-9]+/g, "-")}#cat=${id}`} className="chip text-xs">{b} <span className="text-ink-mute">{n}</span></Link>
             ) : (
               <Link prefetch={false} key={b} href={`${categoryHref(id, region)}?brand=${encodeURIComponent(b)}`} className="chip text-xs">{b} <span className="text-ink-mute">{n}</span></Link>
             ),

@@ -96,8 +96,9 @@ function navDepartments(region: RegionId): NavDepartment[] {
           emoji: c.emoji,
           featured: FEATURED.includes(c.id),
           count: brands.reduce((n, b) => n + b.count, 0),
-          // Brand pages exist for Australia only so far.
-          brands: region === "au" ? brands.slice(0, 6).map((b) => ({ name: b.brand, href: `/brands/${b.slug}?cat=${c.id}` })) : [],
+          // Brand pages exist for Australia only so far. The category rides in the fragment, not in ?cat=: robots.txt blocks every
+          // query URL, so as ?cat= links the menu gave the brand pages nothing (crawl audit, 2026-12-22). PhoneBrowser reads it.
+          brands: region === "au" ? brands.slice(0, 6).map((b) => ({ name: b.brand, href: `/brands/${b.slug}#cat=${c.id}` })) : [],
         };
       }),
   })).filter((d) => d.categories.length);
