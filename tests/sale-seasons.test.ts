@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { listRegions, saleDates, saleInSeason, saleIntro, salesInSeason, saleYear, zodiacAnimal, CORE_SALES } from "../src/lib/sale-seasons";
+import { listRegions, saleAbout, saleDates, saleInSeason, saleIntro, salesInSeason, saleWhen, saleYear, zodiacAnimal, CORE_SALES } from "../src/lib/sale-seasons";
 
 test("event dates", () => {
   assert.deepEqual(saleDates("boxing-day", 2026), { start: "2026-12-26", end: "2026-12-26" });
@@ -45,6 +45,13 @@ test("the wording names every region, never one country", () => {
   assert.match(saleIntro("lunar-new-year", 2027, "Singapore"), /Saturday 6 February 2027.*Year of the Goat/);
   for (const s of ["boxing-day", "january-sales", "lunar-new-year", "valentines-day"] as const)
     assert.doesNotMatch(saleIntro(s, 2027, "x"), /\bwas\b|ends soon|limited time/i);
+  assert.ok(intro.startsWith(saleAbout("boxing-day", 2026)));
+});
+
+test("the sale's day in one short sentence, after the page's prices", () => {
+  assert.equal(saleWhen("boxing-day", 2026), "Boxing Day is Saturday 26 December 2026.");
+  assert.equal(saleWhen("january-sales", 2027), "The January sales run to 31 January 2027.");
+  assert.equal(saleWhen("lunar-new-year", 2027), "Lunar New Year is Saturday 6 February 2027.");
 });
 
 test("sale pages are indexed only in season; Lunar New Year and Valentine's Day never (2026-11-19)", async () => {
