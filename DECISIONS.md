@@ -3075,3 +3075,8 @@ category pages.
 - Fixed on the way: picking a colour showed the option's best price beside the colour's cheapest shop. The figure is now that shop's.
 
 Words in `src/lib/price-label.ts`, pinned by `tests/price-label.test.ts`.
+
+## 2026-12-22: Released the same day, on the owner's yes
+
+The owner asked for one urgent release of everything merged on 22 December ("When all pending tasks are done do an urgent deploys of all
+these changes"), rather than waiting for the next scheduled build. This entry is that release; no code changes with it.
