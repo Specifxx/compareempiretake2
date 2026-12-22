@@ -29,6 +29,7 @@ import { PriceAlertButton } from "./PriceAlertButton";
 const AMAZON_CLOCK: Record<string, string> = { au: "Sydney time", us: "New York time", uk: "London time", ca: "Toronto time", sg: "Singapore time" };
 import { aboveRrp, unusuallyHigh, type PriceCheck, type Rrp, type StorePrice, type WasCheck } from "@/lib/price-check";
 import { useRegionKit } from "@/lib/use-region";
+import { priceLabel } from "@/lib/price-label";
 import { sized } from "@/lib/image-size";
 import { BuyBarReveal } from "./BuyBarReveal";
 
@@ -87,6 +88,8 @@ export function PhoneOffers({
   const best = rows[0]?.best;
   // The verdict's own button and the phone buy bar: the cheapest store, only while it has stock.
   const topBuy = best?.inStock ? best : undefined;
+  // The first row's own price, so the figure and the store beside it are the same listing when a colour is picked.
+  const low = best?.price ?? variant.bestPrice;
   const sharing = topBuy ? rows.filter((r) => r.best.inStock && r.best.price === topBuy.price).length : 0;
   const top = rows.length > 1 ? Math.max(...rows.map((r) => r.best.price)) : undefined;
 
@@ -122,13 +125,16 @@ export function PhoneOffers({
             eBay button stays beside it as the paid link it is. */}
         <div className="verdict mt-4 flex flex-col gap-3 rounded-xl border border-ink/70 bg-bg-card p-4 sm:p-5">
           <div>
-            <div className="text-xs text-ink-mute">Lowest price{vLabel ? ` · ${vLabel}` : ""} · {rows.length} {rows.length === 1 ? "store" : "stores"} compared</div>
+            {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
+            <div className="text-xs text-ink-mute" suppressHydrationWarning>
+              {priceLabel({ region, readAt: best && checkedAt[best.retailer], variant: vLabel, stores: rows.length, inStock: !!topBuy })}
+            </div>
             <div className="flex flex-wrap items-baseline gap-x-3">
-              <span className="price text-4xl sm:text-[2.75rem]">{$(variant.bestPrice)}</span>
+              <span className="price text-4xl sm:text-[2.75rem]">{$(low)}</span>{" "}
               {topBuy && <span className="text-sm text-ink-soft">at {RETAILERS[topBuy.retailer].name}</span>}
             </div>
-            {top && top > variant.bestPrice && (
-              <div className="mt-1 text-xs font-semibold text-save">Save {$((top - variant.bestPrice))} vs dearest store</div>
+            {top && top > low && (
+              <div className="mt-1 text-xs font-semibold text-save">Save {$((top - low))} vs dearest store</div>
             )}
             {topBuy && sharing > 1 && <div className="mt-1 text-xs text-ink-mute">{sharing} stores share this price</div>}
           </div>

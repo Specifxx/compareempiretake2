@@ -310,9 +310,14 @@ test("no server component passes a catalogue to a client component", () => {
 });
 
 test("the grid only ever gets its list through gridProps, and the compare and saved pages pass nothing", () => {
-  const uses = files.flatMap(({ f, s }) => [...s.matchAll(/<PhoneBrowser\b(?:=>|[^>])*>/g)].map((m) => ({ f, tag: m[0] })));
+  const uses = files.flatMap(({ f, s }) => [...s.matchAll(/<PhoneBrowser\b(?:=>|[^>])*>/g)].map((m) => ({ f, s, tag: m[0] })));
   assert.ok(uses.length >= 2, `${uses.length} grids`);
-  for (const u of uses) assert.match(u.tag, /\{\.\.\.gridProps\(/, u.f);
+  for (const u of uses) {
+    // Straight in the tag, or through a constant the same file fills from gridProps (the category page reads it twice).
+    const name = u.tag.match(/\{\.\.\.(\w+)\}/)?.[1];
+    if (name) assert.match(u.s, new RegExp(`const ${name} = gridProps\\(`), u.f);
+    else assert.match(u.tag, /\{\.\.\.gridProps\(/, u.f);
+  }
   const page = (f: string) => readFileSync(path.join(SRC, f), "utf8");
   assert.match(page("app/compare/page.tsx"), /<CompareView \/>/);
   assert.match(page("app/saved/page.tsx"), /<SavedList \/>/);

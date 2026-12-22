@@ -3051,3 +3051,20 @@ and the price table). `tests/buybar-reveal.test.ts`.
 After "I want all the intrusive stuff removed", the owner took our recommendation: the floating Feedback button is off
 (`FEEDBACK_FLOAT_ON = false`), so nothing floats over the page. Feedback stays inline: the footer's "Was this page useful?" line
 and the /feedback (or /contact) page.
+
+
+## 2026-12-22: The price line says where, when and who checked (AI answers)
+
+Owner, 22 Dec: "Im starting to realise how important AEO is so we need to focus". Studies of ChatGPT's own index this month
+found that its free, instant answers use a page's title and about 200 characters from its heading on, and open no page at all.
+Ours read "iPhone 18 Pro Max Lowest price · 256GB · 8 stores compared $2,244at digiDirect": no country, no day, no name to
+credit, and the price run into the shop. Assistants open about 460 of this site's pages a day, most of them products, deals and
+category pages.
+
+- Product pages: the small line over the price is now "Lowest price in Australia on 22 December 2026 · 256GB · Compare Empire checked
+  8 stores". The day is when the cheapest store was read (`storeCheckedAt`), in the country's own clock. Nothing in stock says so.
+- Category pages: the count sentence gains the cheapest price, our name and the day. Deals pages open with their first card in words.
+- No new line for people to read on product and category pages, and no title, heading or internal link changed (Google freeze to 25 Dec).
+- Fixed on the way: picking a colour showed the option's best price beside the colour's cheapest shop. The figure is now that shop's.
+
+Words in `src/lib/price-label.ts`, pinned by `tests/price-label.test.ts`.
