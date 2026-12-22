@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:44:44.286Z",
+ "scrapedAt": "2026-12-22T01:48:33.183Z",
  "offers": [
   {
    "retailer": "us-skullcandy",
@@ -138,7 +138,7 @@
    "price": 119.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26B_Crusher_720_Future_S6CEW-U043_Web_Buy_Boxes_1.png?v=1782366206",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S6CEW-U043"
   },
@@ -185,7 +185,7 @@
    "price": 119.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26B_Crusher_720_True_Black_S6CEW-T740_Web_Buy_Boxes_1.png?v=1782329625",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S6CEW-T740"
   },
@@ -325,7 +325,7 @@
    "price": 99.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/crusher_evo_buy_box_bone_1.png?v=1762210794",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6EVW-S951"
   },
@@ -337,7 +337,7 @@
    "price": 99.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/CrusherEvoChillGreyBuyBox1.png?v=1768942094",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S6EVW-N744"
   },
@@ -360,7 +360,7 @@
    "price": 99.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/CrusherEvo_TrueBlack_1_6e2c71c7-a278-4d0e-b579-c6314f7930cc.png?v=1768942094",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6EVW-N740"
   },
@@ -695,7 +695,7 @@
    "price": 34.99,
    "wasPrice": 49.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/Icon180_Black_1.png?v=1769106904",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S5IEW-T740"
   },
@@ -764,7 +764,7 @@
    "price": 69.99,
    "wasPrice": 129.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_iconANC_realtree-apx-black.png?v=1768951057",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S5IOW-T991"
   },
@@ -1006,6 +1006,18 @@
   },
   {
    "retailer": "us-skullcandy",
+   "sku": "45710846853177",
+   "title": "Push® 720 Open Future",
+   "url": "https://www.skullcandy.com/products/push-720-open-earbuds?variant=45710846853177",
+   "price": 89.99,
+   "wasPrice": 149.99,
+   "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26A_Push_Open_720_Future_S4EOW-U043_City_Nights_Web_Buy_Boxes_1_11fa6761-d919-47af-8493-892e0e3a6af3.png?v=1776118290",
+   "inStock": true,
+   "brand": "Skullcandy",
+   "mpn": "S4EOW-U043"
+  },
+  {
+   "retailer": "us-skullcandy",
    "sku": "45321429647417",
    "title": "Push® 720 Open Glimmer",
    "url": "https://www.skullcandy.com/products/push-720-open-earbuds?variant=45321429647417",
@@ -1134,7 +1146,7 @@
    "price": 19.99,
    "wasPrice": 27.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26A_Smokin_Buds_360_Bone_S2SPW-T001_Buy_Boxes_1.png?v=1778185873",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S2SPW-T001"
   },
@@ -1241,7 +1253,7 @@
    "price": 19.99,
    "wasPrice": 27.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_Smokin-buds_smoke.png?v=1771460317",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S2TAW-T977"
   },

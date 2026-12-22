@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:59:00.096Z",
+ "scrapedAt": "2026-12-22T02:03:11.457Z",
  "offers": [
   {
    "retailer": "uk-insidetech",
@@ -53,16 +53,6 @@
   },
   {
    "retailer": "uk-insidetech",
-   "sku": "PRAMD-5600X",
-   "title": "AMD Ryzen 5 5600X 6 Core AM4 Processor, 12 Threads",
-   "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-5600x-6-core-am4-processor-12-threads-3-7ghz-up-to-4-6ghz-boost-35mb-cache-65w-with-wraith-stealth-cooler-no-graphics/",
-   "price": 187.2,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-5600x-lg.jpg",
-   "inStock": true,
-   "mpn": "PRAMD-5600X"
-  },
-  {
-   "retailer": "uk-insidetech",
    "sku": "PRAMD-7400",
    "title": "AMD Ryzen 5 7400 6 Core AM5 Processor, 3.3GHz up to 4.3GHz Boost",
    "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-7400-6-core-am5-processor-3-3ghz-up-to-4-3ghz-boost-6mb-cache-65w-with-wraith-stealth-cooler-amd-radeon-graphics/",
@@ -110,16 +100,6 @@
    "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-8500g-lg.jpg",
    "inStock": true,
    "mpn": "PRAMD-8500G"
-  },
-  {
-   "retailer": "uk-insidetech",
-   "sku": "PRAMD-8600G",
-   "title": "AMD Ryzen 5 8600G 4.35GHz 6 Core AM5 Processor, 12 Threads",
-   "url": "https://inside-tech.co.uk/pc-processors/amd-ryzen-5-8600g-4-35ghz-6-core-am5-processor-12-threads4-3ghz-up-to-5-0ghz-boost-22mb-cache-65w-with-wraith-stealth-cooler-radeon-graphics/",
-   "price": 196.33,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/pramd-8600g-lg.jpg",
-   "inStock": true,
-   "mpn": "PRAMD-8600G"
   },
   {
    "retailer": "uk-insidetech",
@@ -334,6 +314,17 @@
   },
   {
    "retailer": "uk-insidetech",
+   "sku": "PRINT-I712700K",
+   "title": "Intel 12th Gen Core i7-12700K 12 Core Processor 20 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/intel-12th-gen-core-i7-12700k-12-core-processor-20-threads-3-6ghz-up-to-5-0ghz-turbo-alder-lake-socket-lga1700-25mb-cache-125w-maximum-turbo-power-190w-overclockable-cpu-no-cooler/",
+   "price": 309.57,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-i712700k-lg.jpg",
+   "inStock": true,
+   "brand": "Intel",
+   "mpn": "PRINT-I712700K"
+  },
+  {
+   "retailer": "uk-insidetech",
    "sku": "PRINT-1712700KF",
    "title": "Intel 12th Gen Core i7-12700KF 12 Core Processor 20 Threads",
    "url": "https://inside-tech.co.uk/pc-processors/intel-12th-gen-core-i7-12700kf-12-core-processor-20-threads-3-6ghz-up-to-5-0ghz-turbo-alder-lake-socket-lga1700-25mb-cache-125w-maximum-turbo-power-190w-no-graphics-no-cooler/",
@@ -389,17 +380,6 @@
   },
   {
    "retailer": "uk-insidetech",
-   "sku": "PRINT-I3-14100F",
-   "title": "Intel Core i3 14100F 4 Core Processor 8 Threads",
-   "url": "https://inside-tech.co.uk/pc-processors/intel-core-i3-14100f-4-core-processor-8-threads-3-5ghz-up-to-4-7ghz-turbo-raptor-lake-refresh-socket-lga-1700-12mb-cache-60w-maximum-turbo-power-110w-no-graphics/",
-   "price": 113.25,
-   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-i3-14100f-lg.jpg",
-   "inStock": true,
-   "brand": "Intel",
-   "mpn": "PRINT-I3-14100F"
-  },
-  {
-   "retailer": "uk-insidetech",
    "sku": "PRINT-I512400",
    "title": "Intel Core i5 12400 6 Core Processor 12 Threads",
    "url": "https://inside-tech.co.uk/pc-processors/intel-core-i5-12400-6-core-processor-12-threads-2-5ghz-up-to-4-4ghz-turbo-alder-lake-socket-lga-1700-18mb-cache-65w-maximum-turbo-power-117w-intel-uhd-730-graphicss/",
@@ -408,6 +388,28 @@
    "inStock": true,
    "brand": "Intel",
    "mpn": "PRINT-I512400"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "PRINT-I512400F",
+   "title": "Intel Core i5 12400F 6 Core Processor 12 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/intel-core-i5-12400f-6-core-processor-12-threads-2-5ghz-up-to-4-4ghz-turbo-alder-lake-socket-lga-1700-18mb-cache-65w-maximum-turbo-power-117w-no-graphics/",
+   "price": 157.03,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-i512400f-lg.jpg",
+   "inStock": true,
+   "brand": "Intel",
+   "mpn": "PRINT-I512400F"
+  },
+  {
+   "retailer": "uk-insidetech",
+   "sku": "PRINT-I5-14400",
+   "title": "Intel Core i5 14400 10 Core Processor 16 Threads",
+   "url": "https://inside-tech.co.uk/pc-processors/intel-core-i5-14400-10-core-processor-16-threads-3-5ghz-up-to-4-7ghz-turbo-raptor-lake-refresh-socket-lga-1700-20mb-cache-65w-maximum-turbo-power-148w-intel-uhd-730-graphics/",
+   "price": 201.5,
+   "image": "https://inside-tech.co.uk/wp-content/uploads/2026/08/print-i5-14400-lg.jpg",
+   "inStock": true,
+   "brand": "Intel",
+   "mpn": "PRINT-I5-14400"
   },
   {
    "retailer": "uk-insidetech",

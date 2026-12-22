@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:57:29.671Z",
+ "scrapedAt": "2026-12-22T02:01:38.986Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -84,18 +84,6 @@
    "wasPrice": 430,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/f/i/finley_14_dfplus_cb_meteorsilver_wlan_t_nt_nonbacklit_catalog_front_6439054_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "E6EJ9EA#ABU",
-   "mpn": "E6EJ9EA#ABU",
-   "brand": "HP",
-   "title": "HP Chromebook x360 14\" Chromebook, Intel Processor N150, 4GB, 128GB, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-chromebook-x360-14b-ce0005nax-e6ej9ea-abu",
-   "price": 399,
-   "wasPrice": 499.99,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/6/c/6c56e6b0-4842-42b6-a7a2-3240c5b1d1e7.png?store=gb-en&image-type=small_image",
-   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -634,7 +622,7 @@
    "price": 2435.99,
    "wasPrice": 2927.72,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/l/a/lampas_16_elitebook_8_g2i_glaciersilver_wlan_nonrj45_fpr_catalog_front_6477884_1__cus.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -934,7 +922,7 @@
    "price": 2351.99,
    "wasPrice": 2831.93,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-elitebook-ultra-g1i-14-inch-laptop-next-gen-ai-pc-snowwhite-atmospheric-blue-front_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1639,7 +1627,7 @@
    "url": "https://www.hp.com/gb-en/shop/products/laptops/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ah1405na-e41tcea-abu",
    "price": 5599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/d/ad2f6d07-d8ae-4539-bf43-bdd9d0de75d1.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1774,14 +1762,14 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "D37J6EA#ABU",
-   "mpn": "D37J6EA#ABU",
+   "sku": "D37HYEA#ABU",
+   "mpn": "D37HYEA#ABU",
    "brand": "HP",
-   "title": "HP Laptop 15\" Laptop, Intel Core 3, 8GB, 512GB",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-15-fd0081na-d37j6ea-abu",
-   "price": 459,
-   "wasPrice": 549,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08515077_cus_2.png?store=gb-en&image-type=small_image",
+   "title": "HP Laptop 15\" Laptop, AMD Ryzen 7, 16GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-laptop-15-fc1000na-d37hyea-abu",
+   "price": 799,
+   "wasPrice": 849,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08434622_cus_3.png?store=gb-en&image-type=small_image",
    "inStock": false
   },
   {
@@ -1923,7 +1911,7 @@
    "price": 549,
    "wasPrice": 599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_omnibook_3_16_inch_inch_laptop_ai_pc_16-ct0000_product_glacier_silver_product_only_center_facing_2c1bae16-2df5-4196-9506-81735950e937.png_cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2008,6 +1996,29 @@
    "wasPrice": 999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/o/costa_17_ngai_dfplus_ob3_cs_micasilver_dfplus_wlan_t_nt_fhd_ircam_backlit_nonoled_catalog_front_5994800_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DV3H4EA#ABU",
+   "mpn": "DV3H4EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 3 Laptop 17-dp0006nax",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-3-laptop-17-dp0006nax-dv3h4ea-abu",
+   "price": 749,
+   "wasPrice": 749.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/o/costaai_17_dfplus_ob3_cs_micasilver_nonbacklit_win11_catalog_front_5964720_cus.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "D77FKEA#ABU",
+   "mpn": "D77FKEA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 14\" 2-in-1 Laptop, Intel Core i3, 8GB, 512GB, Touchscreen Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-flip-2-in-1-laptop-14-fp0000nax-d77fkea-abu",
+   "price": 699,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-flip-14-inch-2-in-1-laptop-pc-salute-glacier-silver-tent_cus_5.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2310,6 +2321,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "DW9C9EA#ABU",
+   "mpn": "DW9C9EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 16\" Laptop, Intel Core 5, 16GB, 512GB, OLED Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-16-ba1009nax-dw9c9ea-abu",
+   "price": 999,
+   "wasPrice": 1099,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-14-inch-laptop-next-gen-ai-pc-canopyr-glacier-silver-front_cus_4_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "D77G6EA#ABU",
    "mpn": "D77G6EA#ABU",
    "brand": "HP",
@@ -2318,6 +2341,18 @@
    "price": 499,
    "wasPrice": 629,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-14-inch-laptop-next-gen-ai-pc-canopyr-glacier-silver-front_cus_2_1.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DW9C4EA#ABU",
+   "mpn": "DW9C4EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 16\" Laptop, Intel Core i7, 16GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-16-ba1001nax-dw9c4ea-abu",
+   "price": 1299,
+   "wasPrice": 1399,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-14-inch-laptop-next-gen-ai-pc-canopyr-glacier-silver-front_cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
   {
@@ -2389,6 +2424,40 @@
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-pc-esa-glacier-silver-front_cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DQ8S7EA#ABU",
+   "mpn": "DQ8S7EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 16\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 512GB, OLED, Touchscreen Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bm0007nax-dq8s7ea-abu",
+   "price": 1349,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-esa-glacier-silver-front_cus_2.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "DQ8S5EA#ABU",
+   "mpn": "DQ8S5EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 16\" Next Gen AI Laptop, Intel Core Ultra 7, 16GB, 512GB, OLED, Touchscreen Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bm0005nax-dq8s5ea-abu",
+   "price": 1399,
+   "wasPrice": 1499,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-esa-glacier-silver-front_cus_1_1.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "D77GDEA#ABU",
+   "mpn": "D77GDEA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 5 16\" Next Gen AI Laptop, Snapdragon X Plus, 32GB, 1TB, OLED Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-5-laptop-next-gen-ai-16-bf0003nax-d77gdea-abu",
+   "price": 1349,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-coda-glacier-silver-front_cus_3.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2470,6 +2539,17 @@
    "price": 899,
    "wasPrice": 999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-7-16-inch-laptop-ai-pc-trekker-glaciersilver-front_cus.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "E45G7EA#ABU",
+   "mpn": "E45G7EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook 7 16\" Next Gen AI Laptop, Intel Core Ultra 5, 16GB, 512GB",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-7-laptop-next-gen-ai-16-bh0006nax-e45g7ea-abu",
+   "price": 1299,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-7-16-inch-laptop-ai-pc-trekker7-glaciersilver-front_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
   {
@@ -2622,18 +2702,6 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "DQ8V7EA#ABU",
-   "mpn": "DQ8V7EA#ABU",
-   "brand": "HP",
-   "title": "HP OmniBook X 14\" Next Gen AI Laptop, AMD Ryzen AI 7, 16GB, 512GB, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kc0007nax-dq8v7ea-abu",
-   "price": 999,
-   "wasPrice": 1299,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoa-deep-espresso-tent-pen_cus_1_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
    "sku": "D43HKEA#ABU",
    "mpn": "D43HKEA#ABU",
    "brand": "HP",
@@ -2690,7 +2758,7 @@
    "price": 1199,
    "wasPrice": 1599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-atmospheric-blue-tent_1__cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2706,6 +2774,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "DV3F1EA#ABU",
+   "mpn": "DV3F1EA#ABU",
+   "brand": "HP",
+   "title": "HP OmniBook X 14\" Next Gen AI Laptop, Intel Core Ultra 7, 16GB, 512GB, OLED, Touchscreen Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kb0016nax-dv3f1ea-abu",
+   "price": 1099,
+   "wasPrice": 1499,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent-pen_cus_3.png?store=gb-en&image-type=small_image",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "DV3E7EA#ABU",
    "mpn": "DV3E7EA#ABU",
    "brand": "HP",
@@ -2715,39 +2795,6 @@
    "wasPrice": 1899,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoi-meteor-silver-tent_1__cus_1_1.png?store=gb-en&image-type=small_image",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "DQ9H0EA#ABU",
-   "mpn": "DQ9H0EA#ABU",
-   "brand": "HP",
-   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, AMD Ryzen AI 7, 16GB, 1TB, OLED, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cc0006nax-dq9h0ea-abu",
-   "price": 1699,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokia-meteor-silver-tent-pen_cus_1_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "DQ9H1EA#ABU",
-   "mpn": "DQ9H1EA#ABU",
-   "brand": "HP",
-   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, AMD Ryzen AI 7, 16GB, 1TB, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cc0007nax-dq9h1ea-abu",
-   "price": 1569,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokia-meteor-silver-tent-pen_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "DQ9G7EA#ABU",
-   "mpn": "DQ9G7EA#ABU",
-   "brand": "HP",
-   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, Intel Core Ultra 5, 16GB, 512GB, OLED, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cb0005nax-dq9g7ea-abu",
-   "price": 1299,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokii-eclipse-gray-tent-pen_cus.png?store=gb-en&image-type=small_image",
-   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2763,27 +2810,14 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "DW8N2EA#ABU",
-   "mpn": "DW8N2EA#ABU",
+   "sku": "DW8N1EA#ABU",
+   "mpn": "DW8N1EA#ABU",
    "brand": "HP",
-   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, Intel Core Ultra 7, 16GB, 1TB, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cb0013nax-dw8n2ea-abu",
-   "price": 1349,
-   "wasPrice": 2399.99,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokii-eclipse-gray-tent-pen_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "DW9F2EA#ABU",
-   "mpn": "DW9F2EA#ABU",
-   "brand": "HP",
-   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, Intel Core Ultra 7, 32GB, 1TB, OLED, Touchscreen Display",
-   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cb0011nax-dw9f2ea-abu",
-   "price": 2399,
-   "wasPrice": 2399.99,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokii-eclipse-gray-tent-pen_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "title": "HP OmniBook X 16\" Next Gen AI 2-in-1 Laptop, Intel Core Ultra 7, 16GB, 1TB, OLED Touchscreen Display",
+   "url": "https://www.hp.com/gb-en/shop/products/laptops/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-16-cb0012nax-dw8n1ea-abu",
+   "price": 1599,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-kokii-atmospheric-blue-tent-pen_cus.png?store=gb-en&image-type=small_image",
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -3828,7 +3862,7 @@
    "price": 1859.99,
    "wasPrice": 2333.83,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_zbook_merino_14_g2i_wlan_fpr_nonrj45_nonai_meteorsilver_pmd_catalog_front_6642903_cus_3.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",

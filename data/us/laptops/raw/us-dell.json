@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:39:50.305Z",
+ "scrapedAt": "2026-12-22T01:43:43.988Z",
  "offers": [
   {
    "retailer": "us-dell",
@@ -7,7 +7,7 @@
    "brand": "Alienware",
    "title": "Alienware 16 Aurora Gaming Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/alienware16auroraac16250",
-   "price": 1199.99,
+   "price": 1399.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/alienware-notebooks/ac16250/media-gallery/laptop-alienware-ac16250-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=976&qlt=100,0&resMode=sharp2&size=976,804",
    "inStock": true,
    "fromPrice": true
@@ -41,7 +41,7 @@
    "title": "Dell 14 Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell14laptopdc14250",
    "price": 499.99,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell/dc14250/mg/metal/sl/fpr/laptop-dc14250nt-fpr-metal-intel-sl-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1094&qlt=100,0&resMode=sharp2&size=1094,804",
+   "image": "https://i.dell.com/is/image/DellContent//content/dam/ss2/product-images/dell-client-products/notebooks/dell/dc14250/mg/plastic/sl/fpr/laptop-dc14250nt-fpr-plastic-intel-sl-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1113&qlt=100,0&resMode=sharp2&size=1113,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -58,16 +58,6 @@
   },
   {
    "retailer": "us-dell",
-   "sku": "db14250_fixed_72",
-   "brand": "Dell",
-   "title": "Dell 14 Plus Laptop - Intel Core Ultra 7 256V, 16 GB LPDDR5X, 1 TB SSD, 14\" Non Touch QHD+ (2560x1600)",
-   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus14laptopdb14250/db14250_fixed_72",
-   "price": 799.99,
-   "image": "https://i.dell.com/assetlink/img/en/laptop-dell-db14250nt-fpr-laptop-bl-gallery-1-dl1evkv-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1018&qlt=100,0&resMode=sharp2&size=1018,804",
-   "inStock": true
-  },
-  {
-   "retailer": "us-dell",
    "sku": "dell15d15261",
    "brand": "Dell",
    "title": "Dell 15 Laptop",
@@ -79,11 +69,21 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "d15261_ltd_12",
+   "brand": "Dell",
+   "title": "Dell 15 Laptop - Intel Core 5, 8 GB DDR5, 512 GB SSD, 15.3\" Non Touch FHD+ (1920x1200)",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell15d15261/d15261_ltd_12",
+   "price": 599.99,
+   "image": "https://i.dell.com/assetlink/img/global/laptop-d15261-azurite-hd-rgb-blue-gallery-1-dl119mli-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1049&qlt=100,0&resMode=sharp2&size=1049,804",
+   "inStock": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dellplus16laptopdb16250",
    "brand": "Dell",
    "title": "Dell 16 Plus Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus16laptopdb16250",
-   "price": 1429.99,
+   "price": 1459.99,
    "image": "https://i.dell.com/assetlink/img/en/notebook-db16250nt-fpr-bl-gallery-1-dl1ezap-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1032&qlt=100,0&resMode=sharp2&size=1032,804",
    "inStock": true,
    "fromPrice": true
@@ -112,24 +112,24 @@
   },
   {
    "retailer": "us-dell",
-   "sku": "pb14250_so_49",
-   "brand": "Dell",
-   "title": "Dell Pro 14 Plus Laptop or 2-in-1 - Intel Core Ultra 5 236V, 16 GB LPDDR5X, 512 GB SSD, 14\" Non Touch IPS (1920x1200)",
-   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproplus14laptoppb14250/pb14250_so_49",
-   "price": 1305,
-   "image": "https://i.dell.com/assetlink/img/en/laptop-dellpro-pb14520nt-gy-80mm-wlan-gallery-1-dl1evog-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1153&qlt=100,0&resMode=sharp2&size=1153,804",
-   "inStock": true
-  },
-  {
-   "retailer": "us-dell",
    "sku": "dellpro16laptoppc16250",
    "brand": "Dell",
    "title": "Dell Pro 16 Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro16laptoppc16250",
-   "price": 1163,
+   "price": 1373,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc16250/media-gallery/gray/hd-fhd/notebook-dell-pro-pc16250nt-hd-fhd-scr-copilot-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1333&qlt=100,0&resMode=sharp2&size=1333,804",
    "inStock": true,
    "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "pc16250_so_24",
+   "brand": "Dell",
+   "title": "Dell Pro 16 Laptop - Intel Core Ultra 5 235U, 16 GB DDR5, 256 GB SSD, 16\" Non Touch IPS (1920x1200)",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro16laptoppc16250/pc16250_so_24",
+   "price": 1728,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc16250/media-gallery/gray/hd-fhd/notebook-dell-pro-pc16250nt-hd-fhd-scr-copilot-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1333&qlt=100,0&resMode=sharp2&size=1333,804",
+   "inStock": true
   },
   {
    "retailer": "us-dell",
@@ -144,12 +144,12 @@
   },
   {
    "retailer": "us-dell",
-   "sku": "pw516261_so_14",
+   "sku": "pw516260_so_1",
    "brand": "Dell",
-   "title": "Dell Pro Precision 5 Series 16 Laptop - Intel Core Ultra 9 386H, 64 GB LPCAMM Dual Channel (DC), 1 TB SSD, 16\" Non Touch FHD+ (1920x1200)",
-   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision516pw516261/pw516261_so_14",
-   "price": 7341,
-   "image": "https://i.dell.com/assetlink/img/global/laptop-precision-pro-16-pw516261-gray-gallery-1-dl1106wt-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=986&qlt=100,0&resMode=sharp2&size=986,804",
+   "title": "Dell Pro Precision 5 Series 16S Laptop - Intel Core Ultra 5 336H, 32 GB LPCAMM Dual Channel (DC), 512 GB SSD, 16\" Non Touch FHD+ (1920x1200)",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision516spw516260/pw516260_so_1",
+   "price": 2890,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-precision-pw516260-fpr-8mp-ir-camera-wwan-gray-gallery-1-dl11084r-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1006&qlt=100,0&resMode=sharp2&size=1006,804",
    "inStock": true
   },
   {

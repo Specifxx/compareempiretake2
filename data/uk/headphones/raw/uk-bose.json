@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:50:25.112Z",
+ "scrapedAt": "2026-12-22T01:54:03.055Z",
  "offers": [
   {
    "retailer": "uk-bose",
@@ -229,7 +229,7 @@
    "title": "Bose QuietComfort SC Headphones - Black",
    "url": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-sc-headphones/QCSC-HEADPHONEARN.html?dwvar_QCSC-HEADPHONEARN_color=BLACK",
    "price": 189.95,
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-bose",
@@ -322,7 +322,7 @@
    "url": "https://www.bose.co.uk/p/earbuds/bose-quietcomfort-ultra-earbuds-2nd-gen/QCUE2-HEADPHONEIN.html",
    "price": 199.95,
    "image": "https://assets.bosecreative.com/transform/3bc18454-9326-4878-b4f4-c090f3fe0157/QCUEBIILE26-DesertGold_SF_PDP_E-Comm-Gallery_1_1632x1224?format=avif&quality=95",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-bose",
@@ -513,6 +513,16 @@
   },
   {
    "retailer": "uk-bose",
+   "sku": "881046-0060",
+   "mpn": "881046-0060",
+   "brand": "Bose",
+   "title": "Bose Ultra Open Earbuds",
+   "url": "https://www.bose.co.uk/p/earbuds/bose-ultra-open-earbuds/ULT-HEADPHONEOPN.html",
+   "price": 149.95,
+   "inStock": false
+  },
+  {
+   "retailer": "uk-bose",
    "sku": "881046-0010",
    "mpn": "881046-0010",
    "brand": "Bose",
@@ -579,7 +589,7 @@
    "title": "Bose Ultra Open Earbuds - Driftwood Sand",
    "url": "https://www.bose.co.uk/p/earbuds/bose-ultra-open-earbuds/ULT-HEADPHONEOPN.html?dwvar_ULT-HEADPHONEOPN_color=DRIFTWOOD%20SAND",
    "price": 299.95,
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-bose",

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:42:40.765Z",
+ "scrapedAt": "2026-12-22T01:46:28.321Z",
  "offers": [
   {
    "retailer": "us-lookingglassphoto",
@@ -30,7 +30,7 @@
    "url": "https://lookingglassphoto.com/products/camp-snap-110d-camera-dreamsicle-white-orange",
    "price": 74.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/CampSnap110DCamera_Dreamsicle_1.webp?v=1790744192",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap",
    "mpn": "CS110D-WT/CS110D-WH"
   },
@@ -391,7 +391,7 @@
    "url": "https://lookingglassphoto.com/products/canon-powershot-sx740-hs-diamond-outfit-black",
    "price": 747.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/SX740Black1.jpg?v=1758922488",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "2955C001_OUTFIT"
   },
@@ -402,7 +402,7 @@
    "url": "https://lookingglassphoto.com/products/canon-powershot-sx740-hs-diamond-outfit-silver",
    "price": 747.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/Canon_PowerShot_SX740_HS_Camera_1.jpg?v=1758312649",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "2956C001_OUTFIT"
   },
@@ -755,6 +755,16 @@
    "price": 94.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/kiimentoDisneyWinniethePoohDigitalCamera1.webp?v=1793829352",
    "inStock": false,
+   "brand": "kiimento"
+  },
+  {
+   "retailer": "us-lookingglassphoto",
+   "sku": "MP-Koko",
+   "title": "kiimento Koko the Panda Print & Digital Camera",
+   "url": "https://lookingglassphoto.com/products/kidamento-koko-the-panda-print-digital-camera-model-p",
+   "price": 99.99,
+   "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/kidamento-productvis-vg08-model-p-panda-3dleft-cpu.webp?v=1738538596",
+   "inStock": true,
    "brand": "kiimento"
   },
   {

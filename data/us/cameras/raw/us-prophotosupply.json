@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:43:23.715Z",
+ "scrapedAt": "2026-12-22T01:47:13.374Z",
  "offers": [
   {
    "retailer": "us-prophotosupply",
@@ -743,7 +743,7 @@
    "url": "https://prophotosupply.com/products/canon-powershot-sx740-hs-digital-camera?variant=43096414126157",
    "price": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0014/9336/8896/files/ad97c0ad-31f7-4c22-aac6-6c56be140db6.webp?v=1780694370",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "2955C001"
   },
@@ -1880,7 +1880,7 @@
    "url": "https://prophotosupply.com/products/ricoh-gr-iv-digital-camera",
    "price": 1596.99,
    "image": "https://cdn.shopify.com/s/files/1/0014/9336/8896/files/e92f6931-e71d-4d75-968f-e2e0b5316959.png?v=1755730548",
-   "inStock": true,
+   "inStock": false,
    "brand": "Ricoh",
    "mpn": "RP-01553"
   },
@@ -2126,7 +2126,8 @@
    "sku": "DSCRX100M7/B",
    "title": "Sony Cyber-Shot DSC-RX100 VII Digital Camera",
    "url": "https://prophotosupply.com/products/sony-rx100-vii-cyber-shot",
-   "price": 1499.99,
+   "price": 1299.99,
+   "wasPrice": 1499.99,
    "image": "https://cdn.shopify.com/s/files/1/0014/9336/8896/products/DSCRX100M71.png?v=1636499060",
    "inStock": true,
    "brand": "Sony",
@@ -2170,7 +2171,8 @@
    "sku": "ZV1M2/B",
    "title": "Sony ZV-1 II Vlog Camera",
    "url": "https://prophotosupply.com/products/sony-zv-1-ii-vlog-camera",
-   "price": 999.99,
+   "price": 899.99,
+   "wasPrice": 999.99,
    "image": "https://cdn.shopify.com/s/files/1/0014/9336/8896/files/01ZV-1II_front_on_black.png?v=1684860214",
    "inStock": false,
    "brand": "Sony",

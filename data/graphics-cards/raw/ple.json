@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:26:47.874Z",
+ "scrapedAt": "2026-12-22T01:31:20.101Z",
  "offers": [
   {
    "retailer": "ple",
@@ -297,7 +297,7 @@
    "url": "https://www.ple.com.au/products/685015/asus-geforce-rtx-5090-rog-astral-32gb-gddr7-edition-20",
    "price": 14999,
    "image": "https://plecom.imgix.net/iil-471568-685015.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -708,7 +708,7 @@
    "url": "https://www.ple.com.au/products/687479/gigabyte-geforce-rtx-5080-windforce-oc-v2-sff-16gb-gddr7",
    "price": 3499,
    "image": "https://plecom.imgix.net/iil-481729-687479.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -754,7 +754,7 @@
    "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
    "price": 949,
    "image": "https://plecom.imgix.net/iil-471506-685112.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1044,7 +1044,7 @@
    "price": 3499,
    "wasPrice": 4999,
    "image": "https://plecom.imgix.net/iil-462567-682958.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1214,7 +1214,7 @@
    "brand": "PNY",
    "mpn": "VCG508016TFXXPB1-O",
    "url": "https://www.ple.com.au/products/672773/pny-geforce-rtx-5080-argb-epic-x-rgb-oc-16gb",
-   "price": 3299,
+   "price": 3399,
    "wasPrice": 3409,
    "image": "https://plecom.imgix.net/iil-415708-672773.jpg?w=600&h=600",
    "inStock": true
@@ -1464,8 +1464,7 @@
    "brand": "XFX",
    "mpn": "RX-97TSWF3B9",
    "url": "https://www.ple.com.au/products/678054/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16gb-gddr6-",
-   "price": 1469,
-   "wasPrice": 1659,
+   "price": 1659,
    "image": "https://plecom.imgix.net/iil-441703-678054.jpg?w=600&h=600",
    "inStock": true
   },

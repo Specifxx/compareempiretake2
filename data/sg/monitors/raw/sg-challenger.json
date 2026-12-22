@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T23:10:39.121Z",
+ "scrapedAt": "2026-12-22T02:15:06.573Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -259,7 +259,7 @@
    "price": 247,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Q27G4S_F_KV.jpg?v=1758179258",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "sg-challenger",
@@ -356,7 +356,7 @@
    "price": 267,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Q27P4C_F_KV.jpg?v=1785290869",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "sg-challenger",
@@ -1294,10 +1294,11 @@
   },
   {
    "retailer": "sg-challenger",
-   "sku": "8721038006414",
+   "sku": "8721038008975",
    "title": "Philips 24B2U3601 - 24\" QHD IPS 120Hz Monitor",
    "url": "https://www.challenger.sg/products/philips-24b2u3601-24-qhd-monitor",
-   "price": 299,
+   "price": 277,
+   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/24B2U3601F.jpg?v=1785291368",
    "inStock": true,
    "brand": "PHILIPS"
@@ -1710,7 +1711,7 @@
    "url": "https://www.challenger.sg/products/samsung-27-inch-flat-viewfinity-s6-monitor",
    "price": 568,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806095545363_fDe2vyYit1urTHeSslbEr7K5wbIFikv34lZTBzvp.jpg?v=1761113723",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
