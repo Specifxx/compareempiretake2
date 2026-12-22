@@ -4,21 +4,14 @@ import { storageLabel } from "@/lib/normalize";
 import { RETAILERS } from "@/lib/retailers";
 import { money, withRegion } from "@/lib/region";
 import { sized } from "@/lib/image-size";
+import { storeRows } from "@/lib/store-rows";
 import { RetailerDot } from "./RetailerChip";
 
 export const BOARD_ROWS = 5;
 
 /** The stores' in-stock outright prices for the deal's variant, cheapest first, one per store, at most BOARD_ROWS. Pure. */
 export function boardRows(d: Pick<Deal, "variant">): { retailer: Deal["offer"]["retailer"]; price: number }[] {
-  const seen = new Set<string>();
-  const rows: { retailer: Deal["offer"]["retailer"]; price: number }[] = [];
-  for (const o of [...d.variant.offers].filter((o) => o.kind !== "plan" && o.inStock && o.price > 0).sort((a, b) => a.price - b.price)) {
-    if (seen.has(o.retailer)) continue;
-    seen.add(o.retailer);
-    rows.push({ retailer: o.retailer, price: o.price });
-    if (rows.length >= BOARD_ROWS) break;
-  }
-  return rows;
+  return storeRows(d.variant.offers).slice(0, BOARD_ROWS).map(({ retailer, price }) => ({ retailer, price }));
 }
 
 /**

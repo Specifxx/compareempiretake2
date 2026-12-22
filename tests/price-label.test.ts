@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { categoryLine, priceLabel, readDay, topDealLine } from "../src/lib/price-label";
+import { categoryLine, homeLine, priceLabel, readDay, topDealsLine } from "../src/lib/price-label";
 
 const read = (p: string) => readFileSync(p, "utf8");
 const at = "2026-12-22T01:41:18.755Z";
@@ -39,13 +39,33 @@ test("the category line keeps the counts and adds the cheapest, the day and our 
   assert.equal(categoryLine({ region: "uk", products: 1, stores: 1, from: null }), "1 product across 1 UK store (Compare Empire).");
 });
 
-test("the deals line is the page's first card in words", () => {
+test("the home line: the product, its option, the stores' country, the day, the price and the store", () => {
+  const iphone = { product: "Apple iPhone 17 Pro", option: "256GB", price: "$1,139.99", store: "Swiftronics" };
+  assert.equal(homeLine({ region: "us", readAt: at, ...iphone }), "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics.");
   assert.equal(
-    topDealLine({ region: "au", readAt: at, product: "Gigabyte GeForce RTX 5080", price: "$3,599", store: "Mwave", why: "Down $400 this week" }),
-    "Top deal in Australia on 22 December 2026: Gigabyte GeForce RTX 5080, $3,599 at Mwave, down $400 this week.",
+    homeLine({ region: "ca", readAt: at, product: "Lelit Bianca Espresso Machine V3", option: "Standard", price: "$4,594.99", store: "Consiglio's Kitchenware" }),
+    "Cheapest Lelit Bianca Espresso Machine V3 in Canadian stores on December 21, 2026: $4,594.99 at Consiglio's Kitchenware.",
+    "\"Standard\" is not an option a shopper picks",
   );
-  assert.match(topDealLine({ region: "au", product: "X", price: "$1", store: "Y", why: "$20 below the typical store price" }), /, \$20 below the typical store price\.$/);
-  assert.match(read("src/components/DealsView.tsx"), /const first = drops\[0\] \?\? rest\[0\];/, "the first card drawn, not the best score");
+  assert.doesNotMatch(homeLine({ region: "au", product: "Galaxy S26 256GB", option: "256GB", price: "$1", store: "Y" }), /\(256GB\)/, "never said twice");
+});
+
+test("the deals line names up to two deals, each with its price, store and reason", () => {
+  const s26 = { product: "Samsung Galaxy S26", option: "256GB", price: "$1,098", store: "The Good Guys", why: "$476 below the typical store price" };
+  const tv = { product: "Hisense 100\" Q7SAU 4K Hi-QLED Smart TV", option: "Standard", price: "$2,445", store: "JB Hi-Fi", why: "Down $1,532 this week" };
+  assert.equal(
+    topDealsLine({ region: "au", readAt: at, deals: [s26, tv] }),
+    "Top deals in Australia on 22 December 2026: Samsung Galaxy S26 (256GB), $1,098 at The Good Guys, $476 below the typical store price; Hisense 100\" Q7SAU 4K Hi-QLED Smart TV, $2,445 at JB Hi-Fi, down $1,532 this week.",
+  );
+  assert.equal(topDealsLine({ region: "au", readAt: at, deals: [tv] }), "Top deal in Australia on 22 December 2026: Hisense 100\" Q7SAU 4K Hi-QLED Smart TV, $2,445 at JB Hi-Fi, down $1,532 this week.");
+});
+
+test("the home, deals and sale pages open with a price another store backs up", () => {
+  assert.match(read("src/views/HomeView.tsx"), /const named = firstBacked\(\[\.\.\.popular/);
+  const deals = read("src/components/DealsView.tsx");
+  assert.match(deals, /backedOffer\(d\.variant\.offers\)\?\.price === d\.offer\.price/);
+  assert.ok(deals.indexOf("topDealsLine({") < deals.indexOf("{saleWhen(sale,"), "the prices come first, then the day");
+  assert.ok(deals.indexOf("Sales and store gaps") < deals.indexOf("<SaleAbout slug"), "what the sale is stands under its deals");
 });
 
 test("the price and the store beside it are one listing, with a space between them for a reader", () => {

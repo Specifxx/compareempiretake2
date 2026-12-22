@@ -3080,3 +3080,26 @@ Words in `src/lib/price-label.ts`, pinned by `tests/price-label.test.ts`.
 
 The owner asked for one urgent release of everything merged on 22 December ("When all pending tasks are done do an urgent deploys of all
 these changes"), rather than waiting for the next scheduled build. This entry is that release; no code changes with it.
+
+## 2026-12-22: The home and sale pages open with a price, a store and a day (AI answers)
+
+Owner, 22 Dec: "Im starting to realise how important AEO is so we need to focus", and visitors first. A day of request counts showed
+that the page AI assistants open most is the home page (48 opens a day here, about 570 over all our sites), and it began with what
+the site does: no price, no day, no store, and "we" for a name. ChatGPT's free answers read the title and about 200 characters from
+the heading on, and open nothing.
+
+- Home pages: "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics. Compare Empire checks
+  98 US stores every morning. Every price saved since October 24." The product is the first of the page's own "Popular" order whose
+  lowest price a second store backs up: the same option, in stock, at most a fifth dearer (`firstBacked`, `lib/store-rows.ts`). A lone
+  low price is the likeliest misread listing, so it never opens a page. Pre-orders, plans, eBay and Amazon rows are out. The "was it
+  ever $1,499?" promise stays where the history can keep it. Phones hide the line as before (2026-11-26); it is in the HTML.
+- Deals, Boxing Day, January sales and the other sale pages: the first line names the two deals people open most (`rankDeals`), of
+  different products, each backed the same way, instead of the first card, which was the widest gap on the page. No deal backed: the
+  first card, as before. A sale page then says its day in one sentence (`saleWhen`); what the sale is, and "check the price before you
+  buy", moved under the deals (`SaleAbout`), so a phone reaches the first deal sooner.
+- **A product's price is one a shopper can pay (`lowestBuyable`, `build-catalog.ts`).** The card took the lowest price of any option,
+  so a sold-out 128GB could set it: 48 products today (US 12, Australia 17, UK 16, Singapore 3), such as the Pixel 10 Pro at $889.99
+  in the US with nothing in stock under $999. A sold-out option counts only when every option is sold out. From the next price check.
+
+No title, heading, description or link changed (Google freeze to 25 Dec). `tests/store-rows.test.ts`, `tests/price-label.test.ts`,
+`tests/sale-seasons.test.ts`.

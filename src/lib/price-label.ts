@@ -36,8 +36,27 @@ export function categoryLine(o: { region: RegionId; products: number; stores: nu
   return `${what}${o.from ? `, from ${o.from}` : ""} (${SITE_NAME}${day ? `, checked ${day}` : ""}).`;
 }
 
-/** A deals page's first sentence, its first card in words: "Top deal on 22 December 2026: <product>, $3,599 at Mwave, down $400 this week." */
-export function topDealLine(o: { region: RegionId; readAt?: string; product: string; price: string; store: string; why: string }): string {
+/** One thing a page's first line names: the product, the option when it has one, and the store's price. */
+export interface NamedPrice {
+  product: string;
+  /** "256GB". "Standard" is no option, and one the name already says is not said twice. */
+  option?: string;
+  price: string;
+  store: string;
+}
+const called = (o: NamedPrice) =>
+  o.option && !/^standard$/i.test(o.option) && !o.product.toLowerCase().includes(o.option.toLowerCase()) ? `${o.product} (${o.option})` : o.product;
+
+/** A home page's first sentence: "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics." */
+export function homeLine(o: NamedPrice & { region: RegionId; readAt?: string }): string {
   const day = readDay(o.readAt, o.region);
-  return `Top deal ${IN_REGION[o.region]}${day ? ` on ${day}` : ""}: ${o.product}, ${o.price} at ${o.store}, ${o.why.replace(/^D(?=own )/, "d")}.`;
+  return `Cheapest ${called(o)} in ${REGIONS[o.region].adjective} stores${day ? ` on ${day}` : ""}: ${o.price} at ${o.store}.`;
+}
+
+/** A deals or sale page's first sentence, one or two deals in words: "Top deals in Australia on 22 December 2026: <product>, $1,098 at
+ *  The Good Guys, $476 below the typical store price; <product>, $2,445 at JB Hi-Fi, down $1,532 this week." */
+export function topDealsLine(o: { region: RegionId; readAt?: string; deals: readonly (NamedPrice & { why: string })[] }): string {
+  const day = readDay(o.readAt, o.region);
+  const each = o.deals.map((d) => `${called(d)}, ${d.price} at ${d.store}, ${d.why.replace(/^D(?=own )/, "d")}`);
+  return `Top ${each.length > 1 ? "deals" : "deal"} ${IN_REGION[o.region]}${day ? ` on ${day}` : ""}: ${each.join("; ")}.`;
 }

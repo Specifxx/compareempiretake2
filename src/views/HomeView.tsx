@@ -5,7 +5,7 @@ import { PhoneCard } from "@/components/PhoneCard";
 import { SearchBox } from "@/components/SearchBox";
 import { getGuides } from "@/lib/guides";
 import { GuideCard } from "@/components/GuideCard";
-import { catalogDay, comparedCategories, getCatalog, historyMature, historySince, liveRegions, getDeals, getSummaries, featureFloor, ticketWeight, type PhoneSummary } from "@/lib/catalog";
+import { catalogDay, comparedCategories, getCatalog, getProduct, historyMature, historySince, liveRegions, getDeals, getSummaries, featureFloor, storeCheckedAt, ticketWeight, type PhoneSummary } from "@/lib/catalog";
 import type { CategoryId } from "@/lib/types";
 import { money, REGIONS, withRegion, type RegionId } from "@/lib/region";
 import { FEATURED } from "@/lib/categories";
@@ -20,6 +20,10 @@ import { ChristmasBanner } from "@/components/season/ChristmasBanner";
 import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
 import { sized } from "@/lib/image-size";
 import { HeroBoard } from "@/components/HeroBoard";
+import { homeLine } from "@/lib/price-label";
+import { RETAILERS } from "@/lib/retailers";
+import { SITE_NAME } from "@/lib/site";
+import { firstBacked } from "@/lib/store-rows";
 
 export function HomeView({ region }: { region: RegionId }) {
   const R = REGIONS[region];
@@ -43,6 +47,9 @@ export function HomeView({ region }: { region: RegionId }) {
   const stocked = summaries.filter((p) => p.retailerCount >= 2 && p.image);
   const pricey = stocked.filter((p) => p.bestPrice >= phoneFloor).sort((a, b) => ticketWeight(b) - ticketWeight(a) || b.generation - a.generation);
   const popular = rankSummaries((pricey.length >= 10 ? pricey : stocked.sort((a, b) => b.retailerCount - a.retailerCount || b.generation - a.generation || b.bestPrice - a.bestPrice)).slice(0, 30)).slice(0, 10);
+  // What the first sentence under the heading names: the product people open most, phones first, whose lowest price a second store
+  // backs up (lib/store-rows.ts). AI assistants open this page more than any other and often read no further.
+  const named = firstBacked([...popular, ...cats.flatMap((c) => c.popular)].map((p) => getProduct(p.category, p.slug, region)).filter((p) => p !== undefined));
   // The "is that sale real?" promise only once the region's history can keep it (lib/catalog.ts HISTORY_CLAIM_DAYS).
   const mature = historyMature(region);
   const since = new Date(`${historySince(region)}T12:00:00Z`).toLocaleDateString(R.locale, { day: "numeric", month: "long", timeZone: "UTC" });
@@ -70,10 +77,22 @@ export function HomeView({ region }: { region: RegionId }) {
               Compare {R.adjective} tech prices: phones, laptops, TVs and more
             </h1>
             <p className="hero-sub mt-3 max-w-xl text-sm text-ink-soft sm:text-lg">
+              {named && (
+                <>
+                  {homeLine({
+                    region,
+                    readAt: storeCheckedAt(named.product.category, region)[named.offer.retailer] ?? updatedAt,
+                    product: named.product.name,
+                    option: named.option,
+                    price: $(named.offer.price),
+                    store: RETAILERS[named.offer.retailer].name,
+                  })}{" "}
+                </>
+              )}
               {mature ? (
-                <>Is that sale actually real? We save the price of everything we compare at {stores} {R.adjective} stores, every day. So when a store says &ldquo;was {$(1499)}&rdquo;, you can see if it ever was.</>
+                <>{SITE_NAME} saves every price at {stores} {R.adjective} stores, every day. So when one says &ldquo;was {$(1499)}&rdquo;, you can see if it ever was.</>
               ) : (
-                <>We check {stores} {R.adjective} stores every morning and put their prices side by side. Every price saved since {since}.</>
+                <>{SITE_NAME} checks {stores} {R.adjective} stores every morning. Every price saved since {since}.</>
               )}
             </p>
             {/* Phones already have the search under the logo (Header) and the country flag beside it. */}
