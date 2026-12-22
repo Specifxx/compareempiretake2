@@ -3035,3 +3035,19 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
 Bill: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The home's
 "Buying guides" section (GuideCard, real product photos) moves from near the bottom to right after "Most compared phones", before
 the launches and category shelves, and shows four guides; on a phone it is a sideways row instead of the first two only.
+
+
+## 2026-12-22: The phone buy bar waits until the price table has scrolled away (owner: "make it better")
+
+After "I want all the intrusive stuff removed", the owner took our recommendation for the buy bar stuck to the bottom of phone
+product pages: it no longer covers the hero or the price table. `BuyBarReveal` slides it up only once the price table has gone
+above the top of the screen; hidden, it is `data-buybar="hidden"`, aria-hidden and inert. It is one line and one button (the
+cheapest price, the store, its button): the paid-alternative line and any second eBay button left the bar (they stay in the hero
+and the price table). `tests/buybar-reveal.test.ts`.
+
+
+## 2026-12-22: No floating Feedback button (owner: "make it better")
+
+After "I want all the intrusive stuff removed", the owner took our recommendation: the floating Feedback button is off
+(`FEEDBACK_FLOAT_ON = false`), so nothing floats over the page. Feedback stays inline: the footer's "Was this page useful?" line
+and the /feedback (or /contact) page.
