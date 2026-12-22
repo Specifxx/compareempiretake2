@@ -30,6 +30,7 @@ const AMAZON_CLOCK: Record<string, string> = { au: "Sydney time", us: "New York 
 import { aboveRrp, unusuallyHigh, type PriceCheck, type Rrp, type StorePrice, type WasCheck } from "@/lib/price-check";
 import { useRegionKit } from "@/lib/use-region";
 import { sized } from "@/lib/image-size";
+import { BuyBarReveal } from "./BuyBarReveal";
 
 /** One row per retailer: its cheapest listing, with the colours it has at that price. */
 export function groupByRetailer(list: Offer[]) {
@@ -233,7 +234,7 @@ export function PhoneOffers({
           <>
           {variant.rrp && <RrpLine rrp={variant.rrp} rows={rows.map((r) => r.best)} />}
           {/* Affiliate rows at the TOP, eBay then Amazon (owner, 2026-11-17; reverses the 2026-11-06 "under the cheapest store"); the cheapest store keeps its badge. */}
-          <ol className="space-y-2.5">
+          <ol className="space-y-2.5" data-price-table="">
             {rows.length > 0 && <li><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="rows" /></li>}
             {rows.map(({ best: o, colours: cs }, i) => (
               <Fragment key={o.retailer}>
@@ -319,14 +320,14 @@ export function PhoneOffers({
           <div className="card p-5">{chart[variant.id]}</div>
         </div>
       </div>
-      {/* The phone buy bar (2026-12-07): the price and the cheapest store stay in reach while the table scrolls. `data-buybar`
-          tells the bottom nav and the ad dock to step aside. Under lg only; the desktop has the verdict beside the photo. */}
+      {/* The phone buy bar (2026-12-07): the price and the cheapest store, slid up only once the visitor has scrolled past the
+          store list (owner, 2026-12-22: calmer pages). `data-buybar` (BuyBarReveal) tells the bottom nav and the ad dock to step
+          aside while it shows. Under lg only; the desktop has the verdict beside the photo. */}
       {topBuy && (
-        <div data-buybar="" className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-2.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.625rem + env(safe-area-inset-bottom))" }}>
-          <div className="min-w-0 flex-1">
-            <div className="price text-xl leading-tight">{$(topBuy.price)}</div>
-            <div className="truncate text-xs text-ink-mute">{RETAILERS[topBuy.retailer].name} · cheapest of {rows.length}</div>
-          </div>
+        <BuyBarReveal className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-1.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.375rem + env(safe-area-inset-bottom))" }}>
+          <p className="min-w-0 flex-1 truncate text-sm text-ink-mute">
+            <span className="price text-base">{$(topBuy.price)}</span> at {RETAILERS[topBuy.retailer].name}
+          </p>
           <a
             href={storeLink(topBuy.url, "buybar").href}
             target="_blank"
@@ -335,12 +336,12 @@ export function PhoneOffers({
             data-buy-product={href}
             data-buy-price={topBuy.price}
             data-buy-kind="buybar"
-            className="btn-primary min-h-[2.75rem] shrink-0 px-5"
+            className="btn-primary min-h-[2.5rem] shrink-0 px-4"
           >
             Go to store
             <ExternalIcon className="h-4 w-4" />
           </a>
-        </div>
+        </BuyBarReveal>
       )}
     </div>
   );
