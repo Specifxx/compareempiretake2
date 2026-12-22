@@ -2,7 +2,9 @@ import Link from "next/link";
 import { activeCategories, getCatalog, getDeals } from "@/lib/catalog";
 import { categoryById } from "@/lib/categories";
 import type { CategoryId } from "@/lib/types";
-import { REGIONS, withRegion, type RegionId } from "@/lib/region";
+import { money, REGIONS, withRegion, type RegionId } from "@/lib/region";
+import { readDay, topDealLine } from "@/lib/price-label";
+import { RETAILERS } from "@/lib/retailers";
 import { DealCard } from "./DealCard";
 import { FamilyCluster } from "./FamilyCluster";
 import { PartnerOffers } from "./PartnerOffers";
@@ -17,6 +19,7 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
   const R = REGIONS[region];
   const drops = deals.filter((d) => d.kind === "drop");
   const rest = deals.filter((d) => d.kind !== "drop");
+  const first = drops[0] ?? rest[0];
   const c = category ? categoryById(category) : undefined;
   const tabs = activeCategories(region).filter((x) => getDeals(1, x.id, region).length > 0);
   return (
@@ -24,9 +27,10 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
       <div className="max-w-2xl">
         <h1 className="page-title">{sale ? `${saleHeading(sale, saleYear(sale, updatedAt.slice(0, 10))).replace(/ deals /, " tech deals ")}` : blackFriday ? `Black Friday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : cmPage ? `Cyber Monday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : c ? `${c.name} deals` : "Today's deals"}</h1>
         {sale ? <SaleDates slug={sale} today={updatedAt.slice(0, 10)} place={/^United /.test(R.name) ? `the ${R.name}` : R.name} /> : blackFriday ? <BlackFridayDates today={updatedAt.slice(0, 10)} region={region} /> : cmPage && <CyberMondayDates today={updatedAt.slice(0, 10)} region={region} />}
+        {/* The first card in words, then who checked and when (lib/price-label.ts): often all an AI answer sees of the page. */}
         <p className="page-lede">
-          Every deal here is worked out from real prices we checked on{" "}
-          {new Date(updatedAt).toLocaleDateString(R.locale, { timeZone: R.timeZone, weekday: "long", day: "numeric", month: "long" })} — no sponsored spots in this list, no
+          {first && <>{topDealLine({ region, readAt: updatedAt, product: first.phone.name, price: money(first.offer.price, region), store: RETAILERS[first.offer.retailer].name, why: first.label })}{" "}</>}
+          {first ? "Real prices Compare Empire checked itself" : `Real prices Compare Empire checked itself on ${readDay(updatedAt, region)}`}: no sponsored spots, no
           &ldquo;was&rdquo; prices we can&apos;t back up.
         </p>
         {/* The seasonal sale pages in season: this page is their way in (crawl audit, 2026-12-22: only the sitemap led to them). */}

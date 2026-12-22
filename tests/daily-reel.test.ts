@@ -126,6 +126,7 @@ test("TCG Prices' store spread: every big card game in turn, US stores only, 6+ 
 
 // Owner, 2026-12-19: "the automated Instagram posts are a bit spammy". Captions stay short and human.
 test("captions: at most three hashtags, no daily boilerplate, no kicker outside gift reels", async () => {
+  // @ts-expect-error plain ESM script, no types
   const { caption, ACCOUNTS } = await import("../social/reels/pick.mjs");
   const mk = (day: string, format: string, account = "rift") => ({
     account, day, dateLabel: day, host: "tcgprices.app", season: { kicker: "Christmas gift ideas" },

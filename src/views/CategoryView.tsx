@@ -6,7 +6,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PhoneBrowser } from "@/components/PhoneBrowser";
 import { gridProps, gridSrc } from "@/lib/browse";
-import { activeCategories, activeRetailers, categoryHref, getProducts, getSummaries, gridVersion, type PhoneSummary } from "@/lib/catalog";
+import { activeCategories, activeRetailers, categoryHref, getProducts, getSummaries, gridVersion, regionUpdatedAt, type PhoneSummary } from "@/lib/catalog";
+import { categoryLine } from "@/lib/price-label";
 import { CATEGORY_GUIDES } from "@/lib/category-guides";
 import { GuideCard } from "@/components/GuideCard";
 import { guidesForCategory } from "@/lib/guides";
@@ -102,6 +103,8 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
       .filter(p => productInSitemap(p, productFound(p))).map(p => p.slug)),
   ) : [];
   const stores = activeRetailers(id, region);
+  const prices = products.filter((p) => p.inStock && p.bestPrice > 0).map((p) => p.bestPrice);
+  const from = prices.length ? money(Math.min(...prices), region) : null;
   const dept = DEPARTMENTS.find((d) => d.id === c.department)!;
   const live = new Set(activeCategories(region).map((x) => x.id));
   const siblings = CATEGORIES.filter((x) => x.department === c.department && live.has(x.id) && x.id !== c.id);
@@ -117,7 +120,7 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
             {c.searchName ?? c.name} <span className="font-semibold text-ink-mute">price comparison</span>
           </h1>
           <p className="page-lede">
-            {products.length.toLocaleString()} products across {stores.length} {REGIONS[region].adjective} stores. {c.blurb}
+            {categoryLine({ region, products: products.length, stores: stores.length, from, readAt: regionUpdatedAt(region) })} {c.blurb}
           </p>
         </div>
         {(siblings.length > 0 || (c.id === "lego" && (LEGO_POKEMON_REGIONS.includes(region) || HOT_TOYS_REGIONS.includes(region)))) && (
