@@ -3030,6 +3030,13 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
   is false stays false. Paid price rows, buy buttons and Premium are not ads here and are never gated.
 - The site switches on by itself at the first build after it crosses a line. Never hand-edit the JSON to force ads on.
 
+## 2026-12-22: Crawl audit: pages Google can read whole, and reach
+
+Bill: "I want fully optimised for crawling", and visitors first. From a crawl of the network's sites as phone and desktop Google.
+
+- **The menu's brand links reach the brand pages.** They were `/brands/<brand>?cat=<category>`, and robots.txt blocks every query URL, so a sitewide menu gave the brand pages nothing. They are now `/brands/<brand>#cat=<category>`: a crawler follows the plain page, and `PhoneBrowser` turns the fragment into the same filter for a visitor.
+- **The seasonal pages have a way in.** /boxing-day, /january-sales and /lunar-new-year were in the sitemap with no followed link to them. The deals page links whichever is in season (`salesInSeason`), as one quiet text line. It also links /is-this-a-good-price.
+
 ## Guides high on the home page, on phones too (owner, 2026-12-20)
 
 Bill: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The home's

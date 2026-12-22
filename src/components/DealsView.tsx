@@ -8,7 +8,7 @@ import { FamilyCluster } from "./FamilyCluster";
 import { PartnerOffers } from "./PartnerOffers";
 import { NewsletterSignup } from "./NewsletterSignup";
 import { blackFriday as bfDate, cyberMonday, holidayFaq, longDate, seasonYear } from "@/lib/black-friday";
-import { saleHeading, saleIntro, saleYear, type SaleSlug } from "@/lib/sale-seasons";
+import { CORE_SALES, saleHeading, saleIntro, salesInSeason, saleYear, type SaleSlug } from "@/lib/sale-seasons";
 
 /** The deals list for every category, or one. */
 export function DealsView({ category, region = "au", blackFriday = false, cyberMonday: cmPage = false, sale }: { category?: CategoryId; region?: RegionId; blackFriday?: boolean; cyberMonday?: boolean; sale?: SaleSlug }) {
@@ -28,6 +28,13 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
           Every deal here is worked out from real prices we checked on{" "}
           {new Date(updatedAt).toLocaleDateString(R.locale, { timeZone: R.timeZone, weekday: "long", day: "numeric", month: "long" })} — no sponsored spots in this list, no
           &ldquo;was&rdquo; prices we can&apos;t back up.
+        </p>
+        {/* The seasonal sale pages in season: this page is their way in (crawl audit, 2026-12-22: only the sitemap led to them). */}
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          {salesInSeason(CORE_SALES, updatedAt.slice(0, 10)).filter((s) => s.slug !== sale).map((s) => (
+            <Link key={s.slug} href={withRegion(`/${s.slug}`, region)} prefetch={false} className="font-semibold text-accent hover:underline">{s.linkLabel}</Link>
+          ))}
+          <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent hover:underline">Is this a good price?</Link>
         </p>
       </div>
       <nav className="-mx-4 mt-5 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:mt-6 sm:px-0" aria-label="Deal categories">

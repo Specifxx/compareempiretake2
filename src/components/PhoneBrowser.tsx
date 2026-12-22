@@ -153,6 +153,19 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
     router.replace(`${pathname}${next.size ? `?${next}` : ""}`, { scroll: false });
   };
 
+  // /brands/sony#cat=headphones (the menu's and the category pages' brand links) is the same list as ?cat=headphones. The link
+  // carries a fragment so crawlers may follow it to the brand page; here it becomes the ordinary filter.
+  useEffect(() => {
+    const apply = () => {
+      const m = /^#cat=([a-z0-9-]+)$/.exec(window.location.hash);
+      if (m) set({ cat: m[1] });
+    };
+    apply();
+    window.addEventListener("hashchange", apply);
+    return () => window.removeEventListener("hashchange", apply);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname]);
+
   const results = useMemo(() => {
     let r = q ? search(phones, q, 500) : phones;
     r = r.filter(
