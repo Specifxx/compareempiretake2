@@ -63,7 +63,9 @@ export function EbayListingRow({ listing, product, money, cheapest, locale, time
         <div className="text-[11px] text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</div>
       </div>
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
+      {/* Phones (owner, 2026-12-23): the store row's small arrow, so the name and seller are not squeezed into one-word lines. */}
+      <ExternalIcon className="h-4 w-4 shrink-0 text-ink-mute sm:hidden" />
+      <span className="hidden shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink sm:inline-flex">
         Buy on eBay <ExternalIcon className="h-3.5 w-3.5" />
       </span>
     </a>

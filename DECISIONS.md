@@ -3108,3 +3108,14 @@ No title, heading, description or link changed (Google freeze to 25 Dec). `tests
 
 A second release of what merged after the first one. The owner asked for urgent release of the 22 December work ("When all pending tasks are done do an urgent deploys of all
 these changes"), rather than waiting for the next scheduled build. This entry is the second release; no code changes with it.
+
+## 2026-12-23 — Only eBay and Amazon above the stores; the other searches go under them
+
+Owner (video of the iPhone Duo page on a phone): between the eBay and Amazon rows and the first store sat three more eBay
+searches (New, Refurbished, Used), four "Search Harvey Norman / Big W / Kmart / Kogan" rows and the affiliate fine print, so a
+visitor scrolled a full screen before the first real store price. "We just want eBay, Amazon at the very top", and no second eBay
+link where an eBay price already shows. Reverses the 2026-12-05 "searches and big-chain links at the top too" for this site.
+Now: eBay (its listing, or the search when there is none) and Amazon sit on top; the store rows follow; under them ONE "Also
+search" line holds Refurbished and Used on eBay and the big chains, with the fine print. "New on eBay" is gone (the eBay row is
+already eBay's new listing). Every link keeps its tag, rel and buy_click kind. On phones the priced eBay and Amazon rows show the
+store row's small arrow instead of the wide button, which had squeezed "Amazon AU" into one word a line.

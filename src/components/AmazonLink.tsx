@@ -38,7 +38,9 @@ export function AmazonRow({ href, name = "Amazon AU", live, cart, ...p }: Props 
       </div>
       {live && <AmazonLivePrice text={live.text} at={live.at} zone={live.zone} />}
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
+      {/* Phones (owner, 2026-12-23): beside a price, the store row's small arrow, so "Amazon AU" is not squeezed into one-word lines. */}
+      {live && <ExternalIcon className="h-4 w-4 shrink-0 text-ink-mute sm:hidden" />}
+      <span className={`${live ? "hidden sm:inline-flex" : "inline-flex"} shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink`}>
         {live ? "View on Amazon" : "Check Amazon"} <ExternalIcon className="h-3.5 w-3.5" />
       </span>
     </a>
