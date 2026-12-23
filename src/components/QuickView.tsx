@@ -42,13 +42,13 @@ function load(href: string): Promise<Phone | null> {
  * What a click or pointer is on: a card's data-qv attributes, or any other link to a product page (owner, 2026-10-31:
  * "whenever I click on any item … a quick view open like K Young"), its path checked by parseHref, with the link's own
  * photo and text until /api/products brings the product's own. Never a card's own buttons (save, compare), a link in
- * the quick view, or the product's own page.
+ * the quick view, a link marked data-no-qv (the header's country switcher), or the product's own page.
  */
 function headOf(e: Event): Head | null {
   const t = e.target as Element | null;
   if (!t?.closest || t.closest("button")) return null;
   const a = t.closest("a[href]") as HTMLAnchorElement | null;
-  if (!a || (a.target && a.target !== "_self") || a.hasAttribute("download") || a.closest("[role=dialog]")) return null;
+  if (!a || (a.target && a.target !== "_self") || a.hasAttribute("download") || a.closest("[role=dialog], [data-no-qv]")) return null;
   if (a.dataset.qv) return { href: a.dataset.qv, name: a.dataset.qvName || "", brand: a.dataset.qvBrand || "", img: a.dataset.qvImg || null };
   const href = a.getAttribute("href")!;
   if (!parseHref(href) || window.location.pathname === href) return null;
