@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T02:01:44.046Z",
+ "scrapedAt": "2026-12-23T00:32:40.674Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -81,6 +81,18 @@
    "price": 1487.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/d/7db0db13-8f19-4996-a205-159f0d0532c8.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "5M9Z2EA#ABU",
+   "mpn": "5M9Z2EA#ABU",
+   "brand": "HP",
+   "title": "HP Elite Mini 800 G9 Business Desktop PC, Intel Core i9, 32GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-elite-mini-800-g9-desktop-pc-5m9z2ea-abu",
+   "price": 2039.99,
+   "wasPrice": 2443.01,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/e/0eed14df-ec05-43e2-813e-b2f13c9c5a4b.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -543,7 +555,7 @@
    "price": 2735.99,
    "wasPrice": 3277.43,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/k/a/kazaam_27_pikesilver_kbm_jazz_catalog_ahs_whitebg_front_3210410_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -608,8 +620,7 @@
    "brand": "HP",
    "title": "HP OMEN 16L Gaming Desktop, AMD Ryzen 5, 16GB, 1TB, NVIDIA GeForce RTX 5060 Ti 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-16l-gaming-desktop-pc-tg03-0011na-pc-bt8e6ea-abu",
-   "price": 1529,
-   "wasPrice": 1599,
+   "price": 1599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/3/a382011e-e84f-4977-b506-7d217f53b445.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -735,8 +746,7 @@
    "brand": "HP",
    "title": "HP OMEN 16L Gaming Desktop, Intel Core i7, 16GB, 1TB, NVIDIA GeForce RTX 5060 Ti 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-16l-gaming-desktop-pc-tg03-1402na-pc-e41tjea-abu",
-   "price": 1849,
-   "wasPrice": 1900,
+   "price": 1999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/5/25c1_omen_16l_n1_mentaliraptorl_shadbl_coreset_frontright_6516601_cus_6.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -871,8 +881,7 @@
    "brand": "HP",
    "title": "HP OMEN 35L Gaming Desktop, AMD Ryzen 7, 32GB, 1TB, AMD Radeon RX 9070 XT 16GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-35l-gaming-desktop-gt17-0403na-pc-d01lqea-abu",
-   "price": 2349,
-   "wasPrice": 2499,
+   "price": 2599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/5/25c2_omen_snowball_stealth_35l_shadowblack_coreset_front_4385704_cus_6.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1042,7 +1051,7 @@
    "brand": "HP",
    "title": "HP OMEN 35L Gaming Desktop, Intel Core Ultra 7, 32GB, 1TB, NVIDIA GeForce RTX 5060 Ti 16GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-35l-gaming-desktop-gt16-0040na-pc-bt7v9ea-abu",
-   "price": 2449,
+   "price": 2549,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/6/1/611faa42-37e2-4bfc-af33-68e5fd18b454.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1205,7 +1214,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core Ultra 7, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0017na-pc-e6tv8ea-abu",
-   "price": 899,
+   "price": 784,
    "wasPrice": 1300,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_fronttop_7079954_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1549,7 +1558,7 @@
    "price": 875.99,
    "wasPrice": 1045.58,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/3/a/3a6712f6-8257-4918-898f-6ecaa153cfbb.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1657,7 +1666,7 @@
    "price": 1199.99,
    "wasPrice": 1432.76,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/4/d/4d1e5bef-a60a-484f-b0a4-5093310b9e06.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1793,18 +1802,6 @@
   },
   {
    "retailer": "uk-hp",
-   "sku": "937U4EA#ABU",
-   "mpn": "937U4EA#ABU",
-   "brand": "HP",
-   "title": "HP ProOne 440 G9 All-in-One Business Desktop PC, Intel Core i7, 16GB",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-proone-440-g9-all-in-one-pc-937u4ea-abu",
-   "price": 1499.99,
-   "wasPrice": 1794.77,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08176828_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
    "sku": "D4KJ7EA#ABU",
    "mpn": "D4KJ7EA#ABU",
    "brand": "HP",
@@ -1849,7 +1846,7 @@
    "price": 2567.99,
    "wasPrice": 2685.46,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/h/p/hp_z1_tower_g1i_spices_twr_desktop_jetblack_odd_whitebg_front_m2969458_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2224,6 +2221,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "CP8Y1EA#ABU",
+   "mpn": "CP8Y1EA#ABU",
+   "brand": "HP",
+   "title": "HP Z2 Tower G1i Workstation Desktop PC, Intel Core Ultra 9, 128GB, 2TB, NVIDIA RTX PRO 5000 Blackwell",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-tower-g1i-workstation-desktop-pc-wolf-pro-security-edition-cp8y1ea-abu",
+   "price": 11987.99,
+   "wasPrice": 14109.06,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "8T2A7EA#ABU",
    "mpn": "8T2A7EA#ABU",
    "brand": "HP",
@@ -2232,7 +2241,7 @@
    "price": 1919.99,
    "wasPrice": 2147.76,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/c/bc714ab1-932d-434f-aae2-51d527d513e8.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",

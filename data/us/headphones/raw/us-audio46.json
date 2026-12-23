@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T01:42:07.252Z",
+ "scrapedAt": "2026-12-23T00:10:44.036Z",
  "offers": [
   {
    "retailer": "us-audio46",
@@ -3803,7 +3803,7 @@
    "url": "https://www.audio46.com/products/audeze-maxwell-2-wireless-planar-magnetic-gaming-headset?variant=49985292566761",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/ADZ_Maxwell2_Xbox_3Q_Right_Filter.png?v=1767647428",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audeze",
    "mpn": "207-MW-1125-01"
   },
@@ -6475,7 +6475,7 @@
    "url": "https://www.audio46.com/products/bowers-wilkins-px8-s2-over-ear-noise-canceling-wireless-headphones?variant=67611357970665",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_16_168c8201-02e1-4c5d-901a-886b348e7520.jpg?v=1790963694",
-   "inStock": true,
+   "inStock": false,
    "brand": "Bowers & Wilkins",
    "mpn": "FP47104 PX8 S2 Midnight Blue"
   },
@@ -6923,6 +6923,17 @@
   },
   {
    "retailer": "us-audio46",
+   "sku": "68658555125993",
+   "title": "Campfire Audio Solaris Eclipse Hybrid Universal IEMs",
+   "url": "https://www.audio46.com/products/campfire-audio-solaris-eclipse-hybrid-universal-iems",
+   "price": 1499,
+   "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_49_ba81ea97-11cf-4434-a90d-19225c0debd7.jpg?v=1797268407",
+   "inStock": true,
+   "brand": "Campfire Audio",
+   "mpn": "IEM-CFA-SRS-ECL"
+  },
+  {
+   "retailer": "us-audio46",
    "sku": "44372558446825",
    "title": "Campfire Audio Solaris Stellar Horizon In-Ear Monitors",
    "url": "https://www.audio46.com/products/campfire-audio-solaris-stellar-horizon-in-ear-monitors",
@@ -6932,17 +6943,6 @@
    "inStock": false,
    "brand": "Campfire Audio",
    "mpn": "IEM-CFA-SSH"
-  },
-  {
-   "retailer": "us-audio46",
-   "sku": "68658555125993",
-   "title": "Campfire Audio Solaris: Eclipse Hybrid Universal IEMs",
-   "url": "https://www.audio46.com/products/campfire-audio-solaris-eclipse-hybrid-universal-iems",
-   "price": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_49_ba81ea97-11cf-4434-a90d-19225c0debd7.jpg?v=1797268407",
-   "inStock": true,
-   "brand": "Campfire Audio",
-   "mpn": "IEM-CFA-SRS-ECL"
   },
   {
    "retailer": "us-audio46",
@@ -9665,7 +9665,7 @@
    "url": "https://www.audio46.com/products/final-audio-vr3000-ex-for-gaming",
    "price": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image5_f2925862-0ca3-46c9-884a-d06d55601deb.jpg?v=1788201809",
-   "inStock": true,
+   "inStock": false,
    "brand": "Final Audio",
    "mpn": "FI-VR3EDPLWP"
   },
@@ -13015,7 +13015,7 @@
    "price": 199.95,
    "wasPrice": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/JVC_Wood_Brown.png?v=1779209709",
-   "inStock": true,
+   "inStock": false,
    "brand": "JVC",
    "mpn": "HA-FW5100T-T-J"
   },
@@ -14400,7 +14400,7 @@
    "url": "https://www.audio46.com/products/meze-105-silva-open-back-dynamic-headphones",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/01-105SILVA-transparentcopy.jpg?v=1753218124",
-   "inStock": false,
+   "inStock": true,
    "brand": "Meze Audio",
    "mpn": "M-105S"
   },
@@ -14411,7 +14411,7 @@
    "url": "https://www.audio46.com/products/meze-109-pro-headphones",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/products/Shop_Meze_109_PRO_Over-Ear_Headphones_on_sale_with_rich_sound_premium_materials_and_superior_comfort_for_audiophiles.jpg?v=1762462430",
-   "inStock": true,
+   "inStock": false,
    "brand": "Meze Audio",
    "mpn": "M-109P"
   },

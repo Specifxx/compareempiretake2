@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T01:44:33.607Z",
+ "scrapedAt": "2026-12-23T00:13:14.974Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -163,7 +163,7 @@
    "price": 429,
    "wasPrice": 559,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3180573.jpg?v=1752197433",
-   "inStock": true,
+   "inStock": false,
    "brand": "CANON USA, INC.",
    "mpn": "6052C002"
   },
@@ -175,7 +175,7 @@
    "price": 599,
    "wasPrice": 829,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3534163.jpg?v=1768408119",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "6052C111"
   },
@@ -199,7 +199,7 @@
    "price": 449,
    "wasPrice": 679,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3180882.jpg?v=1751940110",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "6052C012"
   },
@@ -1593,7 +1593,8 @@
    "sku": "51251165495344",
    "title": "FUJIFILM X-T6 40.2MP APS-C Mirrorless Camera Body (Black)",
    "url": "https://www.focuscamera.com/products/fujifilm-16986866-cameras-mirrorless-cameras",
-   "price": 2099.95,
+   "price": 2099,
+   "wasPrice": 2099.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698066.jpg?v=1796246286",
    "inStock": true,
    "brand": "FUJIFILM North America Corp.",
@@ -1908,7 +1909,7 @@
    "url": "https://www.focuscamera.com/products/kodak-az425bk-cameras-point-shoot-cameras",
    "price": 259.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3115870.jpg?v=1770309252",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "AZ425BK"
   },
@@ -1941,7 +1942,7 @@
    "url": "https://www.focuscamera.com/products/kodak-az528bk-cameras-point-shoot-cameras",
    "price": 289.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3259361.jpg?v=1751968128",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "AZ528BK"
   },
@@ -2140,7 +2141,7 @@
    "url": "https://www.focuscamera.com/products/kodak-rodomaticpbk-cameras-point-shoot-cameras",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3646263.jpg?v=1783957571",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cleanbox Technology",
    "mpn": "RODOMATICPBK"
   },
@@ -2555,7 +2556,7 @@
    "price": 4796.95,
    "wasPrice": 5896.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2890926.jpg?v=1751928744",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "1669-NIKON"
   },
@@ -2723,7 +2724,7 @@
    "price": 1096.95,
    "wasPrice": 1146.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3449862.jpg?v=1751589642",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1786-NIKON"
   },
@@ -2947,7 +2948,7 @@
    "price": 4943.9,
    "wasPrice": 6193.9,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2962555.jpg?v=1752057828",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "NIZ9FTZK"
   },
@@ -3644,7 +3645,7 @@
    "price": 2997.99,
    "wasPrice": 3297.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3477649.jpg?v=1758281351",
-   "inStock": true,
+   "inStock": false,
    "brand": "PANASONIC CORPORATION OF N.A.",
    "mpn": "DC-S1RM2BODY"
   },

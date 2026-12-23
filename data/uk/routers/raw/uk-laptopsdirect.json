@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T02:07:54.503Z",
+ "scrapedAt": "2026-12-23T00:35:29.837Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -30,6 +30,16 @@
    "price": 164.97,
    "wasPrice": 182.38,
    "image": "https://www.laptopsdirect.co.uk/Images/V2763-K_1_Classic.jpg?v=11",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "1579360",
+   "mpn": "V2865LAC-K",
+   "title": "Draytek V2865LAC-K VDSL2 Gigabit 3G/4G 6 Port Wireless Router",
+   "url": "https://www.laptopsdirect.co.uk/draytek-vdsl2-gigabit-g-4g-6-port-wireless-router-v2865lac-k/version.asp",
+   "price": 601.16,
+   "image": "https://www.laptopsdirect.co.uk/Images/V2865LAC-K_1_Classic.jpg?v=7",
    "inStock": true
   },
   {
@@ -93,7 +103,7 @@
    "url": "https://www.laptopsdirect.co.uk/draytek-vigor-2927-dual-wan-7-port-router-v2927-k/version.asp",
    "price": 249.97,
    "image": "https://www.laptopsdirect.co.uk/Images/V2927-K_1_13348190_Classic.jpg?v=7",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-laptopsdirect",
@@ -101,7 +111,8 @@
    "mpn": "V2927AX-K",
    "title": "DrayTek Vigor 2927ax 950MBPs Dual Band Wireless 5 Port Router",
    "url": "https://www.laptopsdirect.co.uk/draytek-vigor-2927ax-950mbps-dual-band-wireless-5-port-router-v2927ax-k/version.asp",
-   "price": 322.97,
+   "price": 283.97,
+   "wasPrice": 327.58,
    "image": "https://www.laptopsdirect.co.uk/Images/V2927AX-K_1_Classic.jpg?v=7",
    "inStock": true
   },

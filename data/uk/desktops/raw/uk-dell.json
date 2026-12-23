@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T01:58:39.107Z",
+ "scrapedAt": "2026-12-23T00:29:01.584Z",
  "offers": [
   {
    "retailer": "uk-dell",
@@ -9,6 +9,17 @@
    "url": "https://www.dell.com/en-gb/shop/desktop-computers/spd/alienwarearea51aat2250",
    "price": 5506.81,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/alienware-desktops/area-51-r8/media-gallery/360mm/desktop-alienware-area51-r8-360-silver-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=605&qlt=100,0&resMode=sharp2&size=605,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "uk-dell",
+   "sku": "alienwareauroraact1250",
+   "brand": "Alienware",
+   "title": "Alienware Aurora Gaming Desktop",
+   "url": "https://www.dell.com/en-gb/shop/desktop-computers/spd/alienwareauroraact1250",
+   "price": 2434.81,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/alienware-aurora-r16-arl/media-gallery/240mm/desktop-alienware-act1250-240mm-bk-gallery-3.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=855&qlt=100,0&resMode=sharp2&size=855,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -96,17 +107,6 @@
    "url": "https://www.dell.com/en-gb/shop/desktop-computers/spd/dellproessentialmicropvm1265",
    "price": 878.39,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-essential/pvm1265/media-gallery/desktop-pvm1265-pro-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=413&qlt=100,0&resMode=sharp2&size=413,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "uk-dell",
-   "sku": "dellpromaxmicrofcm2250",
-   "brand": "Dell",
-   "title": "Dell Pro Max Micro Desktop",
-   "url": "https://www.dell.com/en-gb/shop/workstation/spd/dellpromaxmicrofcm2250",
-   "price": 1274.74,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fcm2250/media-gallery/desktop-dell-pro-max-fcm2250-micro-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=507&qlt=100,0&resMode=sharp2&size=507,804",
    "inStock": true,
    "fromPrice": true
   },

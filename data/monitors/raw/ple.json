@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T01:31:22.669Z",
+ "scrapedAt": "2026-12-22T23:59:26.580Z",
  "offers": [
   {
    "retailer": "ple",
@@ -483,18 +483,6 @@
    "price": 899,
    "wasPrice": 1099,
    "image": "https://plecom.imgix.net/iil-403090-669956.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "669007",
-   "title": "AOC Gaming C27G4Z - 27\" Curved 1080p 280Hz 0.3ms VA Monitor",
-   "brand": "AOC",
-   "mpn": "C27G4Z",
-   "url": "https://www.ple.com.au/products/669007/aoc-gaming-c27g4z-27-curved-1080p-280hz-03ms-va-monitor",
-   "price": 219,
-   "wasPrice": 339,
-   "image": "https://plecom.imgix.net/iil-399322-669007.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -1054,7 +1042,7 @@
    "price": 899,
    "wasPrice": 1299,
    "image": "https://plecom.imgix.net/iil-403622-670028.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1269,7 +1257,7 @@
    "url": "https://www.ple.com.au/products/686931/asus-rog-swift-oled-pg27ucwm-27-4k-240hz1080p-480hz-003ms-dual-mode-rgb-stripe-gaming-monitor",
    "price": 1699,
    "image": "https://plecom.imgix.net/iil-479130-686931.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1498,17 +1486,6 @@
    "price": 129,
    "wasPrice": 199,
    "image": "https://plecom.imgix.net/iil-470202-684825.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "686684",
-   "title": "ASUS ZenScreen MB16FC - 16\" 1200p 75Hz IPS  USB-C Power Pass Through Portable Monitor",
-   "brand": "ASUS",
-   "mpn": "MB16FC",
-   "url": "https://www.ple.com.au/products/686684/asus-zenscreen-mb16fc-16-1200p-75hz-ips-usb-c-power-pass-through-portable-monitor",
-   "price": 339,
-   "image": "https://plecom.imgix.net/iil-478072-686684.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -2652,6 +2629,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "689931",
+   "title": "MSI MAG 274QPD27 - 27\" 1440p 275Hz/360Hz/500Hz Triple-Mode 0.5ms Rapid IPS Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 274QPD27",
+   "url": "https://www.ple.com.au/products/689931/msi-mag-274qpd27-27-1440p-275hz360hz500hz-triple-mode-05ms-rapid-ips-gaming-monitor",
+   "price": 299,
+   "image": "https://plecom.imgix.net/iil-493335-689931.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "679436",
    "title": "MSI MAG 274QPF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
    "brand": "MSI",
@@ -2676,6 +2664,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "689929",
+   "title": "MSI MAG 274QRDW27 - 27\" 1440p 275Hz/360Hz/500Hz Triple-Mode 0.5ms Rapid IPS  Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 274QRDW27",
+   "url": "https://www.ple.com.au/products/689929/msi-mag-274qrdw27-27-1440p-275hz360hz500hz-triple-mode-05ms-rapid-ips-gaming-monitor",
+   "price": 299,
+   "image": "https://plecom.imgix.net/iil-493350-689929.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "683335",
    "title": "MSI MAG 274QRFW X32 - 27\" 1440p 320Hz 0.5ms Rapid IPS Gaming Monitor",
    "brand": "MSI",
@@ -2684,6 +2683,18 @@
    "price": 329,
    "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-464280-683335.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "682815",
+   "title": "MSI MAG 275CF X24 -27\" 1080p 240Hz 0.5ms Rapid VA Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 275CF X24",
+   "url": "https://www.ple.com.au/products/682815/msi-mag-275cf-x24-27-1080p-240hz-05ms-rapid-va-gaming-monitor",
+   "price": 199,
+   "wasPrice": 229,
+   "image": "https://plecom.imgix.net/iil-463040-682815.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -2768,6 +2779,17 @@
    "price": 289,
    "wasPrice": 359,
    "image": "https://plecom.imgix.net/iil-448202-679435.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689926",
+   "title": "MSI MAG 341CQP QD-OLED X24 - 34\" Curved 1440p Ultrawide 240Hz 0.03ms Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 341CQP QD-OLED X24",
+   "url": "https://www.ple.com.au/products/689926/msi-mag-341cqp-qd-oled-x24-34-curved-1440p-ultrawide-240hz-003ms-gaming-monitor",
+   "price": 1399,
+   "image": "https://plecom.imgix.net/iil-493336-689926.jpg?w=600&h=600",
    "inStock": false
   },
   {
@@ -2805,6 +2827,17 @@
    "wasPrice": 899,
    "image": "https://plecom.imgix.net/iil-486745-688490.jpg?w=600&h=600",
    "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689928",
+   "title": "MSI MAG OLED 321UPX18 - 32\" 4K 2160p 180Hz 0.03ms Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 321UPX18",
+   "url": "https://www.ple.com.au/products/689928/msi-mag-oled-321upx18-32-4k-2160p-180hz-003ms-gaming-monitor",
+   "price": 999,
+   "image": "https://plecom.imgix.net/iil-493345-689928.jpg?w=600&h=600",
+   "inStock": false
   },
   {
    "retailer": "ple",

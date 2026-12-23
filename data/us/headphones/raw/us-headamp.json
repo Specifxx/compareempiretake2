@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T01:45:06.029Z",
+ "scrapedAt": "2026-12-23T00:13:49.329Z",
  "offers": [
   {
    "retailer": "us-headamp",
@@ -2503,7 +2503,7 @@
   },
   {
    "retailer": "us-headamp",
-   "sku": "48530113626329",
+   "sku": "HIFIMAN-EDITION-XV",
    "title": "HIFIMAN Edition XV Open-Back Headphones",
    "url": "https://www.headamp.com/products/hifiman-edition-xv",
    "price": 349,
@@ -2601,7 +2601,7 @@
    "price": 1699,
    "wasPrice": 3499,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/products/hifiman-he1000se_02.jpg?v=1794960892",
-   "inStock": true,
+   "inStock": false,
    "brand": "HIFIMAN",
    "mpn": "HIFIMAN-HE1000SE"
   },
@@ -3409,6 +3409,28 @@
   },
   {
    "retailer": "us-headamp",
+   "sku": "SENN-HD569",
+   "title": "Sennheiser HD 569 Closed-Back Headphones",
+   "url": "https://www.headamp.com/products/sennheiser-hd569",
+   "price": 179.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd569-main.jpg?v=1709053305",
+   "inStock": true,
+   "brand": "Sennheiser",
+   "mpn": "SENN-HD569"
+  },
+  {
+   "retailer": "us-headamp",
+   "sku": "SENNHEISER-HD599",
+   "title": "Sennheiser HD 599 Open-Back Headphones",
+   "url": "https://www.headamp.com/products/sennheiser-hd599-open-back-headphone",
+   "price": 239.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd599-lgangle.jpg?v=1762534175",
+   "inStock": false,
+   "brand": "Sennheiser",
+   "mpn": "SENNHEISER-HD599"
+  },
+  {
+   "retailer": "us-headamp",
    "sku": "SENN-HD550",
    "title": "Sennheiser HD550 Open-Back Headphone",
    "url": "https://www.headamp.com/products/sennheiser-hd550",
@@ -3428,17 +3450,6 @@
    "inStock": false,
    "brand": "Sennheiser",
    "mpn": "SENNHEISER-HD560S"
-  },
-  {
-   "retailer": "us-headamp",
-   "sku": "SENN-HD569",
-   "title": "Sennheiser HD569 Closed-Back Headphone",
-   "url": "https://www.headamp.com/products/sennheiser-hd569",
-   "price": 179.95,
-   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd569-main.jpg?v=1709053305",
-   "inStock": true,
-   "brand": "Sennheiser",
-   "mpn": "SENN-HD569"
   },
   {
    "retailer": "us-headamp",
@@ -3715,7 +3726,7 @@
    "url": "https://www.headamp.com/products/stax-sr-l500-mk2?variant=47723069079769",
    "price": 830,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/stax-srl500mk2-mains.jpg?v=1762525969",
-   "inStock": true,
+   "inStock": false,
    "brand": "STAX",
    "mpn": "STAX-SRL500MK2"
   },
