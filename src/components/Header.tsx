@@ -212,7 +212,10 @@ function ThemeToggle() {
   );
 }
 
-/** Flag button that switches country, staying on the same category when the other country has it. */
+/** Sections every country has (src/app/<region>/ folders): switching keeps the visitor on the same section. */
+const SHARED_SECTIONS = ["deals", "stores", "browse", "launches", "black-friday", "boxing-day", "cyber-monday", "january-sales", "lunar-new-year"];
+
+/** Flag button that switches country, staying on the same product (or category) when the other country has it. */
 function RegionSwitcher({ regions, nav }: { regions: RegionId[]; nav: Partial<Record<RegionId, NavDepartment[]>> }) {
   const region = useRegion();
   const path = usePathname() ?? "/";
@@ -221,10 +224,13 @@ function RegionSwitcher({ regions, nav }: { regions: RegionId[]; nav: Partial<Re
   const target = (to: RegionId) => {
     if (isNeutralPath(path)) return path;
     const rest = path === HOME_PATH[region] ? "/" : region === "au" ? path : path.slice(REGIONS[region].prefix.length) || "/";
-    const cat = rest.split("/")[1];
+    const [, cat, slug] = rest.split("/");
     const has = (nav[to] ?? []).some((d) => d.categories.some((c) => c.href === withRegion(`/${cat}`, to)));
-    if (cat === "deals") return withRegion("/deals", to);
-    return has ? withRegion(`/${cat}`, to) : withRegion("/", to);
+    if (SHARED_SECTIONS.includes(cat)) return withRegion(`/${cat}`, to);
+    if (!has) return withRegion("/", to);
+    // A product page goes to the same product in the other country (owner, 2026-12-23: switching sent him home). When
+    // that country doesn't sell it, the product route sends the visitor on to its category there (ProductView).
+    return slug ? withRegion(`/${cat}/${slug}`, to) : withRegion(`/${cat}`, to);
   };
   const remember = rememberRegion;
   return (
@@ -234,7 +240,7 @@ function RegionSwitcher({ regions, nav }: { regions: RegionId[]; nav: Partial<Re
         <span className="hidden sm:inline">{region.toUpperCase()}</span>
       </button>
       {open && (
-        <div className="card absolute right-0 top-full z-50 mt-2 w-56 p-1.5 shadow-lift animate-fade-up">
+        <div data-no-qv className="card absolute right-0 top-full z-50 mt-2 w-56 p-1.5 shadow-lift animate-fade-up">
           {regions.map((r) => (
             <Link prefetch={false} key={r} href={target(r)} onClick={() => remember(r)} className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm hover:bg-bg-sunk ${r === region ? "font-semibold text-brand" : ""}`}>
               <Flag code={r} className="text-lg" />
