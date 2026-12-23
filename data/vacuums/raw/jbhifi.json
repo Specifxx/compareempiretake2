@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T21:03:40.489Z",
+ "scrapedAt": "2026-12-23T20:31:46.652Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -236,8 +236,7 @@
    "sku": "906953",
    "title": "Dyson V8 Cyclone + Wash Head",
    "url": "https://www.jbhifi.com.au/products/dyson-v8-cyclone-wash-head",
-   "price": 599,
-   "wasPrice": 949,
+   "price": 949,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906953-Product-0-I-639255495006267990.jpg?v=1789952770",
    "inStock": false,
    "brand": "Dyson"
@@ -451,7 +450,8 @@
    "sku": "913285",
    "title": "LG CordZero A9-Swift Handstick Vac with Multi-Purpose Head",
    "url": "https://www.jbhifi.com.au/products/lg-cordzero-a9-swift-handstick-vac-with-multi-purpose-head",
-   "price": 399,
+   "price": 299,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913285-Product-0-I-639255639006067140.jpg?v=1794981067",
    "inStock": true,
    "brand": "Lg"
@@ -461,7 +461,8 @@
    "sku": "913286",
    "title": "LG CordZero A9L-Air Auto Emptying Handstick Vac with Compact Tower",
    "url": "https://www.jbhifi.com.au/products/lg-cordzero-a9l-air-auto-emptying-handstick-vac-with-compact-tower",
-   "price": 799,
+   "price": 599,
+   "wasPrice": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913286-Product-0-I-639255646202479568.jpg?v=1791435686",
    "inStock": true,
    "brand": "Lg"
@@ -471,7 +472,8 @@
    "sku": "831249",
    "title": "LG CordZero A9L-PRIME Handstick Vacuum",
    "url": "https://www.jbhifi.com.au/products/lg-cordzero-a9l-prime-handstick-vacuum",
-   "price": 599,
+   "price": 399,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831249-Product-0-I-638906427678876501_9be0f2d7-c063-4594-bdc4-8a286956729b.jpg?v=1756095254",
    "inStock": true,
    "brand": "Lg"
@@ -481,7 +483,8 @@
    "sku": "913287",
    "title": "LG CordZero A9L-Storm Auto Emptying Handstick Vac with \nCompact Tower",
    "url": "https://www.jbhifi.com.au/products/lg-cordzero-a9l-storm-auto-emptying-handstick-vac-with-compact-tower",
-   "price": 899,
+   "price": 699,
+   "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913287-Product-0-I-639255654003067062.jpg?v=1791496506",
    "inStock": true,
    "brand": "Lg"
@@ -501,7 +504,8 @@
    "sku": "506450",
    "title": "Miele Blizzard CX1 Excellence Bagless Vacuum",
    "url": "https://www.jbhifi.com.au/products/miele-blizzard-cx1-excellence-bagless-vacuum",
-   "price": 749,
+   "price": 498,
+   "wasPrice": 749,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/506450-Product-0-I.jpg?v=1572292133",
    "inStock": false,
    "brand": "Miele"
@@ -511,7 +515,8 @@
    "sku": "584219",
    "title": "Miele Boost CX1 Bagless Vacuum",
    "url": "https://www.jbhifi.com.au/products/miele-boost-cx1-bagless-vacuum",
-   "price": 499,
+   "price": 397,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/584219-Product-0-I-637854413577410756_6633e252-f675-466a-a128-a8b8f08605c5.jpg?v=1649812358",
    "inStock": true,
    "brand": "Miele"
@@ -531,7 +536,8 @@
    "sku": "817464",
    "title": "Miele Guard L1 Bagged Vacuum Cleaner Nordic (Blue)",
    "url": "https://www.jbhifi.com.au/products/miele-guard-l1-bagged-vacuum-cleaner-nordic-blue",
-   "price": 599,
+   "price": 499,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817464-Product-0-I-638905480809947539.jpg?v=1754951354",
    "inStock": true,
    "brand": "Miele"
@@ -686,8 +692,19 @@
    "sku": "904652",
    "title": "Roborock Qrevo Edge 2 Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-qrevo-edge-2-vacuum-cleaner",
-   "price": 1494,
+   "price": 1194,
+   "wasPrice": 1494,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904652-Product-0-I-639189100206565323.jpg?v=1783313286",
+   "inStock": true,
+   "brand": "Roborock"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "803338",
+   "title": "Roborock Qrevo Edge C Vacuum Cleaner (White)",
+   "url": "https://www.jbhifi.com.au/products/roborock-qrevo-edge-c-vacuum-cleaner-white",
+   "price": 984,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803338-Product-0-I-638778529802349733_0dd7bb30-df03-4484-8511-9026e556a26e.jpg?v=1742256437",
    "inStock": true,
    "brand": "Roborock"
   },
@@ -738,7 +755,8 @@
    "sku": "395782",
    "title": "Shark ION Cordfree Handheld Vacuum",
    "url": "https://www.jbhifi.com.au/products/shark-ion-cordfree-handheld-vacuum",
-   "price": 199,
+   "price": 149,
+   "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/395782-Product-0-I_112caa74-8d0b-485c-a339-5ec01c7fb384.jpg?v=1572323532",
    "inStock": true,
    "brand": "Shark"
@@ -888,18 +906,9 @@
    "sku": "902235",
    "title": "Shark Stratos Cordless Pet Pro Vacuum with Clean Sense IQ",
    "url": "https://www.jbhifi.com.au/products/shark-stratos-cordless-pet-pro-vacuum-with-clean-sense-iq",
-   "price": 499,
+   "price": 388,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902235-Product-0-I-639190763405201789.jpg?v=1783479607",
-   "inStock": true,
-   "brand": "Shark"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "629078",
-   "title": "Shark Stratos Cordless Pet Pro Vacuum with Clean Sense IQ (Brass)",
-   "url": "https://www.jbhifi.com.au/products/shark-stratos-cordless-pet-pro-vacuum-with-clean-sense-iq-brass",
-   "price": 477,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/629078-Product-0-I-638263658413620229.jpg?v=1690769116",
    "inStock": true,
    "brand": "Shark"
   },
@@ -928,7 +937,8 @@
    "sku": "918253",
    "title": "Tineco FLOOR ONE S7 FlashDry Ultra",
    "url": "https://www.jbhifi.com.au/products/tineco-floor-one-s7-flashdry-ultra",
-   "price": 999,
+   "price": 499,
+   "wasPrice": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918253-Product-0-I-639283146003836197.jpg?v=1792717866",
    "inStock": true,
    "brand": "Tineco"
@@ -938,7 +948,8 @@
    "sku": "846437",
    "title": "Tineco Floor One S7 Stretch Steam Floor Washer",
    "url": "https://www.jbhifi.com.au/products/tineco-floor-one-s7-stretch-steam-floor-washer",
-   "price": 1199,
+   "price": 799,
+   "wasPrice": 1199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/846437-Product-0-I-638966027406891671.jpg?v=1761006008",
    "inStock": true,
    "brand": "Tineco"
@@ -948,7 +959,8 @@
    "sku": "907474",
    "title": "Tineco Floor One S9 Artist Steam Pro",
    "url": "https://www.jbhifi.com.au/products/tineco-floor-one-s9-artist-steam-pro",
-   "price": 1499,
+   "price": 1199,
+   "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907474-Product-0-I-639210853808893824.jpg?v=1785488645",
    "inStock": true,
    "brand": "Tineco"
@@ -968,7 +980,8 @@
    "sku": "918255",
    "title": "Tineco iFLOOR U7 FlashDry Wet Dry Vacuum",
    "url": "https://www.jbhifi.com.au/products/tineco-ifloor-u7-flashdry-wet-dry-vacuum",
-   "price": 699,
+   "price": 399,
+   "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918255-Product-0-I-639283249807302424.jpg?v=1792728247",
    "inStock": true,
    "brand": "Tineco"

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T20:45:34.067Z",
+ "scrapedAt": "2026-12-23T20:19:27.866Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -123,23 +123,13 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "10103901",
-   "title": "Brinno TLC300 Time Lapse Camera",
-   "url": "https://www.jbhifi.com.au/products/brinno-tlc300-time-lapse-camera",
-   "price": 499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/c53df94cd2014e92a37b2df89b86071e.png?v=1794464431",
-   "inStock": true,
-   "brand": "Brinno"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "888312",
    "title": "Camp Snap CS-8 Digital Video Camera",
    "url": "https://www.jbhifi.com.au/products/camp-snap-cs-8-digital-video-camera",
    "price": 248,
    "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888312-Product-0-I-639080995204804871.jpg?v=1772502845",
-   "inStock": true,
+   "inStock": false,
    "brand": "Campsnap"
   },
   {
@@ -423,6 +413,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "10109708",
+   "title": "Deity THEOS DIFB Bodypack IFB Kit (1 x DBTX + 3 x DIFB)",
+   "url": "https://www.jbhifi.com.au/products/deity-theos-difb-bodypack-ifb-kit-1-x-dbtx-3-x-difb",
+   "price": 1451,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/3527042a2cce4bae9db1664a31069b75.jpg?v=1798002624",
+   "inStock": true,
+   "brand": "Deity"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "607329",
    "title": "DJI  Osmo Action 3&4 1.5m Extension Rod Kit",
    "url": "https://www.jbhifi.com.au/products/dji-osmo-action-34-1-5m-extension-rod-kit",
@@ -630,7 +630,7 @@
    "url": "https://www.jbhifi.com.au/products/dji-osmo-pocket-4p-standard-combo-pearl-white",
    "price": 959,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918326-Product-0-I-639280662603681806.jpg?v=1792469843",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dji"
   },
   {
@@ -1008,7 +1008,8 @@
    "sku": "677017",
    "title": "Fujifilm X100VI Compact Camera (Black)",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x100vi-compact-camera-black",
-   "price": 3199,
+   "price": 2749,
+   "wasPrice": 3199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/677017-Product-0-I-638439871209301709.jpg?v=1708390457",
    "inStock": true,
    "brand": "Fujifilm"
@@ -1018,7 +1019,8 @@
    "sku": "677018",
    "title": "Fujifilm X100VI Compact Camera (Silver)",
    "url": "https://www.jbhifi.com.au/products/fujifilm-x100vi-compact-camera-silver",
-   "price": 3199,
+   "price": 2749,
+   "wasPrice": 3199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/677018-Product-0-I-638439871210448754.jpg?v=1708390399",
    "inStock": true,
    "brand": "Fujifilm"
@@ -1461,7 +1463,7 @@
    "price": 198,
    "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904392-Product-0-I-639184629604353877.jpg?v=1782866225",
-   "inStock": true,
+   "inStock": false,
    "brand": "Kodak"
   },
   {
@@ -1545,7 +1547,7 @@
    "sku": "797069",
    "title": "Nikon Coolpix P1100 Camera (Black)",
    "url": "https://www.jbhifi.com.au/products/nikon-coolpix-p1100-camera-black",
-   "price": 1749,
+   "price": 1438,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/797069-Product-0-I-638742971405788573.jpg?v=1738700410",
    "inStock": true,
    "brand": "Nikon"
@@ -1555,7 +1557,7 @@
    "sku": "666630",
    "title": "Nikon Z 30 Mirrorless Camera with 12-28mm Powerzoom Lens",
    "url": "https://www.jbhifi.com.au/products/nikon-z-30-mirrorless-camera-with-12-28mm-powerzoom-lens",
-   "price": 1199,
+   "price": 1077,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/666630-Product-0-I-638325986402456199_51ed80b9-d39b-4614-95fb-f535229a9647.jpg?v=1701397805",
    "inStock": true,
    "brand": "Nikon"
@@ -1575,7 +1577,7 @@
    "sku": "660799",
    "title": "Nikon Z fc Mirrorless Camera with 16-50mm VR SL Lens (Black)",
    "url": "https://www.jbhifi.com.au/products/nikon-z-fc-mirrorless-camera-with-16-50mm-vr-sl-lens-black",
-   "price": 1499,
+   "price": 1296,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660799-Product-0-I-638726571607928646.jpg?v=1791256335",
    "inStock": true,
    "brand": "Nikon"
@@ -1706,7 +1708,7 @@
    "sku": "540343",
    "title": "Nikon Z Macro Camera Lens Kit MC Z 50mm f/2.8 + SB 5000",
    "url": "https://www.jbhifi.com.au/products/nikon-z-macro-camera-lens-kit-mc-z-50mm-f-2-8-sb-5000",
-   "price": 1499,
+   "price": 1274,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/540343-Product-0-I-638446847406391291.jpg?v=1709088424",
    "inStock": true,
    "brand": "Nikon"
@@ -1716,7 +1718,7 @@
    "sku": "815534",
    "title": "Nikon Z50II Mirrorless Camera with NIKKOR Z DX 16-50mm & 50-250mm Kit",
    "url": "https://www.jbhifi.com.au/products/nikon-z50ii-mirrorless-camera-with-nikkor-z-dx-16-50mm-50-250mm-kit",
-   "price": 2047,
+   "price": 1548,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815534-Product-0-I-638856426609277989.jpg?v=1750045931",
    "inStock": false,
    "brand": "Nikon"
@@ -1726,7 +1728,7 @@
    "sku": "811068",
    "title": "Nikon Z5II Mirrorless Camera [Body Only]",
    "url": "https://www.jbhifi.com.au/products/nikon-z5ii-mirrorless-camera-body-only",
-   "price": 2699,
+   "price": 2296,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811068-Product-0-I-638791680008055557.jpg?v=1743572772",
    "inStock": true,
    "brand": "Nikon"
@@ -1736,7 +1738,7 @@
    "sku": "811071",
    "title": "Nikon Z5II Mirrorless Camera with NIKKOR Z 24-200mm f/4-6.3 VR",
    "url": "https://www.jbhifi.com.au/products/nikon-z5ii-mirrorless-camera-with-nikkor-z-24-200mm-f-4-6-3-vr",
-   "price": 3999,
+   "price": 3397,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811071-Product-0-I-638791702802552083_c01edb3a-4d7d-46ad-b88d-b272293dc74a.jpg?v=1743573827",
    "inStock": false,
    "brand": "Nikon"
@@ -1746,7 +1748,7 @@
    "sku": "811069",
    "title": "Nikon Z5II Mirrorless Camera with NIKKOR Z 24-50mm f/4-6.3",
    "url": "https://www.jbhifi.com.au/products/nikon-z5ii-mirrorless-camera-with-nikkor-z-24-50mm-f-4-6-3",
-   "price": 2697,
+   "price": 2397,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811069-Product-0-I-638791701008939177_0590d37e-fda1-48d0-a5c1-b4eac89b8370.jpg?v=1743573732",
    "inStock": true,
    "brand": "Nikon"
@@ -1756,7 +1758,7 @@
    "sku": "811070",
    "title": "Nikon Z5II Mirrorless Camera with NIKKOR Z 24-70mm f/4 S",
    "url": "https://www.jbhifi.com.au/products/nikon-z5ii-mirrorless-camera-with-nikkor-z-24-70mm-f-4-s",
-   "price": 3649,
+   "price": 3126,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811070-Product-0-I-638791702205681892_1edd08ab-a78f-459e-bd68-4ec5e165f57b.jpg?v=1743573678",
    "inStock": false,
    "brand": "Nikon"
@@ -1914,7 +1916,7 @@
    "sku": "814202",
    "title": "Panasonic LUMIX S1II Hybrid Mirrorless Camera [Body Only]",
    "url": "https://www.jbhifi.com.au/products/panasonic-lumix-s1ii-hybrid-mirrorless-camera-body-only",
-   "price": 4799,
+   "price": 3999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814202-Product-0-I-638834013005775011.jpg?v=1747804566",
    "inStock": false,
    "brand": "Panasonic"
@@ -1924,7 +1926,7 @@
    "sku": "814201",
    "title": "Panasonic LUMIX S1IIE Hybrid Mirrorless Camera [Body Only]",
    "url": "https://www.jbhifi.com.au/products/panasonic-lumix-s1iie-hybrid-mirrorless-camera-body-only",
-   "price": 3499,
+   "price": 2999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814201-Product-0-I-638833991408139178.jpg?v=1747802407",
    "inStock": false,
    "brand": "Panasonic"
@@ -1966,7 +1968,8 @@
    "sku": "796000",
    "title": "Panasonic LUMIX TZ99 30x Zoom Compact Camera (Black)",
    "url": "https://www.jbhifi.com.au/products/panasonic-lumix-tz99-30x-zoom-compact-camera-black",
-   "price": 899,
+   "price": 799,
+   "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796000-Product-0-I-638759679602642948.jpg?v=1741313837",
    "inStock": true,
    "brand": "Panasonic"
@@ -1976,7 +1979,8 @@
    "sku": "796001",
    "title": "Panasonic LUMIX TZ99 30x Zoom Compact Camera (Silver)",
    "url": "https://www.jbhifi.com.au/products/panasonic-lumix-tz99-30x-zoom-compact-camera-silver",
-   "price": 899,
+   "price": 799,
+   "wasPrice": 848,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/796001-Product-0-I-638759680202230759.jpg?v=1741313849",
    "inStock": true,
    "brand": "Panasonic"
@@ -1986,7 +1990,7 @@
    "sku": "606833",
    "title": "Peak Design Capture Camera Clip V3 (Black)",
    "url": "https://www.jbhifi.com.au/products/peak-design-capture-camera-clip-v3-black",
-   "price": 159,
+   "price": 143,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/606833-Product-0-I.jpg?v=1572320254",
    "inStock": true,
    "brand": "Peak Design"
@@ -2216,6 +2220,16 @@
    "url": "https://www.jbhifi.com.au/products/sony-alpha-a6400-mirrorless-camera-with-16-50mm-ii-lens-black",
    "price": 1296,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/795714-Product-0-I-638759584312535177.jpg?v=1791256609",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "655535",
+   "title": "Sony Alpha A6700 Mirrorless Camera [4K Video](Body Only)",
+   "url": "https://www.jbhifi.com.au/products/sony-alpha-a6700-mirrorless-camera-4k-videobody-only",
+   "price": 2249,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/655535-Product-0-I-638247313209768592.jpg?v=1689134596",
    "inStock": true,
    "brand": "Sony"
   },
@@ -2476,7 +2490,7 @@
    "price": 88,
    "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906472-Product-0-I-639225199805850774.jpg?v=1786923246",
-   "inStock": true,
+   "inStock": false,
    "brand": "Vivitar"
   },
   {
@@ -2577,7 +2591,7 @@
    "price": 69,
    "wasPrice": 89,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912910-Product-0-I-639262879203890946.jpg?v=1790691845",
-   "inStock": true,
+   "inStock": false,
    "brand": "Zero-X"
   },
   {

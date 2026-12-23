@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T20:49:27.593Z",
+ "scrapedAt": "2026-12-23T20:35:51.414Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -8,7 +8,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-blue",
    "price": 747,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803398-Product-0-I-638767376421497594.jpg?v=1741140912",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -28,7 +28,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-11-inch-a16-128gb-wi-fi-silver",
    "price": 747,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/791808-Product-0-I-638767373420955290.jpg?v=1741140610",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -528,7 +528,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-air-11-inch-m4-512gb-wi-fi-starlight",
    "price": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807687-Product-0-I-639080822173655483.jpg?v=1772487607",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1489,7 +1489,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-ipad-pro-13-inch-256gb-wi-fi-space-blackm5",
    "price": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747976-Product-0-I-638961728404344194.jpg?v=1760631369",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1672,7 +1672,7 @@
    "price": 299,
    "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910960-Product-0-I-639253132805549802.jpg?v=1789716546",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lenovo"
   },
   {
@@ -1712,7 +1712,8 @@
    "sku": "910959",
    "title": "Lenovo Tab 10.1\" Full HD 4G 128GB Tablet",
    "url": "https://www.jbhifi.com.au/products/lenovo-tab-10-1-full-hd-4g-128gb-tablet",
-   "price": 399,
+   "price": 299,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/910959-Product-0-I-639253108802815103.jpg?v=1789714145",
    "inStock": true,
    "brand": "Lenovo"
@@ -2049,7 +2050,8 @@
    "sku": "804639",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" 5G 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-128gb-grey",
-   "price": 1299,
+   "price": 999,
+   "wasPrice": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804639-Product-0-I-638791488034646082.jpg?v=1743552072",
    "inStock": false,
    "brand": "Samsung"
@@ -2059,7 +2061,8 @@
    "sku": "804640",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" 5G 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-5g-256gb-grey",
-   "price": 1499,
+   "price": 1199,
+   "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804640-Product-0-I-638791488137092400.jpg?v=1743552072",
    "inStock": false,
    "brand": "Samsung"
@@ -2069,7 +2072,8 @@
    "sku": "804636",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-grey",
-   "price": 1099,
+   "price": 799,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804636-Product-0-I-638791477268706206.jpg?v=1743550992",
    "inStock": true,
    "brand": "Samsung"
@@ -2079,7 +2083,8 @@
    "sku": "804635",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Light Blue)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-light-blue",
-   "price": 1099,
+   "price": 799,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804635-Product-0-I-638789904601880947.jpg?v=1743393731",
    "inStock": true,
    "brand": "Samsung"
@@ -2089,7 +2094,8 @@
    "sku": "804638",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 128GB (Silver)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-128gb-silver",
-   "price": 1099,
+   "price": 799,
+   "wasPrice": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804638-Product-0-I-638791485002508025.jpg?v=1743551770",
    "inStock": true,
    "brand": "Samsung"
@@ -2099,7 +2105,8 @@
    "sku": "804637",
    "title": "Samsung Galaxy Tab S10 FE+ 13.1\" Wi-Fi 256GB (Grey)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-tab-s10-fe-13-1-wi-fi-256gb-grey",
-   "price": 1299,
+   "price": 999,
+   "wasPrice": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/804637-Product-0-I-638791484430315978.jpg?v=1743551716",
    "inStock": true,
    "brand": "Samsung"
@@ -2449,6 +2456,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "918941",
+   "title": "TCL Note A1 NXTPAPER 11.5\" 2K Tablet [256GB/8GB]",
+   "url": "https://www.jbhifi.com.au/products/tcl-note-a1-nxtpaper-11-5-2k-tablet-256gb-8gb",
+   "price": 799,
+   "wasPrice": 1299,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918941-Product-0-I-639307359604321694.jpg?v=1795139226",
+   "inStock": true,
+   "brand": "Tcl"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "811298",
    "title": "TCL NXTPaper 11 Plus 11\" 2.2K 256GB Tablet",
    "url": "https://www.jbhifi.com.au/products/tcl-nxtpaper-11-plus-11-2-2k-256gb-tablet",
@@ -2465,39 +2483,6 @@
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811300-Product-0-I-638845052416281794.jpg?v=1748908517",
    "inStock": false,
-   "brand": "Tcl"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "918941",
-   "title": "TCL NXTPaper Note A1 11.5\" 2K 256GB/8GB Tablet",
-   "url": "https://www.jbhifi.com.au/products/tcl-nxtpaper-note-a1-11-5-2k-256gb-8gb-tablet",
-   "price": 799,
-   "wasPrice": 1299,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918941-Product-0-I-639307359604321694.jpg?v=1795139226",
-   "inStock": true,
-   "brand": "Tcl"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "918938",
-   "title": "TCL NXTPaper Tab A1 11\" 2.1K 128GB/6GB Tablet",
-   "url": "https://www.jbhifi.com.au/products/tcl-nxtpaper-tab-a1-11-2-1k-128gb-6gb-tablet",
-   "price": 369,
-   "wasPrice": 449,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918938-Product-0-I-639307395603141211.jpg?v=1797381094",
-   "inStock": true,
-   "brand": "Tcl"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "918940",
-   "title": "TCL NXTPaper Tab A1 Plus 12.2\" 2.4K 128GB/6GB Tablet",
-   "url": "https://www.jbhifi.com.au/products/tcl-nxtpaper-tab-a1-plus-12-2-2-4k-128gb-6gb-tablet",
-   "price": 449,
-   "wasPrice": 599,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918940-Product-0-I-639307393202760731.jpg?v=1795142585",
-   "inStock": true,
    "brand": "Tcl"
   },
   {
@@ -2523,12 +2508,34 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "918938",
+   "title": "TCL Tab A1 NXTPAPER 11\" 2.1K Tablet [128GB/6GB]",
+   "url": "https://www.jbhifi.com.au/products/tcl-tab-a1-nxtpaper-11-2-1k-tablet-128gb-6gb",
+   "price": 369,
+   "wasPrice": 449,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918938-Product-0-I-639307395603141211.jpg?v=1797381094",
+   "inStock": true,
+   "brand": "Tcl"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "918939",
    "title": "TCL Tab A1 Plus 12.2\" 2.4K 128GB/6GB Tablet",
    "url": "https://www.jbhifi.com.au/products/tcl-tab-a1-plus-12-2-2-4k-128gb-6gb-tablet",
    "price": 369,
    "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918939-Product-0-I-639307383006542912.jpg?v=1795141565",
+   "inStock": true,
+   "brand": "Tcl"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "918940",
+   "title": "TCL Tab A1 Plus NXTPAPER 12.2\" 2.4K Tablet [256GB/6GB]",
+   "url": "https://www.jbhifi.com.au/products/tcl-tab-a1-plus-nxtpaper-12-2-2-4k-tablet-256gb-6gb",
+   "price": 449,
+   "wasPrice": 599,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/918940-Product-0-I-639307393202760731.jpg?v=1795142585",
    "inStock": true,
    "brand": "Tcl"
   }
