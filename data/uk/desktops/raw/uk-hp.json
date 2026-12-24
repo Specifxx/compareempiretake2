@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T00:32:40.674Z",
+ "scrapedAt": "2026-12-24T00:26:55.531Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -11,6 +11,17 @@
    "price": 16047.24,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/v/avalanche_z6_entryfrontio_sparklingblack_coreset_blackbg_front_m1657587_4470807_cus_6_1.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EZ6P2EA#ABU",
+   "mpn": "EZ6P2EA#ABU",
+   "brand": "HP",
+   "title": "EZ6P2EA#ABU",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ez6p2ea-abu",
+   "price": 1799.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -116,7 +127,7 @@
    "price": 983.99,
    "wasPrice": 1175.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/e/5/e50fb3ae-b979-4533-984f-f08eac73daac.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -519,7 +530,7 @@
    "price": 2159.99,
    "wasPrice": 2587.08,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08545100_cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1190,7 +1201,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0015na-pc-e6tv6ea-abu",
-   "price": 579,
+   "price": 499,
    "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_entry_cps_cashmere_white_catalog_fronttop_7070102_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1202,7 +1213,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core Ultra 5, 16GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0016na-pc-e6tv7ea-abu",
-   "price": 949,
+   "price": 899,
    "wasPrice": 1399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_fronttop_7079954_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1214,7 +1225,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core Ultra 7, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0017na-pc-e6tv8ea-abu",
-   "price": 784,
+   "price": 849,
    "wasPrice": 1300,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_fronttop_7079954_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1296,7 +1307,8 @@
    "brand": "HP",
    "title": "HP OmniStudio 24\" All-in-One Desktop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-all-in-one-desktop-24-cu0010na-pc-d2gw8ea-abu",
-   "price": 799,
+   "price": 699,
+   "wasPrice": 799,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/3/03d9bb4b-247a-4fea-a181-fa4d679e0cfa.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1319,7 +1331,7 @@
    "brand": "HP",
    "title": "HP OmniStudio 24\" All-in-One Desktop, Intel Core 5, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-all-in-one-desktop-24-cu0009na-pc-d2hd8ea-abu",
-   "price": 689,
+   "price": 712,
    "wasPrice": 979,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/3/03d9bb4b-247a-4fea-a181-fa4d679e0cfa.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1496,7 +1508,7 @@
    "brand": "HP",
    "title": "HP OmniStudio X NG AI 27\" All-in-One Desktop, Intel Core Ultra 5, 16GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-x-all-in-one-desktop-next-gen-ai-27-cx0012na-pc-dp2x6ea-abu",
-   "price": 1349,
+   "price": 1299,
    "wasPrice": 1549,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/o/modric_27_ff__cps_jerry_kb_george_m_aio_helix_eclipsegrey_front_5791300_cus_1.jpg?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1544,7 +1556,8 @@
    "brand": "HP",
    "title": "HP OmniStudio X NG AI 27\" All-in-One Desktop, Intel Core Ultra 7, 32GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-x-all-in-one-desktop-next-gen-ai-27-cx0004na-pc-d77b7ea-abu",
-   "price": 2299,
+   "price": 2149,
+   "wasPrice": 2299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/o/modric_27_ff__cps_jerry_kb_george_m_aio_helix_eclipsegrey_front_5791300_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1655,6 +1668,17 @@
    "wasPrice": 2010.1,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/4/042dcfb9-a39e-41f7-895b-ccf2b6f3ac41.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EZ6P3EA#ABU",
+   "mpn": "EZ6P3EA#ABU",
+   "brand": "HP",
+   "title": "HP ProDesk 4 Mini G2a Desktop PC Wolf Pro Security Edition",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ez6p3ea-abu",
+   "price": 1439.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2205,7 +2229,7 @@
    "price": 4007.99,
    "wasPrice": 4029.64,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",

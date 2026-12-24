@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T23:59:33.902Z",
+ "scrapedAt": "2026-12-23T23:55:43.883Z",
  "offers": [
   {
    "retailer": "ple",
@@ -58,7 +58,7 @@
    "price": 249,
    "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-388058-651833.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -390,7 +390,7 @@
    "brand": "Intel",
    "mpn": "BX8071514900F",
    "url": "https://www.ple.com.au/products/664055/intel-core-i9-14900f-raptor-lake-24-core-32-thread-up-to-60ghz-lga1700-no-igpu-retail-box",
-   "price": 869,
+   "price": 799,
    "wasPrice": 939,
    "image": "https://plecom.imgix.net/iil-369951-664055.jpg?w=600&h=600",
    "inStock": true
@@ -426,21 +426,9 @@
    "brand": "Intel",
    "mpn": "BX80768245K",
    "url": "https://www.ple.com.au/products/669024/intel-core-ultra-5-245k-arrow-lake-14-core-14-thread-up-to-52ghz-lga1851-no-hsf-retail-box",
-   "price": 329,
+   "price": 249,
    "wasPrice": 549,
    "image": "https://plecom.imgix.net/iil-403978-669024.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "669025",
-   "title": "Intel Core Ultra 5 245KF Arrow Lake 14 Core 14 Thread Up To 5.2GHz LGA1851 - No HSF/No iGPU Retail Box",
-   "brand": "Intel",
-   "mpn": "BX80768245KF",
-   "url": "https://www.ple.com.au/products/669025/intel-core-ultra-5-245kf-arrow-lake-14-core-14-thread-up-to-52ghz-lga1851-no-hsfno-igpu-retail-box",
-   "price": 339,
-   "wasPrice": 499,
-   "image": "https://plecom.imgix.net/iil-403979-669025.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -474,7 +462,7 @@
    "brand": "Intel",
    "mpn": "BX80768265",
    "url": "https://www.ple.com.au/products/671867/intel-core-ultra-7-265-arrow-lake-20-core-20-thread-up-to-53-ghz-lga1851-retail-box",
-   "price": 578,
+   "price": 499,
    "wasPrice": 699,
    "image": "https://plecom.imgix.net/iil-415672-671867.jpg?w=600&h=600",
    "inStock": true

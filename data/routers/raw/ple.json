@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-22T23:59:40.845Z",
+ "scrapedAt": "2026-12-23T23:55:49.959Z",
  "offers": [
   {
    "retailer": "ple",
@@ -54,7 +54,8 @@
    "brand": "ASUS",
    "mpn": "GT‑BN98",
    "url": "https://www.ple.com.au/products/687779/asus-rog-rapture-gtbn98-wi-fi-8-quad-band-aimesh-router",
-   "price": 1999,
+   "price": 1849,
+   "wasPrice": 1999,
    "image": "https://plecom.imgix.net/iil-483302-687779.jpg?w=600&h=600",
    "inStock": true
   },
@@ -251,7 +252,7 @@
    "brand": "MSI",
    "mpn": "MRBE50-1PK",
    "url": "https://www.ple.com.au/products/670694/msi-roamii-be-lite-dual-band-wi-fi-7-mesh-unit-1-pack",
-   "price": 149,
+   "price": 49,
    "wasPrice": 249,
    "image": "https://plecom.imgix.net/iil-406698-670694.jpg?w=600&h=600",
    "inStock": true
@@ -484,6 +485,18 @@
   },
   {
    "retailer": "ple",
+   "sku": "673719",
+   "title": "TP-Link Archer BE220 - BE3600 Dual-Band Wi-Fi 7 Router",
+   "brand": "TP-Link",
+   "mpn": "Archer BE220",
+   "url": "https://www.ple.com.au/products/673719/tp-link-archer-be220-be3600-dual-band-wi-fi-7-router-",
+   "price": 199,
+   "wasPrice": 229,
+   "image": "https://plecom.imgix.net/iil-421087-673719.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "668212",
    "title": "TP-Link Archer BE3600 - BE3600 Dual-Band Wi-Fi 7 Router",
    "brand": "TP-Link",
@@ -654,7 +667,7 @@
    "url": "https://www.ple.com.au/products/668392/tp-link-archer-vx1800v-ax1800-dual-band-vdsladsl-wi-fi-6-modem-router",
    "price": 229,
    "image": "https://plecom.imgix.net/iil-394977-668392.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -687,20 +700,9 @@
    "brand": "TP-Link",
    "mpn": "Deco BE65 Pro(2-pack)",
    "url": "https://www.ple.com.au/products/669045/tp-link-deco-be65-pro-be11000-wi-fi-7-tri-band-mesh-system-2-pack",
-   "price": 849,
+   "price": 699,
+   "wasPrice": 849,
    "image": "https://plecom.imgix.net/iil-399485-669045.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "669046",
-   "title": "TP-Link Deco BE65 Pro - BE11000 Wi-Fi 7 Tri-Band Mesh System (3 Pack)",
-   "brand": "TP-Link",
-   "mpn": "Deco BE65 Pro(3-pack)",
-   "url": "https://www.ple.com.au/products/669046/tp-link-deco-be65-pro-be11000-wi-fi-7-tri-band-mesh-system-3-pack",
-   "price": 1099,
-   "wasPrice": 1199,
-   "image": "https://plecom.imgix.net/iil-399487-669046.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -722,7 +724,7 @@
    "brand": "TP-Link",
    "mpn": "Deco BE85(2-pack)",
    "url": "https://www.ple.com.au/products/666344/tp-link-deco-be85-be22000-wi-fi-7-tri-band-mesh-system-2-pack",
-   "price": 1749,
+   "price": 1549,
    "wasPrice": 2299,
    "image": "https://plecom.imgix.net/iil-383839-666344.jpg?w=600&h=600",
    "inStock": true
@@ -734,7 +736,7 @@
    "brand": "TP-Link",
    "mpn": "Deco BE85(3-pack)",
    "url": "https://www.ple.com.au/products/665739/tp-link-deco-be85-be22000-wi-fi-7-tri-band-mesh-system-3-pack",
-   "price": 2699,
+   "price": 2399,
    "wasPrice": 2999,
    "image": "https://plecom.imgix.net/iil-379803-665739.jpg?w=600&h=600",
    "inStock": true
@@ -912,7 +914,7 @@
    "brand": "TP-Link",
    "mpn": "Deco X80-5G(1-pack)",
    "url": "https://www.ple.com.au/products/679721/tp-link-deco-x80-5g-5g-ax6000-whole-home-wi-fi-6-gateway",
-   "price": 749,
+   "price": 625,
    "wasPrice": 799,
    "image": "https://plecom.imgix.net/iil-449605-679721.jpg?w=600&h=600",
    "inStock": true
@@ -960,7 +962,7 @@
    "brand": "TP-Link",
    "mpn": "M7000",
    "url": "https://www.ple.com.au/products/642253/tp-link-m7000-4g-lte-mobile-wi-fi-router",
-   "price": 67,
+   "price": 64,
    "wasPrice": 129,
    "image": "https://plecom.imgix.net/iil-231635-642253.jpg?w=600&h=600",
    "inStock": true
@@ -1008,7 +1010,8 @@
    "brand": "TP-Link",
    "mpn": "ER706W-4G",
    "url": "https://www.ple.com.au/products/672979/tp-link-omada-er706w-4g-ax3000-4g-multi-gigabit-wi-fi-6-vpn-router",
-   "price": 529,
+   "price": 349,
+   "wasPrice": 529,
    "image": "https://plecom.imgix.net/iil-416911-672979.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1041,7 +1044,7 @@
    "brand": "TP-Link",
    "mpn": "ER7206",
    "url": "https://www.ple.com.au/products/644800/tp-link-safestream-er7206-gigabit-multi-wan-vpn-router",
-   "price": 209,
+   "price": 159,
    "wasPrice": 239,
    "image": "https://plecom.imgix.net/iil-244605-644800.jpg?w=600&h=600",
    "inStock": true

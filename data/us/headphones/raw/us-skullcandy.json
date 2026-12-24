@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T00:17:09.483Z",
+ "scrapedAt": "2026-12-24T00:12:57.348Z",
  "offers": [
   {
    "retailer": "us-skullcandy",
@@ -69,7 +69,7 @@
    "price": 199.99,
    "wasPrice": 279.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26B_Crusher_1080_ANC_True_Black_S6CNW-U740_Web_Buy_Boxes_1_0a0a7f82-516b-43f3-9b0b-69b228c1f3fc.png?v=1782316394",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6CNW-U740"
   },
@@ -78,9 +78,10 @@
    "sku": "44494413594681",
    "title": "Crusher® 540 Active Coal",
    "url": "https://www.skullcandy.com/products/crusher-540-active?variant=44494413594681",
-   "price": 209.99,
+   "price": 119.99,
+   "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusher-active_gunmetal.png?v=1768499616",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6EVW-T992"
   },
@@ -89,7 +90,8 @@
    "sku": "44402118524985",
    "title": "Crusher® 540 Active Concrete",
    "url": "https://www.skullcandy.com/products/crusher-540-active?variant=44402118524985",
-   "price": 209.99,
+   "price": 119.99,
+   "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/1_crusher-active_concrete.png?v=1768499616",
    "inStock": true,
    "brand": "Skullcandy",
@@ -337,7 +339,7 @@
    "price": 99.99,
    "wasPrice": 209.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/CrusherEvoChillGreyBuyBox1.png?v=1768942094",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S6EVW-N744"
   },
@@ -1012,7 +1014,7 @@
    "price": 89.99,
    "wasPrice": 149.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/26A_Push_Open_720_Future_S4EOW-U043_City_Nights_Web_Buy_Boxes_1_11fa6761-d919-47af-8493-892e0e3a6af3.png?v=1776118290",
-   "inStock": true,
+   "inStock": false,
    "brand": "Skullcandy",
    "mpn": "S4EOW-U043"
   },
@@ -1057,7 +1059,7 @@
    "url": "https://www.skullcandy.com/products/push-play-active?variant=43208559919161",
    "price": 64.99,
    "image": "https://cdn.shopify.com/s/files/1/0635/5114/3993/files/PushPlayActive_BlackOrange_1.png?v=1771371524",
-   "inStock": false,
+   "inStock": true,
    "brand": "Skullcandy",
    "mpn": "S2PPW-S749"
   },

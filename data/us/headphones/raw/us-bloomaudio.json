@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T00:11:28.631Z",
+ "scrapedAt": "2026-12-24T00:07:25.738Z",
  "offers": [
   {
    "retailer": "us-bloomaudio",
@@ -334,7 +334,7 @@
    "url": "https://bloomaudio.com/products/aa-ao-project-ttg",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/aa-project-ttg-thumb.webp?v=1789741833",
-   "inStock": true,
+   "inStock": false,
    "brand": "Astral Acoustics"
   },
   {
@@ -599,7 +599,7 @@
    "retailer": "us-bloomaudio",
    "sku": "AT-ATH-ADX7000",
    "title": "Audio-Technica ATH-ADX7000 | Open-Back Dynamic Headphones New",
-   "url": "https://bloomaudio.com/products/audio-technica-ath-adx7000",
+   "url": "https://bloomaudio.com/products/audio-technica-ath-adx7000?variant=41854342627403",
    "price": 3499,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/at-7-ath-adx7000-thumb.webp?v=1761580173",
    "inStock": true,
@@ -2530,7 +2530,7 @@
    "url": "https://bloomaudio.com/products/focal-clear-mg",
    "price": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/focal-clear-mg-thumb.webp?v=1778788684",
-   "inStock": false,
+   "inStock": true,
    "brand": "Focal"
   },
   {
@@ -3206,8 +3206,8 @@
   {
    "retailer": "us-bloomaudio",
    "sku": "IEMATCH+35",
-   "title": "iFi iEMatch+ | Audio Attenuator and Optimizer for Headphones and IEMs",
-   "url": "https://bloomaudio.com/products/ifi-iematch-plus",
+   "title": "iFi iEMatch+ | Audio Attenuator and Optimizer for Headphones and IEMs New",
+   "url": "https://bloomaudio.com/products/ifi-iematch-plus?variant=68083050315851",
    "price": 49,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/iFi-iEMatch-Audio-Attenuator-and-Optimizer-for-Headphones-and-IEMs_2fc34ce4-1d61-4355-b14b-d0b3ec496785.jpg?v=1629146584",
    "inStock": true,
@@ -4199,6 +4199,16 @@
   },
   {
    "retailer": "us-bloomaudio",
+   "sku": "NA-FOKUS-ENCORE-GRN",
+   "title": "Noble Audio FoKus Prestige Encore | True-Wireless Hi-Fi Earphones Green",
+   "url": "https://bloomaudio.com/products/noble-audio-fokus-prestige-encore?variant=68081324392523",
+   "price": 699,
+   "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/fokus-prestige-encore-green.webp?v=1798036068",
+   "inStock": true,
+   "brand": "Noble"
+  },
+  {
+   "retailer": "us-bloomaudio",
    "sku": "NA-FOKUS-PREST-BLK",
    "title": "Noble Audio FoKus Prestige TWS | True Wireless Hi-Fi Earphones Black",
    "url": "https://bloomaudio.com/products/noble-audio-fokus-prestige-tws?variant=40064388759627",
@@ -4550,8 +4560,7 @@
    "sku": "CA-1A-NAKED",
    "title": "RAAL-requisite CA-1a | Circumaural Ribbon Headphones Headphone Only",
    "url": "https://bloomaudio.com/products/raal-requisite-ca-1a?variant=39791207284811",
-   "price": 1599,
-   "wasPrice": 2000,
+   "price": 2000,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/RAAL-requisite-CA-1a-Circumaural-Ribbon-Headphones-2.webp?v=1673373843",
    "inStock": false,
    "brand": "RAAL-requisite",
@@ -4562,8 +4571,7 @@
    "sku": "CA-1a",
    "title": "RAAL-requisite CA-1a | Circumaural Ribbon Headphones Standard",
    "url": "https://bloomaudio.com/products/raal-requisite-ca-1a?variant=39791207252043",
-   "price": 1999,
-   "wasPrice": 2500,
+   "price": 2500,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/products/RAAL-requisite-CA-1a-Circumaural-Ribbon-Headphones.webp?v=1673373838",
    "inStock": false,
    "brand": "RAAL-requisite",
@@ -5258,7 +5266,7 @@
    "url": "https://bloomaudio.com/products/vision-ears-ext?variant=41318307627083",
    "price": 3160,
    "image": "https://cdn.shopify.com/s/files/1/0023/9255/5595/files/vision-ears-ext-thumbnail-maincopy2.jpg?v=1683060228",
-   "inStock": false,
+   "inStock": true,
    "brand": "Vision Ears"
   },
   {

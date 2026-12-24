@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T00:11:22.789Z",
+ "scrapedAt": "2026-12-24T00:07:21.888Z",
  "offers": [
   {
    "retailer": "us-bandccamera",
@@ -173,7 +173,7 @@
    "url": "https://bandccamera.com/products/canon-eos-r10-mirrorless-camera",
    "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/canon-eos-r10-mirrorless-camera-429865.png?v=1695753537",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "5331C002AA"
   },
@@ -653,7 +653,7 @@
    "url": "https://bandccamera.com/products/fujifilm-instax-mini-13?variant=43007104516167",
    "price": 89.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/agizxgwsiowvfnwgdnud.jpg?v=1785173218",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -723,7 +723,7 @@
    "url": "https://bandccamera.com/products/fujifilm-instax-mini-evo-2-hybrid-instant-camera",
    "price": 289.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/sycrvu8zg40a5tvggbze.jpg?v=1796673619",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -1534,7 +1534,7 @@
    "url": "https://bandccamera.com/products/leica-sofort-2-black",
    "price": 399,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/leica-sofort-2-black-937144.jpg?v=1699660712",
-   "inStock": true,
+   "inStock": false,
    "brand": "Leica"
   },
   {
@@ -1833,7 +1833,7 @@
    "url": "https://bandccamera.com/products/nikon-coolpix-p950-digital-camera",
    "price": 849.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/nikon-coolpix-p950-digital-camera-551440.png?v=1645733206",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon"
   },
   {
@@ -1888,7 +1888,7 @@
    "price": 846.95,
    "wasPrice": 1196.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/nikon-z30-mirrorless-camera-with-16-50mm-and-50-250mm-lenses-387257.png?v=1656662417",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon"
   },
   {
@@ -1910,7 +1910,7 @@
    "price": 1349.95,
    "wasPrice": 1399.95,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/nikon-z50-ii-mirrorless-camera-with-16-50mm-50-250mm-lenses-635133.png?v=1731094189",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon"
   },
   {
@@ -2168,7 +2168,7 @@
    "price": 579.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/om-system-tough-tg-7-digital-camera-red-884237.png?v=1694700033",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM System",
    "mpn": "V110030RU000"
   },
@@ -2655,7 +2655,7 @@
    "price": 2998,
    "wasPrice": 3398,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/sony-a7cr-mirrorless-camera-silver-900676.jpg?v=1694178382",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sony",
    "mpn": "ILCE7CRS"
   },
@@ -2667,7 +2667,7 @@
    "price": 3298,
    "wasPrice": 3798,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/products/sony-alpha-7r-v-full-frame-mirrorless-interchangeable-lens-camera-741434.png?v=1666880278",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sony",
    "mpn": "ILCE7RM5/B"
   },
@@ -2918,21 +2918,11 @@
   },
   {
    "retailer": "us-bandccamera",
-   "sku": "CCE-BK-2",
-   "title": "WANDRD Camera Cube Essential (21 Liter PRVKE)",
-   "url": "https://bandccamera.com/products/wandrd-camera-cube-essential-21-liter-prvke",
-   "price": 74,
-   "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/haobtyanhqv4gmicqpsc.jpg?v=1759770624",
-   "inStock": false,
-   "brand": "WANDRD",
-   "mpn": "CCE-BK-2"
-  },
-  {
-   "retailer": "us-bandccamera",
    "sku": "CCEP-BK-2",
    "title": "WANDRD Camera Cube Essential+ (31 Liter PRVKE)",
    "url": "https://bandccamera.com/products/wandrd-camera-cube-essential-31-liter-prvke",
-   "price": 84,
+   "price": 67.2,
+   "wasPrice": 84,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/k6eypumthytujs06psiv.jpg?v=1759770758",
    "inStock": false,
    "brand": "WANDRD",
@@ -2943,9 +2933,10 @@
    "sku": "CCP-BK-2",
    "title": "WANDRD Camera Cube Pro (21 Liter PRVKE)",
    "url": "https://bandccamera.com/products/wandrd-camera-cube-pro-21-liter-prvke",
-   "price": 109,
+   "price": 87.2,
+   "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/1267/4771/files/kbz973xlbfanrmzb4bgu.jpg?v=1759770455",
-   "inStock": true,
+   "inStock": false,
    "brand": "WANDRD",
    "mpn": "CCP-BK-2"
   },
