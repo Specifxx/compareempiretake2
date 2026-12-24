@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T20:34:08.999Z",
+ "scrapedAt": "2026-12-24T20:51:07.310Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -107,7 +107,8 @@
    "sku": "594710",
    "title": "Breville the Barista Express® Coffee Machine (Black Truffle)",
    "url": "https://www.jbhifi.com.au/products/breville-the-barista-express-coffee-machine-black-truffle",
-   "price": 699,
+   "price": 578,
+   "wasPrice": 648,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/594710-Product-0-I-639207375610989074.jpg?v=1792269951",
    "inStock": true,
    "brand": "Breville"
@@ -308,7 +309,8 @@
    "sku": "517956",
    "title": "Breville the Dual Boiler Coffee Machine",
    "url": "https://www.jbhifi.com.au/products/breville-the-dual-boiler-coffee-machine",
-   "price": 1222,
+   "price": 999,
+   "wasPrice": 1179,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/517956-Product-0-I_922c2142-656d-40f7-9e98-1343f32e509f.jpg?v=1721972950",
    "inStock": true,
    "brand": "Breville"
@@ -318,7 +320,8 @@
    "sku": "799177",
    "title": "Breville the Dual Boiler Coffee Machine (Sea Salt)",
    "url": "https://www.jbhifi.com.au/products/breville-the-dual-boiler-coffee-machine-sea-salt",
-   "price": 1222,
+   "price": 999,
+   "wasPrice": 1179,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/799177-Product-0-I-638772609620979283.jpg?v=1741664226",
    "inStock": true,
    "brand": "Breville"
@@ -341,7 +344,7 @@
    "price": 3545,
    "wasPrice": 3795,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906445-Product-0-I-639208978207471881.jpg?v=1785301086",
-   "inStock": false,
+   "inStock": true,
    "brand": "Breville"
   },
   {
@@ -598,7 +601,7 @@
    "sku": "902227",
    "title": "De'Longhi La Specialista Arte Manual Pump Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/delonghi-la-specialista-arte-manual-pump-coffee-machine-black",
-   "price": 488,
+   "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902227-Product-0-I-639202755010151111.jpg?v=1784678765",
    "inStock": true,
    "brand": "Delonghi"
@@ -608,7 +611,7 @@
    "sku": "894879",
    "title": "De'Longhi La Specialista Arte Manual Pump Coffee Machine (Toronto Green)",
    "url": "https://www.jbhifi.com.au/products/delonghi-la-specialista-arte-manual-pump-coffee-machine-toronto-green-1",
-   "price": 488,
+   "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/894879-Product-0-I-639131165405005545.jpg?v=1794981060",
    "inStock": true,
    "brand": "Delonghi"
@@ -670,7 +673,7 @@
    "sku": "665890",
    "title": "De'Longhi Magnifica Fully Automatic Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/delonghi-magnifica-fully-automatic-coffee-machine-black",
-   "price": 477,
+   "price": 489,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/665890-Product-0-I-638308496404660282.jpg?v=1791492311",
    "inStock": true,
    "brand": "Delonghi"
@@ -791,7 +794,7 @@
    "sku": "847054",
    "title": "Germanica Portable Coffee Maker",
    "url": "https://www.jbhifi.com.au/products/germanica-portable-coffee-maker",
-   "price": 82,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847054-Product-0-I-638997940805485102.jpg?v=1764197346",
    "inStock": true,
    "brand": "Germanica"
@@ -882,8 +885,7 @@
    "sku": "906400",
    "title": "Jura E8 Fully Automatic Coffee Machine (Cosmic Black)",
    "url": "https://www.jbhifi.com.au/products/jura-e8-fully-automatic-coffee-machine-cosmic-black",
-   "price": 2295,
-   "wasPrice": 2499,
+   "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906400-Product-0-I-639195905407833364.jpg?v=1783993806",
    "inStock": true,
    "brand": "Jura"
@@ -893,8 +895,7 @@
    "sku": "906401",
    "title": "Jura E8 Fully Automatic Coffee Machine (Piano White)",
    "url": "https://www.jbhifi.com.au/products/jura-e8-fully-automatic-coffee-machine-piano-white-1",
-   "price": 2295,
-   "wasPrice": 2499,
+   "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906401-Product-0-I-639195909606194832.jpg?v=1783994225",
    "inStock": false,
    "brand": "Jura"
@@ -1126,8 +1127,8 @@
    "sku": "811249",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-black",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811249-Product-0-I-638803779604666769.jpg?v=1744781230",
    "inStock": true,
    "brand": "Smeg"
@@ -1137,8 +1138,8 @@
    "sku": "811251",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (Cream)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-cream",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811251-Product-0-I-638803791602909158.jpg?v=1744782437",
    "inStock": false,
    "brand": "Smeg"
@@ -1148,8 +1149,8 @@
    "sku": "811253",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (Pastel Blue)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-pastel-blue",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811253-Product-0-I-638803795801639195.jpg?v=1744782850",
    "inStock": false,
    "brand": "Smeg"
@@ -1159,8 +1160,8 @@
    "sku": "841821",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (Pastel Green)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-pastel-green",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841821-Product-0-I-638955820805117938.jpg?v=1759985347",
    "inStock": false,
    "brand": "Smeg"
@@ -1170,8 +1171,8 @@
    "sku": "841822",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (Red)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-red",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841822-Product-0-I-638955822603151048.jpg?v=1759985525",
    "inStock": false,
    "brand": "Smeg"
@@ -1181,8 +1182,8 @@
    "sku": "811250",
    "title": "Smeg 50's Style Espresso Manual Coffee Machine (White)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-style-espresso-manual-coffee-machine-white",
-   "price": 499,
-   "wasPrice": 599,
+   "price": 449,
+   "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811250-Product-0-I-638803784404689012.jpg?v=1744781710",
    "inStock": true,
    "brand": "Smeg"
@@ -1192,8 +1193,8 @@
    "sku": "841815",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-black",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841815-Product-0-I-638956467615860171.jpg?v=1760050025",
    "inStock": false,
    "brand": "Smeg"
@@ -1203,8 +1204,8 @@
    "sku": "841818",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (Cream)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-cream",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841818-Product-0-I-638956507333629292.jpg?v=1760053986",
    "inStock": false,
    "brand": "Smeg"
@@ -1214,8 +1215,8 @@
    "sku": "841817",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (Pastel Blue)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-pastel-blue",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841817-Product-0-I-638956474302021043.jpg?v=1760050685",
    "inStock": true,
    "brand": "Smeg"
@@ -1225,8 +1226,8 @@
    "sku": "841819",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (Pastel Green)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-pastel-green",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841819-Product-0-I-638956510863918086.jpg?v=1760054344",
    "inStock": false,
    "brand": "Smeg"
@@ -1236,8 +1237,8 @@
    "sku": "841820",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (Red)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-red",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841820-Product-0-I-638956513898986805.jpg?v=1760054645",
    "inStock": false,
    "brand": "Smeg"
@@ -1247,8 +1248,8 @@
    "sku": "841816",
    "title": "Smeg 50s Retro Style Filter Coffee Machine (White)",
    "url": "https://www.jbhifi.com.au/products/smeg-50s-retro-style-filter-coffee-machine-white",
-   "price": 219,
-   "wasPrice": 349,
+   "price": 197,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841816-Product-0-I-638956471274438471.jpg?v=1760050385",
    "inStock": false,
    "brand": "Smeg"
@@ -1268,7 +1269,8 @@
    "sku": "811254",
    "title": "Smeg Bean to Cup Fully Automatic Coffee Machine (Matte Black)",
    "url": "https://www.jbhifi.com.au/products/smeg-bean-to-cup-fully-automatic-coffee-machine-matte-black",
-   "price": 699,
+   "price": 629,
+   "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811254-Product-0-I-638803800602020517.jpg?v=1744783333",
    "inStock": true,
    "brand": "Smeg"
@@ -1278,7 +1280,8 @@
    "sku": "811255",
    "title": "Smeg Bean to Cup Fully Automatic Coffee Machine (Matte White)",
    "url": "https://www.jbhifi.com.au/products/smeg-bean-to-cup-fully-automatic-coffee-machine-matte-white",
-   "price": 699,
+   "price": 629,
+   "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811255-Product-0-I-638804482205915323.jpg?v=1744851495",
    "inStock": true,
    "brand": "Smeg"
@@ -1334,16 +1337,6 @@
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802759-Product-0-I-638781254406058540.jpg?v=1742528714",
    "inStock": false,
-   "brand": "Sunbeam"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "802757",
-   "title": "Sunbeam Origins Slimline Espresso Machine (Black)",
-   "url": "https://www.jbhifi.com.au/products/sunbeam-origins-slimline-espresso-machine-black",
-   "price": 244,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802757-Product-0-I-638781234608435973.jpg?v=1742526732",
-   "inStock": true,
    "brand": "Sunbeam"
   }
  ]

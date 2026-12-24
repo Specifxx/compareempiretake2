@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T20:41:21.074Z",
+ "scrapedAt": "2026-12-24T20:43:03.761Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -28,6 +28,16 @@
    "url": "https://www.jbhifi.com.au/products/ffalcon-40-s55a-full-hd-smart-tv-2026",
    "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895865-Product-0-I-639178790406400098.jpg?v=1782282545",
+   "inStock": true,
+   "brand": "Ffalcon"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "810881",
+   "title": "FFalcon 43\" U65 LED Google TV [2025]",
+   "url": "https://www.jbhifi.com.au/products/ffalcon-43-u65-led-google-tv-2025",
+   "price": 399,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/810881-Product-0-I-638803656604699252.jpg?v=1744768927",
    "inStock": true,
    "brand": "Ffalcon"
   },
@@ -205,16 +215,6 @@
    "url": "https://www.jbhifi.com.au/products/hisense-32-q6sau-full-hd-hi-qled-smart-tv-2026",
    "price": 331,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/893050-Product-0-I-639268377003636328.jpg?v=1791240966",
-   "inStock": true,
-   "brand": "Hisense"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "745322",
-   "title": "Hisense 40\" A4NAU Full HD Smart TV [2024]",
-   "url": "https://www.jbhifi.com.au/products/hisense-40-a4nau-full-hd-smart-tv-2024",
-   "price": 445,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/745322-Product-0-I-638584345803371686.jpg?v=1791256393",
    "inStock": true,
    "brand": "Hisense"
   },
@@ -454,6 +454,7 @@
    "title": "Hisense 85\" U85AU 4K ULED Mini-LED Pro Smart TV [2026]",
    "url": "https://www.jbhifi.com.au/products/hisense-85-u85au-4k-uled-mini-led-pro-smart-tv-2026",
    "price": 2977,
+   "wasPrice": 3495,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896074-Product-0-I-639268399286684713.jpg?v=1791243187",
    "inStock": true,
    "brand": "Hisense"
@@ -1037,7 +1038,7 @@
    "title": "Samsung 100\" QN80H NEO QLED 4K Mini LED Smart AI TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-100-qn80h-neo-qled-4k-mini-led-smart-ai-tv-2026",
    "price": 4988,
-   "wasPrice": 5887,
+   "wasPrice": 6995,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902813-Product-0-I-639117129002779959.jpg?v=1776116167",
    "inStock": true,
    "brand": "Samsung"
@@ -1286,7 +1287,7 @@
    "title": "Samsung 65\" R95H Micro RGB 4K Smart AI TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-65-r95h-micro-rgb-4k-smart-ai-tv-2026",
    "price": 3688,
-   "wasPrice": 4484,
+   "wasPrice": 5295,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902842-Product-0-I-639117141603053457.jpg?v=1776117427",
    "inStock": true,
    "brand": "Samsung"
@@ -1380,7 +1381,7 @@
    "title": "Samsung 75\" R85H Micro RGB 4K Smart AI TV [2026]",
    "url": "https://www.jbhifi.com.au/products/samsung-75-r85h-micro-rgb-4k-smart-ai-tv-2026",
    "price": 2461,
-   "wasPrice": 2685,
+   "wasPrice": 3595,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902839-Product-0-I-639117140403095935.jpg?v=1793738885",
    "inStock": true,
    "brand": "Samsung"
@@ -1639,6 +1640,17 @@
    "price": 788,
    "wasPrice": 1095,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/901065-Product-0-I-639210656406809401.jpg?v=1785468906",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "901060",
+   "title": "Sony 43\" BRAVIA 3 II 4K LED AI Google TV [2026]",
+   "url": "https://www.jbhifi.com.au/products/sony-43-bravia-3-ii-4k-led-ai-google-tv-2026",
+   "price": 895,
+   "wasPrice": 1095,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/901060-Product-0-I-639257316004212545.jpg?v=1790134928",
    "inStock": true,
    "brand": "Sony"
   },
@@ -1952,6 +1964,7 @@
    "title": "TCL 43\" P7LS QLED 4K UHD Google TV with Gemini [2026]",
    "url": "https://www.jbhifi.com.au/products/tcl-43-p7ls-qled-4k-uhd-google-tv-with-gemini-2026",
    "price": 533,
+   "wasPrice": 595,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896044-Product-0-I-639131845204283457.jpg?v=1777588577",
    "inStock": true,
    "brand": "Tcl"
@@ -2130,6 +2143,7 @@
    "title": "TCL 75\" P7LS QLED 4K UHD Google TV with Gemini [2026]",
    "url": "https://www.jbhifi.com.au/products/tcl-75-p7ls-qled-4k-uhd-google-tv-with-gemini-2026",
    "price": 1077,
+   "wasPrice": 1195,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896048-Product-0-I-639131847001821457.jpg?v=1777588584",
    "inStock": true,
    "brand": "Tcl"
