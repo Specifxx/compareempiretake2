@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { CHRISTMAS_FESTIVE_LAYER } from "@/lib/season";
 
-// Christmas (1 November to Boxing Day): one line above the home page's headline (owner, 2026-11-12, tasteful accents only), a
+// Christmas (1 November to 23 December): one line above the home page's headline (owner, 2026-11-12, tasteful accents only), a
 // link to the region's deals page, the site's holiday page that lasts the season. Server HTML, never a heading; in the HTML only
 // while CHRISTMAS_FESTIVE_LAYER is on, shown only while <html> carries data-season="christmas" (globals.css .xmas-banner).
 // This site has no gift guide of its own, so it links /deals (DECISIONS.md, 2026-11-12).
