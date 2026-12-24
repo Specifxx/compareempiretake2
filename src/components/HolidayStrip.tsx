@@ -38,7 +38,7 @@ export function HolidayStrip({ sale, now }: { sale: { path: string; name: string
   return (
     <BfModeBar
       on={on} phase={bfPhase(now)} now={now} href={withRegion("/black-friday", region)} title="Tech deals" line="real price drops we checked ourselves, no fake “was” prices"
-      evergreen={{ title: "Tech deals", line: "real price drops we checked ourselves, no fake “was” prices", href: withRegion("/deals", region), hrefs: { afterChristmas: withRegion("/boxing-day", region), newYear: withRegion("/january-sales", region) }, ad: ebayAd }}
+      evergreen={{ title: "Tech deals", line: "real price drops we checked ourselves, no fake “was” prices", href: withRegion("/deals", region), hrefs: { boxingDay: withRegion("/boxing-day", region), afterChristmas: withRegion("/boxing-day", region), newYear: withRegion("/january-sales", region) }, ad: ebayAd }}
     >
       {strip}
     </BfModeBar>

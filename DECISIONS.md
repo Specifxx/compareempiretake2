@@ -3119,3 +3119,12 @@ Now: eBay (its listing, or the search when there is none) and Amazon sit on top;
 search" line holds Refurbished and Used on eBay and the big chains, with the fine print. "New on eBay" is gone (the eBay row is
 already eBay's new listing). Every link keeps its tag, rel and buy_click kind. On phones the priced eBay and Amazon rows show the
 store row's small arrow instead of the wide button, which had squeezed "Amazon AU" into one word a line.
+
+## 2026-12-24: Boxing Day sales take over from Christmas Eve here too
+
+Owner, 2026-12-23: "start re theming for boxing day" and "leverage as much boxing day promotions as possible". Sixteen sister sites
+changed that day and this one was missed, although it has a Boxing Day page for Australia. The shared files now match theirs
+(`lib/offer-calendar.ts`, `BfModeBar.tsx`): the bar says "Boxing Day sales" from 24 to 26 December, "Boxing Week" from the 27th to the
+31st, and the new year's from 1 to 7 January, each from the visitor's own midnight, linking `/boxing-day` and then `/january-sales`. The
+Christmas look ends on 23 December (`CHRISTMAS_TO`). No store's sale, code or date is claimed: Amazon Australia had not confirmed its
+2026 dates on 23 December. `tests/offer-calendar.test.ts`, `tests/season.test.ts`.
