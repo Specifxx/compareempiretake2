@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { permanentRedirect } from "next/navigation";
 import { PhoneBrowser } from "@/components/PhoneBrowser";
+import { fanOf, ListHead } from "@/components/list/ListHead";
 import { gridProps, gridSrc } from "@/lib/browse";
 import { getBrands, getProducts, getSummaries, gridVersion, movedBrandSlug, movedBrandSlugs } from "@/lib/catalog";
 import { brandIndexable } from "@/lib/indexing";
@@ -55,10 +56,11 @@ export default async function BrandPage({ params }: { params: Promise<{ brand: s
       <nav aria-label="Breadcrumb" className="mb-2 text-sm text-ink-mute">
         <Link prefetch={false} href="/" className="hover:text-brand">Home</Link> / <Link prefetch={false} href="/brands" className="hover:text-brand">Brands</Link> / <span>{brand.brand}</span>
       </nav>
-      <div className="eyebrow">Brand</div>
-      <h1 className="mt-1 page-title">{brand.brand}</h1>
-      <p className="mt-2 text-ink-mute">{phones.length} {brand.brand} products across {brand.categories.length} {brand.categories.length === 1 ? "category" : "categories"}, from ${brand.from.toLocaleString("en-AU")}.</p>
-      <div className="mt-8">
+      <ListHead photos={fanOf(phones)}>
+        <h1 className="page-title">{brand.brand}</h1>
+        <p className="page-lede">{phones.length} {brand.brand} products across {brand.categories.length} {brand.categories.length === 1 ? "category" : "categories"}, from ${brand.from.toLocaleString("en-AU")}.</p>
+      </ListHead>
+      <div>
         {/* The first page only; the full list is a static file the browser loads (lib/browse.ts). */}
         <PhoneBrowser key={brand.slug} {...gridProps(phones, "all", { brands: false, cats: true, src: gridSrc.brand(brand.slug), version: gridVersion() })} fixedBrand={brand.brand} category="all" showCategory />
       </div>

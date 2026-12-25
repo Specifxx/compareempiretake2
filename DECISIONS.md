@@ -3176,3 +3176,20 @@ should be quite a lot more expensive", "silver should start at our lowest price 
 - **Google is offered product pages with five or more stores, or that search already finds** (`productForGoogle`), about 430 instead of 1,450. Google
   had kept 2 of a sample of 90. Pages with three or four stores stay live, linked and open to Bing and the rest (a googlebot tag only;
   IndexNow still sends them). hreflang, brand pages and head-to-heads follow the same rule. To undo: `GOOGLE_MIN_STORES` back to 3.
+
+## The sign-in page: a pale, drawn panel (2026-12-25)
+
+Owner: "I hate the block on the left where it's just one solid color … it should be a lighter color … even in like dark mode". The panel beside the sign-in form is pale in both themes, with drawings (`JoinArt.tsx`: sealed boxes, cards, an alert envelope) on layered washes of colour; its palette is the `--join-*` list in the `join:start … join:end` block at the end of globals.css. Never one flat colour, never red. On a phone the form comes first and the panel after it.
+
+## The product lists: the photo is the tile (2026-12-25)
+
+Owner: "the other pages can be designed so it's much nicer … we got to redesign all the other pages of our websites now that we got the homepage right."
+
+- **A product is its photo on a lit plate, with no box around it** (`PhoneCard`, `DealCard`), the plate's floor in its department's colour (`data-k`).
+  Kept as they were: one badge per photo, the save heart, Compare, eBay's price line and the "Buy at <store>" button with its `c1` test and tags.
+- **One bar in place of the filter box on the left** (`PhoneBrowser`): search, two price bands, In stock, All filters (a `<dialog>`), with the biggest
+  brands as pills above it (categories on a brand's page). Pictures or a price list, remembered (`list/WallView.tsx`).
+- **A filter changes the address with `history.replaceState`, not `router.replace`:** the router asked the server for a page it already had, and a second
+  tap inside that wait lost the first. Every query key is the same, so shared links and the `gq` head script still work.
+- Category, deals, brand, browse, launch, hot toy and store pages share `list/ListHead.tsx` and `list/ListCard.tsx`; category emoji are product photos.
+- Words, headings, URLs, JSON-LD and links are unchanged. The look is the `wall:start … wall:end` block of globals.css.

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { BrandList } from "@/components/BrandList";
+import { ListHead } from "@/components/list/ListHead";
 import { getBrands } from "@/lib/catalog";
 import { MARKETPLACES } from "@/lib/marketplaces";
 
@@ -23,8 +24,10 @@ export default function BrandsPage() {
   const brands = getBrands();
   return (
     <div className="container-x pt-6 sm:pt-10">
-      <h1 className="page-title">Brands</h1>
-      <p className="mt-2 text-ink-mute">{brands.length} brands sold new in Australia.</p>
+      <ListHead photos={[...brands].sort((a, b) => b.count - a.count).flatMap((b) => (b.image ? { src: b.image, name: b.brand } : [])).slice(0, 3)}>
+        <h1 className="page-title">Brands</h1>
+        <p className="page-lede">{brands.length} brands sold new in Australia.</p>
+      </ListHead>
       <BrandList brands={brands} />
 
       <section className="mt-14">

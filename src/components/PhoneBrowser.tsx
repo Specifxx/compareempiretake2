@@ -1,10 +1,11 @@
 "use client";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useMemo, useState } from "react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { facetDefs, facetValue, isSort, PAGE_SIZE, SORT_FNS, SORTS, unpackGrid, type GridFile, type GridItem, type GridProps } from "@/lib/browse";
 import { categoryById } from "@/lib/categories";
 import { search } from "@/lib/search";
-import { CloseIcon, FilterIcon, SearchIcon } from "./icons";
+import { FilterIcon, SearchIcon } from "./icons";
+import { WallView } from "./list/WallView";
 import { PhoneCard } from "./PhoneCard";
 import { RegionTag } from "./RegionTag";
 import { useRegion } from "@/lib/use-region";
@@ -112,9 +113,12 @@ function WithParams(props: Props) {
 }
 
 function Browser({ initial, total, options, src, fixedBrand, category = "phones", showCategory, midAd, params, fallback }: Props & { params: Params; fallback?: boolean }) {
-  const router = useRouter();
   const pathname = usePathname();
+  const sheet = useRef<HTMLDialogElement>(null);
   const [panel, setPanel] = useState(false);
+  useEffect(() => {
+    if (panel) sheet.current?.showModal();
+  }, [panel]);
   // Big categories have thousands of products: render a page at a time.
   const [limit, setLimit] = useState(PAGE_SIZE);
   const [, setLoadedCount] = useState(0);
@@ -147,11 +151,20 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
     [params, category],
   );
 
+  // Only the address changes: Next.js hands it to useSearchParams, and no request goes out for a page we already have. It is read from the
+  // address bar, not from the last render, so two quick taps never lose the first one.
+  const show = (next: URLSearchParams) => window.history.replaceState(null, "", `${pathname}${next.size ? `?${next}` : ""}`);
   const set = (patch: Record<string, string | undefined>) => {
-    const next = new URLSearchParams(params.toString());
+    const next = new URLSearchParams(window.location.search);
     for (const [k, v] of Object.entries(patch)) v ? next.set(k, v) : next.delete(k);
-    router.replace(`${pathname}${next.size ? `?${next}` : ""}`, { scroll: false });
+    show(next);
   };
+  // The box shows what was typed at once; the address (and so `q`) follows. Anything else that changes `q` fills it.
+  const box = useRef<HTMLInputElement>(null);
+  const [typed, setTyped] = useState(q);
+  useEffect(() => {
+    if (document.activeElement !== box.current) setTyped(q);
+  }, [q]);
 
   // /brands/sony#cat=headphones (the menu's and the category pages' brand links) is the same list as ?cat=headphones. The link
   // carries a fragment so crawlers may follow it to the brand page; here it becomes the ordinary filter.
@@ -229,14 +242,36 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
   /** How many products the view holds, when it's known: the full count for the default view before the list arrives. */
   const count = complete || gaveUp ? results.length : isDefault ? total : undefined;
 
+  const bands = PRICE_BANDS[category] ?? (SMALL_TICKET.has(category) ? PRICE_BANDS.small : PRICE_BANDS.default);
+  const clear = () => {
+    setTyped("");
+    show(new URLSearchParams());
+  };
+  const band = ([label, lo, hi]: Band) => {
+    const on = min === lo && max === hi;
+    return (
+      <button key={label} type="button" className="deck-price" aria-pressed={on} onClick={() => set(on ? { min: undefined, max: undefined } : { min: lo?.toString(), max: hi?.toString() })}>
+        {label}
+      </button>
+    );
+  };
+  const pickBrand = (b: string) => set({ brand: (brands.includes(b) ? brands.filter((x) => x !== b) : [...brands, b]).join(",") || undefined });
+  // The row above the bar: a brand's page sorts by category, every other list by its biggest brands.
+  const pills =
+    showCategory && options.cats && options.cats.length > 1
+      ? options.cats.map(([c, n]) => ({ id: c as string, name: categoryById(c)?.name ?? c, n, on: catParam === c, pick: () => set({ cat: catParam === c ? undefined : c }) }))
+      : fixedBrand
+        ? []
+        : (options.brands ?? []).slice(0, 12).map(([b, n]) => ({ id: b, name: b, n, on: brands.includes(b), pick: () => pickBrand(b) }));
+
   const filters = (
-    <div className="space-y-7">
+    <>
       {showCategory && options.cats && options.cats.length > 1 && (
         <Group title="Category">
-          <div className="flex flex-wrap gap-2">
+          <div>
             {options.cats.map(([c, n]) => (
-              <button key={c} className={`chip text-xs ${catParam === c ? "chip-on" : ""}`} onClick={() => set({ cat: catParam === c ? undefined : c })}>
-                {categoryById(c)?.name ?? c} <span className="opacity-60">{n}</span>
+              <button key={c} type="button" className="deck-price" aria-pressed={catParam === c} onClick={() => set({ cat: catParam === c ? undefined : c })}>
+                {categoryById(c)?.name ?? c} <small>{n}</small>
               </button>
             ))}
           </div>
@@ -244,12 +279,12 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
       )}
       {!fixedBrand && (
         <Group title="Brand">
-          <div className="flex flex-wrap gap-2">
+          <div>
             {(options.brands ?? []).map(([b, n]) => {
               const on = brands.includes(b);
               return (
-                <button key={b} className={`chip text-xs ${on ? "chip-on" : ""}`} onClick={() => set({ brand: (on ? brands.filter((x) => x !== b) : [...brands, b]).join(",") || undefined })}>
-                  {b} <span className="opacity-60">{n}</span>
+                <button key={b} type="button" className="deck-price" aria-pressed={on} onClick={() => pickBrand(b)}>
+                  {b} <small>{n}</small>
                 </button>
               );
             })}
@@ -257,26 +292,17 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
         </Group>
       )}
       <Group title="Price">
-        <div className="flex flex-wrap gap-2">
-          {(PRICE_BANDS[category] ?? (SMALL_TICKET.has(category) ? PRICE_BANDS.small : PRICE_BANDS.default)).map(([label, lo, hi]) => {
-            const on = min === lo && max === hi;
-            return (
-              <button key={label} className={`chip text-xs ${on ? "chip-on" : ""}`} onClick={() => set(on ? { min: undefined, max: undefined } : { min: lo?.toString(), max: hi?.toString() })}>
-                {label}
-              </button>
-            );
-          })}
-        </div>
+        <div>{bands.map(band)}</div>
       </Group>
       {options.facets.map((f) => (
         <Group key={f.key} title={f.label}>
-          <div className="flex flex-wrap gap-2">
+          <div>
             {f.opts.map(([v, n]) => {
               const sel = facetSel[f.key] ?? [];
               const on = sel.includes(v);
               return (
-                <button key={v} className={`chip text-xs ${on ? "chip-on" : ""}`} onClick={() => set({ [facetParam(f.key)]: (on ? sel.filter((x) => x !== v) : [...sel, v]).join("|") || undefined })}>
-                  {v} <span className="opacity-60">{n}</span>
+                <button key={v} type="button" className="deck-price" aria-pressed={on} onClick={() => set({ [facetParam(f.key)]: (on ? sel.filter((x) => x !== v) : [...sel, v]).join("|") || undefined })}>
+                  {v} <small>{n}</small>
                 </button>
               );
             })}
@@ -285,9 +311,9 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
       ))}
       {(isPhone || category === "tablets" || category === "ssds") && (
       <Group title="Storage">
-        <div className="flex flex-wrap gap-2">
+        <div>
           {STORAGE.map((s) => (
-            <button key={s} className={`chip text-xs ${storage === s ? "chip-on" : ""}`} onClick={() => set({ storage: storage === s ? undefined : String(s) })}>
+            <button key={s} type="button" className="deck-price" aria-pressed={storage === s} onClick={() => set({ storage: storage === s ? undefined : String(s) })}>
               {s >= 1024 ? "1TB" : `${s}GB`}+
             </button>
           ))}
@@ -295,19 +321,14 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
       </Group>
       )}
       <Group title="Features">
-        <div className="space-y-2.5">
+        <div className="!block space-y-1">
           <Toggle label="In stock somewhere" on={stock} onChange={(v) => set({ stock: v ? "1" : undefined })} />
           <Toggle label="Sold by 2+ stores" on={multi} onChange={(v) => set({ multi: v ? "1" : undefined })} />
           {isPhone && <Toggle label="5G only" on={only5g} onChange={(v) => set({ "5g": v ? "1" : undefined })} />}
           {isPhone && <Toggle label="Foldables & flips" on={fold} onChange={(v) => set({ fold: v ? "1" : undefined })} />}
         </div>
       </Group>
-      {active > 0 && (
-        <button className="text-sm font-semibold text-brand hover:underline" onClick={() => router.replace(pathname + (q ? `?q=${encodeURIComponent(q)}` : ""), { scroll: false })}>
-          Clear all filters
-        </button>
-      )}
-    </div>
+    </>
   );
 
   const grid =
@@ -315,7 +336,7 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
       <Skeleton />
     ) : results.length ? (
       <>
-        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-4">
+        <div className="kit-wall">
           {results.slice(0, limit).flatMap((p, i) => {
             const card = <PhoneCard key={p.href} p={p} priority={i < 4} showCategory={showCategory} />;
             // The page's eBay row after the first eight cards (two rows on a desktop, four on a phone), when more follow.
@@ -323,11 +344,11 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
           })}
         </div>
         {(count ?? 0) > limit && (
-          <div className="mt-8 text-center">
+          <div className="deck-more">
             {waiting ? (
-              <button className="btn-ghost" disabled aria-busy>Loading more…</button>
+              <button type="button" disabled aria-busy>Loading more…</button>
             ) : (
-              <button className="btn-ghost" onClick={() => setLimit((l) => l + PAGE_SIZE)}>
+              <button type="button" onClick={() => setLimit((l) => l + PAGE_SIZE)}>
                 Show more <span className="text-ink-mute">({((count ?? 0) - limit).toLocaleString()} left)</span>
               </button>
             )}
@@ -335,67 +356,78 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
         )}
       </>
     ) : (
-      <div className="card grid place-items-center gap-2 px-6 py-16 text-center">
-        <div className="font-display text-xl font-bold">Nothing matches</div>
-        <p className="text-sm text-ink-mute">Try fewer filters or a different search.</p>
+      <div className="deck-none">
+        <p className="text-lg font-bold text-ink">Nothing matches</p>
+        <p className="mt-1">Try fewer filters or a different search.</p>
+        <button type="button" className="mt-3" onClick={clear}>Clear search and filters</button>
       </div>
     );
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[260px_1fr]" data-grid-fallback={fallback ? "" : undefined}>
-      <aside className="hidden lg:block">
-        <div className="card sticky top-32 max-h-[calc(100vh-9rem)] overflow-y-auto p-4">{filters}</div>
-      </aside>
-      <div>
-        <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:items-center">
-          <label className="flex h-11 shrink-0 items-center gap-2 rounded-lg border border-line bg-bg-card px-3 focus-within:border-brand sm:flex-1">
-            <SearchIcon className="h-4 w-4 text-ink-mute" />
-            <input
-              value={q}
-              onChange={(e) => set({ q: e.target.value || undefined })}
-              placeholder={fixedBrand ? `Search ${fixedBrand}…` : "Filter by name or model…"}
-              className="w-full bg-transparent text-sm outline-none placeholder:text-ink-mute"
-            />
-            {q && (
-              <button onClick={() => set({ q: undefined })} aria-label="Clear search"><CloseIcon className="h-4 w-4 text-ink-mute" /></button>
-            )}
-          </label>
-          <div className="flex gap-2">
-            <button className="btn-ghost lg:hidden" onClick={() => setPanel(true)}>
-              <FilterIcon /> Filters {active > 0 && <span className="rounded-full bg-brand px-1.5 text-[11px] text-brand-ink">{active}</span>}
+    <div data-grid-fallback={fallback ? "" : undefined}>
+      {pills.length > 1 && (
+        <div className="deck-row" role="group" aria-label={showCategory ? "Category" : "Brand"}>
+          {pills.map((x) => (
+            <button key={x.id} type="button" className="type-pill" aria-pressed={x.on} onClick={x.pick}>
+              {x.name} <small>{x.n}</small>
             </button>
-            <select
-              value={sort === "relevance" ? "popular" : sort}
-              onChange={(e) => set({ sort: e.target.value === "popular" ? undefined : e.target.value })}
-              className="h-11 min-w-0 flex-1 rounded-lg border border-line bg-bg-card px-3 text-sm font-medium sm:flex-none"
-              aria-label="Sort"
-            >
-              {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
-            </select>
-          </div>
+          ))}
         </div>
-        <div className="mb-4 text-sm text-ink-mute" role="status">
+      )}
+      <div className="deck-bar">
+        <label className="deck-search">
+          <SearchIcon className="h-5 w-5 shrink-0" />
+          <input
+            ref={box}
+            type="search"
+            value={typed}
+            onChange={(e) => {
+              setTyped(e.target.value);
+              set({ q: e.target.value || undefined });
+            }}
+            placeholder={fixedBrand ? `Search ${fixedBrand}` : "Search by name or model"}
+            aria-label={fixedBrand ? `Search ${fixedBrand}` : "Search by name or model"}
+          />
+        </label>
+        <div className="deck-steps">
+          {bands.slice(0, 2).map(band)}
+          <button type="button" className="deck-price" aria-pressed={stock} onClick={() => set({ stock: stock ? undefined : "1" })}>In stock</button>
+          <button type="button" className="deck-all" aria-haspopup="dialog" onClick={() => setPanel(true)}>
+            <FilterIcon /> {active > 0 ? `Filters · ${active}` : "All filters"}
+          </button>
+        </div>
+      </div>
+      <div className="deck-status">
+        <p role="status">
           {count === undefined ? (
             <>Loading all {total} products…</>
           ) : fallback ? (
             <>
-              <span data-unfiltered>{count} {count === 1 ? "product" : "products"}</span>
+              <span data-unfiltered><b>{count.toLocaleString()}</b> {count === 1 ? "product" : "products"}</span>
               <span data-filtered-only>Loading products…</span>
             </>
           ) : (
             <>
-              {count} {count === 1 ? "product" : "products"}
-              {q && <> matching “<span className="text-ink">{q}</span>”</>}
+              <b>{count.toLocaleString()}</b> {count === 1 ? "product" : "products"}
               <RegionTag region={region} className="ml-3" />
             </>
           )}
+          {(active > 0 || q) && count !== 0 && <button type="button" onClick={clear}>Clear filters</button>}
+        </p>
+        <div>
+          <select value={sort === "relevance" ? "popular" : sort} onChange={(e) => set({ sort: e.target.value === "popular" ? undefined : e.target.value })} className="deck-sort" aria-label="Sort">
+            {Object.entries(SORTS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
+          </select>
+          <WallView />
         </div>
-        {gaveUp && (
-          <div className="card mb-4 flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
-            <span className="text-ink-soft">Couldn&apos;t load all {total} products, so this only covers the first {initial.length}.</span>
-            <button className="font-semibold text-brand hover:underline" onClick={() => setFailed(null)}>Try again</button>
-          </div>
-        )}
+      </div>
+      {gaveUp && (
+        <div className="card mb-4 flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
+          <span className="text-ink-soft">Couldn&apos;t load all {total} products, so this only covers the first {initial.length}.</span>
+          <button className="font-semibold text-brand hover:underline" onClick={() => setFailed(null)}>Try again</button>
+        </div>
+      )}
+      <div className="deck-list">
         {fallback ? (
           <>
             <div data-unfiltered>{grid}</div>
@@ -409,16 +441,18 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
       </div>
 
       {panel && (
-        <div className="fixed inset-0 z-50 bg-black/40 lg:hidden" onClick={() => setPanel(false)}>
-          <div className="absolute inset-x-0 bottom-0 max-h-[85vh] overflow-y-auto rounded-t-3xl bg-bg-card p-6 animate-fade-up" onClick={(e) => e.stopPropagation()}>
-            <div className="mb-6 flex items-center justify-between">
-              <div className="font-display text-xl font-bold">Filters</div>
-              <button onClick={() => setPanel(false)} aria-label="Close"><CloseIcon /></button>
+        <dialog ref={sheet} className="deck-sheet" aria-label="Filters" onClose={() => setPanel(false)} onClick={(e) => e.target === e.currentTarget && sheet.current?.close()}>
+          <div className="deck-panel">
+            <div className="deck-top">
+              <p>Filters</p>
+              {active > 0 ? <button type="button" onClick={() => show(new URLSearchParams(q ? { q } : {}))}>Clear all</button> : <button type="button" onClick={() => sheet.current?.close()}>Close</button>}
             </div>
             {filters}
-            <button className="btn-primary mt-8 w-full" onClick={() => setPanel(false)}>{count === undefined ? "Show results" : `Show ${count} results`}</button>
+            <div className="deck-done">
+              <button type="button" className="btn-primary" onClick={() => sheet.current?.close()}>{count === undefined ? "Show results" : `Show ${count.toLocaleString()} ${count === 1 ? "product" : "products"}`}</button>
+            </div>
           </div>
-        </div>
+        </dialog>
       )}
     </div>
   );
@@ -427,15 +461,14 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
 /** Stands in for the grid while a filtered or sorted view waits for the full list. */
 function Skeleton() {
   return (
-    <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-4" aria-hidden>
+    <div className="kit-wall" aria-hidden>
       {Array.from({ length: 8 }, (_, i) => (
-        <div key={i} className="card overflow-hidden">
-          <div className="img-tile aspect-square animate-pulse" />
-          <div className="space-y-2 p-4">
-            <div className="h-3 w-1/3 animate-pulse rounded bg-bg-sunk" />
+        <div key={i} className="kit">
+          <div className="kit-i animate-pulse" />
+          <div className="kit-b space-y-2">
             <div className="h-4 w-2/3 animate-pulse rounded bg-bg-sunk" />
             <div className="h-3 w-1/2 animate-pulse rounded bg-bg-sunk" />
-            <div className="h-6 w-2/5 animate-pulse rounded bg-bg-sunk pt-3" />
+            <div className="h-6 w-2/5 animate-pulse rounded bg-bg-sunk" />
           </div>
         </div>
       ))}
@@ -445,16 +478,16 @@ function Skeleton() {
 
 function Group({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div>
-      <div className="eyebrow mb-3">{title}</div>
+    <fieldset>
+      <legend>{title}</legend>
       {children}
-    </div>
+    </fieldset>
   );
 }
 
 function Toggle({ label, on, onChange }: { label: string; on: boolean; onChange: (v: boolean) => void }) {
   return (
-    <button className="flex w-full items-center justify-between text-sm" onClick={() => onChange(!on)} role="switch" aria-checked={on}>
+    <button type="button" className="flex min-h-[2.5rem] w-full items-center justify-between text-sm" onClick={() => onChange(!on)} role="switch" aria-checked={on}>
       <span className="text-ink-soft">{label}</span>
       <span className={`relative h-5 w-9 rounded-full transition ${on ? "bg-brand" : "bg-line"}`}>
         <span className={`absolute top-0.5 h-4 w-4 rounded-full bg-white shadow transition ${on ? "left-[18px]" : "left-0.5"}`} />
