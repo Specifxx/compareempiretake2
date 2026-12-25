@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:40:44.562Z",
+ "scrapedAt": "2026-12-24T23:52:51.873Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -163,7 +163,7 @@
    "price": 429,
    "wasPrice": 559,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3180573.jpg?v=1752197433",
-   "inStock": true,
+   "inStock": false,
    "brand": "CANON USA, INC.",
    "mpn": "6052C002"
   },
@@ -175,7 +175,7 @@
    "price": 599,
    "wasPrice": 829,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3534163.jpg?v=1768408119",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "6052C111"
   },
@@ -199,7 +199,7 @@
    "price": 449,
    "wasPrice": 679,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3180882.jpg?v=1751940110",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "6052C012"
   },
@@ -271,7 +271,7 @@
    "price": 799,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3418597.jpg?v=1758278077",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "CAER501845200ES"
   },
@@ -295,7 +295,7 @@
    "price": 799,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3113595.jpg?v=1755698777",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "5811C012"
   },
@@ -331,7 +331,7 @@
    "price": 679,
    "wasPrice": 779,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3115067.jpg?v=1755698840",
-   "inStock": true,
+   "inStock": false,
    "brand": "CANON USA, INC.",
    "mpn": "5812C002"
   },
@@ -709,7 +709,7 @@
    "price": 1499,
    "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3676225.jpg?v=1791381318",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "3637C006"
   },
@@ -756,7 +756,7 @@
    "price": 699,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3676272.jpg?v=1791381172",
-   "inStock": true,
+   "inStock": false,
    "brand": "CANON USA, INC.",
    "mpn": "2955C004"
   },
@@ -779,7 +779,7 @@
    "url": "https://www.focuscamera.com/products/canon-2955c001-cameras-point-shoot-cameras",
    "price": 795,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2320112.jpg?v=1751933136",
-   "inStock": false,
+   "inStock": true,
    "brand": "CANON USA, INC.",
    "mpn": "2955C001"
   },
@@ -1593,9 +1593,10 @@
    "sku": "51251165495344",
    "title": "FUJIFILM X-T6 40.2MP APS-C Mirrorless Camera Body (Black)",
    "url": "https://www.focuscamera.com/products/fujifilm-16986866-cameras-mirrorless-cameras",
-   "price": 2099.95,
+   "price": 2099,
+   "wasPrice": 2099.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698066.jpg?v=1796246286",
-   "inStock": true,
+   "inStock": false,
    "brand": "FUJIFILM North America Corp.",
    "mpn": "16986866"
   },
@@ -1615,7 +1616,8 @@
    "sku": "51251342999600",
    "title": "Fujifilm X-T6 40.2MP Mirrorless Camera with 16-50mm f/2.8-4.8 R LM WR Lens (Black)",
    "url": "https://www.focuscamera.com/products/fujifilm-16986880-cameras-mirrorless-cameras",
-   "price": 2499.95,
+   "price": 2499,
+   "wasPrice": 2499.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3698104.jpg?v=1796248062",
    "inStock": true,
    "brand": "FUJIFILM North America Corp.",
@@ -1803,7 +1805,7 @@
    "url": "https://www.focuscamera.com/products/kodak-charmera-64gb-cameras-point-shoot-cameras",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3607677.jpg?v=1774302335",
-   "inStock": false,
+   "inStock": true,
    "brand": "DEXXXON DIGITAL STORAGE, INC.",
    "mpn": "CHARMERA-64GB"
   },
@@ -1814,7 +1816,7 @@
    "url": "https://www.focuscamera.com/products/kodak-kodcharmera-cameras-point-shoot-cameras",
    "price": 49.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3593860.jpg?v=1770929409",
-   "inStock": false,
+   "inStock": true,
    "brand": "DEXXXON DIGITAL STORAGE, INC.",
    "mpn": "KODCHARMERA"
   },
@@ -1837,7 +1839,7 @@
    "price": 39.99,
    "wasPrice": 44.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3645091.jpg?v=1783604191",
-   "inStock": true,
+   "inStock": false,
    "brand": "DEXXXON DIGITAL STORAGE, INC.",
    "mpn": "KODCHARMERA-MIL"
   },
@@ -1908,7 +1910,7 @@
    "url": "https://www.focuscamera.com/products/kodak-az425bk-cameras-point-shoot-cameras",
    "price": 259.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3115870.jpg?v=1770309252",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "AZ425BK"
   },
@@ -1941,7 +1943,7 @@
    "url": "https://www.focuscamera.com/products/kodak-az528bk-cameras-point-shoot-cameras",
    "price": 289.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3259361.jpg?v=1751968128",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "AZ528BK"
   },
@@ -1973,7 +1975,7 @@
    "sku": "42534777487408",
    "title": "KODAK PIXPRO C1 Friendly Zoom 13MP 1080p Digital Camera - 26mm F/2.0 (Brown)",
    "url": "https://www.focuscamera.com/products/kodak-c1-brown-cameras-point-shoot-cameras",
-   "price": 99.99,
+   "price": 89.99,
    "wasPrice": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3564462.jpg?v=1762209893",
    "inStock": true,
@@ -1985,7 +1987,7 @@
    "sku": "42534777684016",
    "title": "KODAK PIXPRO C1 Friendly Zoom 13MP 1080p Digital Camera - 26mm F/2.0 (Tan)",
    "url": "https://www.focuscamera.com/products/kodak-c1-tan-cameras-point-shoot-cameras",
-   "price": 99.99,
+   "price": 89.99,
    "wasPrice": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3564468.jpg?v=1762209922",
    "inStock": true,
@@ -2023,7 +2025,7 @@
    "price": 139.99,
    "wasPrice": 154.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2990845.jpg?v=1755529642",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "FZ55BL"
   },
@@ -2035,7 +2037,7 @@
    "price": 139.99,
    "wasPrice": 159.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2990782.jpg?v=1755529671",
-   "inStock": false,
+   "inStock": true,
    "brand": "JK Imaging, LTD",
    "mpn": "FZ55RD"
   },
@@ -2140,7 +2142,7 @@
    "url": "https://www.focuscamera.com/products/kodak-rodomaticpbk-cameras-point-shoot-cameras",
    "price": 79.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3646263.jpg?v=1783957571",
-   "inStock": true,
+   "inStock": false,
    "brand": "Cleanbox Technology",
    "mpn": "RODOMATICPBK"
   },
@@ -2555,7 +2557,7 @@
    "price": 4796.95,
    "wasPrice": 5896.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2890926.jpg?v=1751928744",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "1669-NIKON"
   },
@@ -2639,7 +2641,7 @@
    "price": 896.95,
    "wasPrice": 1196.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2834001.jpg?v=1752115440",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "1675-NIKON"
   },
@@ -2723,7 +2725,7 @@
    "price": 1096.95,
    "wasPrice": 1146.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3449862.jpg?v=1751589642",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "1786-NIKON"
   },
@@ -2947,7 +2949,7 @@
    "price": 4943.9,
    "wasPrice": 6193.9,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2962555.jpg?v=1752057828",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon Inc.",
    "mpn": "NIZ9FTZK"
   },
@@ -2995,7 +2997,7 @@
    "price": 2096.95,
    "wasPrice": 2296.95,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3550638.jpg?v=1757021048",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon Inc.",
    "mpn": "13616-NIKON"
   },
@@ -3644,7 +3646,7 @@
    "price": 2997.99,
    "wasPrice": 3297.99,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3477649.jpg?v=1758281351",
-   "inStock": true,
+   "inStock": false,
    "brand": "PANASONIC CORPORATION OF N.A.",
    "mpn": "DC-S1RM2BODY"
   },
@@ -4366,7 +4368,7 @@
    "price": 698,
    "wasPrice": 848,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/2573335.jpg?v=1792418729",
-   "inStock": true,
+   "inStock": false,
    "brand": "TD Synnex - Sony",
    "mpn": "ILCE6100B"
   },
@@ -4608,7 +4610,7 @@
    "price": 1008,
    "wasPrice": 1158,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/35b6342cd3d27a994eb2ed9de7e94012cc20ebb00cb5c1adce470d13c2e4b286-03d823026a213ec1.jpg?v=1768407423",
-   "inStock": false,
+   "inStock": true,
    "brand": "TD Synnex - Sony",
    "mpn": "ZV1M2B-GPVPT2BT"
   },

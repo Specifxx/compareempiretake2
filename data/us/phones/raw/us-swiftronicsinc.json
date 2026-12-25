@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:45:00.429Z",
+ "scrapedAt": "2026-12-24T23:56:43.214Z",
  "offers": [
   {
    "retailer": "us-swiftronicsinc",
@@ -52,7 +52,7 @@
    "url": "https://swiftronicsinc.com/products/apple-iphone-17-pro-a3522-unlocked-5g?variant=52659538428270",
    "price": 1139.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/IP17ProBlu.jpg?v=1767890389",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple",
    "mpn": "APL-MG874VC/A"
   },
@@ -140,7 +140,7 @@
    "url": "https://swiftronicsinc.com/products/apple-iphone-17-pro-max-a3525-unlocked-5g?variant=52659538985326",
    "price": 1239.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/IP17ProOrg_09bb29e7-426d-4d6e-abe5-c4582f81c502.jpg?v=1767892859",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple",
    "mpn": "APL-MFY94VC/A"
   },
@@ -481,7 +481,7 @@
    "url": "https://swiftronicsinc.com/products/apple-iphone-18-pro-max-a3716-unlocked-5g?variant=67907560472942",
    "price": 1359.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/6d858c9d-0c90-4d27-8f52-9ef17c9419b8.97dbc09717692d6feb4b4ba6805b25bb.avif?v=1793214047",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple",
    "mpn": "APL-MJX84VC/A"
   },
@@ -492,7 +492,7 @@
    "url": "https://swiftronicsinc.com/products/apple-iphone-18-pro-max-a3716-unlocked-5g?variant=67907560341870",
    "price": 1359.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/IMG-21511429_m_jpeg_1_2e5069f6-daed-4fff-98d7-fffc8399dbe6.webp?v=1793214046",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple",
    "mpn": "APL-MJX64VC/A"
   },
@@ -1328,7 +1328,7 @@
    "url": "https://swiftronicsinc.com/products/google-pixel-8-factory-unlocked-g9bqd-5g?variant=51669900099950",
    "price": 359.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/17301744_67957166-55c4-4cbb-8a47-cd08c317cabf.jpg?v=1752637231",
-   "inStock": true,
+   "inStock": false,
    "brand": "Google",
    "mpn": "GO-G9BQD-8/128-BLK"
   },
@@ -1592,7 +1592,7 @@
    "url": "https://swiftronicsinc.com/products/oneplus-15-cph2749-north-america-version-unlocked-factory-5g?variant=53147820228974",
    "price": 1069.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/OP15Sand.webp?v=1769548068",
-   "inStock": false,
+   "inStock": true,
    "brand": "OnePlus",
    "mpn": "OP-CPH2749-16/512-WHT"
   },
@@ -1603,9 +1603,20 @@
    "url": "https://swiftronicsinc.com/products/oneplus-15-cph2749-north-america-version-unlocked-factory-5g?variant=53147820196206",
    "price": 1069.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/OP15Purp.webp?v=1769545514",
-   "inStock": false,
+   "inStock": true,
    "brand": "OnePlus",
    "mpn": "OP-CPH2749-16/512-VIO"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "SM-A376W-6/128-BLK",
+   "title": "Samsung Galaxy A37 (SM-A376W) - 5G Canadian Model 6GB+128GB Awesome Charcoal",
+   "url": "https://swiftronicsinc.com/products/samsung-galaxy-a37-sm-a376w-5g-canadian-model",
+   "price": 299.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/ca-galaxy-a37-5g-sm-a376-sm-a376wzaaxac-552036475_49d9b95f-4597-49de-a61d-c11914828759.avif?v=1776808150",
+   "inStock": true,
+   "brand": "Samsung",
+   "mpn": "SM-A376W-6/128-BLK"
   },
   {
    "retailer": "us-swiftronicsinc",

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:57:31.961Z",
+ "scrapedAt": "2026-12-25T00:10:03.830Z",
  "offers": [
   {
    "retailer": "uk-hp",
@@ -11,6 +11,17 @@
    "price": 16047.24,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/v/avalanche_z6_entryfrontio_sparklingblack_coreset_blackbg_front_m1657587_4470807_cus_6_1.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EZ6P2EA#ABU",
+   "mpn": "EZ6P2EA#ABU",
+   "brand": "HP",
+   "title": "EZ6P2EA#ABU",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ez6p2ea-abu",
+   "price": 1799.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -84,6 +95,18 @@
   },
   {
    "retailer": "uk-hp",
+   "sku": "5M9Z2EA#ABU",
+   "mpn": "5M9Z2EA#ABU",
+   "brand": "HP",
+   "title": "HP Elite Mini 800 G9 Business Desktop PC, Intel Core i9, 32GB, 1TB",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-elite-mini-800-g9-desktop-pc-5m9z2ea-abu",
+   "price": 2039.99,
+   "wasPrice": 2443.01,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/e/0eed14df-ec05-43e2-813e-b2f13c9c5a4b.png?store=gb-en&image-type=small_image",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hp",
    "sku": "99M26ET#ABU",
    "mpn": "99M26ET#ABU",
    "brand": "HP",
@@ -104,7 +127,7 @@
    "price": 983.99,
    "wasPrice": 1175.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/e/5/e50fb3ae-b979-4533-984f-f08eac73daac.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -483,7 +506,7 @@
    "price": 2159.99,
    "wasPrice": 2587.04,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08174973_cus.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -608,8 +631,7 @@
    "brand": "HP",
    "title": "HP OMEN 16L Gaming Desktop, AMD Ryzen 5, 16GB, 1TB, NVIDIA GeForce RTX 5060 Ti 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-16l-gaming-desktop-pc-tg03-0011na-pc-bt8e6ea-abu",
-   "price": 1529,
-   "wasPrice": 1599,
+   "price": 1599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/a/3/a382011e-e84f-4977-b506-7d217f53b445.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -735,8 +757,7 @@
    "brand": "HP",
    "title": "HP OMEN 16L Gaming Desktop, Intel Core i7, 16GB, 1TB, NVIDIA GeForce RTX 5060 Ti 8GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-16l-gaming-desktop-pc-tg03-1402na-pc-e41tjea-abu",
-   "price": 1849,
-   "wasPrice": 1900,
+   "price": 1999,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/5/25c1_omen_16l_n1_mentaliraptorl_shadbl_coreset_frontright_6516601_cus_6.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -871,8 +892,7 @@
    "brand": "HP",
    "title": "HP OMEN 35L Gaming Desktop, AMD Ryzen 7, 32GB, 1TB, AMD Radeon RX 9070 XT 16GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-35l-gaming-desktop-gt17-0403na-pc-d01lqea-abu",
-   "price": 2349,
-   "wasPrice": 2499,
+   "price": 2599,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/2/5/25c2_omen_snowball_stealth_35l_shadowblack_coreset_front_4385704_cus_6.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1042,7 +1062,7 @@
    "brand": "HP",
    "title": "HP OMEN 35L Gaming Desktop, Intel Core Ultra 7, 32GB, 1TB, NVIDIA GeForce RTX 5060 Ti 16GB, with Xbox Game Pass",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/omen-35l-gaming-desktop-gt16-0040na-pc-bt7v9ea-abu",
-   "price": 2449,
+   "price": 2549,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/6/1/611faa42-37e2-4bfc-af33-68e5fd18b454.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1181,7 +1201,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0015na-pc-e6tv6ea-abu",
-   "price": 579,
+   "price": 499,
    "wasPrice": 899.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_entry_cps_cashmere_white_catalog_fronttop_7070102_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1193,7 +1213,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core Ultra 5, 16GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0016na-pc-e6tv7ea-abu",
-   "price": 949,
+   "price": 899,
    "wasPrice": 1399.99,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_fronttop_7079954_cus_1.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1205,7 +1225,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop, Intel Core Ultra 7, 16GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnidesk-mini-desktop-m05-0017na-pc-e6tv8ea-abu",
-   "price": 899,
+   "price": 849,
    "wasPrice": 1300,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_fronttop_7079954_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1287,7 +1307,8 @@
    "brand": "HP",
    "title": "HP OmniStudio 24\" All-in-One Desktop, Intel Core 3, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-all-in-one-desktop-24-cu0010na-pc-d2gw8ea-abu",
-   "price": 799,
+   "price": 699,
+   "wasPrice": 799,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/3/03d9bb4b-247a-4fea-a181-fa4d679e0cfa.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1310,7 +1331,7 @@
    "brand": "HP",
    "title": "HP OmniStudio 24\" All-in-One Desktop, Intel Core 5, 8GB, 512GB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-all-in-one-desktop-24-cu0009na-pc-d2hd8ea-abu",
-   "price": 689,
+   "price": 712,
    "wasPrice": 979,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/3/03d9bb4b-247a-4fea-a181-fa4d679e0cfa.png?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1372,7 +1393,7 @@
    "price": 999,
    "wasPrice": 1299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/o/modric_27_ff_cps_elain_kb_puddy_m_aio_mdc_jetblack_front_5685805_cus.jpg?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1487,7 +1508,7 @@
    "brand": "HP",
    "title": "HP OmniStudio X NG AI 27\" All-in-One Desktop, Intel Core Ultra 5, 16GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-x-all-in-one-desktop-next-gen-ai-27-cx0012na-pc-dp2x6ea-abu",
-   "price": 1349,
+   "price": 1299,
    "wasPrice": 1549,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/o/modric_27_ff__cps_jerry_kb_george_m_aio_helix_eclipsegrey_front_5791300_cus_1.jpg?store=gb-en&image-type=small_image",
    "inStock": true
@@ -1535,7 +1556,8 @@
    "brand": "HP",
    "title": "HP OmniStudio X NG AI 27\" All-in-One Desktop, Intel Core Ultra 7, 32GB, 1TB",
    "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-omnistudio-x-all-in-one-desktop-next-gen-ai-27-cx0004na-pc-d77b7ea-abu",
-   "price": 2299,
+   "price": 2149,
+   "wasPrice": 2299,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/o/modric_27_ff__cps_jerry_kb_george_m_aio_helix_eclipsegrey_front_5791300_cus.png?store=gb-en&image-type=small_image",
    "inStock": true
   },
@@ -1549,7 +1571,7 @@
    "price": 875.99,
    "wasPrice": 1045.58,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/3/a/3a6712f6-8257-4918-898f-6ecaa153cfbb.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1646,6 +1668,39 @@
    "wasPrice": 2010.1,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/4/042dcfb9-a39e-41f7-895b-ccf2b6f3ac41.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EX1N6EA#ABU",
+   "mpn": "EX1N6EA#ABU",
+   "brand": "HP",
+   "title": "HP ProDesk 4 Mini G2a Desktop PC Wolf Pro Security Edition",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ex1n6ea-abu",
+   "price": 1199.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1_2.png?store=gb-en&image-type=small_image",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EX1N8EA#ABU",
+   "mpn": "EX1N8EA#ABU",
+   "brand": "HP",
+   "title": "HP ProDesk 4 Mini G2a Desktop PC Wolf Pro Security Edition",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ex1n8ea-abu",
+   "price": 1079.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1_3.png?store=gb-en&image-type=small_image",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "EZ6P3EA#ABU",
+   "mpn": "EZ6P3EA#ABU",
+   "brand": "HP",
+   "title": "HP ProDesk 4 Mini G2a Desktop PC Wolf Pro Security Edition",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-prodesk-4-mini-g2a-desktop-pc-wolf-pro-security-edition-ez6p3ea-abu",
+   "price": 1439.99,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/m/e/merak_prodesk_4_mini_g2a_desktop_pc_pc_horizontal_catalog_front_8847510_cus_1_1.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -1789,18 +1844,6 @@
    "price": 1295.99,
    "wasPrice": 1549.73,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08176828_cus_1.png?store=gb-en&image-type=small_image",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hp",
-   "sku": "937U4EA#ABU",
-   "mpn": "937U4EA#ABU",
-   "brand": "HP",
-   "title": "HP ProOne 440 G9 All-in-One Business Desktop PC, Intel Core i7, 16GB",
-   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-proone-440-g9-all-in-one-pc-937u4ea-abu",
-   "price": 1499.99,
-   "wasPrice": 1794.77,
-   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/0/c08176828_cus_2.png?store=gb-en&image-type=small_image",
    "inStock": false
   },
   {
@@ -1981,7 +2024,7 @@
    "price": 4199.99,
    "wasPrice": 4701.02,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/7/5/756cd43f-b557-4754-ba7c-58a86e48d5d6.jpg?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -1993,7 +2036,7 @@
    "price": 4787.99,
    "wasPrice": 4929.91,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/0/7/070444f3-da6d-4f96-afcf-891d0dacab91.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2065,7 +2108,7 @@
    "price": 2399.99,
    "wasPrice": 2685.37,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2101,7 +2144,7 @@
    "price": 4079.99,
    "wasPrice": 4567.27,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2149,7 +2192,7 @@
    "price": 7199.99,
    "wasPrice": 8061.07,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2161,7 +2204,7 @@
    "price": 6011.99,
    "wasPrice": 6730.75,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/1/7/17eeea0a-14cb-439a-8f6d-070d49063f81.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2196,7 +2239,7 @@
    "price": 3335.99,
    "wasPrice": 3733.63,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2208,7 +2251,7 @@
    "price": 4007.99,
    "wasPrice": 4029.64,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2221,6 +2264,18 @@
    "wasPrice": 8499.56,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hp",
+   "sku": "CP8Y1EA#ABU",
+   "mpn": "CP8Y1EA#ABU",
+   "brand": "HP",
+   "title": "HP Z2 Tower G1i Workstation Desktop PC, Intel Core Ultra 9, 128GB, 2TB, NVIDIA RTX PRO 5000 Blackwell",
+   "url": "https://www.hp.com/gb-en/shop/products/desktops/hp-z2-tower-g1i-workstation-desktop-pc-wolf-pro-security-edition-cp8y1ea-abu",
+   "price": 11987.99,
+   "wasPrice": 14109.06,
+   "image": "https://www.hp.com/gb-en/shop/media/catalog/product/8/0/803429ab-b7f0-41fa-9376-466f06115f8c.png?store=gb-en&image-type=small_image",
+   "inStock": false
   },
   {
    "retailer": "uk-hp",
@@ -2244,7 +2299,7 @@
    "price": 2255.99,
    "wasPrice": 2524.22,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/c/bc714ab1-932d-434f-aae2-51d527d513e8.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2363,7 +2418,7 @@
    "price": 6359.99,
    "wasPrice": 7101.58,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/c/a/cabefe0e-d874-4614-b325-a2eb7d41ce50.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",
@@ -2543,7 +2598,7 @@
    "price": 10199.99,
    "wasPrice": 11399.03,
    "image": "https://www.hp.com/gb-en/shop/media/catalog/product/b/l/blizzard_z8g5_premfrontio_sparklingblack_coreset_front_m1547889_cus_2.png?store=gb-en&image-type=small_image",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hp",

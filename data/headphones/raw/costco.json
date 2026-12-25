@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:22:31.159Z",
+ "scrapedAt": "2026-12-24T23:34:06.832Z",
  "offers": [
   {
    "retailer": "costco",
@@ -18,6 +18,16 @@
    "url": "https://www.costco.com.au/c/Apple-AirPods-Max-2/p/283797",
    "price": 849.99,
    "image": "https://www.costco.com.au/medias/sys_master/images/h5a/h51/525652498677790.jpg",
+   "inStock": true,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "costco",
+   "sku": "240974",
+   "title": "Apple AirPods Pro 3",
+   "url": "https://www.costco.com.au/Electronics/Audio/AirPods/AirPods-Pro-3/Apple-AirPods-Pro-3/p/240974",
+   "price": 389.99,
+   "image": "https://www.costco.com.au/medias/sys_master/images/hf7/hbd/381453773864990.jpg",
    "inStock": true,
    "brand": "Apple"
   },
@@ -218,27 +228,6 @@
    "image": "https://www.costco.com.au/medias/sys_master/images/h7c/he3/519830840442910.jpg",
    "inStock": true,
    "mpn": "WH1000XM4CS",
-   "brand": "Sony"
-  },
-  {
-   "retailer": "costco",
-   "sku": "286129",
-   "title": "Sony Wireless Noise Cancelling Headphones WH-CH720NB Black",
-   "url": "https://www.costco.com.au/c/Sony-Wireless-Noise-Cancelling-Headphones-WH-CH720NB-Black/p/286129",
-   "price": 129.99,
-   "image": "https://www.costco.com.au/medias/sys_master/images/h88/h68/509277589962782.jpg",
-   "inStock": true,
-   "brand": "Sony"
-  },
-  {
-   "retailer": "costco",
-   "sku": "259083",
-   "title": "Sony Wireless Noise Cancelling Headphones WH1000XM5SA",
-   "url": "https://www.costco.com.au/c/Sony-Wireless-Noise-Cancelling-Headphones-WH1000XM5SA/p/259083",
-   "price": 449.99,
-   "image": "https://www.costco.com.au/medias/sys_master/images/he3/h1e/436582821462046.jpg",
-   "inStock": true,
-   "mpn": "WH1000XM5SA",
    "brand": "Sony"
   },
   {

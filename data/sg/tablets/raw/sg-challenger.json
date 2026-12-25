@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T23:10:39.118Z",
+ "scrapedAt": "2026-12-25T00:20:42.526Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -118,7 +118,7 @@
    "url": "https://www.challenger.sg/products/mj6j4zp-a-ipad-mini-wi-fi-128gb-std-starlight",
    "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPad_mini_A20_Pro_Wi-Fi_Starlight_PDP_Image_Position_1__SG-EN.jpg?v=1793155805",
-   "inStock": true,
+   "inStock": false,
    "brand": "APPLE"
   },
   {
@@ -269,7 +269,7 @@
    "sku": "6942103195136",
    "title": "Huawei MatePad Mini Wi-Fi 12+256GB Spruce Green (HW-Mclaren)",
    "url": "https://www.challenger.sg/products/huawei-matepad-mini-spruce-green-12-256gb-wifi-hw-mclaren",
-   "price": 748,
+   "price": 948,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/HUAWEI_MatePad_Mini_Product_Image_Spruce_Green_1.jpg?v=1776671864",
    "inStock": true,
    "brand": "HUAWEI"
@@ -309,7 +309,7 @@
    "sku": "6942103165870",
    "title": "Huawei MatePad Wi-Fi 8+256GB 11.5 Space Gray (HW-TXZ-W09FK)",
    "url": "https://www.challenger.sg/products/huawei-matepad-11-5-space-gray-8-256gb-wi-fi-hw-txz-w09fk",
-   "price": 598,
+   "price": 668,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/6942103165870_5wqDq5MoIL029TavmWe6a1uRUN57e7RoEi2PQ0o5_324370bf-afc2-437f-a6fc-82e86101fed0.jpg?v=1756800732",
    "inStock": false,
    "brand": "HUAWEI"
@@ -508,7 +508,7 @@
    "price": 949,
    "wasPrice": 1149,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPad_Air_11-in_M4_WiFi_Blue_PDP_Image_Position_1__SG-EN.jpg?v=1772591266",
-   "inStock": true,
+   "inStock": false,
    "brand": "APPLE"
   },
   {
@@ -618,7 +618,7 @@
    "price": 1099,
    "wasPrice": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPad_Air_11-in_M4_WiFi_Space_Gray_PDP_Image_Position_1__SG-EN.jpg?v=1772591284",
-   "inStock": true,
+   "inStock": false,
    "brand": "APPLE"
   },
   {
@@ -860,7 +860,7 @@
    "price": 1238,
    "wasPrice": 1449,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/iPad_Air_13-in_M4_WiFi_Space_Gray_PDP_Image_Position_1__SG-EN.jpg?v=1772592147",
-   "inStock": true,
+   "inStock": false,
    "brand": "APPLE"
   },
   {
@@ -1542,11 +1542,21 @@
   {
    "retailer": "sg-challenger",
    "sku": "0198156391841",
-   "title": "Lenovo Tab One Wi-Fi 4+128GB (TB305FU)",
+   "title": "Lenovo Tab One 4+128GB Grey Wi-Fi (ZAF00122SG)",
    "url": "https://www.challenger.sg/products/lenovo-tab-one-4-128gb-wi-fi-tb305fu",
    "price": 229,
    "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0198156391841_luQx0CeEX3rLZytY1YK8WHoMjW45YYXhnjoLLyB7.jpg?v=1755912403",
+   "inStock": true,
+   "brand": "LENOVO"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "0198155570032",
+   "title": "Lenovo Tab One 4+64GB Grey Wi-Fi (ZAF00046SG)",
+   "url": "https://www.challenger.sg/products/lenovo-tab-one-4-64gb-grey-wifi-zaf00046sg",
+   "price": 199,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/01_tab-one.jpg?v=1797904555",
    "inStock": true,
    "brand": "LENOVO"
   },
@@ -1683,7 +1693,7 @@
    "sku": "8806095674544",
    "title": "Samsung Galaxy Tab S10+ 5G 12+256GB Platinum Silver (SM-X826BZSAXSP)",
    "url": "https://www.challenger.sg/products/samsung-galaxy-tab-s10-5g-platinum-silver-12-256gb-sm-x826bzsaxsp",
-   "price": 1188,
+   "price": 1168,
    "wasPrice": 1738,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/1_4fb9386d-baba-4dd0-9705-a2e3b014ce00.png?v=1794538437",
    "inStock": true,
@@ -1928,7 +1938,7 @@
    "price": 1378,
    "wasPrice": 1678,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/slv_01_298f3878-fc6d-48fd-84a8-d7f66fa6a374.jpg?v=1758766658",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {
@@ -2038,7 +2048,7 @@
    "price": 649,
    "wasPrice": 749,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/P81_P82_Grey_Front.jpg?v=1772769221",
-   "inStock": true,
+   "inStock": false,
    "brand": "XIAOMI"
   },
   {
@@ -2149,7 +2159,7 @@
    "url": "https://www.challenger.sg/products/xiaomi-redmi-pad-2-lavender-purple-8-256gb-wi-fi",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/6932554445768_awRR5iVzEFmCjd7iSXVlOOjJpt9HFadAgihKTNoJ.jpg?v=1756178162",
-   "inStock": false,
+   "inStock": true,
    "brand": "XIAOMI"
   },
   {

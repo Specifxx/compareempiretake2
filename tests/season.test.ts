@@ -4,7 +4,7 @@ import vm from "node:vm";
 import { readFileSync } from "node:fs";
 import { CHRISTMAS_FESTIVE_LAYER, isChristmas, SEASON_BOOT_SCRIPT } from "../src/lib/season";
 
-// Christmas (owner, 2026-11-01): 1 November to Boxing Day by the visitor's own date; pure decoration.
+// Christmas (owner, 2026-11-01): 1 November to 23 December by the visitor's own date; pure decoration.
 
 const run = (d: Date, search = "") => {
   const attrs: Record<string, string> = {};
@@ -18,16 +18,16 @@ const run = (d: Date, search = "") => {
   return attrs["data-season"] ?? null;
 };
 
-test("Christmas runs 1 November to Boxing Day every year", () => {
+test("Christmas runs 1 November to 23 December every year", () => {
   assert.equal(isChristmas(new Date(2026, 9, 31, 23, 59)), false);
   assert.equal(isChristmas(new Date(2026, 10, 1, 0, 0)), true);
-  assert.equal(isChristmas(new Date(2026, 11, 26, 23, 59)), true);
-  assert.equal(isChristmas(new Date(2026, 11, 27, 0, 0)), false);
+  assert.equal(isChristmas(new Date(2026, 11, 23, 23, 59)), true);
+  assert.equal(isChristmas(new Date(2026, 11, 24, 0, 0)), false);
   assert.equal(isChristmas(new Date(2027, 10, 20)), true);
 });
 
 test("the boot script agrees with isChristmas(), takes ?season=, and never throws", () => {
-  for (const d of [new Date(2026, 9, 31), new Date(2026, 10, 1), new Date(2026, 11, 26), new Date(2026, 11, 27)]) assert.equal(run(d) === "christmas", isChristmas(d));
+  for (const d of [new Date(2026, 9, 31), new Date(2026, 10, 1), new Date(2026, 11, 23), new Date(2026, 11, 24)]) assert.equal(run(d) === "christmas", isChristmas(d));
   assert.equal(run(new Date(2027, 2, 3), "?season=christmas"), "christmas");
   assert.equal(run(new Date(2026, 10, 20), "?season=off"), null);
   assert.doesNotThrow(() => vm.runInNewContext(SEASON_BOOT_SCRIPT, { Date }));

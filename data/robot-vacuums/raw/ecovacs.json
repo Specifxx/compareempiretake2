@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:22:40.822Z",
+ "scrapedAt": "2026-12-24T23:34:05.842Z",
  "offers": [
   {
    "retailer": "ecovacs",
@@ -36,17 +36,6 @@
   },
   {
    "retailer": "ecovacs",
-   "sku": "110-2029-1001",
-   "mpn": "DEEBOT N8",
-   "brand": "ECOVACS",
-   "title": "ECOVACS DEEBOT N8",
-   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/n8",
-   "price": 699,
-   "image": "https://site-static.ecovacs.com/upload/au/image/product/2023/04/03/015540_7409-DEEBOT-N8PROWHITE-1280x1280.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "ecovacs",
    "sku": "110-2008-0601",
    "mpn": "DEEBOT N8 PRO",
    "brand": "ECOVACS",
@@ -54,17 +43,6 @@
    "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/n8-pro",
    "price": 799,
    "image": "https://site-static.ecovacs.com/upload/au/image/product/2022/09/21/105421_6732-DEEBOT-N8PROWHITE-1280x1280.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "ecovacs",
-   "sku": "110-2029-0601",
-   "mpn": "DEEBOT N8+",
-   "brand": "ECOVACS",
-   "title": "ECOVACS DEEBOT N8+",
-   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/n8-plus",
-   "price": 1099,
-   "image": "https://site-static.ecovacs.com/upload/au/image/product/2023/12/03/144624_5598-DEEBOT-N8WHITE-1280x1280.jpg",
    "inStock": false
   },
   {
@@ -146,13 +124,13 @@
   },
   {
    "retailer": "ecovacs",
-   "sku": "110-2113-0801",
-   "mpn": "DEEBOT T10 PLUS",
+   "sku": "110-2230-0207",
+   "mpn": "DEEBOT T20 OMNI",
    "brand": "ECOVACS",
-   "title": "ECOVACS DEEBOT T10 PLUS",
-   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-t10-plus",
-   "price": 999,
-   "image": "https://site-static.ecovacs.com/upload/au/image/product/2024/04/03/131352_3005-DEEBOT-T10PLUS-1280x1280.jpg",
+   "title": "ECOVACS DEEBOT T20 OMNI",
+   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-t20-omni",
+   "price": 1799,
+   "image": "https://site-static.ecovacs.com/upload/au/image/product/2024/06/28/093944_7711-131129_7652-033831_6111-DEEBOTT20OMNI-1280x1280.jpg",
    "inStock": false
   },
   {
@@ -187,6 +165,28 @@
    "price": 1799,
    "image": "https://site-static.ecovacs.com/upload/au/image/product/2025/03/30/125842_3774$DEBBOT-T30-PRO-OMNI-White-1280x1280.jpg",
    "inStock": false
+  },
+  {
+   "retailer": "ecovacs",
+   "sku": "110-F007-0307",
+   "mpn": "DEEBOT T50S OMNI Black",
+   "brand": "ECOVACS",
+   "title": "ECOVACS DEEBOT T50S OMNI Black",
+   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/t50s-omni-black",
+   "price": 1499,
+   "image": "https://site-static.ecovacs.com/upload/image/product/2026/03/16/084253_3707$2.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "ecovacs",
+   "sku": "110-F007-0306",
+   "mpn": "DEEBOT T50S OMNI White",
+   "brand": "ECOVACS",
+   "title": "ECOVACS DEEBOT T50S OMNI White",
+   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/t50s-omni-white",
+   "price": 1499,
+   "image": "https://site-static.ecovacs.com/upload/image/product/2026/03/23/021811_3874$2.jpg",
+   "inStock": true
   },
   {
    "retailer": "ecovacs",
@@ -234,17 +234,6 @@
   },
   {
    "retailer": "ecovacs",
-   "sku": "110-2115-0501",
-   "mpn": "DEEBOT X1 PLUS",
-   "brand": "ECOVACS",
-   "title": "ECOVACS DEEBOT X1 PLUS",
-   "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-x1-plus",
-   "price": 1899,
-   "image": "https://site-static.ecovacs.com/upload/au/image/product/2023/06/29/003154_9495-US-AU-JP-UK-X1PLUS.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "ecovacs",
    "sku": "110-2102-0704",
    "mpn": "DEEBOT X1 TURBO",
    "brand": "ECOVACS",
@@ -272,7 +261,8 @@
    "brand": "ECOVACS",
    "title": "ECOVACS DEEBOT X12S PRO OMNI",
    "url": "https://www.ecovacs.com/au/shop/deebot-robotic-vacuum-cleaner/deebot-x12s-pro-omni-black",
-   "price": 2699,
+   "price": 1499,
+   "wasPrice": 2699,
    "image": "https://site-static.ecovacs.com/upload/image/product/2026/08/31/072150_4248$deebot-x12s-pro-omni-black-1-920x920.jpg",
    "inStock": true
   },

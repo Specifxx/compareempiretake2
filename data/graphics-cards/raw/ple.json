@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:26:47.874Z",
+ "scrapedAt": "2026-12-24T23:38:36.311Z",
  "offers": [
   {
    "retailer": "ple",
@@ -36,18 +36,6 @@
    "wasPrice": 9999,
    "image": "https://plecom.imgix.net/iil-459740-682336.jpg?w=600&h=600",
    "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "647132",
-   "title": "ASUS GeForce RTX 3060 Dual OC LHR 12GB GDDR6",
-   "brand": "ASUS",
-   "mpn": "DUAL-RTX3060-O12G-V2",
-   "url": "https://www.ple.com.au/products/647132/asus-geforce-rtx-3060-dual-oc-lhr-12gb-gddr6",
-   "price": 599,
-   "wasPrice": 1199,
-   "image": "https://plecom.imgix.net/iil-260883-647132.jpg?w=600&h=600",
-   "inStock": true
   },
   {
    "retailer": "ple",
@@ -132,18 +120,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "684790",
-   "title": "ASUS GeForce RTX 5060 Ti OC 8GB GDDR7 - T1 Edition",
-   "brand": "ASUS",
-   "mpn": "T1-RTX5060TI-O8G-GAMING",
-   "url": "https://www.ple.com.au/products/684790/asus-geforce-rtx-5060-ti-oc-8gb-gddr7-t1-edition",
-   "price": 749,
-   "wasPrice": 979,
-   "image": "https://plecom.imgix.net/iil-473858-684790.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "674805",
    "title": "ASUS GeForce RTX 5060 Ti Prime OC 16GB GDDR7",
    "brand": "ASUS",
@@ -161,7 +137,7 @@
    "brand": "ASUS",
    "mpn": "PRIME-RTX5060TI-O8G",
    "url": "https://www.ple.com.au/products/674700/asus-geforce-rtx-5060-ti-prime-oc-8gb-gddr7",
-   "price": 949,
+   "price": 999,
    "wasPrice": 1029,
    "image": "https://plecom.imgix.net/iil-427734-674700.jpg?w=600&h=600",
    "inStock": true
@@ -297,7 +273,7 @@
    "url": "https://www.ple.com.au/products/685015/asus-geforce-rtx-5090-rog-astral-32gb-gddr7-edition-20",
    "price": 14999,
    "image": "https://plecom.imgix.net/iil-471568-685015.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -396,20 +372,8 @@
    "brand": "ASUS",
    "mpn": "TUF-RX9070XT-O16G-ONIMUSHA",
    "url": "https://www.ple.com.au/products/689386/asus-radeon-rx-9070-xt-tuf-gaming-oc-onimusha-edition-16gb-gddr6",
-   "price": 1999,
-   "wasPrice": 2049,
+   "price": 2049,
    "image": "https://plecom.imgix.net/iil-490634-689386.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "681908",
-   "title": "ASUS Turbo Radeon AI Pro R9700 32GB GDDR6",
-   "brand": "ASUS",
-   "mpn": "TURBO-AI-PRO-R9700-32G",
-   "url": "https://www.ple.com.au/products/681908/asus-turbo-radeon-ai-pro-r9700-32gb-gddr6",
-   "price": 3249,
-   "image": "https://plecom.imgix.net/iil-489283-681908.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -605,7 +569,7 @@
    "brand": "Gigabyte",
    "mpn": "GV-N507TEAGLE OC-16GD",
    "url": "https://www.ple.com.au/products/672376/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7",
-   "price": 2199,
+   "price": 2399,
    "image": "https://plecom.imgix.net/iil-418509-672376.jpg?w=600&h=600",
    "inStock": false
   },
@@ -672,7 +636,7 @@
    "brand": "Gigabyte",
    "mpn": "GV-N5080AORUS M-16GD",
    "url": "https://www.ple.com.au/products/672368/gigabyte-geforce-rtx-5080-aorus-master-16gb-gddr7",
-   "price": 3729,
+   "price": 3799,
    "image": "https://plecom.imgix.net/iil-416521-672368.jpg?w=600&h=600",
    "inStock": false
   },
@@ -685,7 +649,7 @@
    "url": "https://www.ple.com.au/products/672365/gigabyte-geforce-rtx-5080-aorus-master-ice-16gb-gddr7-white",
    "price": 3739,
    "image": "https://plecom.imgix.net/iil-416522-672365.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -708,7 +672,7 @@
    "url": "https://www.ple.com.au/products/687479/gigabyte-geforce-rtx-5080-windforce-oc-v2-sff-16gb-gddr7",
    "price": 3499,
    "image": "https://plecom.imgix.net/iil-481729-687479.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -754,7 +718,7 @@
    "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
    "price": 949,
    "image": "https://plecom.imgix.net/iil-471506-685112.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -870,7 +834,7 @@
    "price": 699,
    "wasPrice": 769,
    "image": "https://plecom.imgix.net/iil-430590-675855.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -981,7 +945,7 @@
    "brand": "NVIDIA",
    "mpn": "900-52061-0000-000",
    "url": "https://www.ple.com.au/products/637420/nvidia-quadro-sync-ii-board",
-   "price": 199,
+   "price": 99,
    "wasPrice": 1599,
    "image": "https://plecom.imgix.net/iil-195755-637420.jpg?w=600&h=600",
    "inStock": true
@@ -1071,6 +1035,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "682956",
+   "title": "NVIDIA RTX PRO 5000 Blackwell 48GB GDDR7",
+   "brand": "NVIDIA",
+   "mpn": "900-5G153-2550-000",
+   "url": "https://www.ple.com.au/products/682956/nvidia-rtx-pro-5000-blackwell-48gb-gddr7",
+   "price": 14999,
+   "image": "https://plecom.imgix.net/iil-462565-682956.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "676396",
    "title": "NVIDIA RTX PRO 6000 96GB GDDR7 - Blackwell Server Edition (OEM Packaging)",
    "brand": "NVIDIA",
@@ -1137,7 +1112,7 @@
    "url": "https://www.ple.com.au/products/677002/palit-geforce-rtx-5070-infinity-3-12gb-gddr7",
    "price": 1459,
    "image": "https://plecom.imgix.net/iil-436028-677002.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1214,7 +1189,7 @@
    "brand": "PNY",
    "mpn": "VCG508016TFXXPB1-O",
    "url": "https://www.ple.com.au/products/672773/pny-geforce-rtx-5080-argb-epic-x-rgb-oc-16gb",
-   "price": 3299,
+   "price": 3399,
    "wasPrice": 3409,
    "image": "https://plecom.imgix.net/iil-415708-672773.jpg?w=600&h=600",
    "inStock": true
@@ -1464,8 +1439,7 @@
    "brand": "XFX",
    "mpn": "RX-97TSWF3B9",
    "url": "https://www.ple.com.au/products/678054/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16gb-gddr6-",
-   "price": 1469,
-   "wasPrice": 1659,
+   "price": 1659,
    "image": "https://plecom.imgix.net/iil-441703-678054.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1521,7 +1495,8 @@
    "brand": "Zotac",
    "mpn": "ZT-B50600Q-10M",
    "url": "https://www.ple.com.au/products/685909/zotac-gaming-geforce-rtx-5060-twin-edge-oc-8gb-gddr7-white",
-   "price": 889,
+   "price": 649,
+   "wasPrice": 889,
    "image": "https://plecom.imgix.net/iil-474586-685909.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1569,6 +1544,17 @@
    "price": 3499,
    "wasPrice": 3549,
    "image": "https://plecom.imgix.net/iil-425581-674634.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "674099",
+   "title": "ZOTAC Gaming GeForce RTX 5080 SOLID OC 16GB GDDR7 (White)",
+   "brand": "Zotac",
+   "mpn": "ZT-B50800Q-10P",
+   "url": "https://www.ple.com.au/products/674099/zotac-gaming-geforce-rtx-5080-solid-oc-16gb-gddr7-white",
+   "price": 3699,
+   "image": "https://plecom.imgix.net/iil-422942-674099.jpg?w=600&h=600",
    "inStock": true
   },
   {

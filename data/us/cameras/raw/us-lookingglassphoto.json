@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:42:40.765Z",
+ "scrapedAt": "2026-12-24T23:54:35.461Z",
  "offers": [
   {
    "retailer": "us-lookingglassphoto",
@@ -30,7 +30,7 @@
    "url": "https://lookingglassphoto.com/products/camp-snap-110d-camera-dreamsicle-white-orange",
    "price": 74.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/CampSnap110DCamera_Dreamsicle_1.webp?v=1790744192",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap",
    "mpn": "CS110D-WT/CS110D-WH"
   },
@@ -96,7 +96,7 @@
    "url": "https://lookingglassphoto.com/products/camp-snap-2-forest-green-screen-free-digital-point-n-shoot-camera",
    "price": 69.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/CampSnap2Screen-FreeDigitalCamera_ForestGreen_1.webp?v=1790661097",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap",
    "mpn": "CS-V201-GR"
   },
@@ -129,7 +129,7 @@
    "url": "https://lookingglassphoto.com/products/camp-snap-2-sunbeam-yellow-screen-free-digital-point-n-shoot-camera",
    "price": 69.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/CampSnap2Screen-FreeDigitalCamera_SunbeamYellow_1.webp?v=1790662253",
-   "inStock": true,
+   "inStock": false,
    "brand": "Camp Snap",
    "mpn": "CS-V201-YL"
   },
@@ -324,7 +324,7 @@
    "url": "https://lookingglassphoto.com/products/canon-powershot-elph-360-diamond-outfit-silver",
    "price": 504.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/Canon_Powershot_Elph_360_1.jpg?v=1761951517",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "7280C001_OUTFIT"
   },
@@ -402,7 +402,7 @@
    "url": "https://lookingglassphoto.com/products/canon-powershot-sx740-hs-diamond-outfit-silver",
    "price": 747.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/Canon_PowerShot_SX740_HS_Camera_1.jpg?v=1758312649",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "2956C001_OUTFIT"
   },
@@ -532,7 +532,7 @@
    "price": 204.95,
    "wasPrice": 239.95,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/MiniEVOHybridInstantCamera_Brown_2.jpg?v=1754693245",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm"
   },
   {
@@ -759,6 +759,16 @@
   },
   {
    "retailer": "us-lookingglassphoto",
+   "sku": "MP-Koko",
+   "title": "kiimento Koko the Panda Print & Digital Camera",
+   "url": "https://lookingglassphoto.com/products/kidamento-koko-the-panda-print-digital-camera-model-p",
+   "price": 99.99,
+   "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/kidamento-productvis-vg08-model-p-panda-3dleft-cpu.webp?v=1738538596",
+   "inStock": true,
+   "brand": "kiimento"
+  },
+  {
+   "retailer": "us-lookingglassphoto",
    "sku": "mk-sp",
    "title": "kiimento Marvel Spider-Man Digital Camera",
    "url": "https://lookingglassphoto.com/products/kiimento-marvel-spider-man-digital-camera",
@@ -774,7 +784,7 @@
    "url": "https://lookingglassphoto.com/products/minolta-mnb5z-56mp-5k-ultra-hd-dual-lens-camera-w-5x-optical-zoom-black-w-32gb-micro-sd",
    "price": 199.99,
    "image": "https://cdn.shopify.com/s/files/1/0854/6218/8352/files/minolta-black-back.jpg?v=1738538557",
-   "inStock": true,
+   "inStock": false,
    "brand": "Minolta",
    "mpn": "MNB5Z-BK"
   },

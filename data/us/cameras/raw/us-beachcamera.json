@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:39:33.904Z",
+ "scrapedAt": "2026-12-24T23:51:23.279Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -21,7 +21,7 @@
    "price": 649,
    "wasPrice": 829.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1105102_1_8fc70d4a-76d4-4ff2-964e-e90ba0b2ecae.jpg?v=1790669487",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "CNEOSR1002DZLK"
   },
@@ -33,7 +33,7 @@
    "price": 2599,
    "wasPrice": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1137155_1_5aab5c90-b2b2-4daf-8bf4-b9036165ca6a.jpg?v=1790669618",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "CNEOSR6M3"
   },
@@ -44,7 +44,7 @@
    "url": "https://www.beachcamera.com/products/canon-eos-r6-v-body-mirrorless-camera",
    "price": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1185469_1.jpg?v=1779225370",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon",
    "mpn": "CNEOSR6VBODY"
   },
@@ -218,9 +218,9 @@
    "sku": "DJIOSMO360SC",
    "title": "DJI Osmo 360 Standard Combo, Native 8K 360 Degree Camera 120MP, Waterproof",
    "url": "https://www.beachcamera.com/products/dji-osmo-360-standard-combo",
-   "price": 419.99,
+   "price": 466.99,
    "wasPrice": 549.99,
-   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1149084_1_8a2c8539-1f98-475a-8d99-788ced038cfc.jpg?v=1790122416",
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1149084_1_6c4747ab-2f2a-45a5-a5a0-acd3e9225784.jpg?v=1798068134",
    "inStock": true,
    "mpn": "DJIOSMO360SC"
   },
@@ -338,7 +338,7 @@
    "price": 1799,
    "wasPrice": 1899.95,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1106272_1.jpg?v=1757698006",
-   "inStock": true,
+   "inStock": false,
    "brand": "Fujifilm",
    "mpn": "FJXE5BXF23"
   },
@@ -643,7 +643,7 @@
    "price": 109.99,
    "wasPrice": 124.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1113231_1.jpg?v=1755529862",
-   "inStock": false,
+   "inStock": true,
    "mpn": "MSIMAGA750GLPCIE5II"
   },
   {
@@ -785,7 +785,7 @@
    "price": 1049.99,
    "wasPrice": 1199.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139251_1_009c2b8a-27ba-473b-9a01-99ba6a58a847.jpg?v=1790673549",
-   "inStock": false,
+   "inStock": true,
    "brand": "OM SYSTEM",
    "mpn": "OMV210070BU000"
   },
@@ -1076,7 +1076,7 @@
    "url": "https://www.beachcamera.com/products/ubiquiti-inc-camera-ai-theta",
    "price": 459.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1191153_1.jpg?v=1793630124",
-   "inStock": true
+   "inStock": false
   }
  ]
 }

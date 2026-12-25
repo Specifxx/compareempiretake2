@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:40:35.677Z",
+ "scrapedAt": "2026-12-24T23:52:44.520Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -120,7 +120,7 @@
    "price": 1799,
    "wasPrice": 2199,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jura-c9-automatic-coffee-machine-product-type-7885552.jpg?v=1774985727",
-   "inStock": true,
+   "inStock": false,
    "brand": "JURA",
    "mpn": "JUR15739.FBA"
   },
@@ -172,6 +172,28 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "JUR15777.FBA",
+   "title": "JURA E8 Gen 5 Automatic Espresso Machine Black",
+   "url": "https://www.electronicsexpo.com/products/jura-e8-piano-black-nad-15777?variant=51310312718511",
+   "price": 2599,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jura-e8-piano-black-nad-15777-product-type-9073848.jpg?v=1797075969",
+   "inStock": false,
+   "brand": "Jura",
+   "mpn": "JUR15777.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
+   "sku": "JUR15722.FBA",
+   "title": "JURA E8 Gen 5 Automatic Espresso Machine Midnight Silver",
+   "url": "https://www.electronicsexpo.com/products/jura-e8-piano-black-nad-15777?variant=51310313341103",
+   "price": 2599,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jura-e8-gen-5-automatic-espresso-machine-product-type-1946051.avif?v=1797981972",
+   "inStock": true,
+   "brand": "Jura",
+   "mpn": "JUR15722.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "JURENA4NAA.FBA",
    "title": "JURA ENA 4 Coffee Machine (Metropolitan Black)",
    "url": "https://www.electronicsexpo.com/products/jura-ena-4-coffee-machine-metropolitan-black-jurena4naa?variant=51110445416623",
@@ -208,7 +230,8 @@
    "sku": "JURJ8TWIN.FBA",
    "title": "JURA J8 Twin 15658 Automatic Coffee Machine (Diamond Black)",
    "url": "https://www.electronicsexpo.com/products/jura-j8-twin-diamond-black-15658-automatic-coffee-machine",
-   "price": 3599,
+   "price": 3299,
+   "wasPrice": 3499,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jura-j8-twin-15658-automatic-coffee-machine-diamond-black-2613515.png?v=1753289578",
    "inStock": false,
    "brand": "JURA",
@@ -232,7 +255,7 @@
    "url": "https://www.electronicsexpo.com/products/jura-s8-chrome",
    "price": 3299,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jura-s8-fully-automatic-espresso-machine-3647509.jpg?v=1753290031",
-   "inStock": false,
+   "inStock": true,
    "brand": "JURA",
    "mpn": "JUR15653.FBA"
   },

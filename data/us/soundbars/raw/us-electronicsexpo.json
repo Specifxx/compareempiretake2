@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:40:35.673Z",
+ "scrapedAt": "2026-12-24T23:52:44.517Z",
  "offers": [
   {
    "retailer": "us-electronicsexpo",
@@ -50,8 +50,7 @@
    "sku": "DENDHTS218.FBA",
    "title": "Denon DHT-S218 2.1-Channel Dolby Atmos Soundbar with Built-In Subwoofers",
    "url": "https://www.electronicsexpo.com/products/denon-dht-s218-2-1-channel-dolby-atmos-soundbar",
-   "price": 269,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/denon-dht-s218-21-channel-dolby-atmos-soundbar-with-built-in-subwoofers-product-type-5809108.jpg?v=1797450487",
    "inStock": true,
    "brand": "Denon",
@@ -242,7 +241,8 @@
    "sku": "JBLBAR800.FBA",
    "title": "JBL Bar 800-5.1.2-Channel Soundbar with Detachable Surround Speakers and Dolby Atmos, 10” Wireless Subwoofer, Built-in Wi-Fi with AirPlay, Alexa Multi-Room Music and Chromecast",
    "url": "https://www.electronicsexpo.com/products/jbl-bar-800-5-1-2-channel-soundbar-with-detachable-surround-speakers-and-dolby-atmos-10-wireless-subwoofer-built-in-wi-fi-with-airplay-alexa-multi-room-music-and-chromecast-black",
-   "price": 849.95,
+   "price": 599.99,
+   "wasPrice": 799.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/jbl-bar-800-512-channel-soundbar-with-detachable-surround-speakers-and-dolby-atmos-10-wireless-subwoofer-built-in-wi-fi-with-airplay-alexa-multi-room-music-and--9384797.jpg?v=1774551553",
    "inStock": true,
    "mpn": "JBLBAR800.FBA"
@@ -464,10 +464,9 @@
    "sku": "POLSIGNAS2.FBA",
    "title": "Polk Audio Signa S2 2.1-Channel Soundbar System",
    "url": "https://www.electronicsexpo.com/products/polk-audio-signa-s2-ultra-slim-tv-sound-bar-works-with-4k-hd-tvs-wireless-subwoofer-includes-hdmi-optical-cables-bluetooth-enabled-black",
-   "price": 199,
-   "wasPrice": 249,
+   "price": 249,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/polk-audio-signa-s2-21-channel-soundbar-system-9325830.jpg?v=1753292155",
-   "inStock": false,
+   "inStock": true,
    "brand": "Polk Audio",
    "mpn": "POLSIGNAS2.FBA"
   },
@@ -484,12 +483,24 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "POLSIGNAS3.FBA",
+   "title": "Polk Audio Signa S3 2.1-Channel Soundbar System with Wireless Subwoofer",
+   "url": "https://www.electronicsexpo.com/products/polk-audio-signa-s3-2-1-channel-soundbar-system-with-wireless-subwoofer-polsignas3",
+   "price": 329,
+   "wasPrice": 349,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/polk-audio-signa-s3-21-channel-soundbar-system-with-wireless-subwoofer-product-type-9019247.webp?v=1797892516",
+   "inStock": true,
+   "brand": "Polk Audio",
+   "mpn": "POLSIGNAS3.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "POLSIGNAS4.FBA",
    "title": "Polk Audio Signa S4 3.1.2-Channel Dolby Atmos Soundbar System",
    "url": "https://www.electronicsexpo.com/products/polk-audio-signa-s4-3-1-2-channel-dolby-atmos-soundbar-system",
    "price": 449,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/polk-audio-signa-s4-312-channel-dolby-atmos-soundbar-system-8326034.jpg?v=1753292153",
-   "inStock": false,
+   "inStock": true,
    "brand": "Polk Audio",
    "mpn": "POLSIGNAS4.FBA"
   },
@@ -614,7 +625,7 @@
    "price": 997.99,
    "wasPrice": 1497.99,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/samsung-hw-q900h-powered-712-channel-dolby-atmos-sound-bar-and-subwoofer-system-product-type-7315675.webp?v=1785608293",
-   "inStock": false,
+   "inStock": true,
    "brand": "Samsung",
    "mpn": "SAMHWQ900H.FBA"
   },
@@ -737,6 +748,18 @@
   },
   {
    "retailer": "us-electronicsexpo",
+   "sku": "SONHTA7100.FBA",
+   "title": "Sony BRAVIA Theater Bar 7 5.0.2-Channel Soundbar with Dolby Atmos and DTS:X (Black)",
+   "url": "https://www.electronicsexpo.com/products/sony-bravia-theater-bar-7-5-0-2-channel-soundbar-with-dolby-atmos-and-dts-x-black",
+   "price": 618,
+   "wasPrice": 868,
+   "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/sony-bravia-theater-bar-7-502-channel-soundbar-with-dolby-atmos-and-dtsx-black-product-type-3862236.png?v=1797892511",
+   "inStock": false,
+   "brand": "Sony",
+   "mpn": "SONHTA7100.FBA"
+  },
+  {
+   "retailer": "us-electronicsexpo",
    "sku": "SONHTA8000.FBA",
    "title": "Sony BRAVIA Theater Bar 8 Powered 5.0.2-Channel Dolby Atmos Sound Bar with Bluetooth and Apple AirPlay 2",
    "url": "https://www.electronicsexpo.com/products/sony-bravia-theater-bar-8-soundbar-for-tv-surround-sound-home-theater-11-speaker-soundbar-360-spatial-sound-mapping-dolby-atmos-dts-x-dolby-vision-hdmi-2-1-ht-a8000",
@@ -846,7 +869,7 @@
    "url": "https://www.electronicsexpo.com/products/yamaha-sr-b30a-dolby-atmos-sound-bar-with-built-in-subwoofers",
    "price": 279.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/files/yamaha-sr-b30a-dolby-atmos-sound-bar-with-built-in-subwoofers-1513271.jpg?v=1753291924",
-   "inStock": true,
+   "inStock": false,
    "brand": "Yamaha",
    "mpn": "YAMSRB30ABL.FBA"
   },
@@ -889,8 +912,7 @@
    "sku": "YAMSRC30ABL.FBA",
    "title": "Yamaha SR-C30A Compact Sound Bar with Wireless Subwoofer and Bluetooth (Black)",
    "url": "https://www.electronicsexpo.com/products/yamaha-sr-c30a-compact-sound-bar-with-wireless-subwoofer-and-bluetooth-black",
-   "price": 249.95,
-   "wasPrice": 299.95,
+   "price": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/1162/4422/products/yamaha-sr-c30a-compact-sound-bar-with-wireless-subwoofer-and-bluetooth-black-4371522.jpg?v=1753292517",
    "inStock": true,
    "brand": "Yamaha",

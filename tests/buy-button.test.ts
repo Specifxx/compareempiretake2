@@ -36,6 +36,7 @@ test("product page: one store button in the verdict, the eBay button kept, and a
   const s = read("components/PhoneOffers.tsx");
   assert.match(s, /data-buy-kind="top-store"/);
   assert.match(s, /data-buy-kind="ebay-top"/, "the paid eBay button stays");
-  assert.match(s, /data-buybar=""[^>]*lg:hidden/, "the buy bar is for phones and tablets and tells the bottom nav to step aside");
+  assert.match(s, /<BuyBarReveal className="buybar[^"]*lg:hidden/, "the buy bar is for phones and tablets, and waits until the store list has scrolled away (owner, 2026-12-22)");
+  assert.match(s, /data-price-table=""/, "the store list is what the bar waits for");
   assert.match(s, /const topBuy = best\?\.inStock \? best : undefined/, "never a button to a store without stock");
 });

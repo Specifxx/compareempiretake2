@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:26:50.352Z",
+ "scrapedAt": "2026-12-24T23:38:38.467Z",
  "offers": [
   {
    "retailer": "ple",
@@ -161,7 +161,8 @@
    "brand": "AOC",
    "mpn": "24B3HA3",
    "url": "https://www.ple.com.au/products/677806/aoc-24b3ha3-24-1080p-120hz-ips-monitor",
-   "price": 135,
+   "price": 99,
+   "wasPrice": 135,
    "image": "https://plecom.imgix.net/iil-440520-677806.jpg?w=600&h=600",
    "inStock": true
   },
@@ -172,7 +173,8 @@
    "brand": "AOC",
    "mpn": "24E40L",
    "url": "https://www.ple.com.au/products/681723/aoc-24e40l-24-1080p-144hz-ips-circular-polarization-monitor",
-   "price": 139,
+   "price": 99,
+   "wasPrice": 139,
    "image": "https://plecom.imgix.net/iil-458083-681723.jpg?w=600&h=600",
    "inStock": true
   },
@@ -242,7 +244,8 @@
    "brand": "AOC",
    "mpn": "27E40L",
    "url": "https://www.ple.com.au/products/681724/aoc-27e40l-27-1080p-144hz-ips-circular-polarization-monitor",
-   "price": 169,
+   "price": 99,
+   "wasPrice": 169,
    "image": "https://plecom.imgix.net/iil-458229-681724.jpg?w=600&h=600",
    "inStock": true
   },
@@ -319,18 +322,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "682760",
-   "title": "AOC AGON Pro AG276QKD2 QD-OLED - 27\" 1440p 500Hz 0.03ms Monitor",
-   "brand": "AOC",
-   "mpn": "AG276QKD2/75",
-   "url": "https://www.ple.com.au/products/682760/aoc-agon-pro-ag276qkd2-qd-oled-27-1440p-500hz-003ms-monitor",
-   "price": 1099,
-   "wasPrice": 1399,
-   "image": "https://plecom.imgix.net/iil-462191-682760.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "686781",
    "title": "AOC AGON Pro AG276QSG2 - 27\" 1440p 360Hz Fast IPS G-SYNC Pulsar Gaming Monitor",
    "brand": "AOC",
@@ -375,7 +366,7 @@
    "price": 359,
    "wasPrice": 429,
    "image": "https://plecom.imgix.net/iil-396560-668470.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -483,18 +474,6 @@
    "price": 899,
    "wasPrice": 1099,
    "image": "https://plecom.imgix.net/iil-403090-669956.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "669007",
-   "title": "AOC Gaming C27G4Z - 27\" Curved 1080p 280Hz 0.3ms VA Monitor",
-   "brand": "AOC",
-   "mpn": "C27G4Z",
-   "url": "https://www.ple.com.au/products/669007/aoc-gaming-c27g4z-27-curved-1080p-280hz-03ms-va-monitor",
-   "price": 219,
-   "wasPrice": 339,
-   "image": "https://plecom.imgix.net/iil-399322-669007.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -609,7 +588,7 @@
    "brand": "AOC",
    "mpn": "Q27G4SD",
    "url": "https://www.ple.com.au/products/678956/aoc-gaming-q27g4sd-qd-oled-27-1440p-360hz-003ms-monitor",
-   "price": 929,
+   "price": 799,
    "wasPrice": 999,
    "image": "https://plecom.imgix.net/iil-449245-678956.jpg?w=600&h=600",
    "inStock": true
@@ -621,7 +600,7 @@
    "brand": "AOC",
    "mpn": "Q27G4SL/WS",
    "url": "https://www.ple.com.au/products/679813/aoc-gaming-q27g4slws-27-1440p-320hz-circular-polarized-monitor",
-   "price": 369,
+   "price": 329,
    "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-449909-679813.jpg?w=600&h=600",
    "inStock": true
@@ -730,7 +709,7 @@
    "price": 159,
    "wasPrice": 219,
    "image": "https://plecom.imgix.net/iil-459275-681722.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -774,7 +753,7 @@
    "brand": "AOC",
    "mpn": "U27B35",
    "url": "https://www.ple.com.au/products/676548/aoc-u27b35-27-4k-2160p-60hz-ips-monitor",
-   "price": 219,
+   "price": 259,
    "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-433721-676548.jpg?w=600&h=600",
    "inStock": true
@@ -793,23 +772,13 @@
   },
   {
    "retailer": "ple",
-   "sku": "679070",
-   "title": "ASUS Eye Care VP327Q - 32\" 2160p 60Hz 4ms VA Monitor",
-   "brand": "ASUS",
-   "mpn": "VP327Q",
-   "url": "https://www.ple.com.au/products/679070/asus-eye-care-vp327q-32-2160p-60hz-4ms-va-monitor",
-   "price": 409,
-   "image": "https://plecom.imgix.net/iil-447304-679070.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "681404",
    "title": "ASUS Eye Care VZ249HG - 24\" 1080p 120Hz 1ms IPS Gaming Monitor",
    "brand": "ASUS",
    "mpn": "VZ249HG",
    "url": "https://www.ple.com.au/products/681404/asus-eye-care-vz249hg-24-1080p-120hz-1ms-ips-gaming-monitor",
-   "price": 119,
+   "price": 88,
+   "wasPrice": 119,
    "image": "https://plecom.imgix.net/iil-458520-681404.jpg?w=600&h=600",
    "inStock": true
   },
@@ -820,7 +789,8 @@
    "brand": "ASUS",
    "mpn": "VZ279HG",
    "url": "https://www.ple.com.au/products/681403/asus-eye-care-vz279hg-27-1080p-120hz-1ms-ips-monitor",
-   "price": 159,
+   "price": 118,
+   "wasPrice": 159,
    "image": "https://plecom.imgix.net/iil-458797-681403.jpg?w=600&h=600",
    "inStock": true
   },
@@ -854,7 +824,7 @@
    "brand": "ASUS",
    "mpn": "PA248QFV",
    "url": "https://www.ple.com.au/products/681401/asus-proart-display-pa248qfv-gen2-241200p-100hz-ips-professional-monitor",
-   "price": 299,
+   "price": 269,
    "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-458802-681401.jpg?w=600&h=600",
    "inStock": true
@@ -901,7 +871,7 @@
    "brand": "ASUS",
    "mpn": "PA248CRV",
    "url": "https://www.ple.com.au/products/661225/asus-proart-pa248crv-24-wuxga-75hz-ips-monitor",
-   "price": 489,
+   "price": 449,
    "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-347501-661225.jpg?w=600&h=600",
    "inStock": true
@@ -913,7 +883,8 @@
    "brand": "ASUS",
    "mpn": "PA249CGV",
    "url": "https://www.ple.com.au/products/686683/asus-proart-pa249cgv-238-1080p-144hz-ips-professiomal-monitor",
-   "price": 409,
+   "price": 389,
+   "wasPrice": 409,
    "image": "https://plecom.imgix.net/iil-478059-686683.jpg?w=600&h=600",
    "inStock": true
   },
@@ -957,7 +928,8 @@
    "brand": "ASUS",
    "mpn": "PA27UCDMR",
    "url": "https://www.ple.com.au/products/686682/asus-proart-pa27ucdmr-oled-265-4k-2160p-240hz-01ms-monitor",
-   "price": 2549,
+   "price": 1999,
+   "wasPrice": 2549,
    "image": "https://plecom.imgix.net/iil-478577-686682.jpg?w=600&h=600",
    "inStock": true
   },
@@ -968,7 +940,8 @@
    "brand": "ASUS",
    "mpn": "PA27UCGE",
    "url": "https://www.ple.com.au/products/686681/asus-proart-pa27ucge-27-4k-2160p-160hz-ips-professional-monitor",
-   "price": 1249,
+   "price": 999,
+   "wasPrice": 1249,
    "image": "https://plecom.imgix.net/iil-478065-686681.jpg?w=600&h=600",
    "inStock": true
   },
@@ -979,8 +952,7 @@
    "brand": "ASUS",
    "mpn": "PA27USD",
    "url": "https://www.ple.com.au/products/685533/asus-proart-pa27usd-qd-oled-27-4k-2160p-240hz-01ms-professional-monitor",
-   "price": 2999,
-   "wasPrice": 3499,
+   "price": 3499,
    "image": "https://plecom.imgix.net/iil-473194-685533.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1020,37 +992,15 @@
   },
   {
    "retailer": "ple",
-   "sku": "653758",
-   "title": "ASUS ProArt PA348CGV 34\" UWQHD Ultrawide 120Hz IPS Monitor",
-   "brand": "ASUS",
-   "mpn": "PA348CGV",
-   "url": "https://www.ple.com.au/products/653758/asus-proart-pa348cgv-34-uwqhd-ultrawide-120hz-ips-monitor",
-   "price": 1449,
-   "wasPrice": 1499,
-   "image": "https://plecom.imgix.net/iil-312061-653758.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "681398",
    "title": "ASUS ROG Strix 5K XG27JCG - 27\" 2880p 180Hz/1440p 330Hz 0.3ms Dual Mode Fast-IPS Gaming Monitor",
    "brand": "ASUS",
    "mpn": "XG27JCG",
    "url": "https://www.ple.com.au/products/681398/asus-rog-strix-5k-xg27jcg-27-2880p-180hz1440p-330hz-03ms-dual-mode-fast-ips-gaming-monitor",
-   "price": 1599,
+   "price": 999,
+   "wasPrice": 1599,
    "image": "https://plecom.imgix.net/iil-459180-681398.jpg?w=600&h=600",
    "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "679056",
-   "title": "ASUS ROG Strix OLED XG27ACDMS - 27\" 1440p 280Hz 0..03ms Gaming Monitor",
-   "brand": "ASUS",
-   "mpn": "XG27ACDMS",
-   "url": "https://www.ple.com.au/products/679056/asus-rog-strix-oled-xg27acdms-27-1440p-280hz-003ms-gaming-monitor",
-   "price": 1099,
-   "image": "https://plecom.imgix.net/iil-449075-679056.jpg?w=600&h=600",
-   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1059,9 +1009,10 @@
    "brand": "ASUS",
    "mpn": "XG27ACDNG",
    "url": "https://www.ple.com.au/products/670028/asus-rog-strix-oled-xg27acdng-27-1440p-360hz-003ms-gaming-monitor",
-   "price": 1299,
+   "price": 899,
+   "wasPrice": 1299,
    "image": "https://plecom.imgix.net/iil-403622-670028.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1073,7 +1024,7 @@
    "price": 799,
    "wasPrice": 999,
    "image": "https://plecom.imgix.net/iil-464020-683202.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1105,7 +1056,8 @@
    "brand": "ASUS",
    "mpn": "XG27AQNGV",
    "url": "https://www.ple.com.au/products/683203/asus-rog-strix-pulsar-xg27aqngv-27-1440p-360hz-1ms-ultrafast-ips-esports-monitor",
-   "price": 1099,
+   "price": 999,
+   "wasPrice": 1099,
    "image": "https://plecom.imgix.net/iil-463976-683203.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1127,7 +1079,8 @@
    "brand": "ASUS",
    "mpn": "XG248QSG",
    "url": "https://www.ple.com.au/products/680672/asus-rog-strix-xg248qsg-ace-241-1080p-610hz-01ms-super-tn-esports-monitor",
-   "price": 1499,
+   "price": 999,
+   "wasPrice": 1499,
    "image": "https://plecom.imgix.net/iil-453574-680672.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1138,7 +1091,7 @@
    "brand": "ASUS",
    "mpn": "XG259CS",
    "url": "https://www.ple.com.au/products/683138/asus-rog-strix-xg259cs-25-1080p-180hz-1ms-fast-ips-gaming-monitor",
-   "price": 389,
+   "price": 299,
    "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-463645-683138.jpg?w=600&h=600",
    "inStock": true
@@ -1150,7 +1103,8 @@
    "brand": "ASUS",
    "mpn": "XG27ACMES",
    "url": "https://www.ple.com.au/products/681399/asus-rog-strix-xg27acmes-27-1440p-255hz-03ms-fast-ips-gaming-monitor-black",
-   "price": 399,
+   "price": 299,
+   "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-460913-681399.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1195,7 +1149,7 @@
    "brand": "ASUS",
    "mpn": "XG27UCG",
    "url": "https://www.ple.com.au/products/666966/asus-rog-strix-xg27ucg-27-4k-2160p-160hz-1080p-320hz-dual-mode-fast-ips-gaming-monitor-",
-   "price": 724,
+   "price": 549,
    "wasPrice": 799,
    "image": "https://plecom.imgix.net/iil-391747-666966.jpg?w=600&h=600",
    "inStock": true
@@ -1275,7 +1229,7 @@
    "url": "https://www.ple.com.au/products/686931/asus-rog-swift-oled-pg27ucwm-27-4k-240hz1080p-480hz-003ms-dual-mode-rgb-stripe-gaming-monitor",
    "price": 1699,
    "image": "https://plecom.imgix.net/iil-479130-686931.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1284,7 +1238,8 @@
    "brand": "ASUS",
    "mpn": "PG32UCDM3",
    "url": "https://www.ple.com.au/products/683199/asus-rog-swift-oled-pg32ucdm3-gen3-32-4k-240hz-003ms-gaming-monitor",
-   "price": 2399,
+   "price": 1999,
+   "wasPrice": 2399,
    "image": "https://plecom.imgix.net/iil-464153-683199.jpg?w=600&h=600",
    "inStock": false
   },
@@ -1297,6 +1252,18 @@
    "url": "https://www.ple.com.au/products/685009/asus-rog-swift-oled-pg32ucwm-32-4k-240hz1080p-480hz-003ms-dual-mode-rgb-stripe-gaming-monitor",
    "price": 2199,
    "image": "https://plecom.imgix.net/iil-479020-685009.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "683198",
+   "title": "ASUS ROG Swift OLED PG34WCDN - 34\" Curved 1440p 360Hz 0.03ms Gaming Monitor",
+   "brand": "ASUS",
+   "mpn": "PG34WCDN",
+   "url": "https://www.ple.com.au/products/683198/asus-rog-swift-oled-pg34wcdn-34-curved-1440p-360hz-003ms-gaming-monitor",
+   "price": 1799,
+   "wasPrice": 2049,
+   "image": "https://plecom.imgix.net/iil-464135-683198.jpg?w=600&h=600",
    "inStock": false
   },
   {
@@ -1317,7 +1284,8 @@
    "brand": "ASUS",
    "mpn": "VG259QMR5A",
    "url": "https://www.ple.com.au/products/679068/asus-tuf-gaming-vg259qmr5a-25-1080p-310hz-03ms-fast-ips-gaming-monitor",
-   "price": 299,
+   "price": 199,
+   "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-447808-679068.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1372,8 +1340,7 @@
    "brand": "ASUS",
    "mpn": "VG27AQML5A",
    "url": "https://www.ple.com.au/products/683139/asus-tuf-gaming-vg27aqml5a-27-1440p-300hz-03ms-fast-ips-gaming-monitor",
-   "price": 349,
-   "wasPrice": 499,
+   "price": 499,
    "image": "https://plecom.imgix.net/iil-464170-683139.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1418,7 +1385,8 @@
    "brand": "ASUS",
    "mpn": "VA249QGS",
    "url": "https://www.ple.com.au/products/687349/asus-va249qgs-238-1080p-120hz-1ms-ips-business-monitor",
-   "price": 249,
+   "price": 199,
+   "wasPrice": 249,
    "image": "https://plecom.imgix.net/iil-481026-687349.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1441,7 +1409,7 @@
    "brand": "ASUS",
    "mpn": "VA279QGS",
    "url": "https://www.ple.com.au/products/677901/asus-va279qgs-27-1080p-120hz-ips-business-monitor",
-   "price": 234,
+   "price": 99,
    "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-440901-677901.jpg?w=600&h=600",
    "inStock": true
@@ -1465,7 +1433,8 @@
    "brand": "ASUS",
    "mpn": "MB14FCD",
    "url": "https://www.ple.com.au/products/684823/asus-zenscreen-duo-mb14fcd-dual-14-1200p-60hz-360-foldable-ips-portable-monitors",
-   "price": 699,
+   "price": 599,
+   "wasPrice": 699,
    "image": "https://plecom.imgix.net/iil-470132-684823.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1476,7 +1445,8 @@
    "brand": "ASUS",
    "mpn": "MB16ACV",
    "url": "https://www.ple.com.au/products/647062/asus-zenscreen-mb16acv-156-1080p-60hz-ips-portable-monitor",
-   "price": 349,
+   "price": 299,
+   "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-311969-647062.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1490,17 +1460,6 @@
    "price": 129,
    "wasPrice": 199,
    "image": "https://plecom.imgix.net/iil-470202-684825.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "686684",
-   "title": "ASUS ZenScreen MB16FC - 16\" 1200p 75Hz IPS  USB-C Power Pass Through Portable Monitor",
-   "brand": "ASUS",
-   "mpn": "MB16FC",
-   "url": "https://www.ple.com.au/products/686684/asus-zenscreen-mb16fc-16-1200p-75hz-ips-usb-c-power-pass-through-portable-monitor",
-   "price": 339,
-   "image": "https://plecom.imgix.net/iil-478072-686684.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -1551,17 +1510,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "671746",
-   "title": "BenQ Designer PD2730S - 27\" 5K 60Hz IPS Designer Monitor",
-   "brand": "BenQ",
-   "mpn": "PD2730S",
-   "url": "https://www.ple.com.au/products/671746/benq-designer-pd2730s-27-5k-60hz-ips-designer-monitor",
-   "price": 1999,
-   "image": "https://plecom.imgix.net/iil-424708-671746.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "666673",
    "title": "BenQ Designer PD3225U - 32\" 4K 2160p 60Hz IPS Professional Monitor",
    "brand": "BenQ",
@@ -1603,7 +1551,7 @@
    "brand": "BenQ",
    "mpn": "PD2725U",
    "url": "https://www.ple.com.au/products/654470/benq-designvue-pd2725u-27-4k-2160p-60hz-ips-professional-monitor",
-   "price": 1199,
+   "price": 999,
    "wasPrice": 1699,
    "image": "https://plecom.imgix.net/iil-308308-654470.jpg?w=600&h=600",
    "inStock": true
@@ -1622,24 +1570,12 @@
   },
   {
    "retailer": "ple",
-   "sku": "669945",
-   "title": "BenQ GW2786TC 27\" 1080p 100Hz 5ms IPS Monitor",
-   "brand": "BenQ",
-   "mpn": "GW2786TC",
-   "url": "https://www.ple.com.au/products/669945/benq-gw2786tc-27-1080p-100hz-5ms-ips-monitor",
-   "price": 299,
-   "wasPrice": 319,
-   "image": "https://plecom.imgix.net/iil-403258-669945.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "659244",
    "title": "BenQ GW3290QT 31.5\" 1440p 75Hz  IPS Monitor",
    "brand": "BenQ",
    "mpn": "GW3290QT",
    "url": "https://www.ple.com.au/products/659244/benq-gw3290qt-315-1440p-75hz-ips-monitor",
-   "price": 549,
+   "price": 399,
    "wasPrice": 599,
    "image": "https://plecom.imgix.net/iil-343999-659244.jpg?w=600&h=600",
    "inStock": true
@@ -1684,7 +1620,8 @@
    "brand": "BenQ",
    "mpn": "MA320U",
    "url": "https://www.ple.com.au/products/682987/benq-ma320u-32-4k-2160p-60hz-ips-monitor-for-mac",
-   "price": 899,
+   "price": 764,
+   "wasPrice": 899,
    "image": "https://plecom.imgix.net/iil-462836-682987.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1695,7 +1632,8 @@
    "brand": "BenQ",
    "mpn": "MA320UG",
    "url": "https://www.ple.com.au/products/686651/benq-ma320ug-32-4k-2160p-120hz-ips-monitor-for-mac",
-   "price": 1399,
+   "price": 1189,
+   "wasPrice": 1399,
    "image": "https://plecom.imgix.net/iil-477319-686651.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1706,7 +1644,8 @@
    "brand": "BenQ",
    "mpn": "MA320UP",
    "url": "https://www.ple.com.au/products/686650/benq-ma320up-32-4k-2160p-60hz-ips-monitor-for-mac",
-   "price": 999,
+   "price": 849,
+   "wasPrice": 999,
    "image": "https://plecom.imgix.net/iil-477321-686650.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1717,7 +1656,8 @@
    "brand": "BenQ",
    "mpn": "EX251",
    "url": "https://www.ple.com.au/products/671757/benq-mobiuz-ex251-25-1080p-220hz-ips-gaming-monitor",
-   "price": 279,
+   "price": 199,
+   "wasPrice": 279,
    "image": "https://plecom.imgix.net/iil-421073-671757.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1728,7 +1668,8 @@
    "brand": "BenQ",
    "mpn": "EX270M",
    "url": "https://www.ple.com.au/products/671756/benq-mobiuz-ex270m-27-1080p-240hz-ips-gaming-monitor",
-   "price": 549,
+   "price": 299,
+   "wasPrice": 549,
    "image": "https://plecom.imgix.net/iil-411123-671756.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1739,8 +1680,7 @@
    "brand": "BenQ",
    "mpn": "EX271",
    "url": "https://www.ple.com.au/products/671755/benq-mobiuz-ex271-27-1080p-180hz-ips-gaming-monitor",
-   "price": 279,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://plecom.imgix.net/iil-421082-671755.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1751,8 +1691,7 @@
    "brand": "BenQ",
    "mpn": "EX271U",
    "url": "https://www.ple.com.au/products/671753/benq-mobiuz-ex271u-27-4k-2160p-165hz-gaming-monitor",
-   "price": 749,
-   "wasPrice": 799,
+   "price": 799,
    "image": "https://plecom.imgix.net/iil-412561-671753.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1774,7 +1713,8 @@
    "brand": "BenQ",
    "mpn": "SW272Q",
    "url": "https://www.ple.com.au/products/665433/benq-photovue-sw272q-27-1440p-60hz-ips-professional-monitor",
-   "price": 1449,
+   "price": 999,
+   "wasPrice": 1449,
    "image": "https://plecom.imgix.net/iil-377723-665433.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1913,7 +1853,7 @@
    "url": "https://www.ple.com.au/products/689678/gigabyte-g27q24t-27-1440p-240hz-1ms-superspeed-ips-gaming-monitor",
    "price": 229,
    "wasPrice": 279,
-   "image": "https://plecom.imgix.net/iil-492151-689678.jpg?w=600&h=600",
+   "image": "https://plecom.imgix.net/iil-493502-689678.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -1997,7 +1937,7 @@
    "url": "https://www.ple.com.au/products/689679/gigabyte-go27q32-qd-oled-27-1440p-320hz-003ms-gaming-monitor",
    "price": 799,
    "wasPrice": 999,
-   "image": "https://plecom.imgix.net/iil-492131-689679.jpg?w=600&h=600",
+   "image": "https://plecom.imgix.net/iil-493503-689679.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -2019,7 +1959,7 @@
    "brand": "Gigabyte",
    "mpn": "GS25F2A",
    "url": "https://www.ple.com.au/products/686067/gigabyte-gs25f2a-25-1080p-240hz-ips-gaming-monitor-",
-   "price": 129,
+   "price": 139,
    "wasPrice": 179,
    "image": "https://plecom.imgix.net/iil-475008-686067.jpg?w=600&h=600",
    "inStock": true
@@ -2079,7 +2019,7 @@
    "brand": "Gigabyte",
    "mpn": "M27Q2-ICE-AU",
    "url": "https://www.ple.com.au/products/686953/gigabyte-m27q2-qd-ice-27-1440p-210hz-1ms-quantum-dot-ss-ips-gaming-monitor-white",
-   "price": 339,
+   "price": 299,
    "wasPrice": 429,
    "image": "https://plecom.imgix.net/iil-480942-686953.jpg?w=600&h=600",
    "inStock": true
@@ -2103,7 +2043,7 @@
    "brand": "Gigabyte",
    "mpn": "M27UP-ICE-AU",
    "url": "https://www.ple.com.au/products/686954/gigabyte-m27up-ice-27-4k-160hz-24-1080p-320hz-dual-mode-ips-gaming-monitor-white",
-   "price": 469,
+   "price": 429,
    "wasPrice": 559,
    "image": "https://plecom.imgix.net/iil-481069-686954.jpg?w=600&h=600",
    "inStock": true
@@ -2118,7 +2058,7 @@
    "price": 799,
    "wasPrice": 899,
    "image": "https://plecom.imgix.net/iil-466492-679699.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -2134,18 +2074,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "685746",
-   "title": "Gigabyte MO27Q2A ICE QD-OLED - 27\" 1440p 280Hz 0.03ms Gaming Monitor",
-   "brand": "Gigabyte",
-   "mpn": "MO27Q2A ICE",
-   "url": "https://www.ple.com.au/products/685746/gigabyte-mo27q2a-ice-qd-oled-27-1440p-280hz-003ms-gaming-monitor",
-   "price": 699,
-   "wasPrice": 799,
-   "image": "https://plecom.imgix.net/iil-475009-685746.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
    "sku": "684561",
    "title": "Gigabyte MO27Q2A QD-OLED - 27\"  1440p 280Hz 0.03ms Gaming Monitor",
    "brand": "Gigabyte",
@@ -2154,18 +2082,6 @@
    "price": 659,
    "wasPrice": 799,
    "image": "https://plecom.imgix.net/iil-471989-684561.jpg?w=600&h=600",
-   "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "680646",
-   "title": "Gigabyte MO27Q3 OLED - 27\" 1440p 360Hz 0.03ms Gaming Monitor",
-   "brand": "Gigabyte",
-   "mpn": "MO27Q3",
-   "url": "https://www.ple.com.au/products/680646/gigabyte-mo27q3-oled-27-1440p-360hz-003ms-gaming-monitor",
-   "price": 799,
-   "wasPrice": 1199,
-   "image": "https://plecom.imgix.net/iil-466491-680646.jpg?w=600&h=600",
    "inStock": false
   },
   {
@@ -2222,7 +2138,7 @@
    "brand": "LG",
    "mpn": "27MS530B-B",
    "url": "https://www.ple.com.au/products/683440/lg-27ms530b-b-27-1080p-100hz-ips-monitor",
-   "price": 175,
+   "price": 166,
    "wasPrice": 229,
    "image": "https://plecom.imgix.net/iil-465022-683440.jpg?w=600&h=600",
    "inStock": true
@@ -2497,7 +2413,7 @@
    "price": 629,
    "wasPrice": 749,
    "image": "https://plecom.imgix.net/iil-466892-683913.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -2644,12 +2560,23 @@
   },
   {
    "retailer": "ple",
+   "sku": "689931",
+   "title": "MSI MAG 274QPD27 - 27\" 1440p 275Hz/360Hz/500Hz Triple-Mode 0.5ms Rapid IPS Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 274QPD27",
+   "url": "https://www.ple.com.au/products/689931/msi-mag-274qpd27-27-1440p-275hz360hz500hz-triple-mode-05ms-rapid-ips-gaming-monitor",
+   "price": 299,
+   "image": "https://plecom.imgix.net/iil-493335-689931.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "679436",
    "title": "MSI MAG 274QPF E20 - 27\" 1440p 200Hz 0.5ms Rapid IPS Gaming Monitor",
    "brand": "MSI",
    "mpn": "MAG 274QPF E20",
    "url": "https://www.ple.com.au/products/679436/msi-mag-274qpf-e20-27-1440p-200hz-05ms-rapid-ips-gaming-monitor",
-   "price": 259,
+   "price": 299,
    "wasPrice": 349,
    "image": "https://plecom.imgix.net/iil-448208-679436.jpg?w=600&h=600",
    "inStock": true
@@ -2664,7 +2591,18 @@
    "price": 329,
    "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-464241-683336.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
+   "sku": "689929",
+   "title": "MSI MAG 274QRDW27 - 27\" 1440p 275Hz/360Hz/500Hz Triple-Mode 0.5ms Rapid IPS  Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 274QRDW27",
+   "url": "https://www.ple.com.au/products/689929/msi-mag-274qrdw27-27-1440p-275hz360hz500hz-triple-mode-05ms-rapid-ips-gaming-monitor",
+   "price": 299,
+   "image": "https://plecom.imgix.net/iil-493350-689929.jpg?w=600&h=600",
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -2680,6 +2618,18 @@
   },
   {
    "retailer": "ple",
+   "sku": "682815",
+   "title": "MSI MAG 275CF X24 -27\" 1080p 240Hz 0.5ms Rapid VA Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 275CF X24",
+   "url": "https://www.ple.com.au/products/682815/msi-mag-275cf-x24-27-1080p-240hz-05ms-rapid-va-gaming-monitor",
+   "price": 199,
+   "wasPrice": 229,
+   "image": "https://plecom.imgix.net/iil-463040-682815.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
    "sku": "676862",
    "title": "MSI MAG 275CQF E18 - 27\" Curved 1440p 180Hz 0.5ms Fast VA Gaming Monitor",
    "brand": "MSI",
@@ -2688,7 +2638,7 @@
    "price": 189,
    "wasPrice": 239,
    "image": "https://plecom.imgix.net/iil-435717-676862.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -2712,7 +2662,7 @@
    "price": 199,
    "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-459189-681570.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -2760,6 +2710,17 @@
    "price": 289,
    "wasPrice": 359,
    "image": "https://plecom.imgix.net/iil-448202-679435.jpg?w=600&h=600",
+   "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689926",
+   "title": "MSI MAG 341CQP QD-OLED X24 - 34\" Curved 1440p Ultrawide 240Hz 0.03ms Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 341CQP QD-OLED X24",
+   "url": "https://www.ple.com.au/products/689926/msi-mag-341cqp-qd-oled-x24-34-curved-1440p-ultrawide-240hz-003ms-gaming-monitor",
+   "price": 1399,
+   "image": "https://plecom.imgix.net/iil-493336-689926.jpg?w=600&h=600",
    "inStock": false
   },
   {
@@ -2797,6 +2758,17 @@
    "wasPrice": 899,
    "image": "https://plecom.imgix.net/iil-486745-688490.jpg?w=600&h=600",
    "inStock": true
+  },
+  {
+   "retailer": "ple",
+   "sku": "689928",
+   "title": "MSI MAG OLED 321UPX18 - 32\" 4K 2160p 180Hz 0.03ms Gaming Monitor",
+   "brand": "MSI",
+   "mpn": "MAG 321UPX18",
+   "url": "https://www.ple.com.au/products/689928/msi-mag-oled-321upx18-32-4k-2160p-180hz-003ms-gaming-monitor",
+   "price": 999,
+   "image": "https://plecom.imgix.net/iil-493345-689928.jpg?w=600&h=600",
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -2840,7 +2812,7 @@
    "brand": "MSI",
    "mpn": "MPG 321URXW QD-OLED",
    "url": "https://www.ple.com.au/products/672815/msi-mpg-321urxw-qd-oled-32-4k-2160p-240hz-003ms-gaming-monitor-white",
-   "price": 1199,
+   "price": 1549,
    "wasPrice": 2049,
    "image": "https://plecom.imgix.net/iil-419173-672815.jpg?w=600&h=600",
    "inStock": true
@@ -2852,8 +2824,7 @@
    "brand": "MSI",
    "mpn": "MPG 322UR QD-OLED X24",
    "url": "https://www.ple.com.au/products/681567/msi-mpg-322ur-qd-oled-x24-32-4k-2160p-240hz-003ms-gaming-monitor",
-   "price": 1499,
-   "wasPrice": 1799,
+   "price": 1799,
    "image": "https://plecom.imgix.net/iil-473833-681567.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3183,7 +3154,7 @@
    "brand": "Samsung",
    "mpn": "LS27HG320EEXXY",
    "url": "https://www.ple.com.au/products/689185/samsung-essential-monitor-g3-g32h-27-1080p-144hz-ips-monitor",
-   "price": 219,
+   "price": 209,
    "wasPrice": 323.4,
    "image": "https://plecom.imgix.net/iil-490072-689185.jpg?w=600&h=600",
    "inStock": true
@@ -3220,7 +3191,7 @@
    "url": "https://www.ple.com.au/products/689516/samsung-odyssey-ark-2nd-gen-g9-55-curved-4k-165hz-1ms-va-gaming-monitor",
    "price": 2799,
    "image": "https://plecom.imgix.net/iil-491232-689516.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -3256,18 +3227,6 @@
    "price": 349,
    "wasPrice": 429,
    "image": "https://plecom.imgix.net/iil-463906-683278.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "665110",
-   "title": "Samsung Odyssey G55C - 27\" Curved 1440p 165Hz VA Gaming Monitor",
-   "brand": "Samsung",
-   "mpn": "LS27CG552EEXXY",
-   "url": "https://www.ple.com.au/products/665110/samsung-odyssey-g55c-27-curved-1440p-165hz-va-gaming-monitor",
-   "price": 294,
-   "wasPrice": 369,
-   "image": "https://plecom.imgix.net/iil-375526-665110.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -3313,7 +3272,7 @@
    "brand": "Samsung",
    "mpn": "LC34G55TWWEXXY",
    "url": "https://www.ple.com.au/products/644738/samsung-odyssey-g55t-34-curved-1440p-ultrawide-165hz-va-gaming-monitor",
-   "price": 529,
+   "price": 459,
    "wasPrice": 599,
    "image": "https://plecom.imgix.net/iil-254383-644738.jpg?w=600&h=600",
    "inStock": true
@@ -3325,7 +3284,7 @@
    "brand": "Samsung",
    "mpn": "LS40FG752EEXXY",
    "url": "https://www.ple.com.au/products/678549/samsung-odyssey-g7-g75f-40-curved-2160p-180hz-va-gaming-monitor",
-   "price": 1479,
+   "price": 1349,
    "wasPrice": 1599,
    "image": "https://plecom.imgix.net/iil-445534-678549.jpg?w=600&h=600",
    "inStock": true
@@ -3373,7 +3332,8 @@
    "brand": "Samsung",
    "mpn": "LS27DG602SEXXY",
    "url": "https://www.ple.com.au/products/687503/samsung-odyssey-oled-g6-g60sd-27-1440p-360hz-003ms-gaming-monitor",
-   "price": 899,
+   "price": 799,
+   "wasPrice": 899,
    "image": "https://plecom.imgix.net/iil-481836-687503.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3396,7 +3356,7 @@
    "brand": "Samsung",
    "mpn": "LS34DG850SEXXY",
    "url": "https://www.ple.com.au/products/668738/samsung-odyssey-oled-g8-34-curved-1440p-175hz-gaming-monitor",
-   "price": 1399,
+   "price": 1349,
    "wasPrice": 1799,
    "image": "https://plecom.imgix.net/iil-409763-668738.jpg?w=600&h=600",
    "inStock": true
@@ -3420,7 +3380,8 @@
    "brand": "Samsung",
    "mpn": "LS34H550GAEXXY",
    "url": "https://www.ple.com.au/products/687437/samsung-viewfinity-s5-s55gh-34-curved-1440p-ultrawide-120hz-va-monitor",
-   "price": 399,
+   "price": 329,
+   "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-481500-687437.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3431,7 +3392,8 @@
    "brand": "Samsung",
    "mpn": "LS24D600UEEXXY",
    "url": "https://www.ple.com.au/products/677538/samsung-viewfinity-s60ud-24-1440p-100hz-ips-monitor",
-   "price": 399,
+   "price": 249,
+   "wasPrice": 399,
    "image": "https://plecom.imgix.net/iil-441351-677538.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3454,7 +3416,7 @@
    "brand": "Samsung",
    "mpn": "LS32D602UEEXXY",
    "url": "https://www.ple.com.au/products/677540/samsung-viewfinity-s60ud-32-1440p-100hz-ips-monitor",
-   "price": 499,
+   "price": 469,
    "wasPrice": 539,
    "image": "https://plecom.imgix.net/iil-441403-677540.jpg?w=600&h=600",
    "inStock": true
@@ -3466,7 +3428,7 @@
    "brand": "Samsung",
    "mpn": "LS34C650TAEXXY",
    "url": "https://www.ple.com.au/products/687547/samsung-viewfinity-s65tc-34-curved-uwqhd-100hz-va-thunderbolt-4-monitor",
-   "price": 857,
+   "price": 699,
    "wasPrice": 1099,
    "image": "https://plecom.imgix.net/iil-482208-687547.jpg?w=600&h=600",
    "inStock": true
@@ -3478,7 +3440,7 @@
    "brand": "Samsung",
    "mpn": "LS34C650UEEXXY",
    "url": "https://www.ple.com.au/products/678022/samsung-viewfinity-s65uc-34-curved-1440p-100hz-va-business-monitor",
-   "price": 699,
+   "price": 469,
    "wasPrice": 939,
    "image": "https://plecom.imgix.net/iil-441411-678022.jpg?w=600&h=600",
    "inStock": true
@@ -3490,7 +3452,7 @@
    "brand": "Samsung",
    "mpn": "LS34C650VEEXXY",
    "url": "https://www.ple.com.au/products/678023/samsung-viewfinity-s65vc-34-curved-1440p-ultrawide-100hz-webcam-business-monitor",
-   "price": 699,
+   "price": 659,
    "wasPrice": 759,
    "image": "https://plecom.imgix.net/iil-460226-678023.jpg?w=600&h=600",
    "inStock": true
@@ -3520,24 +3482,13 @@
   },
   {
    "retailer": "ple",
-   "sku": "666706",
-   "title": "Samsung ViewFinity S70D - 27\" 4K 2160p 60Hz IPS Monitor",
-   "brand": "Samsung",
-   "mpn": "LS27D700EAEXXY",
-   "url": "https://www.ple.com.au/products/666706/samsung-viewfinity-s70d-27-4k-2160p-60hz-ips-monitor",
-   "price": 299,
-   "wasPrice": 439,
-   "image": "https://plecom.imgix.net/iil-387509-666706.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "687617",
    "title": "Samsung Viewfinity S8 S80UH - 27\" 4K 2160p 60Hz IPS Monitor",
    "brand": "Samsung",
    "mpn": "LS27H800UAEXXY",
    "url": "https://www.ple.com.au/products/687617/samsung-viewfinity-s8-s80uh-27-4k-2160p-60hz-ips-monitor",
-   "price": 634,
+   "price": 589,
+   "wasPrice": 634,
    "image": "https://plecom.imgix.net/iil-483648-687617.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3548,7 +3499,8 @@
    "brand": "Samsung",
    "mpn": "LS32H802UAEXXY",
    "url": "https://www.ple.com.au/products/687618/samsung-viewfinity-s8-s80uh-32-4k-2160p-60hz-va-monitor",
-   "price": 694,
+   "price": 559,
+   "wasPrice": 694,
    "image": "https://plecom.imgix.net/iil-483657-687618.jpg?w=600&h=600",
    "inStock": true
   },
@@ -3559,7 +3511,7 @@
    "brand": "Samsung",
    "mpn": "LS27B800PEEXXY",
    "url": "https://www.ple.com.au/products/677541/samsung-viewfinity-s80pb-27-4k-2160p-60hz-ips-monitor",
-   "price": 649,
+   "price": 619,
    "wasPrice": 699,
    "image": "https://plecom.imgix.net/iil-441369-677541.jpg?w=600&h=600",
    "inStock": true
@@ -3571,7 +3523,7 @@
    "brand": "Samsung",
    "mpn": "LS40H850TAEXXY",
    "url": "https://www.ple.com.au/products/686273/samsung-viewfinity-s85th-40-curved-5k2k-2160p-144hz-va-professional-monitor",
-   "price": 1499,
+   "price": 1249,
    "wasPrice": 2099,
    "image": "https://plecom.imgix.net/iil-475843-686273.jpg?w=600&h=600",
    "inStock": true
@@ -3583,7 +3535,7 @@
    "brand": "Samsung",
    "mpn": "LS49F950UAEXXY",
    "url": "https://www.ple.com.au/products/678021/samsung-viewfinity-s95uf-49-curved-1440p-120hz-business-monitor",
-   "price": 1199,
+   "price": 1149,
    "wasPrice": 1899,
    "image": "https://plecom.imgix.net/iil-441378-678021.jpg?w=600&h=600",
    "inStock": true

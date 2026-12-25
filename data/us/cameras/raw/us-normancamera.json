@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:43:13.562Z",
+ "scrapedAt": "2026-12-24T23:55:07.112Z",
  "offers": [
   {
    "retailer": "us-normancamera",
@@ -81,7 +81,7 @@
    "url": "https://normancamera.com/products/canon-eos-r50-v-mirrorless-camera",
    "price": 719.99,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2563883.jpg?v=1777394010",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -121,7 +121,7 @@
    "url": "https://normancamera.com/products/canon-eos-r7-mirrorless-camera-body-only",
    "price": 1649,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2510341.jpg?v=1777393449",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -141,7 +141,7 @@
    "url": "https://normancamera.com/products/canon-eos-r8-mirrorless-camera-body-only",
    "price": 1649,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2510718.jpg?v=1777393584",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon"
   },
   {
@@ -195,7 +195,7 @@
    "url": "https://normancamera.com/products/canon-powershot-v1-digital-camera",
    "price": 1029,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2564007.jpg?v=1777394016",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -373,7 +373,7 @@
    "url": "https://normancamera.com/products/nikon-z70-mirrorless-camera",
    "price": 2196.95,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/1796251546_2017434_1.jpg?v=1796335365",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon"
   },
   {
@@ -713,7 +713,7 @@
    "url": "https://normancamera.com/products/norman-70th-anniversary-vintage-crewneck-sweatshirt?variant=54113224851756",
    "price": 62.5,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/unisex-vintage-garment-dyed-easer-sweatshirt-g.-dyed-blush-front-6ab5620c2c964.jpg?v=1790272028",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "us-normancamera",
@@ -767,7 +767,7 @@
    "url": "https://normancamera.com/products/norman-70th-anniversary-vintage-crewneck-sweatshirt?variant=54113224818988",
    "price": 62.5,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/unisex-vintage-garment-dyed-easer-sweatshirt-g.-dyed-blush-front-6ab5620c2c964.jpg?v=1790272028",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "us-normancamera",
@@ -839,7 +839,7 @@
    "url": "https://normancamera.com/products/cyber-monday-r100-bundle",
    "price": 749.99,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/DSC08417.jpg?v=1795804294",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "us-normancamera",
@@ -1062,8 +1062,7 @@
    "sku": "9936296",
    "title": "Sony Alpha a9 III Mirrorless Digital Camera (Body Only)",
    "url": "https://normancamera.com/products/sony-alpha-a9-iii-mirrorless-digital-camera-body-only",
-   "price": 6398,
-   "wasPrice": 6798,
+   "price": 6798,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/9_29bf9b51-c29b-4ac2-863b-02f2e66a007a.jpg?v=1786563528",
    "inStock": false,
    "brand": "Sony"
@@ -1073,8 +1072,8 @@
    "sku": "9933199",
    "title": "Sony DSC-RX100 VII Digital Camera",
    "url": "https://normancamera.com/products/sony-dsc-rx100-vii-digital-camera",
-   "price": 1498,
-   "wasPrice": 1699,
+   "price": 1298,
+   "wasPrice": 1498,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2601102.jpg?v=1767129703",
    "inStock": false,
    "brand": "Sony"
@@ -1094,8 +1093,7 @@
    "sku": "9936163",
    "title": "Sony ZV-E1 Mirrorless Camera (Body Only, White)",
    "url": "https://normancamera.com/products/sony-zv-e1-mirrorless-camera-body-only-white",
-   "price": 2198,
-   "wasPrice": 2498,
+   "price": 2498,
    "image": "https://cdn.shopify.com/s/files/1/0937/3456/8236/files/2510782.jpg?v=1753517150",
    "inStock": false,
    "brand": "Sony"

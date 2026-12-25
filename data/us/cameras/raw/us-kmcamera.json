@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:42:36.594Z",
+ "scrapedAt": "2026-12-24T23:54:30.785Z",
  "offers": [
   {
    "retailer": "us-kmcamera",
@@ -168,7 +168,7 @@
    "price": 679,
    "wasPrice": 779,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/d1eb0bf4-9b7f-49be-b1d3-58431429cdec.jpg?v=1770069057",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "CAN5811C002-MAIN"
   },
@@ -600,7 +600,7 @@
    "url": "https://kmcamera.com/products/fuj16812534",
    "price": 234.95,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/7a433442-cc0c-4345-a9b9-38c82354459c.jpg?v=1788557874",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm",
    "mpn": "FUJ16812534-MAIN"
   },
@@ -1046,7 +1046,7 @@
    "url": "https://kmcamera.com/products/kodc1br",
    "price": 89.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/413bb292-c9af-41b4-9251-7051070fc022.jpg?v=1784745616",
-   "inStock": true,
+   "inStock": false,
    "brand": "Kodak",
    "mpn": "KODC1BR-MAIN"
   },
@@ -1457,7 +1457,7 @@
    "url": "https://kmcamera.com/products/minmnd20r",
    "price": 129,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/0ac50015-c53e-46ca-ad4f-f7f96317e056.jpg?v=1782750656",
-   "inStock": true,
+   "inStock": false,
    "brand": "Minolta",
    "mpn": "MINMND20R-MAIN"
   },
@@ -1691,7 +1691,7 @@
    "price": 956.95,
    "wasPrice": 1006.95,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/13470303-b918-4686-8423-0b2c3f41b908.jpg?v=1770219041",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon",
    "mpn": "NIK1784-MAIN"
   },
@@ -1726,7 +1726,7 @@
    "url": "https://kmcamera.com/products/nik2029",
    "price": 2196.95,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/57aa36e1-0a5a-453e-8271-444681d2ba4b.jpg?v=1796308821",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon",
    "mpn": "NIK2029-MAIN"
   },
@@ -2928,9 +2928,9 @@
    "sku": "YASDGCMTKPN-MAIN",
    "title": "Yashica Tank Compact Digital Camera | Pink Marshmallow",
    "url": "https://kmcamera.com/products/yasdgcmtkpn",
-   "price": 99.99,
-   "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/d16cb0e2-4b91-4b3d-b07a-a439e5812a06.jpg?v=1784839104",
-   "inStock": true,
+   "price": 119.99,
+   "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/d16cb0e2-4b91-4b3d-b07a-a439e5812a06.jpg?v=1798138070",
+   "inStock": false,
    "brand": "YASHICA"
   },
   {
@@ -2938,7 +2938,7 @@
    "sku": "YASDGCMTKBL-MAIN",
    "title": "Yashica Tank Compact Digital Camera | Sky Blue",
    "url": "https://kmcamera.com/products/yasdgcmtkbl",
-   "price": 99.99,
+   "price": 119.99,
    "image": "https://cdn.shopify.com/s/files/1/2657/1868/files/f37228a6-bcc8-40b2-8180-2480cb294801.jpg?v=1784838978",
    "inStock": false,
    "brand": "YASHICA"

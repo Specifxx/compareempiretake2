@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:32:27.263Z",
+ "scrapedAt": "2026-12-24T23:41:31.672Z",
  "offers": [
   {
    "retailer": "officeworks",
@@ -33,6 +33,17 @@
    "inStock": true,
    "brand": "Apple",
    "mpn": "MHWK4ZA-A"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "APMKU14ZAA",
+   "title": "AirPods Max 2 Red",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/airpods-max-2-red-apmku14zaa",
+   "price": 997,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/APMKU14ZAA_.jpg",
+   "inStock": true,
+   "brand": "Apple",
+   "mpn": "MKU14ZA-A"
   },
   {
    "retailer": "officeworks",
@@ -124,6 +135,17 @@
   },
   {
    "retailer": "officeworks",
+   "sku": "BONKIDHPBK",
+   "title": "BONELK Classic Kids Wired Headphones Black",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/bonelk-classic-kids-wired-headphones-black-bonkidhpbk",
+   "price": 20,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/BONKIDHPBK_bonelk_classic_wired_headphones_black.jpg",
+   "inStock": true,
+   "brand": "Bonelk",
+   "mpn": "ELK-40050-R"
+  },
+  {
+   "retailer": "officeworks",
    "sku": "BONKWLSTPK",
    "title": "BONELK My-Style Kids Wireless Headphones Pink/White",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/bonelk-my-style-kids-wireless-headphones-pink-white-bonkwlstpk",
@@ -204,7 +226,7 @@
    "sku": "JBLQ250W",
    "title": "JBL Quantum 250 Gaming Headset White",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/jbl-quantum-250-gaming-headset-white-jblq250w",
-   "price": 99,
+   "price": 89.95,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/JBLQ250W_jbl_quantum_250_gaming_headset_white.jpg",
    "inStock": true,
    "brand": "JBL",
@@ -231,6 +253,17 @@
    "inStock": true,
    "brand": "JBL",
    "mpn": "JBLQTUM520BLK"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "JBLQ520WE",
+   "title": "JBL Quantum 520 Wireless Gaming Headset White",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/jbl-quantum-520-wireless-gaming-headset-white-jblq520we",
+   "price": 129,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/JBLQ520WE_.jpg",
+   "inStock": true,
+   "brand": "JBL",
+   "mpn": "JBLQTUM520ICE"
   },
   {
    "retailer": "officeworks",
@@ -292,7 +325,7 @@
    "sku": "INLOGH151",
    "title": "Logitech Single Pin Stereo Headset H151",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/logitech-single-pin-stereo-headset-h151-inlogh151",
-   "price": 48,
+   "price": 47,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/INLOGH151_logitech_single_pin_stereo_headset_h151.jpg",
    "inStock": true,
    "brand": "Logitech",
@@ -303,7 +336,7 @@
    "sku": "LOGV100BK",
    "title": "Logitech Zone Vibe 100 Headphones Black",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/logitech-zone-vibe-100-headphones-black-logv100bk",
-   "price": 179,
+   "price": 143,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/LOGV100BK_logitech_zone_vibe_100_headphones_black.jpg",
    "inStock": true,
    "brand": "Logitech",
@@ -311,10 +344,43 @@
   },
   {
    "retailer": "officeworks",
+   "sku": "LOGV100WH",
+   "title": "Logitech Zone Vibe 100 Headphones White",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/logitech-zone-vibe-100-headphones-white-logv100wh",
+   "price": 143,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/LOGV100WH_logitech_zone_vibe_100_headphones_white.jpg",
+   "inStock": true,
+   "brand": "Logitech",
+   "mpn": "981-001220"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "DIMDR15BK",
+   "title": "Sony Earphones Black EX15",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/sony-earphones-black-ex15-dimdr15bk",
+   "price": 24,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/DIMDR15BK_sony_earphones_black_ex15.jpg",
+   "inStock": true,
+   "brand": "Sony",
+   "mpn": "MDREX15LPB"
+  },
+  {
+   "retailer": "officeworks",
+   "sku": "DIMDR15BL",
+   "title": "Sony Earphones Blue EX15",
+   "url": "https://www.officeworks.com.au/shop/officeworks/p/sony-earphones-blue-ex15-dimdr15bl",
+   "price": 24,
+   "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/DIMDR15BL_sony_earphones_blue_ex15.jpg",
+   "inStock": true,
+   "brand": "Sony",
+   "mpn": "MDREX15LPLI"
+  },
+  {
+   "retailer": "officeworks",
    "sku": "DISYSMIEBK",
    "title": "Sony Earphones with Smartphone Control Black MDREX15AP",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/sony-earphones-with-smartphone-control-black-mdrex15ap-disysmiebk",
-   "price": 19.95,
+   "price": 29,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/DISYSMIEBK_sony_earphones_with_smartphone_control_black_mdrex15ap.jpg",
    "inStock": true,
    "brand": "Sony",
@@ -325,7 +391,7 @@
    "sku": "DISYSMIEWE",
    "title": "Sony Earphones with Smartphone Control White MDREX15AP",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/sony-earphones-with-smartphone-control-white-mdrex15ap-disysmiewe",
-   "price": 19.95,
+   "price": 29,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/DISYSMIEWE_sony_earphones_with_smartphone_control_white_mdrex15ap.jpg",
    "inStock": true,
    "brand": "Sony",
@@ -358,7 +424,7 @@
    "sku": "DISYENHPBK",
    "title": "Sony On-Ear Headphones Black MDRZX110",
    "url": "https://www.officeworks.com.au/shop/officeworks/p/sony-on-ear-headphones-black-mdrzx110-disyenhpbk",
-   "price": 26.95,
+   "price": 44,
    "image": "https://s3-ap-southeast-2.amazonaws.com/wc-prod-pim/JPEG_1000x1000/DISYENHPBK_sony_on_ear_headphones_black_mdrzx110.jpg",
    "inStock": true,
    "brand": "Sony",

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T19:27:44.562Z",
+ "scrapedAt": "2026-12-24T20:48:02.067Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -58,7 +58,8 @@
    "sku": "777745",
    "title": "Denon DHTS218 Soundbar with Dolby Atmos",
    "url": "https://www.jbhifi.com.au/products/denon-dhts218-soundbar-with-dolby-atmos",
-   "price": 399,
+   "price": 299,
+   "wasPrice": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/777745-Product-0-I-638683529424818318_80ac3591-8d0e-4281-9cf2-f20728cd640e.jpg?v=1732756869",
    "inStock": true,
    "brand": "Denon"
@@ -206,6 +207,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895674-Product-0-I-639299451003579378.jpg?v=1794348365",
    "inStock": false,
    "brand": "Kef"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "10109512",
+   "title": "KickAss 12V Bluetooth Soundbar",
+   "url": "https://www.jbhifi.com.au/products/kickass-12v-bluetooth-soundbar",
+   "price": 549.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/2d405a9e8b3c4f3c9b5b5aabe1acf13d.jpg?v=1797891901",
+   "inStock": true,
+   "brand": "Kickass"
   },
   {
    "retailer": "jbhifi",
@@ -439,7 +450,7 @@
    "url": "https://www.jbhifi.com.au/products/sennheiser-ambeo-soundbar-max",
    "price": 3999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/415361-Product-0-I-638361963006154731_0a25702d-e543-4e3f-82ad-57c4ec4cfc43.jpg?v=1735263617",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -459,7 +470,7 @@
    "url": "https://www.jbhifi.com.au/products/sennheiser-ambeo-soundbar-plus",
    "price": 2399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/664089-Product-0-I-638361975007159181.jpg?v=1700600772",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -563,8 +574,8 @@
    "sku": "751974",
    "title": "Sony BRAVIA HTA9000 Theatre Bar 9 Soundbar",
    "url": "https://www.jbhifi.com.au/products/sony-bravia-hta9000-theatre-bar-9-soundbar",
-   "price": 1299,
-   "wasPrice": 1799,
+   "price": 1199,
+   "wasPrice": 1299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/751974-Product-0-I-638547822006772509.jpg?v=1791256462",
    "inStock": true,
    "brand": "Sony"
@@ -574,7 +585,8 @@
    "sku": "902216",
    "title": "Sony BRAVIA Theatre Bar 5 Soundbar",
    "url": "https://www.jbhifi.com.au/products/sony-bravia-theatre-bar-5-soundbar",
-   "price": 599,
+   "price": 399,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/902216-Product-0-I-639180306603129281.jpg?v=1782433926",
    "inStock": true,
    "brand": "Sony"
@@ -612,6 +624,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "896607",
+   "title": "Sony HTS20R 5.1ch Home Cinema Soundbar System",
+   "url": "https://www.jbhifi.com.au/products/sony-hts20r-5-1ch-home-cinema-soundbar-system",
+   "price": 299,
+   "wasPrice": 499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896607-Product-0-I-639126099604540163.jpg?v=1777013232",
+   "inStock": true,
+   "brand": "Sony"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "909127",
    "title": "TCL A65K 3.1.2 Ch 460W Soundbar with Audio by Bang & Olufsen",
    "url": "https://www.jbhifi.com.au/products/tcl-a65k-3-1-2-ch-460w-soundbar-with-audio-by-bang-olufsen",
@@ -626,7 +649,8 @@
    "sku": "787883",
    "title": "TCL Q75H 620W 5.1.2ch Dolby Atmos Soundbar with Wireless Subwoofer",
    "url": "https://www.jbhifi.com.au/products/tcl-q75h-620w-5-1-2ch-dolby-atmos-soundbar-with-wireless-subwoofer",
-   "price": 699,
+   "price": 599,
+   "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/787883-Product-0-I-638720528406521535_27432d7c-1513-4687-8fad-ce2385abdf70.jpg?v=1736456355",
    "inStock": true,
    "brand": "Tcl"

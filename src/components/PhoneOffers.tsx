@@ -29,7 +29,9 @@ import { PriceAlertButton } from "./PriceAlertButton";
 const AMAZON_CLOCK: Record<string, string> = { au: "Sydney time", us: "New York time", uk: "London time", ca: "Toronto time", sg: "Singapore time" };
 import { aboveRrp, unusuallyHigh, type PriceCheck, type Rrp, type StorePrice, type WasCheck } from "@/lib/price-check";
 import { useRegionKit } from "@/lib/use-region";
+import { priceLabel } from "@/lib/price-label";
 import { sized } from "@/lib/image-size";
+import { BuyBarReveal } from "./BuyBarReveal";
 
 /** One row per retailer: its cheapest listing, with the colours it has at that price. */
 export function groupByRetailer(list: Offer[]) {
@@ -86,6 +88,8 @@ export function PhoneOffers({
   const best = rows[0]?.best;
   // The verdict's own button and the phone buy bar: the cheapest store, only while it has stock.
   const topBuy = best?.inStock ? best : undefined;
+  // The first row's own price, so the figure and the store beside it are the same listing when a colour is picked.
+  const low = best?.price ?? variant.bestPrice;
   const sharing = topBuy ? rows.filter((r) => r.best.inStock && r.best.price === topBuy.price).length : 0;
   const top = rows.length > 1 ? Math.max(...rows.map((r) => r.best.price)) : undefined;
 
@@ -121,13 +125,16 @@ export function PhoneOffers({
             eBay button stays beside it as the paid link it is. */}
         <div className="verdict mt-4 flex flex-col gap-3 rounded-xl border border-ink/70 bg-bg-card p-4 sm:p-5">
           <div>
-            <div className="text-xs text-ink-mute">Lowest price{vLabel ? ` · ${vLabel}` : ""} · {rows.length} {rows.length === 1 ? "store" : "stores"} compared</div>
+            {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
+            <div className="text-xs text-ink-mute" suppressHydrationWarning>
+              {priceLabel({ region, readAt: best && checkedAt[best.retailer], variant: vLabel, stores: rows.length, inStock: !!topBuy })}
+            </div>
             <div className="flex flex-wrap items-baseline gap-x-3">
-              <span className="price text-4xl sm:text-[2.75rem]">{$(variant.bestPrice)}</span>
+              <span className="price text-4xl sm:text-[2.75rem]">{$(low)}</span>{" "}
               {topBuy && <span className="text-sm text-ink-soft">at {RETAILERS[topBuy.retailer].name}</span>}
             </div>
-            {top && top > variant.bestPrice && (
-              <div className="mt-1 text-xs font-semibold text-save">Save {$((top - variant.bestPrice))} vs dearest store</div>
+            {top && top > low && (
+              <div className="mt-1 text-xs font-semibold text-save">Save {$((top - low))} vs dearest store</div>
             )}
             {topBuy && sharing > 1 && <div className="mt-1 text-xs text-ink-mute">{sharing} stores share this price</div>}
           </div>
@@ -233,7 +240,7 @@ export function PhoneOffers({
           <>
           {variant.rrp && <RrpLine rrp={variant.rrp} rows={rows.map((r) => r.best)} />}
           {/* Affiliate rows at the TOP, eBay then Amazon (owner, 2026-11-17; reverses the 2026-11-06 "under the cheapest store"); the cheapest store keeps its badge. */}
-          <ol className="space-y-2.5">
+          <ol className="space-y-2.5" data-price-table="">
             {rows.length > 0 && <li><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="rows" /></li>}
             {rows.map(({ best: o, colours: cs }, i) => (
               <Fragment key={o.retailer}>
@@ -257,6 +264,7 @@ export function PhoneOffers({
             ))}
             {!rows.length && <li><PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="rows" /></li>}
           </ol>
+          <PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="after" />
           {checkedWas(checks[variant.id]?.was).length > 0 && (
             <div className="mt-4 rounded-lg bg-bg-sunk p-4">
               <div className="text-sm font-semibold">Are these &ldquo;was&rdquo; prices real?</div>
@@ -294,6 +302,7 @@ export function PhoneOffers({
               </li>
             ))}
           </ol>
+          <PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="after" />
           <p className="mt-3 text-xs text-ink-mute">
             Repayments are for the phone only; you also pay for a mobile plan from that carrier. Leaving early usually means paying off the rest of the phone.
             {rows.length > 0 && best && <> Buying outright from {RETAILERS[best.retailer].name} at {$(best.price)} and adding any SIM-only plan is often cheaper.</>}
@@ -319,14 +328,14 @@ export function PhoneOffers({
           <div className="card p-5">{chart[variant.id]}</div>
         </div>
       </div>
-      {/* The phone buy bar (2026-12-07): the price and the cheapest store stay in reach while the table scrolls. `data-buybar`
-          tells the bottom nav and the ad dock to step aside. Under lg only; the desktop has the verdict beside the photo. */}
+      {/* The phone buy bar (2026-12-07): the price and the cheapest store, slid up only once the visitor has scrolled past the
+          store list (owner, 2026-12-22: calmer pages). `data-buybar` (BuyBarReveal) tells the bottom nav and the ad dock to step
+          aside while it shows. Under lg only; the desktop has the verdict beside the photo. */}
       {topBuy && (
-        <div data-buybar="" className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-2.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.625rem + env(safe-area-inset-bottom))" }}>
-          <div className="min-w-0 flex-1">
-            <div className="price text-xl leading-tight">{$(topBuy.price)}</div>
-            <div className="truncate text-xs text-ink-mute">{RETAILERS[topBuy.retailer].name} · cheapest of {rows.length}</div>
-          </div>
+        <BuyBarReveal className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-1.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.375rem + env(safe-area-inset-bottom))" }}>
+          <p className="min-w-0 flex-1 truncate text-sm text-ink-mute">
+            <span className="price text-base">{$(topBuy.price)}</span> at {RETAILERS[topBuy.retailer].name}
+          </p>
           <a
             href={storeLink(topBuy.url, "buybar").href}
             target="_blank"
@@ -335,12 +344,12 @@ export function PhoneOffers({
             data-buy-product={href}
             data-buy-price={topBuy.price}
             data-buy-kind="buybar"
-            className="btn-primary min-h-[2.75rem] shrink-0 px-5"
+            className="btn-primary min-h-[2.5rem] shrink-0 px-4"
           >
             Go to store
             <ExternalIcon className="h-4 w-4" />
           </a>
-        </div>
+        </BuyBarReveal>
       )}
     </div>
   );
@@ -351,7 +360,7 @@ export function PhoneOffers({
  * stores; no box below them). `part="rows"` is the top block: eBay, then Amazon, then the marketplace searches and big-chain links
  * as ordinary rows. None is ranked among the stores, counted as one or given the "Cheapest" badge.
  */
-export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product, cheapest, compact = false, part = "all" }: { phone: Phone; variantId?: string; variantQuery: string; product: string; cheapest?: number; compact?: boolean; part?: "rows" | "more" | "all" }) {
+export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product, cheapest, compact = false, part = "all" }: { phone: Phone; variantId?: string; variantQuery: string; product: string; cheapest?: number; compact?: boolean; part?: "rows" | "after" | "more" | "all" }) {
   const { $, R, region } = useRegionKit();
   const markets = marketplacesFor(region);
   // The variant's own Amazon page when the ASIN finder matched it (scripts/amazon-asins.ts), else a tagged search. The quick
@@ -388,27 +397,44 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
     <AmazonRow query={mq} product={product} placement={compact ? "quickview" : "check"} href={unpricedHref} name={amazonName} cart={{ title: phone.name, priceCents: 0, currency: R.currency, image: phone.image ?? null }} />
   ) : null;
   const paidRows = [ebayNode, amazonNode]; // owner, 2026-11-17 (final): eBay first, then Amazon (priced or Check), above the stores
-  // Owner, 2026-12-05: the marketplace searches and the big-chain search links are ordinary rows at the TOP too, with the same "Ad" or
-  // "Paid link" tag, never a box below the stores. The quick view keeps its short list (compact).
-  const cartFor = { title: phone.name, image: phone.image ?? null, currency: R.currency };
-  const topSearches = part === "rows" && !compact ? [
-    ...more.map((m) => <PaidSearchRow key={m.kind} kind={m.kind} href={m.href} product={product} name={m.title} note={m.note} tag="Ad · Paid link" cart={cartFor} />),
+  // Owner, 2026-12-23 (reverses the 2026-12-05 "searches at the top too"): only eBay and Amazon sit above the stores, so the real store
+  // prices show without scrolling past a wall of links. The other eBay searches (never "New on eBay" again: the eBay row above is
+  // already eBay's new listing) and the big-chain searches are one short "Also search" line under the stores (`part="after"`), and
+  // the affiliate fine print sits there too. Every link keeps its tag, rel and buy_click event.
+  const afterLinks = part === "after" && !compact ? [
+    ...more.filter((m) => m.kind !== "marketplace-new").map((m) => ({ key: m.kind, kind: m.kind, buy: "ebay", href: m.href, rel: SPONSORED_REL, name: m.title, paid: true })),
     ...bigStores.map((s) => {
       const l = storeLink(s.url, `bigchain-${phone.category}`);
-      return <PaidSearchRow key={`big-${s.name}`} kind={`bigchain-${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "")}`} href={l.href} rel={l.rel} product={product} name={`Search ${s.name}`} note="This store does not let us read its prices, so its search for this product opens in a new tab" tag={l.paid ? "Paid link" : undefined} cart={cartFor} />;
+      return { key: `big-${s.name}`, kind: `bigchain-${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "")}`, buy: "bigchain", href: l.href, rel: l.rel, name: s.name, paid: l.paid };
     }),
   ] : [];
+  if (part === "after") {
+    if (compact) return null;
+    return (
+      <div className="mt-3 space-y-2 px-1 text-[11px] text-ink-soft" data-also-search="">
+        {afterLinks.length > 0 && (
+          <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1.5 text-xs">
+            <span className="font-semibold text-ink-soft">Also search:</span>
+            {afterLinks.map((l) => (
+              <a key={l.key} href={l.href} target="_blank" rel={l.rel} data-buy={l.buy} data-buy-kind={l.kind} data-buy-product={product} className="inline-flex items-center gap-1 rounded-full border border-line px-2.5 py-1 font-semibold text-ink transition hover:border-brand/40">
+                {l.name} <ExternalIcon className="h-3 w-3 text-ink-mute" />
+              </a>
+            ))}
+          </div>
+        )}
+        {bigStores.length > 0 && <p className="text-ink-mute">{bigStores.map((s) => s.name).join(", ")} do not let us read their prices, so each link opens the store&apos;s own search.</p>}
+        {(amazonHref || unpricedHref) && <AmazonNote className="" />}
+        {live?.price && <p className="text-ink-mute">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
+        <p>
+          Amazon and eBay links, and links marked Ad, are ads and affiliate links: we may earn a commission. They are never counted as a store, never ranked among the stores and never change the store order.{" "}
+          <Link prefetch={false} href="/disclosure" className="underline">Learn more about how we make money</Link>
+        </p>
+      </div>
+    );
+  }
   return (
     <div className={part === "rows" ? "space-y-2.5" : part === "more" ? "mt-2.5" : "mb-2.5 space-y-2.5"} aria-label="Amazon and eBay">
-      {part !== "more" && [...paidRows, ...topSearches].map((n, i) => n && <Fragment key={i}>{n}</Fragment>)}
-      {part === "rows" && !compact && (
-        <div className="px-1 text-[11px] text-ink-soft">
-          {(amazonHref || unpricedHref) && <AmazonNote className="mb-1" />}
-          {live?.price && <p className="mb-1 text-[11px] text-ink-mute">* Amazon price: {AMAZON_PRICE_DISCLAIMER}</p>}
-          Amazon and eBay links are ads and affiliate links: we may earn a commission. They are never counted as a store, never ranked among the stores and never change the store order.{" "}
-          <Link prefetch={false} href="/disclosure" className="underline">Learn more about how we make money</Link>
-        </div>
-      )}
+      {part !== "more" && paidRows.map((n, i) => n && <Fragment key={i}>{n}</Fragment>)}
       {compact || part === "rows" ? null : (
       <div className="rounded-lg border border-brand/50 bg-brand-soft p-3 sm:p-4">
         <div className="text-sm font-bold text-brand">Also check the marketplaces</div>
@@ -452,27 +478,6 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
           </div>
         </div>
       )}
-    </div>
-  );
-}
-
-/** A search link drawn as an ordinary price row (no price): the marketplace searches and the big-chain links at the top of the list. */
-function PaidSearchRow({ kind, href, rel = SPONSORED_REL, product, name, note, tag, cart }: { kind: string; href: string; rel?: string; product: string; name: string; note: string; tag?: string; cart: { title: string; image: string | null; currency: string } }) {
-  return (
-    <div className="card p-3.5 sm:p-4">
-      <a href={href} target="_blank" rel={rel} data-buy={kind.startsWith("bigchain") ? "bigchain" : "ebay"} data-buy-kind={kind} data-buy-product={product} className="flex items-center gap-3 transition hover:opacity-90">
-        <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-2 font-semibold">
-            {name}
-            {tag && <span className="rounded-full bg-bg-sunk px-2 py-0.5 text-[10px] font-semibold text-ink-soft">{tag}</span>}
-          </div>
-          <div className="mt-1 text-xs text-ink-soft">{note}</div>
-        </div>
-        <span className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-line px-3 py-2 text-sm font-semibold">
-          Search <ExternalIcon className="h-3.5 w-3.5" />
-        </span>
-      </a>
-      <CartAddButton href={href} productUrl={href} storeName={name} title={cart.title} detail="Search results" priceCents={0} currency={cart.currency} image={cart.image} inline className="mt-1 text-xs text-ink-mute" />
     </div>
   );
 }

@@ -1,14 +1,18 @@
 import Link from "next/link";
-import { activeCategories, getCatalog, getDeals } from "@/lib/catalog";
+import { activeCategories, getCatalog, getDeals, type Deal } from "@/lib/catalog";
 import { categoryById } from "@/lib/categories";
 import type { CategoryId } from "@/lib/types";
-import { REGIONS, withRegion, type RegionId } from "@/lib/region";
+import { money, REGIONS, withRegion, type RegionId } from "@/lib/region";
+import { rankDeals } from "@/lib/home-demand";
+import { readDay, topDealsLine } from "@/lib/price-label";
+import { backedOffer } from "@/lib/store-rows";
+import { RETAILERS } from "@/lib/retailers";
 import { DealCard } from "./DealCard";
 import { FamilyCluster } from "./FamilyCluster";
 import { PartnerOffers } from "./PartnerOffers";
 import { NewsletterSignup } from "./NewsletterSignup";
 import { blackFriday as bfDate, cyberMonday, holidayFaq, longDate, seasonYear } from "@/lib/black-friday";
-import { saleHeading, saleIntro, saleYear, type SaleSlug } from "@/lib/sale-seasons";
+import { CORE_SALES, saleHeading, saleIntro, salesInSeason, saleWhen, saleYear, type SaleSlug } from "@/lib/sale-seasons";
 
 /** The deals list for every category, or one. */
 export function DealsView({ category, region = "au", blackFriday = false, cyberMonday: cmPage = false, sale }: { category?: CategoryId; region?: RegionId; blackFriday?: boolean; cyberMonday?: boolean; sale?: SaleSlug }) {
@@ -17,17 +21,40 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
   const R = REGIONS[region];
   const drops = deals.filter((d) => d.kind === "drop");
   const rest = deals.filter((d) => d.kind !== "drop");
+  // The first line names the deals people open most, each a different product whose price a second store backs up; none, the first card.
+  const backed = rankDeals(deals).filter((d) => backedOffer(d.variant.offers)?.price === d.offer.price);
+  const line = (d: Deal) => d.phone.name.toLowerCase().split(/\s+/).slice(0, 3).join(" ");
+  const named = [backed[0], backed.find((d) => line(d) !== line(backed[0]))].filter((d) => d !== undefined);
+  if (!named.length) named.push(...[...drops, ...rest].slice(0, 1));
   const c = category ? categoryById(category) : undefined;
   const tabs = activeCategories(region).filter((x) => getDeals(1, x.id, region).length > 0);
   return (
     <div className="container-x pt-6 sm:pt-10">
       <div className="max-w-2xl">
         <h1 className="page-title">{sale ? `${saleHeading(sale, saleYear(sale, updatedAt.slice(0, 10))).replace(/ deals /, " tech deals ")}` : blackFriday ? `Black Friday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : cmPage ? `Cyber Monday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : c ? `${c.name} deals` : "Today's deals"}</h1>
-        {sale ? <SaleDates slug={sale} today={updatedAt.slice(0, 10)} place={/^United /.test(R.name) ? `the ${R.name}` : R.name} /> : blackFriday ? <BlackFridayDates today={updatedAt.slice(0, 10)} region={region} /> : cmPage && <CyberMondayDates today={updatedAt.slice(0, 10)} region={region} />}
+        {/* Prices first, then the sale's day and who checked (lib/price-label.ts): often all an AI answer sees of the page. What the sale is
+            stands under the deals (SaleAbout). */}
         <p className="page-lede">
-          Every deal here is worked out from real prices we checked on{" "}
-          {new Date(updatedAt).toLocaleDateString(R.locale, { timeZone: R.timeZone, weekday: "long", day: "numeric", month: "long" })} — no sponsored spots in this list, no
+          {named.length > 0 && (
+            <>
+              {topDealsLine({
+                region,
+                readAt: updatedAt,
+                deals: named.map((d) => ({ product: d.phone.name, option: d.variant.label, price: money(d.offer.price, region), store: RETAILERS[d.offer.retailer].name, why: d.label })),
+              })}{" "}
+            </>
+          )}
+          {sale && <>{saleWhen(sale, saleYear(sale, updatedAt.slice(0, 10)))} </>}
+          {named.length > 0 ? "Real prices Compare Empire checked itself" : `Real prices Compare Empire checked itself on ${readDay(updatedAt, region)}`}: no sponsored spots, no
           &ldquo;was&rdquo; prices we can&apos;t back up.
+        </p>
+        {blackFriday ? <BlackFridayDates today={updatedAt.slice(0, 10)} region={region} /> : cmPage && <CyberMondayDates today={updatedAt.slice(0, 10)} region={region} />}
+        {/* The seasonal sale pages in season: this page is their way in (crawl audit, 2026-12-22: only the sitemap led to them). */}
+        <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+          {salesInSeason(CORE_SALES, updatedAt.slice(0, 10)).filter((s) => s.slug !== sale).map((s) => (
+            <Link key={s.slug} href={withRegion(`/${s.slug}`, region)} prefetch={false} className="font-semibold text-accent hover:underline">{s.linkLabel}</Link>
+          ))}
+          <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent hover:underline">Is this a good price?</Link>
         </p>
       </div>
       <nav className="-mx-4 mt-5 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:mt-6 sm:px-0" aria-label="Deal categories">
@@ -65,6 +92,7 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
           <p className="text-sm text-ink-mute">No deals worth calling one today. That&apos;s a result too: prices are where they usually are.</p>
         )}
       </section>
+      {sale && <SaleAbout slug={sale} today={updatedAt.slice(0, 10)} place={/^United /.test(R.name) ? `the ${R.name}` : R.name} />}
       {/* One block per page (DECISIONS.md "Sites that grow each other"): the tech sister's camera deals, on the all-category list. */}
       {(blackFriday || cmPage) && <HolidayFaq event={blackFriday ? "black-friday" : "cyber-monday"} today={updatedAt.slice(0, 10)} place={/^United /.test(R.name) ? `the ${R.name}` : R.name} />}
       {!category && <FamilyCluster region={region} />}
@@ -132,10 +160,11 @@ function HolidayFaq({ event, today, place }: { event: "black-friday" | "cyber-mo
   );
 }
 
-/** The seasonal sale pages' opening line (DECISIONS.md, "Seasonal sale pages", 2026-11-02). */
-function SaleDates({ slug, today, place }: { slug: SaleSlug; today: string; place: string }) {
+/** What the sale is and how the page works, under its deals (DECISIONS.md, "Seasonal sale pages", 2026-11-02): it opened the page until
+ *  2026-12-22, and stood between the heading and the first price. */
+function SaleAbout({ slug, today, place }: { slug: SaleSlug; today: string; place: string }) {
   return (
-    <p className="mt-2 text-ink-mute">
+    <p className="mt-10 max-w-3xl text-sm text-ink-mute">
       {saleIntro(slug, saleYear(slug, today), place)} This page updates with every price check through the sales, so bookmark it. We only see what a store asks
       when we read its prices: check the price on its page before you buy.
     </p>

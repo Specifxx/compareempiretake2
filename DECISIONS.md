@@ -3030,6 +3030,13 @@ flagship sites ... can have those pop-up ads." Flagships (RiftCompare, DexCompar
   is false stays false. Paid price rows, buy buttons and Premium are not ads here and are never gated.
 - The site switches on by itself at the first build after it crosses a line. Never hand-edit the JSON to force ads on.
 
+## 2026-12-22: Crawl audit: pages Google can read whole, and reach
+
+Bill: "I want fully optimised for crawling", and visitors first. From a crawl of the network's sites as phone and desktop Google.
+
+- **The menu's brand links reach the brand pages.** They were `/brands/<brand>?cat=<category>`, and robots.txt blocks every query URL, so a sitewide menu gave the brand pages nothing. They are now `/brands/<brand>#cat=<category>`: a crawler follows the plain page, and `PhoneBrowser` turns the fragment into the same filter for a visitor.
+- **The seasonal pages have a way in.** /boxing-day, /january-sales and /lunar-new-year were in the sitemap with no followed link to them. The deals page links whichever is in season (`salesInSeason`), as one quiet text line. It also links /is-this-a-good-price.
+
 ## Guides high on the home page, on phones too (owner, 2026-12-20)
 
 Bill: "blogs and guides are our biggest lever to get visitors ... I see a lot of sites putting it on the homepage." The home's
@@ -3043,3 +3050,88 @@ Bing Webmaster Tools flagged "IndexNow is in batch mode" (Moderate) for comparee
 apart, for at most 75 minutes (`INDEXNOW_GROUP`, `INDEXNOW_GAP_SEC`, `INDEXNOW_MAX_MIN`); a longer list rides the last group, a 429
 stops the run. No new workflow, no extra deploy and the daily `[deploy]` gate is untouched; the gradual fetches also soften the
 empty-CDN burst the 2026-11-06 entry cut. `indexNowGroups` in `lib/indexing.ts`, `tests/indexing.test.ts`.
+
+## 2026-12-22: The phone buy bar waits until the price table has scrolled away (owner: "make it better")
+
+After "I want all the intrusive stuff removed", the owner took our recommendation for the buy bar stuck to the bottom of phone
+product pages: it no longer covers the hero or the price table. `BuyBarReveal` slides it up only once the price table has gone
+above the top of the screen; hidden, it is `data-buybar="hidden"`, aria-hidden and inert. It is one line and one button (the
+cheapest price, the store, its button): the paid-alternative line and any second eBay button left the bar (they stay in the hero
+and the price table). `tests/buybar-reveal.test.ts`.
+
+
+## 2026-12-22: No floating Feedback button (owner: "make it better")
+
+After "I want all the intrusive stuff removed", the owner took our recommendation: the floating Feedback button is off
+(`FEEDBACK_FLOAT_ON = false`), so nothing floats over the page. Feedback stays inline: the footer's "Was this page useful?" line
+and the /feedback (or /contact) page.
+
+
+## 2026-12-22: The price line says where, when and who checked (AI answers)
+
+Owner, 22 Dec: "Im starting to realise how important AEO is so we need to focus". Studies of ChatGPT's own index this month
+found that its free, instant answers use a page's title and about 200 characters from its heading on, and open no page at all.
+Ours read "iPhone 18 Pro Max Lowest price · 256GB · 8 stores compared $2,244at digiDirect": no country, no day, no name to
+credit, and the price run into the shop. Assistants open about 460 of this site's pages a day, most of them products, deals and
+category pages.
+
+- Product pages: the small line over the price is now "Lowest price in Australia on 22 December 2026 · 256GB · Compare Empire checked
+  8 stores". The day is when the cheapest store was read (`storeCheckedAt`), in the country's own clock. Nothing in stock says so.
+- Category pages: the count sentence gains the cheapest price, our name and the day. Deals pages open with their first card in words.
+- No new line for people to read on product and category pages, and no title, heading or internal link changed (Google freeze to 25 Dec).
+- Fixed on the way: picking a colour showed the option's best price beside the colour's cheapest shop. The figure is now that shop's.
+
+Words in `src/lib/price-label.ts`, pinned by `tests/price-label.test.ts`.
+
+## 2026-12-22: Released the same day, on the owner's yes
+
+The owner asked for one urgent release of everything merged on 22 December ("When all pending tasks are done do an urgent deploys of all
+these changes"), rather than waiting for the next scheduled build. This entry is that release; no code changes with it.
+
+## 2026-12-22: The home and sale pages open with a price, a store and a day (AI answers)
+
+Owner, 22 Dec: "Im starting to realise how important AEO is so we need to focus", and visitors first. A day of request counts showed
+that the page AI assistants open most is the home page (48 opens a day here, about 570 over all our sites), and it began with what
+the site does: no price, no day, no store, and "we" for a name. ChatGPT's free answers read the title and about 200 characters from
+the heading on, and open nothing.
+
+- Home pages: "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics. Compare Empire checks
+  98 US stores every morning. Every price saved since October 24." The product is the first of the page's own "Popular" order whose
+  lowest price a second store backs up: the same option, in stock, at most a fifth dearer (`firstBacked`, `lib/store-rows.ts`). A lone
+  low price is the likeliest misread listing, so it never opens a page. Pre-orders, plans, eBay and Amazon rows are out. The "was it
+  ever $1,499?" promise stays where the history can keep it. Phones hide the line as before (2026-11-26); it is in the HTML.
+- Deals, Boxing Day, January sales and the other sale pages: the first line names the two deals people open most (`rankDeals`), of
+  different products, each backed the same way, instead of the first card, which was the widest gap on the page. No deal backed: the
+  first card, as before. A sale page then says its day in one sentence (`saleWhen`); what the sale is, and "check the price before you
+  buy", moved under the deals (`SaleAbout`), so a phone reaches the first deal sooner.
+- **A product's price is one a shopper can pay (`lowestBuyable`, `build-catalog.ts`).** The card took the lowest price of any option,
+  so a sold-out 128GB could set it: 48 products today (US 12, Australia 17, UK 16, Singapore 3), such as the Pixel 10 Pro at $889.99
+  in the US with nothing in stock under $999. A sold-out option counts only when every option is sold out. From the next price check.
+
+No title, heading, description or link changed (Google freeze to 25 Dec). `tests/store-rows.test.ts`, `tests/price-label.test.ts`,
+`tests/sale-seasons.test.ts`.
+
+## 2026-12-22: Second release of the day, on the owner's yes
+
+A second release of what merged after the first one. The owner asked for urgent release of the 22 December work ("When all pending tasks are done do an urgent deploys of all
+these changes"), rather than waiting for the next scheduled build. This entry is the second release; no code changes with it.
+
+## 2026-12-23 — Only eBay and Amazon above the stores; the other searches go under them
+
+Owner (video of the iPhone Duo page on a phone): between the eBay and Amazon rows and the first store sat three more eBay
+searches (New, Refurbished, Used), four "Search Harvey Norman / Big W / Kmart / Kogan" rows and the affiliate fine print, so a
+visitor scrolled a full screen before the first real store price. "We just want eBay, Amazon at the very top", and no second eBay
+link where an eBay price already shows. Reverses the 2026-12-05 "searches and big-chain links at the top too" for this site.
+Now: eBay (its listing, or the search when there is none) and Amazon sit on top; the store rows follow; under them ONE "Also
+search" line holds Refurbished and Used on eBay and the big chains, with the fine print. "New on eBay" is gone (the eBay row is
+already eBay's new listing). Every link keeps its tag, rel and buy_click kind. On phones the priced eBay and Amazon rows show the
+store row's small arrow instead of the wide button, which had squeezed "Amazon AU" into one word a line.
+
+## 2026-12-24: Boxing Day sales take over from Christmas Eve here too
+
+Owner, 2026-12-23: "start re theming for boxing day" and "leverage as much boxing day promotions as possible". Sixteen sister sites
+changed that day and this one was missed, although it has a Boxing Day page for Australia. The shared files now match theirs
+(`lib/offer-calendar.ts`, `BfModeBar.tsx`): the bar says "Boxing Day sales" from 24 to 26 December, "Boxing Week" from the 27th to the
+31st, and the new year's from 1 to 7 January, each from the visitor's own midnight, linking `/boxing-day` and then `/january-sales`. The
+Christmas look ends on 23 December (`CHRISTMAS_TO`). No store's sale, code or date is claimed: Amazon Australia had not confirmed its
+2026 dates on 23 December. `tests/offer-calendar.test.ts`, `tests/season.test.ts`.

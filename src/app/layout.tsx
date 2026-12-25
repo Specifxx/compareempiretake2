@@ -96,8 +96,9 @@ function navDepartments(region: RegionId): NavDepartment[] {
           emoji: c.emoji,
           featured: FEATURED.includes(c.id),
           count: brands.reduce((n, b) => n + b.count, 0),
-          // Brand pages exist for Australia only so far.
-          brands: region === "au" ? brands.slice(0, 6).map((b) => ({ name: b.brand, href: `/brands/${b.slug}?cat=${c.id}` })) : [],
+          // Brand pages exist for Australia only so far. The category rides in the fragment, not in ?cat=: robots.txt blocks every
+          // query URL, so as ?cat= links the menu gave the brand pages nothing (crawl audit, 2026-12-22). PhoneBrowser reads it.
+          brands: region === "au" ? brands.slice(0, 6).map((b) => ({ name: b.brand, href: `/brands/${b.slug}#cat=${c.id}` })) : [],
         };
       }),
   })).filter((d) => d.categories.length);
@@ -118,7 +119,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${sans.variable} ${mono.variable} dark`} data-regions={regions.join(" ")} data-festive={CHRISTMAS_FESTIVE_LAYER ? "" : undefined} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        {/* Christmas (1 November to Boxing Day): data-season on <html> from the visitor's own date. lib/season.ts. */}
+        {/* Christmas (1 November to 23 December): data-season on <html> from the visitor's own date. lib/season.ts. */}
         <script dangerouslySetInnerHTML={{ __html: SEASON_BOOT_SCRIPT }} />
         {/* The visitor's own region (owner, 2026-11-01): moves a person, never a crawler, to their region's copy of the page. lib/region.ts. */}
         <script dangerouslySetInnerHTML={{ __html: REGION_BOOT_SCRIPT }} />

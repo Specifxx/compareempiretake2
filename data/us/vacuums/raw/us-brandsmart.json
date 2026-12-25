@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:39:29.890Z",
+ "scrapedAt": "2026-12-24T23:51:18.423Z",
  "offers": [
   {
    "retailer": "us-brandsmart",
@@ -21,6 +21,16 @@
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/b3c72b0e-d65f-41c4-ba22-82ea8eca207b.jpg?v=1790148333",
    "inStock": true,
    "brand": "Dyson"
+  },
+  {
+   "retailer": "us-brandsmart",
+   "sku": "3437",
+   "title": "CleanView Compact Turbo Upright Vacuum",
+   "url": "https://www.brandsmartusa.com/products/appliances-upright-vacuums-3437",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/f748f410-bade-4de2-9e3b-b2ffe86e4e8a.jpg?v=1795202735",
+   "inStock": true,
+   "brand": "BISSELL"
   },
   {
    "retailer": "us-brandsmart",
@@ -67,7 +77,7 @@
    "retailer": "us-brandsmart",
    "sku": "NES520",
    "title": "Corded Stick Vacuum Cleaner",
-   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-nes520",
+   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-shop-all-vacuum-cleaners-floor-care-corded-stick-vacuum-cleaner",
    "price": 129.99,
    "wasPrice": 199.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/9f987602-78d6-4811-9651-d6eb1b8de9ad.jpg?v=1790099843",
@@ -79,7 +89,7 @@
    "retailer": "us-brandsmart",
    "sku": "EHVS3510AR",
    "title": "Ergorapido Pet Vacuum",
-   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-ergorapido-pet-vacuum",
+   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-shop-all-vacuum-cleaners-floor-care-ergorapido-pet-vacuum",
    "price": 229.99,
    "wasPrice": 329,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/37ddc5e6-10da-4182-b23c-06983b1947df.jpg?v=1790103491",
@@ -147,28 +157,6 @@
   },
   {
    "retailer": "us-brandsmart",
-   "sku": "BH53605V",
-   "title": "ONEPWR Emerge Cordless Stick Vacuum",
-   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-bh53605v",
-   "price": 219.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/477fdde5-de1d-4bbe-b999-de8241badf4b.jpg?v=1795199194",
-   "inStock": true,
-   "brand": "Hoover",
-   "mpn": "BH53605V"
-  },
-  {
-   "retailer": "us-brandsmart",
-   "sku": "IA3241",
-   "title": "PowerDetect Speed Cordless Vacuum Clean & Empty System",
-   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-ia3241",
-   "price": 499.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/17a63933-cc36-445d-86b4-9e1ad1919318.jpg?v=1793898979",
-   "inStock": true,
-   "brand": "Shark",
-   "mpn": "IA3241"
-  },
-  {
-   "retailer": "us-brandsmart",
    "sku": "NEC370GR",
    "title": "RapidClean Ultra Cordless Stick Vacuum in Green",
    "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-nec370gr",
@@ -187,6 +175,18 @@
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/5c01f505-6480-4d15-8102-2ce5d337c39b.jpg?v=1790184022",
    "inStock": true,
    "brand": "BISSELL"
+  },
+  {
+   "retailer": "us-brandsmart",
+   "sku": "HV371",
+   "title": "Rocket Pro DLX Corded Stick Vacuum",
+   "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-hv371",
+   "price": 139.99,
+   "wasPrice": 199.99,
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/4ef941f4-5a3e-4707-a2ea-54277c8fa410.jpg?v=1794601034",
+   "inStock": true,
+   "brand": "Shark",
+   "mpn": "HV371"
   },
   {
    "retailer": "us-brandsmart",
@@ -228,7 +228,7 @@
    "title": "SV65 Cordless StickVac",
    "url": "https://www.brandsmartusa.com/products/appliances-stick-vacuums-ihsv65-wht",
    "price": 119.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/product-image_87a91a43-eb81-4d26-a6a9-6b1c93f2e2d2.png?v=1790187639",
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/2435d35b-562f-4f61-97ac-1a1faac32558.png?v=1797868858",
    "inStock": true,
    "brand": "iHome",
    "mpn": "IHSV65-WHT"
@@ -277,16 +277,6 @@
    "inStock": true,
    "brand": "Electrolux",
    "mpn": "EHVS7551AO"
-  },
-  {
-   "retailer": "us-brandsmart",
-   "sku": "447921-01",
-   "title": "V11 Cordless Vacuum - Blue/Nickel",
-   "url": "https://www.brandsmartusa.com/products/appliances-vacuum-cleaners-floor-care-stick-vacuums-v11-cordless-vacuum-blue-nickel",
-   "price": 569.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/dfc2c03c-9076-499d-9dd3-4979e49f2e20.jpg?v=1790101638",
-   "inStock": true,
-   "brand": "Dyson"
   },
   {
    "retailer": "us-brandsmart",

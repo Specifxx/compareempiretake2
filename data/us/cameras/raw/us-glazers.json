@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:41:43.256Z",
+ "scrapedAt": "2026-12-24T23:53:43.709Z",
  "offers": [
   {
    "retailer": "us-glazers",
@@ -198,7 +198,7 @@
    "url": "https://www.glazerscamera.com/products/canon-eos-r10-body",
    "price": 1099,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/EOSR10Body01_5331C002AA.jpg?v=1653367037",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon"
   },
   {
@@ -348,7 +348,7 @@
    "url": "https://www.glazerscamera.com/products/canon-powershot-g7x-mkiii-blk",
    "price": 929.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/icag7xm3b_3.jpg?v=1614038579",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon"
   },
   {
@@ -378,7 +378,7 @@
    "url": "https://www.glazerscamera.com/products/canon-powershot-sx740-hs-silv",
    "price": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/hr_sx740hs_silver_3q_cl.jpg?v=1614034475",
-   "inStock": true,
+   "inStock": false,
    "brand": "Canon"
   },
   {
@@ -602,7 +602,7 @@
    "price": 79.95,
    "wasPrice": 89.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/358851696312501Hero.png?v=1774047731",
-   "inStock": false,
+   "inStock": true,
    "brand": "Fujifilm"
   },
   {
@@ -1383,7 +1383,7 @@
    "url": "https://www.glazerscamera.com/products/leica-q3-43mm-apo",
    "price": 7950,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/13636_01_Hero.png?v=1726875858",
-   "inStock": false,
+   "inStock": true,
    "brand": "Leica"
   },
   {
@@ -1423,7 +1423,7 @@
    "url": "https://www.glazerscamera.com/products/leica-q3",
    "price": 7350,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/929021908001Hero.png?v=1779912516",
-   "inStock": true,
+   "inStock": false,
    "brand": "Leica"
   },
   {
@@ -1493,7 +1493,7 @@
    "url": "https://www.glazerscamera.com/products/sl3-p-vario-kit-24-70",
    "price": 8390,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/392141069201Hero.png?v=1782242368",
-   "inStock": true,
+   "inStock": false,
    "brand": "Leica"
   },
   {
@@ -1716,7 +1716,7 @@
    "url": "https://www.glazerscamera.com/products/lumix-dc-l10-black",
    "price": 1499.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/38145DC-L10K01Hero.png?v=1778613441",
-   "inStock": false,
+   "inStock": true,
    "brand": "Lumix"
   },
   {
@@ -1902,7 +1902,7 @@
    "price": 1049.95,
    "wasPrice": 1149.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/s01P1100SKU26541GZR34511BK_front34l_lo_w.jpg?v=1738735185",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon"
   },
   {
@@ -2586,7 +2586,7 @@
    "url": "https://www.glazerscamera.com/products/sigma-cn-91-dc-connector",
    "price": 79,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/46659EY390001Hero.png?v=1794958186",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sigma"
   },
   {
@@ -2884,20 +2884,11 @@
   },
   {
    "retailer": "us-glazers",
-   "sku": "25557",
-   "title": "Wandrd Essential Camera Cube V2",
-   "url": "https://www.glazerscamera.com/products/wandrd-cam-cube-essential-21",
-   "price": 74,
-   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/25557_CCE-BK-2_01_Hero_b5918b4f-2fc3-4b94-ace1-dd61c37ccd4e.png?v=1753210853",
-   "inStock": true,
-   "brand": "Wandrd"
-  },
-  {
-   "retailer": "us-glazers",
    "sku": "25564",
    "title": "Wandrd Essential+ Camera Cube V2",
    "url": "https://www.glazerscamera.com/products/camera-cube-essential-31",
-   "price": 84,
+   "price": 67.2,
+   "wasPrice": 84,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/25564_CCEP-BK-2_01_Hero.png?v=1753209268",
    "inStock": true,
    "brand": "Wandrd"
@@ -2907,7 +2898,8 @@
    "sku": "25578",
    "title": "Wandrd Pro Camera Cube V2",
    "url": "https://www.glazerscamera.com/products/camera-cube-pro-21",
-   "price": 109,
+   "price": 87.2,
+   "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/25578_CCP-BK-2_01_Hero.png?v=1753212265",
    "inStock": true,
    "brand": "Wandrd"
@@ -2917,7 +2909,8 @@
    "sku": "25571",
    "title": "Wandrd Pro+ Camera Cube V2",
    "url": "https://www.glazerscamera.com/products/camera-cube-pro-31",
-   "price": 119,
+   "price": 95.2,
+   "wasPrice": 119,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/25571_CCPP-BK-2_01_Hero_8c9a0499-be91-445f-a606-bde7c03bc437.png?v=1753213333",
    "inStock": true,
    "brand": "Wandrd"

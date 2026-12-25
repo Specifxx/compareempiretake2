@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:27:09.404Z",
+ "scrapedAt": "2026-12-24T23:38:56.706Z",
  "offers": [
   {
    "retailer": "ple",
@@ -65,7 +65,8 @@
    "brand": "ASUS",
    "mpn": "ROG Delta II KJP",
    "url": "https://www.ple.com.au/products/681771/asus-rog-delta-ii-tri-mode-wireless-gaming-headset-kojima-productions",
-   "price": 459,
+   "price": 299,
+   "wasPrice": 459,
    "image": "https://plecom.imgix.net/iil-461166-681771.jpg?w=600&h=600",
    "inStock": true
   },
@@ -76,7 +77,8 @@
    "brand": "ASUS",
    "mpn": "ROG DELTA II WHITE",
    "url": "https://www.ple.com.au/products/674519/asus-rog-delta-ii-tri-mode-wireless-gaming-headset-white",
-   "price": 369,
+   "price": 299,
+   "wasPrice": 369,
    "image": "https://plecom.imgix.net/iil-429677-674519.jpg?w=600&h=600",
    "inStock": true
   },
@@ -87,7 +89,7 @@
    "brand": "ASUS",
    "mpn": "ROG DELTA S",
    "url": "https://www.ple.com.au/products/644785/asus-rog-delta-s-usb-c-multi-platform-gaming-headset",
-   "price": 349,
+   "price": 94,
    "wasPrice": 389,
    "image": "https://plecom.imgix.net/iil-244676-644785.jpg?w=600&h=600",
    "inStock": true
@@ -121,7 +123,8 @@
    "brand": "ASUS",
    "mpn": "ROG PELTA",
    "url": "https://www.ple.com.au/products/673677/asus-rog-pelta-wireless-gaming-headset",
-   "price": 249,
+   "price": 199,
+   "wasPrice": 249,
    "image": "https://plecom.imgix.net/iil-422286-673677.jpg?w=600&h=600",
    "inStock": true
   },
@@ -143,7 +146,7 @@
    "brand": "ASUS",
    "mpn": "TUF GAMING H1 WIRELESS",
    "url": "https://www.ple.com.au/products/662584/asus-tuf-gaming-h1-wireless-gaming-headset",
-   "price": 119,
+   "price": 149,
    "wasPrice": 169,
    "image": "https://plecom.imgix.net/iil-356831-662584.jpg?w=600&h=600",
    "inStock": true
@@ -200,7 +203,7 @@
    "brand": "Beyerdynamic",
    "mpn": "BD1000310",
    "url": "https://www.ple.com.au/products/685460/beyerdynamic-dt1770-pro-mkii-closed-studio-reference-headphones",
-   "price": 799,
+   "price": 789,
    "wasPrice": 999,
    "image": "https://plecom.imgix.net/iil-474267-685460.jpg?w=600&h=600",
    "inStock": true
@@ -236,7 +239,7 @@
    "brand": "Beyerdynamic",
    "mpn": "BD737704",
    "url": "https://www.ple.com.au/products/685456/beyerdynamic-dt700-pro-x-closed-studio-headphones",
-   "price": 409,
+   "price": 389,
    "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-474276-685456.jpg?w=600&h=600",
    "inStock": true
@@ -275,7 +278,7 @@
    "price": 269,
    "wasPrice": 319,
    "image": "https://plecom.imgix.net/iil-473730-685449.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -403,7 +406,7 @@
    "brand": "Beyerdynamic",
    "mpn": "BD1001615",
    "url": "https://www.ple.com.au/products/685463/beyerdynamic-mmx-150-wireless-gaming-headset-arctic-white",
-   "price": 294,
+   "price": 239,
    "wasPrice": 319,
    "image": "https://plecom.imgix.net/iil-474199-685463.jpg?w=600&h=600",
    "inStock": true
@@ -427,7 +430,7 @@
    "brand": "Beyerdynamic",
    "mpn": "BD1001973",
    "url": "https://www.ple.com.au/products/685465/beyerdynamic-mmx-230-wireless-gaming-headset-arctic-white",
-   "price": 344,
+   "price": 309,
    "wasPrice": 419,
    "image": "https://plecom.imgix.net/iil-474227-685465.jpg?w=600&h=600",
    "inStock": true
@@ -439,7 +442,7 @@
    "brand": "Beyerdynamic",
    "mpn": "BD1001969",
    "url": "https://www.ple.com.au/products/685464/beyerdynamic-mmx-230-wireless-gaming-headset-black",
-   "price": 359,
+   "price": 325,
    "wasPrice": 419,
    "image": "https://plecom.imgix.net/iil-474233-685464.jpg?w=600&h=600",
    "inStock": true
@@ -662,6 +665,17 @@
   },
   {
    "retailer": "ple",
+   "sku": "689933",
+   "title": "Creative Outlier Go - Open Ear Headphones",
+   "brand": "Creative",
+   "mpn": "90062930",
+   "url": "https://www.ple.com.au/products/689933/creative-outlier-go-open-ear-headphones",
+   "price": 89,
+   "image": "https://plecom.imgix.net/iil-493361-689933.jpg?w=600&h=600",
+   "inStock": false
+  },
+  {
+   "retailer": "ple",
    "sku": "683445",
    "title": "Fantech CRUZE 7.1 Wired Gaming Headset with Detachable Mic",
    "brand": "Fantech",
@@ -701,8 +715,7 @@
    "brand": "Fractal Design",
    "mpn": "FD-HS-SCA1-01",
    "url": "https://www.ple.com.au/products/676143/fractal-design-scape-wireless-headset-dark",
-   "price": 239,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://plecom.imgix.net/iil-433604-676143.jpg?w=600&h=600",
    "inStock": true
   },
@@ -713,8 +726,7 @@
    "brand": "Fractal Design",
    "mpn": "FD-HS-SCA1-02",
    "url": "https://www.ple.com.au/products/676144/fractal-design-scape-wireless-headset-light",
-   "price": 239,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://plecom.imgix.net/iil-433600-676144.jpg?w=600&h=600",
    "inStock": true
   },
@@ -725,7 +737,7 @@
    "brand": "HyperX",
    "mpn": "4P5D4AA",
    "url": "https://www.ple.com.au/products/651407/hyperx-cloud-alpha-wireless-gaming-headset",
-   "price": 174,
+   "price": 249,
    "wasPrice": 299,
    "image": "https://plecom.imgix.net/iil-296928-651407.jpg?w=600&h=600",
    "inStock": false
@@ -782,10 +794,9 @@
    "brand": "HyperX",
    "mpn": "A59Z0AA",
    "url": "https://www.ple.com.au/products/683475/hyperx-cloud-iii-s-wireless-gaming-headset-red",
-   "price": 199,
-   "wasPrice": 299,
+   "price": 299,
    "image": "https://plecom.imgix.net/iil-465018-683475.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -806,7 +817,7 @@
    "brand": "HyperX",
    "mpn": "683L9AA",
    "url": "https://www.ple.com.au/products/655201/hyperx-cloud-stinger-2-core-wired-gaming-headset",
-   "price": 44,
+   "price": 54,
    "wasPrice": 59,
    "image": "https://plecom.imgix.net/iil-312551-655201.jpg?w=600&h=600",
    "inStock": false
@@ -818,8 +829,7 @@
    "brand": "HyperX",
    "mpn": "BS1T5AA",
    "url": "https://www.ple.com.au/products/686019/hyperx-cloud-stinger-3-wired-gaming-headset-black",
-   "price": 54,
-   "wasPrice": 79,
+   "price": 79,
    "image": "https://plecom.imgix.net/iil-474815-686019.jpg?w=600&h=600",
    "inStock": true
   },
@@ -842,8 +852,7 @@
    "brand": "HyperX",
    "mpn": "BS1T8AA",
    "url": "https://www.ple.com.au/products/686021/hyperx-cloud-stinger-3-wireless-gaming-headset-black",
-   "price": 116,
-   "wasPrice": 159,
+   "price": 159,
    "image": "https://plecom.imgix.net/iil-474810-686021.jpg?w=600&h=600",
    "inStock": false
   },
@@ -877,7 +886,7 @@
    "brand": "Logitech",
    "mpn": "939-002048",
    "url": "https://www.ple.com.au/products/687555/logitech-g-astro-a10-wired-gaming-headset-black",
-   "price": 49,
+   "price": 72,
    "wasPrice": 99,
    "image": "https://plecom.imgix.net/iil-482471-687555.jpg?w=600&h=600",
    "inStock": true
@@ -985,7 +994,7 @@
    "brand": "Logitech",
    "mpn": "981-001264",
    "url": "https://www.ple.com.au/products/660959/logitech-g-pro-x-2-lightspeed-wireless-71-gaming-headset-black",
-   "price": 295,
+   "price": 349,
    "wasPrice": 449.95,
    "image": "https://plecom.imgix.net/iil-345924-660959.jpg?w=600&h=600",
    "inStock": true
@@ -1081,18 +1090,6 @@
    "price": 82,
    "wasPrice": 129.95,
    "image": "https://plecom.imgix.net/iil-265485-647301.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
-   "sku": "647303",
-   "title": "Logitech G335 Wired Gaming Headset (White)",
-   "brand": "Logitech",
-   "mpn": "981-001019",
-   "url": "https://www.ple.com.au/products/647303/logitech-g335-wired-gaming-headset-white",
-   "price": 99,
-   "wasPrice": 129.95,
-   "image": "https://plecom.imgix.net/iil-265489-647303.jpg?w=600&h=600",
    "inStock": true
   },
   {
@@ -1268,10 +1265,9 @@
    "brand": "MCHOSE",
    "mpn": "HSMCV913",
    "url": "https://www.ple.com.au/products/684305/mchose-v9-turbo-wireless-rgb-gaming-headset-with-magnetic-charging-station-white-gold",
-   "price": 149,
-   "wasPrice": 179,
+   "price": 179,
    "image": "https://plecom.imgix.net/iil-467946-684305.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1357,8 +1353,7 @@
    "brand": "Moondrop",
    "mpn": "MDNICEBUDSBK",
    "url": "https://www.ple.com.au/products/687131/moondrop-nice-buds-dynamic-wired-earbuds-with-mic-black",
-   "price": 15,
-   "wasPrice": 19,
+   "price": 19,
    "image": "https://plecom.imgix.net/iil-480694-687131.jpg?w=600&h=600",
    "inStock": true
   },
@@ -1551,7 +1546,7 @@
    "brand": "Razer",
    "mpn": "RZ04-05220400",
    "url": "https://www.ple.com.au/products/680283/razer-barracuda-x-chroma-wireless-multi-platform-gaming-headset-phantom-white",
-   "price": 169,
+   "price": 161,
    "wasPrice": 239,
    "image": "https://plecom.imgix.net/iil-451977-680283.jpg?w=600&h=600",
    "inStock": true
@@ -1575,7 +1570,7 @@
    "brand": "Razer",
    "mpn": "RZ04-04960200",
    "url": "https://www.ple.com.au/products/665395/razer-blackshark-v2-hyperspeed-wireless-ultra-lightweight-esports-headset-white",
-   "price": 129,
+   "price": 219,
    "wasPrice": 240,
    "image": "https://plecom.imgix.net/iil-378362-665395.jpg?w=600&h=600",
    "inStock": false
@@ -1687,17 +1682,6 @@
   },
   {
    "retailer": "ple",
-   "sku": "678338",
-   "title": "Razer Kraken Kitty V3 Pro - Wireless RGB Gaming Headset (Quartz Pink)",
-   "brand": "Razer",
-   "mpn": "RZ04-05170200",
-   "url": "https://www.ple.com.au/products/678338/razer-kraken-kitty-v3-pro-wireless-rgb-gaming-headset-quartz-pink",
-   "price": 329,
-   "image": "https://plecom.imgix.net/iil-444898-678338.jpg?w=600&h=600",
-   "inStock": true
-  },
-  {
-   "retailer": "ple",
    "sku": "678340",
    "title": "Razer Kraken Kitty V3 Pro - Wireless RGB Gaming Headset (White)",
    "brand": "Razer",
@@ -1763,7 +1747,7 @@
    "url": "https://www.ple.com.au/products/686053/razer-kraken-v4-x-wired-gaming-headset-pokmon-espeonumbreon-edition",
    "price": 179,
    "image": "https://plecom.imgix.net/iil-475131-686053.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1953,7 +1937,7 @@
    "price": 279,
    "wasPrice": 499,
    "image": "https://plecom.imgix.net/iil-444834-678510.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1986,7 +1970,7 @@
    "brand": "SteelSeries",
    "mpn": "61607",
    "url": "https://www.ple.com.au/products/655273/steelseries-arctis-nova-1-gaming-headset-white",
-   "price": 129,
+   "price": 109,
    "wasPrice": 139,
    "image": "https://plecom.imgix.net/iil-311631-655273.jpg?w=600&h=600",
    "inStock": true
@@ -1998,7 +1982,7 @@
    "brand": "SteelSeries",
    "mpn": "61631",
    "url": "https://www.ple.com.au/products/654587/steelseries-arctis-nova-3-gaming-headset",
-   "price": 179,
+   "price": 165,
    "wasPrice": 199,
    "image": "https://plecom.imgix.net/iil-308851-654587.jpg?w=600&h=600",
    "inStock": true
@@ -2102,7 +2086,7 @@
    "brand": "SteelSeries",
    "mpn": "61527",
    "url": "https://www.ple.com.au/products/653014/steelseries-arctis-nova-pro-gaming-headset-for-pc-and-playstation",
-   "price": 524,
+   "price": 489,
    "wasPrice": 565,
    "image": "https://plecom.imgix.net/iil-300926-653014.jpg?w=600&h=600",
    "inStock": true
@@ -2114,7 +2098,7 @@
    "brand": "SteelSeries",
    "mpn": "61721",
    "url": "https://www.ple.com.au/products/684471/steelseries-arctis-nova-pro-omni-wireless-gaming-headset-black",
-   "price": 869,
+   "price": 669,
    "wasPrice": 879,
    "image": "https://plecom.imgix.net/iil-470923-684471.jpg?w=600&h=600",
    "inStock": true
@@ -2149,7 +2133,7 @@
    "brand": "Microsoft",
    "mpn": "8LI-00003",
    "url": "https://www.ple.com.au/products/683441/xbox-wired-stereo-headset",
-   "price": 79,
+   "price": 49,
    "wasPrice": 89,
    "image": "https://plecom.imgix.net/iil-464643-683441.jpg?w=600&h=600",
    "inStock": true

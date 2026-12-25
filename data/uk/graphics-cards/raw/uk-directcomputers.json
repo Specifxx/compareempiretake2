@@ -1,22 +1,12 @@
 {
- "scrapedAt": "2026-12-20T22:55:18.282Z",
+ "scrapedAt": "2026-12-25T00:07:23.821Z",
  "offers": [
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "100-506115",
-   "title": "AMD Radeon Pro WX 3200 4 GB GDDR5",
-   "url": "https://directcomputers.co.uk/products/radeon-pro-wx-3200-4gb",
-   "price": 175.99,
-   "wasPrice": 176.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/206fa56633fe7c3ba2300e0c2137a82a.jpg?v=1781341350",
-   "inStock": true
-  },
   {
    "retailer": "uk-directcomputers",
    "sku": "90-GA6TZZ-00UANZ",
    "title": "Asrock Challenger Radeon RX 9070 GRE AMD 12 GB GDDR6",
    "url": "https://directcomputers.co.uk/products/rx9070gre-cl-12g",
-   "price": 762.99,
+   "price": 774.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ad18c9c8a259943db810902339b67261_e1426011-a49d-4120-bec9-e166c8bcd048.jpg?v=1796524252",
    "inStock": true,
    "brand": "ASROCK",
@@ -38,7 +28,7 @@
    "sku": "90YV0AT0-M0NA00",
    "title": "ASUS GT1030-SL-2G-BRK NVIDIA GeForce GT 1030 2 GB GDDR5",
    "url": "https://directcomputers.co.uk/products/asus-geforce-gt1030-2gb-ddr5-pcie3-dvi-hdmi-1506mhz-clock-silent-low-profile-bracket-included",
-   "price": 131.99,
+   "price": 133.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a58350f3e7710121c8f84812a5f8d297.jpg?v=1764726515",
    "inStock": true,
    "brand": "ASUS",
@@ -46,21 +36,11 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "90YV0M1G-M0NA00",
-   "title": "ASUS T1-RTX5070-O12G-GAMING NVIDIA GeForce RTX 5070 12 GB GDDR7",
-   "url": "https://directcomputers.co.uk/products/asus-rtx-5070-12gb-t1-oc",
-   "price": 1007.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/23c0f4c3ac65004120a3a41dfe94a02d84f6728a561618ef77826ff8b208ab2f.jpg?v=1789262067",
-   "inStock": true,
-   "brand": "ASUS",
-   "mpn": "90YV0M1G-M0NA00"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "90YV0MN0-M0NA00",
    "title": "ASUS Turbo -AI-PRO-R9700-32G AMD Radeon AI PRO R9700 32 GB GDDR6",
    "url": "https://directcomputers.co.uk/products/turbo-ai-pro-r9700-32g",
-   "price": 2490.99,
+   "price": 2494.99,
+   "wasPrice": 2528.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/8eeeb76522884c0836b70ac0d019d369.jpg?v=1788658101",
    "inStock": true,
    "brand": "ASUS",
@@ -76,17 +56,6 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-N5080AORUS IF-16GD"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "GV-N5080AORUS M-16GD",
-   "title": "GIGABYTE AORUS GeForce RTX 5080 MASTER 16G Graphics Card",
-   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5080-aorus-master-16g-graphics-card-16gb-gddr7-10752-cuda-cores-2805-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port",
-   "price": 2081.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/9dec2015e4243966bb69b8e85a63648b.jpg?v=1754616760",
-   "inStock": true,
-   "brand": "GIGABYTE",
-   "mpn": "GV-N5080AORUS M-16GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -134,17 +103,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "GV-R76GAMING OC-8GD",
-   "title": "GIGABYTE GAMING Radeon RX 7600 OC 8G AMD 8 GB GDDR6",
-   "url": "https://directcomputers.co.uk/products/grgig-r76goc",
-   "price": 505.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/254500a4e893d054d08e47d869183e9f.jpg?v=1770811563",
-   "inStock": true,
-   "brand": "GIGABYTE",
-   "mpn": "GV-R76GAMING OC-8GD"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "GV-N3050WF2OCV2-8GD",
    "title": "GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 8G NVIDIA 8 GB GDDR6",
    "url": "https://directcomputers.co.uk/products/gigabyte-rtx-3050-8gb-windforce-oc-v2",
@@ -175,17 +133,6 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-N5050OC-8GL"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "GV-N5060EAGLEMAX OC-8GD",
-   "title": "GIGABYTE GeForce RTX 5060 EAGLE MAX OC 8G Graphics Card",
-   "url": "https://directcomputers.co.uk/products/gv-n5060eaglemax-oc-8gd",
-   "price": 567.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/448a478b2d9d89293b5c676ba21d9eca.jpg?v=1776819016",
-   "inStock": true,
-   "brand": "GIGABYTE",
-   "mpn": "GV-N5060EAGLEMAX OC-8GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -233,25 +180,15 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "GV-N507TAERO OC-16GD",
-   "title": "GIGABYTE GeForce RTX 5070 Ti AERO OC 16G Graphics Card",
-   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5070-ti-aero-oc-16g-graphics-card-16gb-gddr7-8960-cuda-cores-2588-mhz-core-clock-triple-fan-white-rgb-3x-displayports-1x-hdmi-port",
-   "price": 1464.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/165b2165ad83efd9f82d9a2c27d0301f.jpg?v=1763175786",
+   "sku": "GV-N5060WF2OC-8GD",
+   "title": "GIGABYTE GeForce RTX 5060 WINDFORCE OC 8G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5060-windforce-oc-8gb-gddr7-graphics-card-3840-cuda-cores-2512mhz-core-clock-dual-fan-1x-displayports-1x-hdmi-ports",
+   "price": 528.99,
+   "wasPrice": 539.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/00d690515c4fb184127f63d9631210d9.jpg?v=1765337702",
    "inStock": true,
    "brand": "GIGABYTE",
-   "mpn": "GV-N507TAERO OC-16GD"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "GV-N507TGAMING OC-16GD",
-   "title": "GIGABYTE GeForce RTX 5070 Ti GAMING OC 16G Graphics Card",
-   "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5070-ti-gaming-oc-16g-graphics-card-16gb-gddr7-8960-cuda-cores-2588-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port",
-   "price": 1432.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/3dcebb120959c0663288f13f17a244e9.jpg?v=1772073532",
-   "inStock": true,
-   "brand": "GIGABYTE",
-   "mpn": "GV-N507TGAMING OC-16GD"
+   "mpn": "GV-N5060WF2OC-8GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -270,7 +207,8 @@
    "sku": "GV-N5090GAMING OC-32GD",
    "title": "GIGABYTE GeForce RTX 5090 GAMING OC 32G Graphics Card",
    "url": "https://directcomputers.co.uk/products/gigabyte-nvidia-geforce-rtx-5090-gaming-oc-32g-graphics-card-32gb-gddr7-21760-cuda-cores-2550-mhz-core-clock-triple-fan-rgb-3x-displayports-1x-hdmi-port",
-   "price": 9431.99,
+   "price": 8120.99,
+   "wasPrice": 9431.99,
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/0e86e24d14c864df45a0176fea0dacf3.jpg?v=1770902172",
    "inStock": true,
    "brand": "GIGABYTE",
@@ -308,6 +246,18 @@
    "inStock": true,
    "brand": "GIGABYTE",
    "mpn": "GV-R9070XTGAMING OC-16GD"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "GV-R907XGAMINGOCICE-16GD",
+   "title": "GIGABYTE Radeon RX 9070 XT GAMING OC ICE 16G Graphics Card",
+   "url": "https://directcomputers.co.uk/products/gigabyte-rx-9070-xt-16gb-gaming-oc-ice",
+   "price": 1127.99,
+   "wasPrice": 1255.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/f287ac0a739fd88db8b8c1bfc027dc71.jpg?v=1773195550",
+   "inStock": true,
+   "brand": "GIGABYTE",
+   "mpn": "GV-R907XGAMINGOCICE-16GD"
   },
   {
    "retailer": "uk-directcomputers",
@@ -354,6 +304,16 @@
   },
   {
    "retailer": "uk-directcomputers",
+   "sku": "GEFORCE RTX 5060 TI 8G VENTUS 2X OC PLUS",
+   "title": "MSI GeForce RTX 5060 TI 8G VENTUS 2X OC PLUS NVIDIA 8 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/msi-rtx-5060-ti-8gb-ventus-2x-oc-plus",
+   "price": 644.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/5830459dfd61f1fed4c9f23d210d5d09.jpg?v=1773561280",
+   "inStock": true,
+   "mpn": "GEFORCE RTX 5060 TI 8G VENTUS 2X OC PLUS"
+  },
+  {
+   "retailer": "uk-directcomputers",
    "sku": "NE63050018JE-1072F",
    "title": "Palit GeForce RTX 3050 StormX 6GB NVIDIA GDDR6",
    "url": "https://directcomputers.co.uk/products/palit-rtx3050-stormx-6gb-ddr6-dvi-hdmi-dp-1470mhz-clock-compact-design",
@@ -387,14 +347,25 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "NE7506T019T1-GB2061S",
-   "title": "Palit GeForce RTX 5060 Ti Infinity 3 NVIDIA 16 GB GDDR7",
-   "url": "https://directcomputers.co.uk/products/palit-rtx5060-ti-infinity-3-pcie5-16gb-ddr7-hdmi-3-dp-2572mhz-clock-compact-sff-ready",
-   "price": 917.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/8c4c416e808a3edd6ae33bbd559ffef7_fe1c3f8f-8ccb-4631-a7d7-81d9701c6a4e.jpg?v=1781264350",
+   "sku": "NE75060U19P1-GB2063M",
+   "title": "Palit GeForce RTX 5060 White OC NVIDIA 8 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/palit-rtx5060-white-oc-pcie5-8gb-ddr7-hdmi-3-dp-2527mhz-clock-rgb-lighting-overclocked-compact-design",
+   "price": 572.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/1490abcb457f09fc619126f6d567fdf9_fd1f9104-bd1e-4a68-895e-9ca6f1130274.jpg?v=1781271154",
    "inStock": true,
    "brand": "PALIT",
-   "mpn": "NE7506T019T1-GB2061S"
+   "mpn": "NE75060U19P1-GB2063M"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE75070019K9-GB2050S",
+   "title": "Palit GeForce RTX 5070 Infinity 3 NVIDIA 12 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/palit-rtx5070-infinity-3-pcie5-12gb-ddr7-hdmi-3-dp-2512mhz-clock-compact-sff-ready",
+   "price": 966.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/ec06c943927bf06f3f17232f9f274198_71c1830b-f8e9-494b-981c-d2d9b495ad2f.jpg?v=1781256003",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE75070019K9-GB2050S"
   },
   {
    "retailer": "uk-directcomputers",
@@ -406,6 +377,39 @@
    "inStock": true,
    "brand": "PALIT",
    "mpn": "NE75070S19K9-GB2050S"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE7507T019T2-GB2031U",
+   "title": "Palit GeForce RTX 5070 Ti GamingPro-S NVIDIA 16 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/palit-rtx-5070-ti-16gb-gamingpro-s",
+   "price": 1566.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/d5996f36fee976722c51fd6a9dd91d0a_c6772bd3-ff6a-4cc2-a7a8-c304b9bcf8fc.jpg?v=1781279046",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE7507T019T2-GB2031U"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE7507TS19T2-GB2031U",
+   "title": "Palit GeForce RTX 5070 Ti GamingPro-S OC NVIDIA 16 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/palit-rtx-5070-ti-16gb-gamingpro-s-oc",
+   "price": 1593.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/d5996f36fee976722c51fd6a9dd91d0a.jpg?v=1781279035",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE7507TS19T2-GB2031U"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE75070U19K9-GB2050W",
+   "title": "Palit GeForce RTX 5070 White OC NVIDIA 12 GB GDDR7",
+   "url": "https://directcomputers.co.uk/products/palit-5070-12gb-oc-white",
+   "price": 983.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/3c1a75fa2a2e0796632f35ab815b72b0.jpg?v=1781277100",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE75070U19K9-GB2050W"
   },
   {
    "retailer": "uk-directcomputers",
@@ -439,6 +443,28 @@
    "inStock": true,
    "brand": "PALIT",
    "mpn": "NE75070S19K9-GB2050S"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE75070019K9-GB2050S",
+   "title": "PALIT RTX5070 INFINITY 312GB DDR7",
+   "url": "https://directcomputers.co.uk/products/palit-rtx5070-infinity-312gb-ddr7",
+   "price": 966.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/Coming-Soon_6f42da42-a4fb-42b6-9fb1-e0180cb9ffcd.jpg?v=1773498964",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE75070019K9-GB2050S"
+  },
+  {
+   "retailer": "uk-directcomputers",
+   "sku": "NE7507T019T2-GB2031U",
+   "title": "PALIT RTX5070TI GAMINGPRO-S 16GB",
+   "url": "https://directcomputers.co.uk/products/palit-rtx5070ti-gamingpro-s-16gb",
+   "price": 1566.99,
+   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/Coming-Soon_9866f9fe-aa10-45b2-8833-a27d866e98eb.jpg?v=1776523063",
+   "inStock": true,
+   "brand": "PALIT",
+   "mpn": "NE7507T019T2-GB2031U"
   },
   {
    "retailer": "uk-directcomputers",
@@ -482,16 +508,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "VCNRTXPRO2000-PB",
-   "title": "PNY RTX PRO 2000 Blackwell NVIDIA 16 GB GDDR7",
-   "url": "https://directcomputers.co.uk/products/pny-rtx-pro-2000-blackwell-16gb",
-   "price": 1741.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/3422a43ec1195abc619a73019f643c7d_5399f72e-92c4-417d-afe8-b1361defbf4e.jpg?v=1793499096",
-   "inStock": true,
-   "mpn": "VCNRTXPRO2000-PB"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "VCNRTXPRO4000LP-PB",
    "title": "PNY RTX PRO 4000 Blackwell NVIDIA 24 GB GDDR7",
    "url": "https://directcomputers.co.uk/products/pny-rtx-pro-4000-sff-blackwell-24gb",
@@ -500,16 +516,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/7a34d24b7da1305b43b69e8c40dbd126_0830bfce-3d58-40c1-a955-f1df7086ded3.jpg?v=1795917327",
    "inStock": true,
    "mpn": "VCNRTXPRO4000LP-PB"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "VCNRTXPRO4000-PB",
-   "title": "PNY RTX PRO 4000 Blackwell NVIDIA 24 GB GDDR7",
-   "url": "https://directcomputers.co.uk/products/pny-rtx-pro-4000-blackwell-24gb",
-   "price": 3222.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/c584d90a7890605465c961f54bf7e00d_3c05c611-a2b5-4ba8-8a4a-43036e9e15d7.jpg?v=1793499092",
-   "inStock": true,
-   "mpn": "VCNRTXPRO4000-PB"
   },
   {
    "retailer": "uk-directcomputers",
@@ -543,28 +549,6 @@
   },
   {
    "retailer": "uk-directcomputers",
-   "sku": "RX9070XT 16G-L/OC",
-   "title": "PowerColor Hellhound Radeon RX 9070 XT AMD 16 GB GDDR6",
-   "url": "https://directcomputers.co.uk/products/powercolor-rx-9070-xt-oc-16gb-hellhound",
-   "price": 1323.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/a18a1dd1caa39642358f812f494fa61f.jpg?v=1781276375",
-   "inStock": true,
-   "brand": "POWERCOLOR",
-   "mpn": "RX9070XT 16G-L/OC"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "RX9070XT 16G-L/OC/WHITE",
-   "title": "PowerColor Hellhound Radeon RX 9070 XT Spectral White AMD 16 GB GDDR6",
-   "url": "https://directcomputers.co.uk/products/powercolor-rx-9070-xt-16gb-hh-oc-white",
-   "price": 1323.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/4c1cb551aeff25b93fc6834c30b4a40d.jpg?v=1781277971",
-   "inStock": true,
-   "brand": "POWERCOLOR",
-   "mpn": "RX9070XT 16G-L/OC/WHITE"
-  },
-  {
-   "retailer": "uk-directcomputers",
    "sku": "RX9060XT 8G-A",
    "title": "PowerColor Reaper Radeon RX 9060 XT GAMING OC 8G Graphics Card - 8GB GDDR6, 128bit, PCI-E 5.0, 3320 MHz Core Clock, 2 x DisplayPort, 1 x HDMI, GV-R9060XTGAMING OC-8GD",
    "url": "https://directcomputers.co.uk/products/powercolor-rx-9060-xt-8gb-reaper-1",
@@ -573,17 +557,6 @@
    "inStock": true,
    "brand": "POWERCOLOR",
    "mpn": "RX9060XT 8G-A"
-  },
-  {
-   "retailer": "uk-directcomputers",
-   "sku": "RX9060XT 16G-A",
-   "title": "PowerColor Reaper Radeon RX 9060 XT GAMING OC 8G Graphics Card - 8GB GDDR6, 128bit, PCI-E 5.0, 3320 MHz Core Clock, 2 x DisplayPort, 1 x HDMI, GV-R9060XTGAMING OC-8GD",
-   "url": "https://directcomputers.co.uk/products/powercolor-rx-9060-xt-16gb-reaper-1",
-   "price": 913.99,
-   "image": "https://cdn.shopify.com/s/files/1/0580/6886/1080/files/b8558e60e08a51b4c211179eaafeab05_bc410acf-2066-446e-9b21-fa83e356204c.jpg?v=1791682300",
-   "inStock": true,
-   "brand": "POWERCOLOR",
-   "mpn": "RX9060XT 16G-A"
   },
   {
    "retailer": "uk-directcomputers",

@@ -18,6 +18,7 @@ import { withCurated } from "../src/lib/specs-curated";
 import { productCodes } from "../src/lib/match-more";
 import { parseTitle, slugify, storageLabel } from "../src/lib/normalize";
 import { RETAILERS } from "../src/lib/retailers";
+import { lowestBuyable } from "../src/lib/store-rows";
 import { cleanTitle } from "./lib/http";
 import type { Catalog, CategoryId, HistoryDay, StoreSeries, Offer, Phone, RawOffer, RetailerId, Specs, Variant } from "../src/lib/types";
 
@@ -285,7 +286,7 @@ function build(category: CategoryId) {
       images,
       colours,
       variants,
-      bestPrice: Math.min(...variants.map((v) => v.bestPrice)),
+      bestPrice: lowestBuyable(variants),
       retailerCount: new Set(offersAll.map((o) => o.retailer)).size,
       offerCount: offersAll.length,
       blurb: blurb ? blurb.replace(/\s\d{1,2}\s+(?=[,.;])/g, "").replace(/(?<=[.!])\s\d{1,2}(?=\s[A-Z])/g, "").replace(/\s+([,.])/g, "$1").split(/(?<=\.)\s/).slice(0, 3).join(" ").slice(0, 320) : undefined,

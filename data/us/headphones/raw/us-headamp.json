@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:41:18.877Z",
+ "scrapedAt": "2026-12-24T23:53:21.103Z",
  "offers": [
   {
    "retailer": "us-headamp",
@@ -1718,7 +1718,7 @@
    "url": "https://www.headamp.com/products/dan-clark-e3?variant=44337401856217",
    "price": 2299.99,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/dan-clark-e3-angle.jpg?v=1701202276",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dan Clark Audio",
    "mpn": "E300 008"
   },
@@ -2047,7 +2047,7 @@
    "url": "https://www.headamp.com/products/dan-clark-audio-noire-x-open-back?variant=46561883521241",
    "price": 1299.99,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/dan-clark-noire-xo-main.jpg?v=1746544872",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dan Clark Audio",
    "mpn": "XNXO ST003"
   },
@@ -2503,7 +2503,7 @@
   },
   {
    "retailer": "us-headamp",
-   "sku": "48530113626329",
+   "sku": "HIFIMAN-EDITION-XV",
    "title": "HIFIMAN Edition XV Open-Back Headphones",
    "url": "https://www.headamp.com/products/hifiman-edition-xv",
    "price": 349,
@@ -2601,7 +2601,7 @@
    "price": 1699,
    "wasPrice": 3499,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/products/hifiman-he1000se_02.jpg?v=1794960892",
-   "inStock": true,
+   "inStock": false,
    "brand": "HIFIMAN",
    "mpn": "HIFIMAN-HE1000SE"
   },
@@ -2677,7 +2677,7 @@
    "price": 179,
    "wasPrice": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/products/SUNDARA1.jpg?v=1762525909",
-   "inStock": true,
+   "inStock": false,
    "brand": "HIFIMAN"
   },
   {
@@ -3084,7 +3084,7 @@
    "url": "https://www.headamp.com/products/noble-prestige-encore?variant=48494981480665",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/noble-prestige-encore-black-main.jpg?v=1775595105",
-   "inStock": false,
+   "inStock": true,
    "brand": "Noble Audio"
   },
   {
@@ -3094,7 +3094,7 @@
    "url": "https://www.headamp.com/products/noble-prestige-encore?variant=48494981513433",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/noble-fokus-presitge-encore-main.jpg?v=1775595105",
-   "inStock": false,
+   "inStock": true,
    "brand": "Noble Audio"
   },
   {
@@ -3409,6 +3409,28 @@
   },
   {
    "retailer": "us-headamp",
+   "sku": "SENN-HD569",
+   "title": "Sennheiser HD 569 Closed-Back Headphones",
+   "url": "https://www.headamp.com/products/sennheiser-hd569",
+   "price": 179.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd569-main.jpg?v=1709053305",
+   "inStock": true,
+   "brand": "Sennheiser",
+   "mpn": "SENN-HD569"
+  },
+  {
+   "retailer": "us-headamp",
+   "sku": "SENNHEISER-HD599",
+   "title": "Sennheiser HD 599 Open-Back Headphones",
+   "url": "https://www.headamp.com/products/sennheiser-hd599-open-back-headphone",
+   "price": 239.95,
+   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd599-lgangle.jpg?v=1762534175",
+   "inStock": false,
+   "brand": "Sennheiser",
+   "mpn": "SENNHEISER-HD599"
+  },
+  {
+   "retailer": "us-headamp",
    "sku": "SENN-HD550",
    "title": "Sennheiser HD550 Open-Back Headphone",
    "url": "https://www.headamp.com/products/sennheiser-hd550",
@@ -3428,17 +3450,6 @@
    "inStock": false,
    "brand": "Sennheiser",
    "mpn": "SENNHEISER-HD560S"
-  },
-  {
-   "retailer": "us-headamp",
-   "sku": "SENN-HD569",
-   "title": "Sennheiser HD569 Closed-Back Headphone",
-   "url": "https://www.headamp.com/products/sennheiser-hd569",
-   "price": 179.95,
-   "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/sennheiser-hd569-main.jpg?v=1709053305",
-   "inStock": true,
-   "brand": "Sennheiser",
-   "mpn": "SENN-HD569"
   },
   {
    "retailer": "us-headamp",
@@ -3715,7 +3726,7 @@
    "url": "https://www.headamp.com/products/stax-sr-l500-mk2?variant=47723069079769",
    "price": 830,
    "image": "https://cdn.shopify.com/s/files/1/0024/1788/5248/files/stax-srl500mk2-mains.jpg?v=1762525969",
-   "inStock": true,
+   "inStock": false,
    "brand": "STAX",
    "mpn": "STAX-SRL500MK2"
   },

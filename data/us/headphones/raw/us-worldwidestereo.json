@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:46:06.878Z",
+ "scrapedAt": "2026-12-24T23:57:43.791Z",
  "offers": [
   {
    "retailer": "us-worldwidestereo",
@@ -210,7 +210,7 @@
    "price": 219,
    "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Audio-Technica-ATH-AL5NC-Wireless-On-Ear-Headphones-Image-13.jpg?v=1788926653",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audio-Technica"
   },
   {
@@ -250,7 +250,7 @@
    "url": "https://www.worldwidestereo.com/products/audio-technica-ath-awx7000-closed-back-dynamic-headphones",
    "price": 3799,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Audio-Technica-ATH-AWX7000-Closed-Back-Dynamic-Headphones-Image-01.jpg?v=1792728486",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio-Technica"
   },
   {
@@ -281,7 +281,7 @@
    "price": 119,
    "wasPrice": 139,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/177579_WWS1.jpg?v=1706903391",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audio-Technica"
   },
   {
@@ -314,7 +314,7 @@
    "price": 79,
    "wasPrice": 89,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/179230_WWS1.jpg?v=1704316299",
-   "inStock": false,
+   "inStock": true,
    "brand": "Audio-Technica"
   },
   {
@@ -336,7 +336,7 @@
    "price": 179,
    "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/177157_WWS1.jpg?v=1754254453",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio-Technica"
   },
   {
@@ -389,7 +389,7 @@
    "url": "https://www.worldwidestereo.com/products/audio-technica-ath-s300bt-bluetooth-over-ear-headphones-beige",
    "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_e4b215b1-8df9-4ae9-8e40-043f221595ec.jpg?v=1769875504",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audio-Technica"
   },
   {
@@ -498,7 +498,7 @@
    "price": 119.99,
    "wasPrice": 249.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-AMIRON-ZERO-Open-Ear-Clip-on-Earbuds-Sport-Image-06.jpg?v=1793374269",
-   "inStock": false,
+   "inStock": true,
    "brand": "Beyerdynamic"
   },
   {
@@ -817,7 +817,7 @@
    "price": 159.99,
    "wasPrice": 249.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-DT-990-PRO-Open-Back-Studio-Headphones-250-Ohms-Image-01.jpg?v=1793375275",
-   "inStock": false,
+   "inStock": true,
    "brand": "Beyerdynamic"
   },
   {
@@ -828,7 +828,7 @@
    "price": 209.99,
    "wasPrice": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-DT-990-PRO-X-Studio-Headphones-Image-01.jpg?v=1793375275",
-   "inStock": false,
+   "inStock": true,
    "brand": "Beyerdynamic"
   },
   {
@@ -839,7 +839,7 @@
    "price": 139.99,
    "wasPrice": 279.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-MMX-150-Wireless-Gaming-Headset-Arctic-White-Image-01.jpg?v=1793375283",
-   "inStock": true,
+   "inStock": false,
    "brand": "Beyerdynamic"
   },
   {
@@ -861,7 +861,7 @@
    "price": 199.99,
    "wasPrice": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-MMX-230-Wireless-Gaming-Headset-with-Active-Noise-Cancellation-Artic-White-Image-01.jpg?v=1793375284",
-   "inStock": false,
+   "inStock": true,
    "brand": "Beyerdynamic"
   },
   {
@@ -872,7 +872,7 @@
    "price": 199.99,
    "wasPrice": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/beyerdynamic-MMX-230-Wireless-Gaming-Headset-with-Active-Noise-Cancellation-Black-Image-01.jpg?v=1793375284",
-   "inStock": false,
+   "inStock": true,
    "brand": "Beyerdynamic"
   },
   {
@@ -1292,26 +1292,6 @@
   },
   {
    "retailer": "us-worldwidestereo",
-   "sku": "51960825905463",
-   "title": "Bowers & Wilkins Pi8 In-Ear Bluetooth True Wireless Earbuds (Dark Burgundy)",
-   "url": "https://www.worldwidestereo.com/products/bowers-wilkins-pi8-in-ear-bluetooth-true-wireless-earbuds-dark-burgundy",
-   "price": 499,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Pi8-In-Ear-Bluetooth-True-Wireless-Earbuds-Dark-Burgundy-Image-01.jpg?v=1776194884",
-   "inStock": false,
-   "brand": "Bowers & Wilkins"
-  },
-  {
-   "retailer": "us-worldwidestereo",
-   "sku": "51960825938231",
-   "title": "Bowers & Wilkins Pi8 In-Ear Bluetooth True Wireless Earbuds (Pale Mauve)",
-   "url": "https://www.worldwidestereo.com/products/bowers-wilkins-pi8-in-ear-bluetooth-true-wireless-earbuds-pale-mauve",
-   "price": 499,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Pi8-In-Ear-Bluetooth-True-Wireless-Earbuds-Pale-Mauve-Image-01.jpg?v=1776194884",
-   "inStock": false,
-   "brand": "Bowers & Wilkins"
-  },
-  {
-   "retailer": "us-worldwidestereo",
    "sku": "50641684169015",
    "title": "Bowers & Wilkins Px7 S3 Wireless Noise Canceling Bluetooth Headphones (Anthracite Black)",
    "url": "https://www.worldwidestereo.com/products/bowers-wilkins-px7-s3-wireless-noise-canceling-bluetooth-headphones-anthracite-black",
@@ -1342,41 +1322,11 @@
   },
   {
    "retailer": "us-worldwidestereo",
-   "sku": "51960818532663",
-   "title": "Bowers & Wilkins Px7 S3 Wireless Noise Canceling Bluetooth Headphones (Vintage Maroon)",
-   "url": "https://www.worldwidestereo.com/products/bowers-wilkins-px7-s3-wireless-noise-canceling-bluetooth-headphones-vintage-maroon",
-   "price": 479,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Px7-S3-Wireless-Noise-Canceling-Bluetooth-Headphones-Vintage-Maroon-Image-01.jpg?v=1776194616",
-   "inStock": false,
-   "brand": "Bowers & Wilkins"
-  },
-  {
-   "retailer": "us-worldwidestereo",
-   "sku": "52016297541943",
-   "title": "Bowers & Wilkins Px8 S2 Wireless Noise Canceling Bluetooth Headphones (Midnight Blue)",
-   "url": "https://www.worldwidestereo.com/products/bowers-wilkins-px8-s2-wireless-noise-canceling-bluetooth-headphones-midnight-blue",
-   "price": 799,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Px8-S2-Wireless-Noise-Canceling-Bluetooth-Headphones-Midnight-Blue-Image-05.jpg?v=1776830600",
-   "inStock": false,
-   "brand": "Bowers & Wilkins"
-  },
-  {
-   "retailer": "us-worldwidestereo",
    "sku": "51125902213431",
    "title": "Bowers & Wilkins Px8 S2 Wireless Noise Canceling Bluetooth Headphones (Onyx Black)",
    "url": "https://www.worldwidestereo.com/products/bowers-wilkins-px8-s2-wireless-noise-canceling-bluetooth-headphones-onyx-black",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Px8-S2-Wireless-Noise-Canceling-Bluetooth-Headphones-Onyx-Black-Image-03.jpg?v=1776195774",
-   "inStock": false,
-   "brand": "Bowers & Wilkins"
-  },
-  {
-   "retailer": "us-worldwidestereo",
-   "sku": "52016297836855",
-   "title": "Bowers & Wilkins Px8 S2 Wireless Noise Canceling Bluetooth Headphones (Pearl Blue)",
-   "url": "https://www.worldwidestereo.com/products/bowers-wilkins-px8-s2-wireless-noise-canceling-bluetooth-headphones-pearl-blue",
-   "price": 799,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Bowers-Wilkins-Px8-S2-Wireless-Noise-Canceling-Bluetooth-Headphones-Pearl-Blue-Image-08.jpg?v=1776830600",
    "inStock": false,
    "brand": "Bowers & Wilkins"
   },
@@ -1452,7 +1402,7 @@
    "price": 899,
    "wasPrice": 1250,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/11_07ff3a5d-3cde-48e4-8cc3-57e809bd90f5.jpg?v=1729863550",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dali"
   },
   {
@@ -1614,7 +1564,7 @@
    "price": 1349,
    "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Focal-Bathys-MG-Over-Ear-Bluetooth-Headphones-Graphen-Grey-Image-01.jpg?v=1781014739",
-   "inStock": true,
+   "inStock": false,
    "brand": "Focal"
   },
   {
@@ -1625,7 +1575,7 @@
    "price": 1349,
    "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_4ae35c23-33e8-45ab-b029-b82cc7e962c4.jpg?v=1762447660",
-   "inStock": false,
+   "inStock": true,
    "brand": "Focal"
   },
   {
@@ -1729,10 +1679,10 @@
    "sku": "51556538614071",
    "title": "JBL Endurance Peak 4 True Wireless Sports Earbuds with Noise Cancellation (Black)",
    "url": "https://www.worldwidestereo.com/products/jbl-endurance-peak-4-true-wireless-sports-earbuds-with-noise-cancellation-black",
-   "price": 79.95,
+   "price": 89.95,
    "wasPrice": 156,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Endurance-Peak-4-True-Wireless-Sports-Earbuds-with-Noise-Cancellation-Black-Image-01.jpg?v=1769800555",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1740,10 +1690,10 @@
    "sku": "51556540481847",
    "title": "JBL Endurance Peak 4 True Wireless Sports Earbuds with Noise Cancellation (Purple)",
    "url": "https://www.worldwidestereo.com/products/jbl-endurance-peak-4-true-wireless-sports-earbuds-with-noise-cancellation-purple",
-   "price": 79.95,
+   "price": 89.95,
    "wasPrice": 156,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Endurance-Peak-4-True-Wireless-Sports-Earbuds-with-Noise-Cancellation-Purple-Image-01.jpg?v=1769800781",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1762,10 +1712,10 @@
    "sku": "50285337018679",
    "title": "JBL Endurance Race 2 Noise Cancelling True Wireless Sport Earbuds (Black)",
    "url": "https://www.worldwidestereo.com/products/jbl-endurance-race-2-noise-cancelling-true-wireless-sport-headphones-black",
-   "price": 49.95,
+   "price": 64.95,
    "wasPrice": 105,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/24_243a8391-71e9-4c3e-9194-c5380ef3c82f.jpg?v=1761059046",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1814,17 +1764,6 @@
   },
   {
    "retailer": "us-worldwidestereo",
-   "sku": "48563246858551",
-   "title": "JBL Live 670NC Wireless On-Ear Adaptive Noise Cancelling Headphones (White)",
-   "url": "https://www.worldwidestereo.com/products/jbl-live-670nc-wireless-on-ear-adaptive-noise-cancelling-headphones-white",
-   "price": 129.95,
-   "wasPrice": 156,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/1_f9d41122-6bf5-4223-9f6c-cdc1b83e0d71.jpg?v=1726151166",
-   "inStock": true,
-   "brand": "JBL"
-  },
-  {
-   "retailer": "us-worldwidestereo",
    "sku": "51781712871735",
    "title": "JBL Live 680NC On Ear Noise Cancelling Wireless Headphones (Black)",
    "url": "https://www.worldwidestereo.com/products/jbl-live-680nc-on-ear-noise-cancelling-wireless-headphones-black",
@@ -1842,7 +1781,7 @@
    "price": 89.95,
    "wasPrice": 192,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Live-680NC-On-Ear-Noise-Cancelling-Wireless-Headphones-Champagne-Image-01.jpg?v=1775232229",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1850,10 +1789,10 @@
    "sku": "51781713002807",
    "title": "JBL Live 680NC On Ear Noise Cancelling Wireless Headphones (Green)",
    "url": "https://www.worldwidestereo.com/products/jbl-live-680nc-on-ear-noise-cancelling-wireless-headphones-green",
-   "price": 84.95,
+   "price": 89.95,
    "wasPrice": 192,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Live-680NC-On-Ear-Noise-Cancelling-Wireless-Headphones-Green-Image-10.jpg?v=1775232230",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1886,7 +1825,7 @@
    "price": 129.95,
    "wasPrice": 300,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Live-780NC-Over-Ear-Noise-Cancelling-Wireless-Headphones-Black-Image-01.jpg?v=1773547882",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -1908,7 +1847,7 @@
    "price": 129.95,
    "wasPrice": 300,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Live-780NC-Over-Ear-Noise-Cancelling-Wireless-Headphones-Green-Image-01.jpg?v=1773547882",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2029,7 +1968,7 @@
    "price": 114.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Quantum-360X-Over-Ear-Gaming-Headphones-Black-Image-01.jpg?v=1754109191",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2095,7 +2034,7 @@
    "price": 119.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Sense-Lite-Open-Ear-True-Wireless-Earbuds-Black-Image-11.jpg?v=1774373811",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2117,7 +2056,7 @@
    "price": 119.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Sense-Lite-Open-Ear-True-Wireless-Earbuds-White-Image-01.jpg?v=1774373811",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2150,7 +2089,7 @@
    "price": 99.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Soundgear-Clips-Open-Ear-True-Wireless-Earbuds-Blue-Image-05.jpg?v=1773342842",
-   "inStock": true,
+   "inStock": false,
    "brand": "JBL"
   },
   {
@@ -2161,7 +2100,7 @@
    "price": 99.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Soundgear-Clips-Open-Ear-True-Wireless-Earbuds-Copper-Image-14.jpg?v=1773342842",
-   "inStock": true,
+   "inStock": false,
    "brand": "JBL"
   },
   {
@@ -2172,7 +2111,7 @@
    "price": 99.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Soundgear-Clips-Open-Ear-True-Wireless-Earbuds-Purple-Image-01.jpg?v=1773342843",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2183,7 +2122,7 @@
    "price": 99.95,
    "wasPrice": 180,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Soundgear-Clips-Open-Ear-True-Wireless-Earbuds-White-Image-01.jpg?v=1773342843",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2205,7 +2144,7 @@
    "price": 194.95,
    "wasPrice": 460,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/BLK231124.jpg?v=1762447827",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2260,7 +2199,7 @@
    "price": 44.95,
    "wasPrice": 72,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-530BT-On-Ear-Bluetooth-Headphones-Black-Image-08_766acf43-3b62-47c4-b513-8a3a8a6abab9.jpg?v=1781409927",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2271,7 +2210,7 @@
    "price": 44.95,
    "wasPrice": 72,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-530BT-On-Ear-Bluetooth-Headphones-Blue-Image-01_3d4e13e5-36d5-49f5-aa81-dd22f6f0553a.jpg?v=1781409927",
-   "inStock": true,
+   "inStock": false,
    "brand": "JBL"
   },
   {
@@ -2326,7 +2265,7 @@
    "price": 69.95,
    "wasPrice": 120,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-680NC-Active-Noise-Cancelling-On-Ear-Bluetooth-Headphones-White-Image-01_6510e915-362f-4faa-8e01-d2febd97a703.jpg?v=1781409930",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2359,7 +2298,7 @@
    "price": 59.95,
    "wasPrice": 108,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-730NCBT-Over-Ear-Bluetooth-Headphones-White-Image-01_74a2dd8d-09ca-4010-8fbf-5268fa8fcb41.jpg?v=1781409929",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2370,7 +2309,7 @@
    "price": 89.95,
    "wasPrice": 156,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-780NC-Active-Noise-Cancelling-Over-Ear-Bluetooth-Headphones-Black-Image-01.jpg?v=1781409930",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2381,7 +2320,7 @@
    "price": 89.95,
    "wasPrice": 156,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-780NC-Active-Noise-Cancelling-Over-Ear-Bluetooth-Headphones-Blue-Image-01_766bc4c2-f695-4afa-871b-112444811b3e.jpg?v=1781409931",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2392,7 +2331,7 @@
    "price": 89.95,
    "wasPrice": 156,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/JBL-Tune-780NC-Active-Noise-Cancelling-Over-Ear-Bluetooth-Headphones-White-Image-01_3db2a973-98ec-4671-8a92-c03a020cffef.jpg?v=1781409931",
-   "inStock": false,
+   "inStock": true,
    "brand": "JBL"
   },
   {
@@ -2529,7 +2468,7 @@
    "url": "https://www.worldwidestereo.com/products/meze-audio-99-classics-over-ear-headphones-2nd-gen-walnut-gold",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/MezeAudio-99-Classics-Over-Ear-Headphones-2nd-Gen-Walnut-Gold-Image-01.jpg?v=1773542987",
-   "inStock": true,
+   "inStock": false,
    "brand": "Meze Audio"
   },
   {
@@ -2641,7 +2580,7 @@
    "url": "https://www.worldwidestereo.com/products/sennheiser-hd-569-around-ear-headphones-with-microphone",
    "price": 139.95,
    "wasPrice": 179.95,
-   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/167308_WWS1.jpg?v=1704306693",
+   "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-HD-569-Around-Ear-Headphones-with-Microphone-Image-07.jpg?v=1797964302",
    "inStock": true,
    "brand": "Sennheiser"
   },
@@ -2653,7 +2592,7 @@
    "price": 479.95,
    "wasPrice": 679.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/179283_WWS1.jpg?v=1773256793",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2708,7 +2647,7 @@
    "price": 449.95,
    "wasPrice": 499.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-HDB-630-Noise-Cancelling-Wireless-Headphones-with-Bluetooth_C2_AE-Adapter-Lunar-Silver-Image-02.jpg?v=1790308847",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2761,7 +2700,7 @@
    "url": "https://www.worldwidestereo.com/products/sennheiser-momentum-5-adaptive-noise-cancelling-bluetooth-wireless-headphone-lavender",
    "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-Momentum-5-Adaptive-Noise-Cancelling-Bluetooth-Wireless-Headphone-Lavender-Image-01.jpg?v=1788408193",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2771,7 +2710,7 @@
    "url": "https://www.worldwidestereo.com/products/sennheiser-momentum-5-adaptive-noise-cancelling-around-ear-bluetooth-wireless-headphones-black",
    "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-Momentum-5-Adaptive-Noise-Cancelling-Around-Ear-Bluetooth-Wireless-Headphones-Black-Image-01.jpg?v=1781582709",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2781,7 +2720,7 @@
    "url": "https://www.worldwidestereo.com/products/sennheiser-momentum-5-adaptive-noise-cancelling-around-ear-bluetooth-wireless-headphones-white",
    "price": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-Momentum-5-Adaptive-Noise-Cancelling-Around-Ear-Bluetooth-Wireless-Headphones-White-Image-01.jpg?v=1781582710",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2811,7 +2750,7 @@
    "url": "https://www.worldwidestereo.com/products/sennheiser-momentum-true-wireless-5-adaptive-noise-cancelling-bluetooth-earbuds-graphite",
    "price": 299.95,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/Sennheiser-Momentum-True-Wireless-5-Adaptive-Noise-Cancelling-Bluetooth-Earbuds-Graphite-Image-05.jpg?v=1788408194",
-   "inStock": false,
+   "inStock": true,
    "brand": "Sennheiser"
   },
   {
@@ -2840,7 +2779,7 @@
    "sku": "46843712930103",
    "title": "Shure AONIC 50 Gen 2 Bluetooth Wireless Noise Cancelling Headphones",
    "url": "https://www.worldwidestereo.com/products/shure-aonic-50-gen-2-bluetooth-wireless-noise-cancelling-headphones",
-   "price": 329,
+   "price": 389,
    "wasPrice": 436,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/179999_WWS1.jpg?v=1746459550",
    "inStock": true,
@@ -3153,8 +3092,7 @@
    "sku": "46701869957431",
    "title": "Sony WHCH720N/B Hybrid Wired & Wireless Bluetooth Noise Canceling Headphones",
    "url": "https://www.worldwidestereo.com/products/sony-whch720n-b-hybrid-wired-wireless-bluetooth-noise-canceling-headphones-with-adjustable-ambient-sound-siri-google-assistant-compatible-built-in-microphone",
-   "price": 138,
-   "wasPrice": 179.99,
+   "price": 178,
    "image": "https://cdn.shopify.com/s/files/1/0727/2860/9079/files/179469_WWS1.jpg?v=1734030567",
    "inStock": false,
    "brand": "Sony"

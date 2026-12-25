@@ -14,7 +14,13 @@ const KINDS = [
   ["other", "💬 Other"],
 ] as const;
 
-/** Floating "Feedback" button on every page: send feedback or write a review of the site. */
+/**
+ * The floating "💬 Feedback" button is OFF (owner, 2026-12-22: "I want all the intrusive stuff removed", then "make it better"):
+ * nothing floats over the page. The panel stays: OpenFeedbackButton (/contact), the reviews section and the footer's
+ * "Was this page useful?" line still open it.
+ */
+export const FEEDBACK_FLOAT_ON: boolean = false;
+
 /** A button anywhere on the site that opens the feedback panel. */
 export function OpenFeedbackButton({ className, children }: { className?: string; children: React.ReactNode }) {
   return <button type="button" className={className} onClick={() => window.dispatchEvent(new CustomEvent("ce:feedback", { detail: "feedback" }))}>{children}</button>;
@@ -37,14 +43,14 @@ export function FeedbackWidget() {
 
   return (
     <>
-      <button
+      {FEEDBACK_FLOAT_ON && <button
         onClick={() => setOpen(true)}
         data-feedback-button
         className="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2.5 text-sm font-semibold text-bg shadow-lift transition hover:scale-[1.03]"
         aria-label="Send feedback or write a review"
       >
         💬 Feedback
-      </button>
+      </button>}
       {open && (
         <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/40 p-4 sm:items-center" onClick={() => setOpen(false)}>
           <div className="card w-full max-w-md p-5 animate-fade-up" onClick={(e) => e.stopPropagation()} role="dialog" aria-label="Feedback">

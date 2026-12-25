@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-20T22:50:25.112Z",
+ "scrapedAt": "2026-12-25T00:01:52.607Z",
  "offers": [
   {
    "retailer": "uk-bose",
@@ -98,7 +98,7 @@
    "url": "https://www.bose.co.uk/p/earbuds/bose-quietcomfort-headphones/QCEARB24-HEADPHONEIN.html?dwvar_QCEARB24-HEADPHONEIN_color=TWILIGHT%20BLUE",
    "price": 99.95,
    "image": "https://assets.bosecreative.com/transform/1ce82859-ddb6-4780-b376-c5bab434d332/QCEBLE26-TwilightBlue_SF_Gallery_1_Desktop_3264x2448?format=avif&quality=95",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-bose",
@@ -229,7 +229,7 @@
    "title": "Bose QuietComfort SC Headphones - Black",
    "url": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-sc-headphones/QCSC-HEADPHONEARN.html?dwvar_QCSC-HEADPHONEARN_color=BLACK",
    "price": 189.95,
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-bose",
@@ -388,7 +388,7 @@
    "url": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html?dwvar_QCUH2-HEADPHONEARN_color=BLACK",
    "price": 299.95,
    "image": "https://assets.bosecreative.com/transform/dbd0f72b-d68f-4bef-9d38-88132ffa0048/QCUHII26-BoseBlack_SF_PDP_E-Comm_Gallery_1_1500x1120?format=avif&quality=95",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-bose",
@@ -421,7 +421,7 @@
    "url": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html?dwvar_QCUH2-HEADPHONEARN_color=DRIFTWOOD%20SAND",
    "price": 299.95,
    "image": "https://assets.bosecreative.com/transform/2ac16f2b-7abd-49a1-9a26-f68ab5d78469/QCUHIILE26-DriftwoodSand_E-Comm_Gallery_1_1632x1224?format=avif&quality=95",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-bose",
@@ -432,7 +432,7 @@
    "url": "https://www.bose.co.uk/p/headphones/bose-quietcomfort-ultra-headphones-2nd-gen/QCUH2-HEADPHONEARN.html?dwvar_QCUH2-HEADPHONEARN_color=MIDNIGHT%20VIOLET",
    "price": 299.95,
    "image": "https://assets.bosecreative.com/transform/e6ff1700-4749-4770-a02e-aff3a922475e/QCUHIILE26-MidnightViolet_E-Comm_Gallery_1_1632x1224?format=avif&quality=95",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-bose",
@@ -510,6 +510,16 @@
    "price": 149.95,
    "image": "https://assets.bosecreative.com/transform/aa577b46-1868-468c-8bd5-f0f6a91377bb/FY27_OE27-WhtSmk_PDP_EcomGal1_Silo_D_1500x1120?format=avif&quality=95",
    "inStock": true
+  },
+  {
+   "retailer": "uk-bose",
+   "sku": "881046-0060",
+   "mpn": "881046-0060",
+   "brand": "Bose",
+   "title": "Bose Ultra Open Earbuds",
+   "url": "https://www.bose.co.uk/p/earbuds/bose-ultra-open-earbuds/ULT-HEADPHONEOPN.html",
+   "price": 149.95,
+   "inStock": false
   },
   {
    "retailer": "uk-bose",
@@ -629,7 +639,7 @@
    "title": "Bose Ultra Open Earbuds - Moonlight Grey",
    "url": "https://www.bose.co.uk/p/earbuds/bose-ultra-open-earbuds/ULT-HEADPHONEOPN.html?dwvar_ULT-HEADPHONEOPN_color=MOONLIGHT%20GREY",
    "price": 299.95,
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-bose",
@@ -734,7 +744,7 @@
    "url": "https://www.bose.co.uk/p/earbuds/bose-ultra-open-earbuds-2nd-gen/ULT2-HEADPHONEOPN.html?dwvar_ULT2-HEADPHONEOPN_color=WHITE",
    "price": 229.95,
    "image": "https://assets.bosecreative.com/transform/21629d63-1654-445b-93b6-9ef6cdfaaf16/FY27_UOEBII27-WhtSmk_PDP_EcomGal1_Silo_D_1500x1120?format=avif&quality=95",
-   "inStock": true
+   "inStock": false
   }
  ]
 }
