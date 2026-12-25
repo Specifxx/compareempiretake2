@@ -11,6 +11,7 @@ import { HOME_PATH, isNeutralPath, REGIONS, withRegion, type RegionId } from "@/
 import { rememberRegion, useRegion } from "@/lib/use-region";
 import { Flag } from "./Flag";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
+import { PremiumMenu, PremiumMenuList } from "./plans/PremiumMenu";
 import { AccountHeaderLink, PremiumHeaderLink } from "./account/AccountHeaderLink";
 
 const AU_NAV = [
@@ -86,7 +87,9 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
             {/* The cart list (components/cart, owner 2026-11-06): every width, with its count. */}
             <CartHeaderLink className="shrink-0 text-ink-soft hover:text-ink" />
             {/* Premium (owner, 2026-12-15: "more visible … like Rift Compare and Dex Compare"): the gold pill, the star alone on phones. */}
-            <PremiumHeaderLink word="hidden sm:inline" className="mx-0.5" />
+            <PremiumHeaderLink word="hidden sm:inline" className="mx-0.5 md:hidden" />
+            {/* The drop-down with every Premium feature (owner, 2026-12-25), here from md and in the phone menu below it. */}
+            <PremiumMenu region={region} className="mx-0.5 hidden md:block" />
             {/* Accounts (owner, 2026-11-28): a quiet door to /account, never a prompt. */}
             <AccountHeaderLink />
             {regions.length > 1 && <RegionSwitcher regions={regions} nav={nav} />}
@@ -168,8 +171,11 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
             <button onClick={() => { setMenu(false); setOpen(true); }} className="mb-2 mt-1 flex h-11 w-full items-center gap-2 rounded-xl border border-line bg-bg-card px-3 text-left text-sm text-ink-mute">
               <SearchIcon className="h-4 w-4 shrink-0" /> Search products…
             </button>
+            <div className="px-3">
+              <PremiumMenuList region={region} onNavigate={() => setMenu(false)} />
+            </div>
             {departments.map((d) => (
-              <div key={d.name} className="border-t border-line py-3 first:border-0">
+              <div key={d.name} className="border-t border-line py-3">
                 <div className="eyebrow mb-1 px-3">{d.name}</div>
                 {d.categories.map((c) => (
                   <Link prefetch={false} key={c.href} href={c.href} onClick={() => setMenu(false)} className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-base font-medium hover:bg-bg-sunk">

@@ -152,6 +152,8 @@ const nextConfig = {
   // compareempire.com's callbacks (components/account/OAuthButtons.tsx ON_SITE); harmless until then.
   async rewrites() {
     return [
+      // The Gold tools' daily files (lib/gold-file.ts): this public repo's own default branch, so no function serves them. The path stays ours.
+      { source: "/api/gold/:market(US|UK|AU|CA|SG)", destination: "https://raw.githubusercontent.com/Specifxx/compareempiretake2/claude/admiring-newton-5xtu2p/data/gold/gold-:market.json" },
       { source: "/account-service/oauth/:provider(google|discord)", destination: "https://riftcompare.com/api/sister-premium/oauth/:provider" },
       { source: "/account-service/oauth/:provider(google|discord)/callback", destination: "https://riftcompare.com/api/auth/oauth/:provider/callback" },
     ];
