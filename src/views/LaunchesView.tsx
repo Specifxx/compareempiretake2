@@ -12,10 +12,10 @@ const day = (iso: string, region: RegionId) =>
 function Row({ r, region }: { r: CalendarLaunch; region: RegionId }) {
   const { launch, product, status } = r;
   return (
-    <li className="card flex flex-col gap-4 p-4 sm:flex-row sm:items-center">
+    <li className="line-row" data-k="phones-wearables">
       <div className="flex min-w-0 flex-1 items-center gap-4">
-        <div className="img-tile grid h-20 w-20 shrink-0 place-items-center overflow-hidden rounded-lg">
-          {product?.image && <img src={sized(product.image, 220)} alt={product.name} loading="lazy" className="product-img h-full w-full object-contain p-2" />}
+        <div className="line-img">
+          {product?.image && <img src={sized(product.image, 220)} alt={product.name} loading="lazy" className="kit-im" />}
         </div>
         <div className="min-w-0">
           <div className="text-xs font-medium text-ink-mute">{launch.brand}</div>
@@ -30,7 +30,7 @@ function Row({ r, region }: { r: CalendarLaunch; region: RegionId }) {
         </div>
       </div>
       {product ? (
-        <Link prefetch={false} href={product.href} className="flex shrink-0 items-center justify-between gap-4 rounded-lg border border-line px-4 py-3 transition hover:shadow-lift sm:flex-col sm:items-end sm:gap-0">
+        <Link prefetch={false} href={product.href} className="line-price">
           <span className="text-xs text-ink-mute">from</span>
           <span className="price text-xl">{money(product.bestPrice, region)}</span>
           <span className="text-xs text-ink-mute">{product.retailerCount} {product.retailerCount === 1 ? "store" : "stores"} · compare →</span>
@@ -45,10 +45,10 @@ function Row({ r, region }: { r: CalendarLaunch; region: RegionId }) {
 function PreorderRow({ r, region }: { r: StorePreorder; region: RegionId }) {
   const { product, stores } = r;
   return (
-    <li className="card flex flex-col gap-4 p-4 sm:flex-row sm:items-center">
+    <li className="line-row" data-k="phones-wearables">
       <div className="flex min-w-0 flex-1 items-center gap-4">
-        <div className="img-tile grid h-20 w-20 shrink-0 place-items-center overflow-hidden rounded-lg">
-          {product.image && <img src={sized(product.image, 220)} alt={product.name} loading="lazy" className="product-img h-full w-full object-contain p-2" />}
+        <div className="line-img">
+          {product.image && <img src={sized(product.image, 220)} alt={product.name} loading="lazy" className="kit-im" />}
         </div>
         <div className="min-w-0">
           <div className="text-xs font-medium text-ink-mute">{product.brand}</div>
@@ -57,7 +57,7 @@ function PreorderRow({ r, region }: { r: StorePreorder; region: RegionId }) {
           <div className="mt-1 text-xs font-semibold text-brand">Pre-order open at {stores} {stores === 1 ? "store" : "stores"}</div>
         </div>
       </div>
-      <Link prefetch={false} href={product.href} className="flex shrink-0 items-center justify-between gap-4 rounded-lg border border-line px-4 py-3 transition hover:shadow-lift sm:flex-col sm:items-end sm:gap-0">
+      <Link prefetch={false} href={product.href} className="line-price">
         <span className="text-xs text-ink-mute">from</span>
         <span className="price text-xl">{money(product.bestPrice, region)}</span>
         <span className="text-xs text-ink-mute">{product.retailerCount} {product.retailerCount === 1 ? "store" : "stores"} · compare →</span>
@@ -82,19 +82,19 @@ export function LaunchesView({ region }: { region: RegionId }) {
       {soon.length > 0 && (
         <section className="mt-8">
           <h2 className="mb-3 font-display text-xl font-bold tracking-tight">Coming soon</h2>
-          <ul className="grid gap-3">{soon.map((r) => <Row key={r.launch.key} r={r} region={region} />)}</ul>
+          <ul className="line-rows">{soon.map((r) => <Row key={r.launch.key} r={r} region={region} />)}</ul>
         </section>
       )}
       {pre.length > 0 && (
         <section className="mt-8">
           <h2 className="mb-1 font-display text-xl font-bold tracking-tight">On pre-order at {REGIONS[region].adjective} stores now</h2>
           <p className="mb-3 text-sm text-ink-mute">Found in the stores&apos; own listings each morning: every product a store is taking pre-orders for, most stores first. Ship dates are on each store&apos;s page.</p>
-          <ul className="grid gap-3">{pre.map((r) => <PreorderRow key={`${r.product.category}/${r.product.slug}`} r={r} region={region} />)}</ul>
+          <ul className="line-rows">{pre.map((r) => <PreorderRow key={`${r.product.category}/${r.product.slug}`} r={r} region={region} />)}</ul>
         </section>
       )}
       <section className="mt-8">
         <h2 className="mb-3 font-display text-xl font-bold tracking-tight">Out now</h2>
-        <ul className="grid gap-3">{out.map((r) => <Row key={r.launch.key} r={r} region={region} />)}</ul>
+        <ul className="line-rows">{out.map((r) => <Row key={r.launch.key} r={r} region={region} />)}</ul>
       </section>
     </div>
   );

@@ -40,10 +40,10 @@ export function StoresView({ region }: { region: RegionId }) {
         Every price comes from the store&apos;s own website or product feed, checked daily. {R.taxNote}. No store pays to be listed or to rank higher.
         Prices last imported {when(regionUpdatedAt(region))} ({R.timeZone.split("/")[1].replace(/_/g, " ")} time).
       </p>
-      <ul className="card mt-6 divide-y divide-line overflow-hidden sm:mt-8">
+      <ul className="az-list">
         {stores.map((r) => (
           <li key={r.id}>
-            <a href={storeLink(`https://www.${r.site.replace(/^www\./, "")}`, "stores").href} target="_blank" rel={storeLink(`https://www.${r.site.replace(/^www\./, "")}`, "stores").rel} className="flex min-h-[3rem] items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-bg-sunk sm:px-5 sm:py-3.5">
+            <a href={storeLink(`https://www.${r.site.replace(/^www\./, "")}`, "stores").href} target="_blank" rel={storeLink(`https://www.${r.site.replace(/^www\./, "")}`, "stores").rel} className="az-row">
               <span className="inline-flex min-w-0 items-center gap-2 font-medium"><RetailerDot id={r.id} /> {r.name}</span>
               <span className="shrink-0 text-right text-xs tabular-nums text-ink-mute sm:text-sm">
                 {(counts.get(r.id) ?? 0).toLocaleString()} listings · {(live.get(r.id) ?? 0).toLocaleString()} in stock

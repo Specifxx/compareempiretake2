@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { emailSignInLink, trackPremium } from "@/lib/premium-member";
 import { OAuthButtons } from "./OAuthButtons";
+import { JoinArt, JoinDefs, JoinHills } from "./JoinArt";
 
 const ERRORS: Record<string, string> = {
   provider_unavailable: "That sign-in isn't available right now. Use the email link instead.",
@@ -40,25 +41,30 @@ export function SignIn() {
   }
 
   return (
-    <div className="card overflow-hidden shadow-card md:grid md:grid-cols-[1.05fr_1fr]">
-      <div className="relative overflow-hidden bg-brand p-6 text-brand-ink sm:p-8">
-        <div aria-hidden className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/10" />
-        <div aria-hidden className="pointer-events-none absolute -bottom-20 -left-10 h-48 w-48 rounded-full bg-white/5" />
-        <p className="relative text-xs font-semibold uppercase tracking-[0.08em] text-brand-ink/80">Free account</p>
-        <h1 className="relative mt-1 text-2xl font-bold leading-tight tracking-tight sm:text-3xl">Never miss a price drop</h1>
-        <ul className="relative mt-5 grid gap-4">
-          {PERKS.map((p, i) => (
-            <li key={p.t} className="flex gap-3">
-              <span aria-hidden className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white/15 text-sm font-bold">{i + 1}</span>
-              <span>
-                <span className="block font-semibold">{p.t}</span>
-                <span className="block text-sm text-brand-ink/85">{p.d}</span>
-              </span>
-            </li>
-          ))}
-        </ul>
+    <div className="card grid overflow-hidden shadow-card md:grid-cols-[1.05fr_1fr]">
+      <div className="join-panel join-flat order-2 md:order-1">
+        <JoinDefs />
+        <JoinHills />
+        <div className="join-slide">
+          <JoinArt scene="alert" />
+          <div className="join-words">
+            <p className="join-kicker">Free account</p>
+            <h1 className="join-title">Never miss a price drop</h1>
+            <ul className="mt-4 grid gap-3">
+              {PERKS.map((p) => (
+                <li key={p.t} className="flex gap-3">
+                  <svg aria-hidden viewBox="0 0 24 24" className="join-tick"><path d="M6 12.5l4 4 8-9" /></svg>
+                  <span>
+                    <span className="block font-semibold">{p.t}</span>
+                    <span className="block text-sm opacity-80">{p.d}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
-      <div className="p-6 sm:p-8">
+      <div className="order-1 p-6 sm:p-8 md:order-2">
         <h2 className="text-lg font-bold">Sign in or create your account</h2>
         <p className="mt-1 text-sm text-ink-mute">One tap, no password. New here? This makes your free account.</p>
         <OAuthButtons className="mt-5" />

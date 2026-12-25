@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { activeCategories, getProducts } from "@/lib/catalog";
+import { activeCategories, getProducts, getSummaries } from "@/lib/catalog";
 import { categoryById } from "@/lib/categories";
 import { HOME_PATH, money, REGIONS, withRegion, type RegionId } from "@/lib/region";
 import type { CategoryId } from "@/lib/types";
+import { fanOf, ListHead } from "@/components/list/ListHead";
+import { ListCard } from "@/components/list/ListCard";
 import { hubLanguages } from "@/views/region-meta";
 
 /**
@@ -28,19 +30,18 @@ export function browseIndexMetadata(region: RegionId): Metadata {
 export function BrowseIndex({ region }: { region: RegionId }) {
   const cats = activeCategories(region);
   return (
-    <div className="container-x max-w-4xl pt-6 pb-16 sm:pt-10">
+    <div className="container-x pt-6 pb-16 sm:pt-10">
       <nav className="mb-4 text-sm text-ink-mute" aria-label="Breadcrumb">
         <Link prefetch={false} href={HOME_PATH[region]} className="hover:text-ink">Home</Link> / <span>Browse</span>
       </nav>
-      <h1 className="page-title">Browse every product</h1>
-      <p className="page-lede">Every category and product we compare in {IN[region]}, A to Z.</p>
-      <ul className="mt-6 grid gap-2 sm:mt-8 sm:grid-cols-2">
+      <ListHead photos={cats.slice(0, 3).flatMap((c) => fanOf(getSummaries(c.id as CategoryId, region)).slice(0, 1))}>
+        <h1 className="page-title">Browse every product</h1>
+        <p className="page-lede">Every category and product we compare in {IN[region]}, A to Z.</p>
+      </ListHead>
+      <ul className="line-up">
         {cats.map((c) => (
           <li key={c.id}>
-            <Link prefetch={false} href={withRegion(`/browse/${c.id}`, region)} className="card tile-hover flex min-h-[3rem] items-center justify-between gap-3 px-4 py-3">
-              <span className="font-semibold">{c.emoji} {c.name}</span>
-              <span className="shrink-0 text-sm tabular-nums text-ink-mute">{getProducts(c.id as CategoryId, region).length.toLocaleString()} products</span>
-            </Link>
+            <ListCard c={c} href={withRegion(`/browse/${c.id}`, region)} region={region} />
           </li>
         ))}
       </ul>
@@ -85,10 +86,10 @@ export async function BrowseCategory({ params, region }: { params: Params; regio
       <p className="page-lede">
         {getProducts(c.id as CategoryId, region).length.toLocaleString()} products{total > 1 ? ` · page ${n} of ${total}` : ""}. For filters and sorting, see <Link prefetch={false} href={withRegion(`/${c.id}`, region)} className="underline">{c.name}</Link>.
       </p>
-      <ul className="mt-6 divide-y divide-line overflow-hidden rounded-lg border border-line bg-bg-card">
+      <ul className="az-list">
         {items.map((p) => (
           <li key={p.slug}>
-            <Link href={withRegion(`/${p.category}/${p.slug}`, region)} prefetch={false} className="flex min-h-[2.75rem] items-center justify-between gap-4 px-4 py-2.5 text-sm transition-colors hover:bg-bg-sunk">
+            <Link href={withRegion(`/${p.category}/${p.slug}`, region)} prefetch={false} className="az-row">
               <span className="min-w-0 truncate">{p.name}</span>
               <span className="shrink-0 tabular-nums text-ink-mute">{money(p.bestPrice, region)} · {p.retailerCount} {p.retailerCount === 1 ? "store" : "stores"}</span>
             </Link>
@@ -96,9 +97,9 @@ export async function BrowseCategory({ params, region }: { params: Params; regio
         ))}
       </ul>
       {total > 1 && (
-        <nav className="mt-6 flex flex-wrap gap-2" aria-label="Pages">
+        <nav className="deck-pages" aria-label="Pages">
           {Array.from({ length: total }, (_, i) => i + 1).map((k) => (
-            <Link prefetch={false} key={k} href={page(k)} aria-current={k === n ? "page" : undefined} className={`chip min-w-[2.5rem] justify-center text-xs ${k === n ? "chip-on" : ""}`}>{k}</Link>
+            <Link prefetch={false} key={k} href={page(k)} aria-current={k === n ? "page" : undefined}>{k}</Link>
           ))}
         </nav>
       )}

@@ -8,6 +8,7 @@ import { readDay, topDealsLine } from "@/lib/price-label";
 import { backedOffer } from "@/lib/store-rows";
 import { RETAILERS } from "@/lib/retailers";
 import { DealCard } from "./DealCard";
+import { categoryPhoto, fanOf, ListHead, PillPhoto } from "./list/ListHead";
 import { FamilyCluster } from "./FamilyCluster";
 import { PartnerOffers } from "./PartnerOffers";
 import { NewsletterSignup } from "./NewsletterSignup";
@@ -30,7 +31,7 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
   const tabs = activeCategories(region).filter((x) => getDeals(1, x.id, region).length > 0);
   return (
     <div className="container-x pt-6 sm:pt-10">
-      <div className="max-w-2xl">
+      <ListHead photos={fanOf([...backed, ...deals].map((d) => d.phone).map((p) => ({ name: p.name, image: p.image, brand: p.brand, retailerCount: 0 })))}>
         <h1 className="page-title">{sale ? `${saleHeading(sale, saleYear(sale, updatedAt.slice(0, 10))).replace(/ deals /, " tech deals ")}` : blackFriday ? `Black Friday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : cmPage ? `Cyber Monday tech deals ${seasonYear(updatedAt.slice(0, 10))}` : c ? `${c.name} deals` : "Today's deals"}</h1>
         {/* Prices first, then the sale's day and who checked (lib/price-label.ts): often all an AI answer sees of the page. What the sale is
             stands under the deals (SaleAbout). */}
@@ -56,14 +57,18 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
           ))}
           <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent hover:underline">Is this a good price?</Link>
         </p>
-      </div>
-      <nav className="-mx-4 mt-5 flex gap-2 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:mt-6 sm:px-0" aria-label="Deal categories">
-        <Link prefetch={false} href={withRegion("/deals", region)} className={`chip shrink-0 text-xs ${!category ? "chip-on" : ""}`}>All</Link>
-        {tabs.map((t) => (
-          <Link prefetch={false} key={t.id} href={withRegion(`/deals/${t.id}`, region)} className={`chip shrink-0 text-xs ${category === t.id ? "chip-on" : ""}`}>
-            {t.emoji} {t.name}
-          </Link>
-        ))}
+      </ListHead>
+      <nav className="deck-row" aria-label="Deal categories">
+        <Link prefetch={false} href={withRegion("/deals", region)} className="type-pill" aria-current={!category ? "page" : undefined}>All deals</Link>
+        {tabs.map((t) => {
+          const image = categoryPhoto(t.id as CategoryId, region);
+          return (
+            <Link prefetch={false} key={t.id} href={withRegion(`/deals/${t.id}`, region)} className="type-pill" aria-current={category === t.id ? "page" : undefined}>
+              {image && <PillPhoto photo={image} />}
+              {t.name}
+            </Link>
+          );
+        })}
       </nav>
       {/* The three kinds of deal, folded away (2026-11-14): same words, in the HTML, one tap to read. */}
       <details className="group mt-3 text-sm text-ink-soft">
@@ -79,13 +84,13 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
       {drops.length > 0 && (
         <section className="mt-8">
           <h2 className="section-title mb-3.5">Price drops this week</h2>
-          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">{drops.map((d, i) => <DealCard key={`${d.phone.category}/${d.phone.slug}`} d={d} rank={i} />)}</div>
+          <div className="deal-wall">{drops.map((d, i) => <DealCard key={`${d.phone.category}/${d.phone.slug}`} d={d} rank={i} />)}</div>
         </section>
       )}
       <section className="mt-10">
         {drops.length > 0 && <h2 className="section-title mb-3.5">Sales and store gaps</h2>}
         {rest.length ? (
-          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+          <div className="deal-wall">
             {rest.map((d, i) => <DealCard key={`${d.phone.category}/${d.phone.slug}`} d={d} rank={drops.length ? undefined : i} />)}
           </div>
         ) : (

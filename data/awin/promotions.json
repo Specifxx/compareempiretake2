@@ -1,6 +1,6 @@
 {
   "publisherId": 3144410,
-  "checkedAt": "2026-12-24T22:13:26.723Z",
+  "checkedAt": "2026-12-25T22:13:06.864Z",
   "promotions": [
     {
       "id": 3806300,
@@ -437,6 +437,28 @@
       "start": "2026-09-22T14:42:00.000Z",
       "end": "2027-04-30T20:59:00.000Z",
       "regions": "all"
+    },
+    {
+      "id": 4222079,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "Boxing Day Sale: Get an extra 19% off moisturizers and serums.",
+      "description": "Members: 19% OFF on moisturizers and serum, 15% OFF on rest on EUR59+",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
+      "regions": "all",
+      "code": "AFF26BOXING"
+    },
+    {
+      "id": 4219863,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "K-Beauty First - Offres exclusives de l'après-Noël | EXTRA -16% de réduction 69€+",
+      "description": "Après-Noël : jusqu'à -50 % + -16 % EXTRA dès 69 € avec le code SVBDD. Membres uniquement.",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
+      "regions": "all",
+      "code": "SVBDD"
     },
     {
       "id": 4116949,
@@ -898,15 +920,26 @@
       "regions": "all"
     },
     {
-      "id": 4210509,
+      "id": 4222097,
       "advertiserId": 31533,
       "type": "voucher",
-      "title": "K-Beauty First - Saldi di Natale",
-      "description": "SOLO PER I MEMBRI: Usa il codice per EXTRA 15% su ordini superiori a 109€+ | 11% su ordini superiori a 59€+",
-      "start": "2026-12-16T10:35:00.000Z",
-      "end": "2026-12-25T15:59:00.000Z",
+      "title": "Boxing Day Sale: Extra 19% OFF on Moisturizers and Serum",
+      "description": "Members: 19% OFF on Moisturizers and Serum, 15% OFF on rest on €59+ | 15% OFF with no minimum spend",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
       "regions": "all",
-      "code": "SVHSS"
+      "code": "AFF26BOXING"
+    },
+    {
+      "id": 4222096,
+      "advertiserId": 31533,
+      "type": "voucher",
+      "title": "K-Beauty First - Boxing Day Drop",
+      "description": "SOLO PER I MEMBRI: Usa il codice per EXTRA -18% off 59€+",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
+      "regions": "all",
+      "code": "SVBDD"
     },
     {
       "id": 4116955,
@@ -1082,19 +1115,6 @@
       "end": "2036-12-16T06:23:00.000Z",
       "regions": "all",
       "code": "LWR0165"
-    },
-    {
-      "id": 3329141,
-      "advertiserId": 87957,
-      "type": "voucher",
-      "title": "$5 OFF At Hottperfume.com Orders $50 &amp; Up | Limited Time Only",
-      "description": "$5 OFF At Hottperfume.com Orders $50 &amp; Up | Limited Time Only",
-      "start": "2021-11-13T05:00:00.000Z",
-      "end": "2026-12-31T05:00:00.000Z",
-      "regions": [
-        "US"
-      ],
-      "code": "52CYBER"
     },
     {
       "id": 3329327,
@@ -1383,15 +1403,26 @@
       "code": "S101"
     },
     {
-      "id": 4210501,
+      "id": 4222067,
       "advertiserId": 90791,
       "type": "voucher",
-      "title": "K-Beauty First - Holiday Season Sale",
-      "description": "Members: Use code for EXTRA 18% on $99+ | 15% on $59+",
-      "start": "2026-12-16T10:31:00.000Z",
-      "end": "2026-12-25T15:59:00.000Z",
+      "title": "Boxing Day Sale: Extra 25% OFF sitewide",
+      "description": "Members: 25% OFF on order $79+ | 18% OFF with no minimum spend | Guest Checkout: 10% OFF no minimum spend",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
       "regions": "all",
-      "code": "SVHSS"
+      "code": "AFF26BOXING"
+    },
+    {
+      "id": 4222064,
+      "advertiserId": 90791,
+      "type": "voucher",
+      "title": "K-Beauty First - Boxing Day Drop",
+      "description": "Members Use code for EXTRA 20% on $99+ | 16% on $59+",
+      "start": "2026-12-25T16:00:00.000Z",
+      "end": "2026-12-29T15:59:00.000Z",
+      "regions": "all",
+      "code": "SVBDD"
     },
     {
       "id": 4156340,

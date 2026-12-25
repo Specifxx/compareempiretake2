@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Deal } from "@/lib/catalog";
+import { categoryById } from "@/lib/categories";
 import { storageLabel } from "@/lib/normalize";
 import { RETAILERS } from "@/lib/retailers";
 import { TrendDown } from "./icons";
@@ -16,13 +17,13 @@ export function DealCard({ d }: { d: Deal; rank?: number }) {
   // The deal's own listing, one click away (owner picked the redesign, 2026-12-07): only while it is in stock.
   const buy = d.offer.inStock && d.offer.url ? storeLink(d.offer.url, "deal") : null;
   return (
-    <article className="card tile-hover group relative flex min-w-0 gap-3.5 p-3 sm:p-3.5">
-      <div className="img-tile relative grid h-24 w-24 shrink-0 place-items-center overflow-hidden rounded-xl sm:h-28 sm:w-28">
+    <article className="card deal group" data-k={categoryById(d.phone.category)?.department}>
+      <div className="kit-i">
         {d.offer.image || d.phone.image ? (
-          <img src={sized(d.offer.image ?? d.phone.image, 220)} alt={d.phone.name} loading="lazy" className="product-img h-full w-full object-contain p-2" />
+          <img src={sized(d.offer.image ?? d.phone.image, 220)} alt={d.phone.name} loading="lazy" className="kit-im" />
         ) : null}
         {d.percent > 0 && (
-          <span className="absolute left-1.5 top-1.5 rounded bg-save px-1.5 py-0.5 text-[11px] font-bold text-bg-card">−{d.percent}%</span>
+          <span className="kit-off">−{d.percent}%</span>
         )}
       </div>
       <div className="flex min-w-0 flex-1 flex-col">
@@ -30,7 +31,7 @@ export function DealCard({ d }: { d: Deal; rank?: number }) {
           {d.kind === "drop" && <TrendDown className="h-3.5 w-3.5" />}
           {d.label}
         </div>
-        <h3 className="mt-0.5 line-clamp-2 text-[15px] font-semibold leading-snug group-hover:text-brand group-hover:underline">
+        <h3 className="mt-0.5 line-clamp-2 text-[15px] font-semibold leading-snug">
           <Link href={href} prefetch={false} className="after:absolute after:inset-0 after:content-['']">
             {d.phone.name} <span className="font-normal text-ink-mute">{storageLabel(d.variant.storageGb)}</span>
           </Link>
