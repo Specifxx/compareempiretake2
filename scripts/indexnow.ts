@@ -19,7 +19,7 @@ import { dataPath, REGION_IDS, withRegion } from "../src/lib/region";
 import { GTA6_REGIONS } from "../src/lib/gta6";
 import { LEGO_POKEMON_REGIONS } from "../src/lib/lego-pokemon";
 import { HOT_TOYS_REGIONS } from "../src/lib/hot-toys";
-import { productInIndexNow } from "../src/lib/indexing";
+import { indexNowGroups, productInIndexNow } from "../src/lib/indexing";
 import type { Phone } from "../src/lib/types";
 
 const HOST = "compareempire.com";
@@ -49,14 +49,36 @@ for (const region of REGION_IDS) for (const c of CATEGORIES.filter((x) => x.live
 }
 
 const list = [...urls].slice(0, 10_000).map((u) => `https://${HOST}${u}`);
+
+// Streaming, not one daily batch (Bing Webmaster: "IndexNow is in batch mode", 2026-12-21): small groups spaced out over
+// the hour, hubs first. It also spreads the engines' fetches, so the CDN fills gradually instead of in one burst.
+const GROUP = Number(process.env.INDEXNOW_GROUP ?? 50);
+const GAP_MS = Number(process.env.INDEXNOW_GAP_SEC ?? 90) * 1000;
+const MAX_MS = Number(process.env.INDEXNOW_MAX_MIN ?? 75) * 60_000;
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
+async function send(group: string[]) {
+  const res = await fetch("https://api.indexnow.org/indexnow", {
+    method: "POST",
+    headers: { "content-type": "application/json; charset=utf-8" },
+    body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${key}.txt`, urlList: group }),
+  });
+  return res.status;
+}
+
 async function main() {
-  if (process.argv.includes("--dry")) return console.log(`IndexNow (dry run): ${list.length} URLs, e.g. ${list.slice(0, 3).join(" ")}`);
-const res = await fetch("https://api.indexnow.org/indexnow", {
-  method: "POST",
-  headers: { "content-type": "application/json; charset=utf-8" },
-  body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${key}.txt`, urlList: list }),
-});
-console.log(`IndexNow: submitted ${list.length} URLs → HTTP ${res.status}`);
-if (res.status >= 400 && res.status !== 429) process.exitCode = 1;
+  const groups = indexNowGroups(list, GROUP, Math.max(1, Math.floor(MAX_MS / GAP_MS) + 1));
+  if (process.argv.includes("--dry")) return console.log(`IndexNow (dry run): ${list.length} URLs in ${groups.length} groups, e.g. ${list.slice(0, 3).join(" ")}`);
+  let sent = 0;
+  for (const [i, group] of groups.entries()) {
+    if (i) await sleep(GAP_MS);
+    const status = await send(group);
+    sent += group.length;
+    console.log(`IndexNow: group ${i + 1}/${groups.length}, ${group.length} URLs → HTTP ${status}`);
+    // 429 means slow down: stop quietly, tomorrow's run covers the rest.
+    if (status === 429) break;
+    if (status >= 400) process.exitCode = 1;
+  }
+  console.log(`IndexNow: submitted ${sent} of ${list.length} URLs`);
 }
 main();

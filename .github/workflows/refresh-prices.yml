@@ -218,4 +218,5 @@ jobs:
       - name: Tell search engines what changed (IndexNow)
         continue-on-error: true
         # Give Vercel a few minutes to deploy the commit first.
+        # Sent as small groups spaced out over about an hour (streaming, not one batch): see scripts/indexnow.ts.
         run: sleep 300 && npx tsx scripts/indexnow.ts

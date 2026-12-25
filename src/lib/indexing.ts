@@ -52,6 +52,18 @@ export const productInSitemap = (p: Phone, found = false) => productIndexable(p,
  */
 export const productInIndexNow = (p: Phone) => p.retailerCount >= 3 && live(p);
 
+/**
+ * IndexNow goes out as a stream of small groups, not one batch (Bing Webmaster, 2026-12-21). At most `maxGroups` groups:
+ * if the list is longer than size * maxGroups, the last group takes the rest, so the run's length stays bounded.
+ */
+export function indexNowGroups(urls: string[], size: number, maxGroups: number): string[][] {
+  const n = Math.max(1, Math.floor(size));
+  const groups: string[][] = [];
+  for (let i = 0; i < urls.length; i += n) groups.push(urls.slice(i, i + n));
+  if (groups.length <= maxGroups) return groups;
+  return [...groups.slice(0, maxGroups - 1), groups.slice(maxGroups - 1).flat()];
+}
+
 /** A brand page is indexable when at least one of its products is. */
 export const brandIndexable = (products: Phone[]) => products.some((p) => productIndexable(p));
 
