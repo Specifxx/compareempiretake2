@@ -2,7 +2,7 @@ name: AI ad reel
 
 # Owner, 2026-12-11: "post it in tcgprices insta - have a schedule to post". Posts the AI ad reels kept on the
 # never-deployed `reels` branch under ai-ads/<batch>/<n>/ (reel.mp4, cover.png, caption.txt), one a day, in the order
-# of ai-ads/<batch>/schedule.json, to @tcgprices.app with the same token as the daily reel (IG_ACCESS_TOKEN_RIFT).
+# of ai-ads/<batch>/schedule.json, to @riftcompare with the same token as the daily reel (IG_ACCESS_TOKEN_RIFT).
 # Real prices only: before posting, the product's cheapest in-stock US price on TCG Prices (Specifxx/tcgcompare
 # data/public) or TCGplayer's low must still be at or under the price the reel shows, otherwise that reel is skipped
 # (skipped.json) and the next one waits for tomorrow. Never posts a reel twice (posted.json). 08:30 UTC, away from the
@@ -79,7 +79,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
           IG_USER_ID: ${{ secrets.IG_USER_ID_RIFT }}
-          IG_USERNAME: tcgprices.app
+          IG_USERNAME: riftcompare
         run: |
           [ -f /tmp/pick.json ] || exit 0
           dir=$(node -p "require('/tmp/pick.json').dir")

@@ -1,6 +1,6 @@
 name: Giveaway post (Instagram)
 
-# Manual only: publishes the December giveaway graphics to @tcgprices.app (one photo per giveaway, see
+# Manual only: publishes the December giveaway graphics to @riftcompare (one photo per giveaway, see
 # social/giveaway/). Dispatch with the slug to post, or "all".
 on:
   workflow_dispatch:

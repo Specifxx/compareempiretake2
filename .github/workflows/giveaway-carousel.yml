@@ -1,7 +1,7 @@
 name: Giveaway carousel (Instagram)
 
 # Manual only: publishes one carousel (slides s1..sN.jpg + caption.txt in the given folder under social/giveaway/) to
-# @tcgprices.app through the Instagram content-publishing API with the account's own token (IG_ACCESS_TOKEN_RIFT).
+# @riftcompare through the Instagram content-publishing API with the account's own token (IG_ACCESS_TOKEN_RIFT).
 # The slides are served by jsdelivr at this commit. A guard file on the `reels` branch stops a second post of the same folder.
 on:
   workflow_dispatch:
