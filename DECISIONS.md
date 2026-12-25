@@ -3135,3 +3135,23 @@ changed that day and this one was missed, although it has a Boxing Day page for 
 31st, and the new year's from 1 to 7 January, each from the visitor's own midnight, linking `/boxing-day` and then `/january-sales`. The
 Christmas look ends on 23 December (`CHRISTMAS_TO`). No store's sale, code or date is claimed: Amazon Australia had not confirmed its
 2026 dates on 23 December. `tests/offer-calendar.test.ts`, `tests/season.test.ts`.
+
+## 2026-12-25: Bronze, Silver, Gold and Diamond, and a Premium drop-down (owner)
+
+Bill, 25 Dec 2026: "It should be bronze. Bronze is free tier. Bronze, silver, gold, and then diamond ... diamond is the LGS functionality, and it
+should be quite a lot more expensive", "silver should start at our lowest price currently", "a drop-down menu of premium ... for all of our websites".
+
+- **Plans.** Silver is what Premium was (US$4.99 a month or 39.99 a year, 5.99 / 49.99 for new subscribers from 1 January 2027); Gold US$9.99 / 79.99;
+  Diamond, for stores, US$79.99 / 799.99. The shared account bills them; a member keeps what they pay for. Passes give Silver.
+- **/premium** is the shared plan page (`components/plans/`, the same files on every site; `lib/plan-config.ts` is this site's own words).
+- **Eleven tools** at `/premium/<tool>` (noindex): nine for Gold, two for Diamond. Everyone sees the first five rows.
+- **Data: the stores' own prices only, in stock and sold outright.** Phone plans and pre-orders are left out; eBay's and Amazon's terms do not
+  allow a paid tool built on their data, so their prices never reach these files (`src/lib/gold-source.ts`, `tests/gold.test.ts`). One row per
+  product and size, so a 128 GB phone is never compared with a 256 GB one. `scripts/gold.ts` folds each price update into
+  `data/gold/store-history.json` and writes `data/gold/gold-<MARKET>.json`. The first 62 days come from our own `store-series.json` files; a day
+  on which a category was not read (under 70% of the day before) carries the day before, so a missed read is never shown as sold out. A
+  member's browser reads the day's file from the default branch through the rewrite `/api/gold/<MARKET>`: no function, no database. "Check
+  Premium tool files" in `refresh-prices.yml` fails once they are over four days old.
+- **What Silver means here:** no pop-ups, and the same membership on every one of our sites. Price alerts stay free, so no plan sells them.
+- **The header and the phone menu** carry the Premium drop-down with every tool. The cheapest price and every price row stay free. `/premium` and
+  `/account` belong to no country, so the tools open on the visitor's own.

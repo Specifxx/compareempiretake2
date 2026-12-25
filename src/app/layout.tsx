@@ -23,6 +23,8 @@ import type { NavDepartment } from "@/components/Header";
 import type { CategoryId } from "@/lib/types";
 import { CONTACT_EMAIL, SITE } from "@/lib/site";
 import "./globals.css";
+import "@/components/plans/plans.css";
+import "@/components/plans/member.css";
 // The cart list's styles (components/cart): imported here, never from a component, so node tests can load them.
 import "@/components/cart/cart.css";
 import "@/components/cart/cart-drawer.css";
