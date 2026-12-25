@@ -19,6 +19,7 @@ import { hotLaunches, storePreorders } from "@/lib/launches";
 import { ChristmasBanner } from "@/components/season/ChristmasBanner";
 import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
 import { sized } from "@/lib/image-size";
+import { HeroHand, HomeHero, WaysIn } from "@/components/HomeHero";
 import { HeroBoard } from "@/components/HeroBoard";
 import { homeLine } from "@/lib/price-label";
 import { RETAILERS } from "@/lib/retailers";
@@ -40,6 +41,8 @@ export function HomeView({ region }: { region: RegionId }) {
     const items = getSummaries(c.id as CategoryId, region);
     return { c, count: items.length, from: Math.min(...items.map((p) => p.bestPrice)), image: popularOf(items, 1)[0]?.image, popular: popularOf(items, 4, true) };
   });
+  // The hero's hand: the most wanted product of each of the busiest categories, so the five are five different things.
+  const hand = cats.map((x) => x.popular.find((p) => p.image)).filter((p): p is PhoneSummary => p !== undefined).slice(0, 5);
   const offers = phones.reduce((n, p) => n + p.offerCount, 0);
   // Dearer products first (owner, 2026-11-12): above the category's median price, ordered by ticket size, falling back
   // to the old stores-first order when too few clear the floor. Cheaper phones stay listed and searchable.
@@ -63,81 +66,76 @@ export function HomeView({ region }: { region: RegionId }) {
   // one plain search band, the categories, today's price drops, then the products people compare most. No floating
   // promos, strips or reviews between the visitor and the products.
   return (
-    <>
-      <section className="home-hero relative z-20 border-b border-line bg-bg-card">
-        {/* A masthead, not a landing-page template (owner, 2026-11-27: "look less vibe coded"; the shared design standard,
-            /mnt/project-files/design-system): centred on a phone, left-aligned from 640px, and from 1024px today's real price gap
-            beside it as the one picture. No pill above the headline: the creators link and the Christmas line sit under the search. */}
-        <div className="container-x relative grid items-center gap-10 pb-6 pt-6 sm:pb-10 sm:pt-12 lg:grid-cols-[minmax(0,1fr)_420px]">
-          <div className="hero-copy mx-auto w-full min-w-0 max-w-3xl text-center sm:mx-0 sm:text-left">
-            <p className="hero-kicker eyebrow mb-3 hidden sm:block">Price guide · {R.name}</p>
-            <h1 className="hero-h1 text-3xl font-bold leading-tight tracking-tight sm:text-5xl">
-              {/* Says what and where (review of 19 Nov 2026: the old "Every store's price, cheapest first." named no category,
-                  region or reason to trust it over a marketplace); the page title already names phones, laptops and TVs. */}
-              Compare {R.adjective} tech prices: phones, laptops, TVs and more
-            </h1>
-            <p className="hero-sub mt-3 max-w-xl text-sm text-ink-soft sm:text-lg">
-              {named && (
-                <>
-                  {homeLine({
-                    region,
-                    readAt: storeCheckedAt(named.product.category, region)[named.offer.retailer] ?? updatedAt,
-                    product: named.product.name,
-                    option: named.option,
-                    price: $(named.offer.price),
-                    store: RETAILERS[named.offer.retailer].name,
-                  })}{" "}
-                </>
-              )}
-              {mature ? (
-                <>{SITE_NAME} saves every price at {stores} {R.adjective} stores, every day. So when one says &ldquo;was {$(1499)}&rdquo;, you can see if it ever was.</>
-              ) : (
-                <>{SITE_NAME} checks {stores} {R.adjective} stores every morning. Every price saved since {since}.</>
-              )}
-            </p>
-            {/* Phones already have the search under the logo (Header) and the country flag beside it. */}
-            <div className="hero-search mt-6 hidden max-w-2xl md:block">
-              <SearchBox size="lg" />
-            </div>
-            {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}
-            {popular.length >= 4 && (
-              <div className="hero-popular mt-4 flex min-w-0 items-center gap-2 overflow-x-auto scrollbar-none">
-                <span className="shrink-0 text-xs text-ink-mute">Popular</span>
-                {popular.slice(0, 5).map((p) => (
-                  <Link prefetch={false} key={p.href} href={p.href} className="chip shrink-0 rounded-lg py-1 text-[13px]">{p.model}</Link>
-                ))}
-              </div>
-            )}
-            <div className="mt-4 hidden sm:block">
-              <HomeRegionPicker region={region} regions={liveRegions()} />
-            </div>
-            {/* The creators hub stays above the fold (owner, 2026-11-03), as a quiet link beside the season's one line. */}
-            <div className="hero-links mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 sm:justify-start">
-              <ChristmasBanner href={to("/deals")} />
-              <CreatorsCornerBadge />
-            </div>
+    <div className="home-flow">
+      <HomeHero
+        hand={<HeroHand items={hand} region={region} />}
+        ways={<WaysIn ways={cats.slice(0, 6).map(({ c, from }) => ({ id: c.id, href: to(c.href), label: c.name, line: `from ${$(from)}` }))} />}
+      >
+        <p className="hero-kicker hero-pill">Price guide · {R.name}</p>
+        <h1 className="hero-h1">
+          {/* Says what and where (review of 19 Nov 2026: the old "Every store's price, cheapest first." named no category,
+              region or reason to trust it over a marketplace); the page title already names phones, laptops and TVs. */}
+          Compare {R.adjective} tech prices: <span className="show-ink">phones, laptops, TVs and more</span>
+        </h1>
+        <p className="hero-sub">
+          {named && (
+            <>
+              {homeLine({
+                region,
+                readAt: storeCheckedAt(named.product.category, region)[named.offer.retailer] ?? updatedAt,
+                product: named.product.name,
+                option: named.option,
+                price: $(named.offer.price),
+                store: RETAILERS[named.offer.retailer].name,
+              })}{" "}
+            </>
+          )}
+          {mature ? (
+            <>{SITE_NAME} saves every price at {stores} {R.adjective} stores, every day. So when one says &ldquo;was {$(1499)}&rdquo;, you can see if it ever was.</>
+          ) : (
+            <>{SITE_NAME} checks {stores} {R.adjective} stores every morning. Every price saved since {since}.</>
+          )}
+        </p>
+        {/* Phones already have the search under the logo (Header) and the country flag beside it. */}
+        <div className="hero-search hidden md:block">
+          <SearchBox size="lg" />
+        </div>
+        {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}
+        {popular.length >= 4 && (
+          <div className="hero-popular mt-4 flex max-w-full min-w-0 items-center gap-2 overflow-x-auto scrollbar-none">
+            <span className="shrink-0 text-xs text-ink-mute">Popular</span>
+            {popular.slice(0, 5).map((p) => (
+              <Link prefetch={false} key={p.href} href={p.href} className="chip shrink-0 rounded-lg py-1 text-[13px]">{p.model}</Link>
+            ))}
           </div>
-          <HeroBoard deals={getDeals(30, undefined, region, { pricier: true })} updated={updated} />
+        )}
+        <div className="hero-markets hidden sm:block">
+          <HomeRegionPicker region={region} regions={liveRegions()} />
         </div>
-        {/* What the site promises, in one line of facts (the trust strip). */}
-        <div className="hero-meta border-t border-line/70 bg-bg-sunk/60">
-          <ul className="container-x flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 py-2.5 text-xs text-ink-soft sm:text-sm">
-            <li className="flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-save" aria-hidden /> Prices checked {updated}
-            </li>
-            <li>
-              <b className="text-ink">{phones.length.toLocaleString()}</b> products · <b className="text-ink">{offers.toLocaleString()}</b> prices
-            </li>
-            <li>
-              <Link prefetch={false} href={region === "au" ? "/about#retailers" : to("/stores")} className="underline decoration-line underline-offset-4 hover:text-ink">{stores} stores compared</Link>
-            </li>
-            <li className="hidden sm:list-item">Cheapest in stock first · no paid rankings</li>
-            <li>
-              <Link prefetch={false} href="/how-we-pick-stores" className="underline decoration-line underline-offset-4 hover:text-ink">How we check prices</Link>
-            </li>
-          </ul>
+        {/* The creators hub stays above the fold (owner, 2026-11-03), as a quiet link beside the season's one line. */}
+        <div className="hero-links mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+          <ChristmasBanner href={to("/deals")} />
+          <CreatorsCornerBadge />
         </div>
-      </section>
+      </HomeHero>
+      {/* What the site promises, in one line of facts (the trust strip). */}
+      <div className="hero-meta border-t border-line/70 bg-bg-sunk/60">
+        <ul className="container-x flex flex-wrap items-center justify-center gap-x-6 gap-y-1.5 py-2.5 text-xs text-ink-soft sm:text-sm">
+          <li className="flex items-center gap-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-save" aria-hidden /> Prices checked {updated}
+          </li>
+          <li>
+            <b className="text-ink">{phones.length.toLocaleString()}</b> products · <b className="text-ink">{offers.toLocaleString()}</b> prices
+          </li>
+          <li>
+            <Link prefetch={false} href={region === "au" ? "/about#retailers" : to("/stores")} className="underline decoration-line underline-offset-4 hover:text-ink">{stores} stores compared</Link>
+          </li>
+          <li className="hidden sm:list-item">Cheapest in stock first · no paid rankings</li>
+          <li>
+            <Link prefetch={false} href="/how-we-pick-stores" className="underline decoration-line underline-offset-4 hover:text-ink">How we check prices</Link>
+          </li>
+        </ul>
+      </div>
 
       <section className="container-x mt-8">
         <SectionHead title="Popular categories" href={to("/browse")} cta="All categories" />
@@ -157,8 +155,12 @@ export function HomeView({ region }: { region: RegionId }) {
       {deals.length > 0 && (
         <section className="container-x mt-10">
           <SectionHead title="Price drops today" sub={mature ? "Real savings: against other stores, a was price we recorded, or last week's price." : "The biggest gaps between stores today, and drops we recorded at the same store."} href={to("/deals")} cta="All deals" />
-          <div className="home-deals grid gap-2.5 md:grid-cols-2 lg:grid-cols-3">
-            {deals.map((d, i) => <DealCard key={`${d.phone.category}/${d.phone.slug}`} d={d} rank={i} />)}
+          {/* Today's widest real price gap, drawn as bars (HeroBoard), beside the drops: the hero's one picture until 25 Dec 2026. */}
+          <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[360px_minmax(0,1fr)]">
+            <HeroBoard deals={getDeals(30, undefined, region, { pricier: true })} updated={updated} />
+            <div className="home-deals grid min-w-0 grid-cols-1 gap-2.5 md:grid-cols-2">
+              {deals.map((d, i) => <DealCard key={`${d.phone.category}/${d.phone.slug}`} d={d} rank={i} />)}
+            </div>
           </div>
         </section>
       )}
@@ -207,7 +209,7 @@ export function HomeView({ region }: { region: RegionId }) {
       <section className="container-x mt-12">
         <NewsletterSignup />
       </section>
-    </>
+    </div>
   );
 }
 

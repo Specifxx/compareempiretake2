@@ -1,4 +1,4 @@
-// The home hero's one picture: today's real store prices for one product (components/HeroBoard.tsx, DECISIONS.md 2026-11-27).
+// The home page's price gap board (the hero's one picture until 2026-12-25): today's real store prices for one product (components/HeroBoard.tsx, DECISIONS.md 2026-11-27).
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -22,7 +22,7 @@ test("widest gap: three stores or more, the biggest real spread, never a listing
   assert.equal(widestGap([flat, two]), -1, "a flat gap draws nothing");
 });
 
-test("the hero has no pill above the headline and draws real data only", () => {
+test("the links sit under the headline, and the price gap board draws real data only", () => {
   const home = readFileSync(new URL("../src/views/HomeView.tsx", import.meta.url), "utf8");
   assert.ok(home.indexOf("<CreatorsCornerBadge />") > home.indexOf("</h1>"), "the creators link sits under the headline");
   assert.ok(home.indexOf("<ChristmasBanner") > home.indexOf("</h1>"), "the season's line sits under the headline");

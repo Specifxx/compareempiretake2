@@ -3136,6 +3136,18 @@ changed that day and this one was missed, although it has a Boxing Day page for 
 Christmas look ends on 23 December (`CHRISTMAS_TO`). No store's sale, code or date is claimed: Amazon Australia had not confirmed its
 2026 dates on 23 December. `tests/offer-calendar.test.ts`, `tests/season.test.ts`.
 
+## 2026-12-25: One full-screen hero, scroll motion and a chip wafer
+
+Owner, 25 Dec: the hero should be "just one massive screen, and it filled up the entire screen", with "more scroll animations" and
+graphics instead of one flat colour. The home page's hero (`src/components/HomeHero.tsx`) now fills the first screen: the same headline,
+first sentence, search, country picker and links, then the most wanted product of each of the five busiest categories, fanned in 3D over
+a chip wafer that turns as you scroll, and the six busiest categories with today's lowest price. This replaces the 27 Nov masthead; its
+picture, today's widest price gap (`HeroBoard`), moved beside "Price drops today". Categories, drops, guides, ads, partner offers, the
+newsletter and every heading are unchanged. On a short laptop the row of popular products is left out of the hero, so the hand shows.
+
+All of the look is one block at the end of `globals.css` (`show:start` to `show:end`): delete it and HomeHero's use to undo. Motion is
+CSS scroll timelines only: transforms, nothing fades in or hides, no script, and all of it is off for reduced motion.
+
 ## 2026-12-25: Bronze, Silver, Gold and Diamond, and a Premium drop-down (owner)
 
 Bill, 25 Dec 2026: "It should be bronze. Bronze is free tier. Bronze, silver, gold, and then diamond ... diamond is the LGS functionality, and it
