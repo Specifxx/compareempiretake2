@@ -54,12 +54,12 @@ export function HotToysView({ region }: { region: RegionId }) {
           {sets.length === 0 ? (
             <p className="text-sm text-ink-mute">No {t.name} set is in stock at two {R.adjective} stores we track today.</p>
           ) : (
-            <ul className="mt-3 grid gap-3 md:grid-cols-2">
+            <ul className="line-rows two">
               {sets.map((p) => (
                 <li key={p.href}>
-                  <Link prefetch={false} href={p.href} className="card flex items-center gap-4 p-4 transition hover:shadow-lift">
-                    <div className="img-tile grid h-16 w-16 shrink-0 sm:h-24 sm:w-24 place-items-center overflow-hidden rounded-lg">
-                      {p.image && <img src={sized(p.image, 220)} alt={anyLegoName(p)} loading="lazy" className="product-img h-full w-full object-contain p-2" />}
+                  <Link prefetch={false} href={p.href} className="line-row row" data-k="toys">
+                    <div className="line-img">
+                      {p.image && <img src={sized(p.image, 220)} alt={anyLegoName(p)} loading="lazy" className="kit-im" />}
                     </div>
                     <div className="min-w-0 flex-1">
                       {setNumber(p) && <div className="text-xs font-medium text-ink-mute">Set {setNumber(p)}</div>}

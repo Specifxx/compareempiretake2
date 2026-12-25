@@ -21,6 +21,7 @@ import type { CategoryId } from "@/lib/types";
 import { ogImage } from "@/lib/og";
 import { pickShareProduct, sharePhotos } from "@/lib/share-rows";
 import { InlineAds } from "@/components/InlineAds";
+import { fanOf, ListHead } from "@/components/list/ListHead";
 
 /** Top categories that get an Amazon picks section (high-intent, well stocked on Amazon AU). */
 
@@ -114,28 +115,29 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
         <Link prefetch={false} href={HOME_PATH[region]} className="hover:text-ink">Home</Link> /{" "}
         <Link prefetch={false} href={region === "au" ? "/categories" : withRegion("/browse", region)} className="hover:text-ink">All categories</Link> / <Link prefetch={false} href={`${region === "au" ? "/categories" : withRegion("/browse", region)}${region === "au" ? `#dept-${dept.id}` : ""}`} className="hover:text-ink">{dept.name}</Link> / <span aria-current="page">{c.name}</span>
       </nav>
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <h1 className="page-title">
-            {c.searchName ?? c.name} <span className="font-semibold text-ink-mute">price comparison</span>
-          </h1>
-          <p className="page-lede">
-            {categoryLine({ region, products: products.length, stores: stores.length, from, readAt: regionUpdatedAt(region) })} {c.blurb}
-          </p>
-        </div>
-        {(siblings.length > 0 || (c.id === "lego" && (LEGO_POKEMON_REGIONS.includes(region) || HOT_TOYS_REGIONS.includes(region)))) && (
-          <div className="flex flex-wrap gap-2">
-            <Link prefetch={false} href={withRegion(`/deals/${c.id}`, region)} className="chip text-xs font-semibold text-ink">{c.name} deals</Link>
-            {c.id === "consoles" && GTA6_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/gta-6", region)} className="chip text-xs font-semibold text-ink">GTA 6 console prices</Link>}
-            {c.id === "lego" && LEGO_POKEMON_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/lego-pokemon", region)} className="chip text-xs font-semibold text-ink">LEGO Pokémon prices</Link>}
-            {c.id === "lego" && HOT_TOYS_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/hot-toys", region)} className="chip text-xs font-semibold text-ink">Hot toys {new Date().getUTCFullYear()}</Link>}
-            {siblings.map((s) => (
-              <Link prefetch={false} key={s.id} href={categoryHref(s.id, region)} className="chip text-xs">{s.name}</Link>
-            ))}
+      <ListHead photos={fanOf(products)}>
+        <h1 className="page-title">
+          {c.searchName ?? c.name} <span className="font-semibold text-ink-mute">price comparison</span>
+        </h1>
+        <p className="page-lede">
+          {categoryLine({ region, products: products.length, stores: stores.length, from, readAt: regionUpdatedAt(region) })} {c.blurb}
+        </p>
+      </ListHead>
+      {(siblings.length > 0 || (c.id === "lego" && (LEGO_POKEMON_REGIONS.includes(region) || HOT_TOYS_REGIONS.includes(region)))) && (
+        <nav className="link-row" aria-label="Related lists">
+          <p>See also</p>
+          <div>
+          <Link prefetch={false} href={withRegion(`/deals/${c.id}`, region)}>{c.name} deals</Link>
+          {c.id === "consoles" && GTA6_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/gta-6", region)}>GTA 6 console prices</Link>}
+          {c.id === "lego" && LEGO_POKEMON_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/lego-pokemon", region)}>LEGO Pokémon prices</Link>}
+          {c.id === "lego" && HOT_TOYS_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/hot-toys", region)}>Hot toys {new Date().getUTCFullYear()}</Link>}
+          {siblings.map((s) => (
+            <Link prefetch={false} key={s.id} href={categoryHref(s.id, region)}>{s.name}</Link>
+          ))}
           </div>
-        )}
-      </div>
-      <div className="mt-6 sm:mt-8">
+        </nav>
+      )}
+      <div>
         {/* The first page only; the full list is a static file the browser loads (lib/browse.ts). */}
         <PhoneBrowser key={`${region}/${id}`} {...grid} category={id} midAd={<InlineAds only="ebay" pos="category-ebay" className="my-2" />} />
       </div>

@@ -216,7 +216,7 @@ export function HomeView({ region }: { region: RegionId }) {
 /** A row of product cards: swipes sideways on a phone, a grid from md. */
 function Row({ children }: { children: React.ReactNode }) {
   return (
-    <div className="-mx-4 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:px-0 md:grid md:grid-cols-4 md:overflow-visible lg:grid-cols-5 [&>*]:w-[44vw] [&>*]:shrink-0 [&>*]:snap-start sm:[&>*]:w-[30vw] md:[&>*]:w-auto">
+    <div className="-mx-4 flex snap-x scroll-px-4 gap-2.5 overflow-x-auto px-4 pb-1 scrollbar-none sm:mx-0 sm:px-0 md:grid md:grid-cols-4 md:overflow-visible lg:grid-cols-5 [&>*]:w-[44vw] [&>*]:shrink-0 [&>*]:snap-start sm:[&>*]:w-[30vw] md:[&>*]:w-auto">
       {children}
     </div>
   );
