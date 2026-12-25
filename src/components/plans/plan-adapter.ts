@@ -6,8 +6,9 @@
 import { useEffect, useState } from "react";
 import { usePremium } from "@/components/premium/usePremium";
 import {
-  buyPassFor, loadMemberPlan, openBilling as billingUrl, readStored, refreshPremium, startCheckout, switchToAnnual as moveToAnnual, trackPremium, upgradeToGold as moveToGold,
+  buyPassFor, changeMemberPlan, loadMemberPlan, loadMyAlerts, openBilling as billingUrl, readStored, refreshPremium, startCheckout, switchToAnnual as moveToAnnual, trackPremium, upgradeToGold as moveToGold, writeStored, type MyAlert,
 } from "@/lib/premium-member";
+import { money, regionOf } from "@/lib/region";
 import { lockedFrom } from "@/lib/feature-lock";
 import type { PlanLevel } from "@/lib/plans";
 
@@ -25,6 +26,20 @@ export interface MemberInfo {
   canUpgradeGold: boolean;
   canSwitchAnnual: boolean;
   canManage: boolean;
+  /** Gold to Silver on the same subscription. */
+  canGoSilver: boolean;
+  /** Renewal is off, and can be turned back on here. */
+  ending: boolean;
+  canKeep: boolean;
+  /** Paid up to (ISO). */
+  until: string | null;
+  source: "pass" | "lifetime" | "subscription" | null;
+  who: string | null;
+}
+/** The member's own watches, nearest to their price first. */
+export interface MyWatches {
+  total: number;
+  items: { key: string; name: string; href: string | null; price: string | null; note: string | null; hit: boolean }[];
 }
 
 export function usePlan(): PlanState {
@@ -40,20 +55,48 @@ export function useMemberInfo(given: MemberInfo | null | undefined): MemberInfo 
   const token = member?.t;
   const source = member?.source ?? null;
   const level = member ? (member.level ?? "silver") : null;
+  const until = member?.until ?? null;
+  const who = member?.who || null;
+  const known = !!given;
   useEffect(() => {
-    if (!token || !level) return setMine(null);
-    const base: MemberInfo = { level, billing: null, canCheckout: source === "pass", canUpgradeGold: false, canSwitchAnnual: false, canManage: false };
+    if (known || !token || !level) return setMine(null);
+    const base: MemberInfo = { level, billing: null, canCheckout: source === "pass", canUpgradeGold: false, canSwitchAnnual: false, canManage: false, canGoSilver: false, ending: false, canKeep: false, until, source, who };
     setMine(base);
     if (source === "pass" || source === "lifetime") return;
     let live = true;
     void loadMemberPlan(token).then((p) => {
-      if (live && p) setMine({ ...base, billing: p.plan === "annual" ? "year" : p.plan === "monthly" ? "month" : null, canUpgradeGold: p.canUpgradeGold, canSwitchAnnual: p.canSwitchAnnual, canManage: !!p.plan });
+      if (live && p) setMine({ ...base, billing: p.plan === "annual" ? "year" : p.plan === "monthly" ? "month" : null, canUpgradeGold: p.canUpgradeGold, canSwitchAnnual: p.canSwitchAnnual, canManage: !!p.plan, canGoSilver: p.canGoSilver, ending: p.cancelling, canKeep: p.canKeep });
     });
     return () => {
       live = false;
     };
-  }, [token, source, level]);
+  }, [known, token, source, level, until, who]);
   return given ?? mine;
+}
+
+/** This site keeps its alerts itself (lib/member-token.ts): a name, the price asked for, and whether it is confirmed. */
+function alertRow(a: MyAlert) {
+  return { key: a.id, name: a.option ? `${a.name} (${a.option})` : a.name, href: a.path, price: money(a.target, regionOf(a.path)), note: a.live ? "Email when it reaches this price" : "Confirm the email we sent", hit: false };
+}
+/** Null until the shared service has answered; an answer it could not give is an empty list only when it said so. */
+export function useMyWatches(): MyWatches | null {
+  const [mine, setMine] = useState<MyWatches | null>(null);
+  useEffect(() => {
+    const cur = readStored();
+    if (!cur) return;
+    let live = true;
+    void loadMyAlerts(cur.t).then((r) => {
+      if (live && r.kind === "ok") setMine({ total: r.alerts.length, items: r.alerts.map(alertRow) });
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  return mine;
+}
+export function signOut(): void {
+  writeStored(null);
+  location.reload();
 }
 
 export const useCanBuy = (): boolean => true;
@@ -115,6 +158,10 @@ async function change(fn: (t: string) => Promise<{ ok: true } | { message: strin
 /** Silver to Gold on the same subscription. */
 export const upgradeToGold = () => change(moveToGold);
 export const switchToAnnual = () => change(moveToAnnual);
+/** Gold to Silver on the same subscription: the unused part comes off the next bill. */
+export const downgradeToSilver = () => change((t) => changeMemberPlan(t, "downgrade-silver"));
+/** Turn renewal back on. Nothing is charged now. */
+export const keepPlan = () => change((t) => changeMemberPlan(t, "resume"));
 export async function openBilling(): Promise<string | null> {
   const cur = readStored();
   return cur ? follow(await billingUrl(cur.t), "/premium") : signIn("/premium");
