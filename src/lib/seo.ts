@@ -10,15 +10,15 @@ import { HOME_PATH, PREFIXED_REGIONS, withRegion, type RegionId } from "./region
 import { SITE } from "./site";
 import type { CategoryId, Phone } from "./types";
 import { withoutOffSeasonSales } from "@/lib/sale-seasons";
+import { offeredToGoogle } from "@/lib/sitemap-rules";
 
 /**
  * Which pages go in the sitemap. Every indexable page stays live and crawlable (the /browse pages link to all
  * of them); the sitemap only tells search engines where to start. A new site with ~28K programmatic product pages
  * per region, most sold by one store, looks thin (Search Console, 2026-10-29: impressions peaked and faded within
- * days of the first crawl), so the sitemap lists only products a buyer can compare: two or more stores in stock in
- * the US and UK, three or more in Australia, Canada and Singapore (lib/indexing.ts `productInSitemap`;
- * `SITEMAP_MIN_STORES` in Vercel widens Australia to 2),
- * brands with an indexable product, and the head-to-head pages. One-store and sold-out products are noindex.
+ * days of the first crawl), so the sitemap lists only products five or more stores compare, or that search already finds
+ * (lib/indexing.ts `productForGoogle`, 2026-12-25), brands with one of those, and the head-to-heads of two of them.
+ * Pages for shops and partners and out-of-season sales are left out (lib/sitemap-rules.ts). One-store and sold-out products are noindex.
  *
  * lastmod is each page's real last change (lib/indexing.ts `productLastmod`: the last day a price moved), never
  * the build time, and is left out where nothing records one.
@@ -28,8 +28,15 @@ export { productInSitemap } from "./indexing";
 export interface SitemapEntry { loc: string; lastmod?: string; priority?: number }
 const abs = (path: string) => `${SITE}${path === "/" ? "" : path}` || SITE;
 
+const inSitemap = (p: Phone) => productInSitemap(p, productFound(p));
+
 /** The sections of the sitemap index; each becomes /sitemaps/<id>.xml. */
 export function sitemapSections(): { id: string; entries: () => SitemapEntry[] }[] {
+  const today = new Date().toISOString().slice(0, 10);
+  return everySection().map((s) => ({ ...s, entries: () => s.entries().filter((e) => offeredToGoogle(new URL(e.loc).pathname, today)) }));
+}
+
+function everySection(): { id: string; entries: () => SitemapEntry[] }[] {
   const au = getCatalog();
   // Pages built from today's prices change with every import; the rest carry no lastmod.
   const lastmod = new Date(au.updatedAt).toISOString();
@@ -65,7 +72,7 @@ export function sitemapSections(): { id: string; entries: () => SitemapEntry[] }
           .filter(({ ps }) => brandIndexable(ps))
           .map(({ b, ps }) => ({ loc: abs(`/brands/${b.slug}`), lastmod: latest(ps.map(lastmodOf)), priority: 0.5 })),
     },
-    { id: "compare", entries: () => getVsPairs().map((v) => ({ loc: abs(`/compare/${v.slug}`), lastmod: latest([lastmodOf(v.a), lastmodOf(v.b)]), priority: 0.5 })) },
+    { id: "compare", entries: () => getVsPairs().filter((v) => inSitemap(v.a) && inSitemap(v.b)).map((v) => ({ loc: abs(`/compare/${v.slug}`), lastmod: latest([lastmodOf(v.a), lastmodOf(v.b)]), priority: 0.5 })) },
   );
   for (const r of PREFIXED_REGIONS.filter((x) => liveRegions().includes(x))) {
     const { updatedAt } = getCatalog(undefined, r);

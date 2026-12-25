@@ -20,7 +20,7 @@ import { CATEGORY_GUIDES } from "@/lib/category-guides";
 import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { camCompareFor } from "@/lib/family";
 import { amazonFor } from "@/lib/amazon-live";
-import { cleanedSlug, searchOffer, productDescription, productIndexable, productTitle } from "@/lib/indexing";
+import { cleanedSlug, searchOffer, productDescription, productForGoogle, productIndexable, productRobots, productTitle } from "@/lib/indexing";
 import { productFound } from "@/lib/search-found";
 import { guidesForCategory } from "@/lib/guides";
 import { categoryPosition, priceMove } from "@/lib/product-facts";
@@ -48,11 +48,11 @@ const withAmazon = (p: Phone, region: RegionId): Phone => ({ ...p, amazon: amazo
  * noindex copy is never advertised, and a noindex page advertises none.
  */
 function alternates(p: Phone) {
-  if (!productIndexable(p, productFound(p))) return { canonical: productHref(p) };
+  if (!productForGoogle(p, productFound(p))) return { canonical: productHref(p) };
   const langs = Object.fromEntries(
     REGION_IDS.filter((r) => {
       const q = getProduct(p.category, p.slug, r);
-      return !!q && productIndexable(q, productFound(q));
+      return !!q && productForGoogle(q, productFound(q));
     }).map((r) => [REGIONS[r].hreflang, withRegion(`/${p.category}/${p.slug}`, r)]),
   );
   return { canonical: productHref(p), ...(Object.keys(langs).length > 1 ? { languages: withXDefault(langs) } : {}) };
@@ -98,11 +98,12 @@ export async function productMetadata(params: ProductParams, region: RegionId): 
         variants: [], acrossOptions: p.variants.length > 1,
       })
     : `Check ${name} availability and price history in ${place}. No in-stock outright offer is listed right now.`;
+  const robots = productRobots(p, productFound(p));
   return {
     title: title.length + " · Compare Empire".length <= 70 ? title : { absolute: title },
     description,
     // One-store and sold-out pages stay live and linked but out of the index (lib/indexing.ts).
-    ...(productIndexable(p, productFound(p)) ? {} : { robots: { index: false, follow: true } }),
+    ...(robots ? { robots } : {}),
     alternates: alternates(p),
     openGraph: { title, description, url: productHref(p), images: [{ url: shareCardOf(p), width: 1200, height: 630 }] },
     twitter: { card: "summary_large_image", title, description, images: [shareCardOf(p)] },
