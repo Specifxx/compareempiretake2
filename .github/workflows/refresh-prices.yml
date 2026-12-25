@@ -189,6 +189,12 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
         run: npx tsx scripts/export-legacy-reviews.ts
+      # The Gold and Diamond tools' files (lib/gold-file.ts, 2026-12-25), from the store prices just gathered. Members' browsers read
+      # them from the default branch. Never fatal: a failed run keeps the last files, and "Check Premium tool files" says when they are old.
+      - name: Premium tool files
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: npx tsx --conditions=react-server scripts/gold.ts
       - name: Commit data
         run: |
           git config user.name "compare-empire-bot"
@@ -207,6 +213,10 @@ jobs:
             sleep $((i * 10))
           done
           exit 1
+      # People pay for these files (2026-12-25): four days without a new one fails this run, and GitHub emails the owner.
+      - name: Check Premium tool files
+        if: ${{ !cancelled() }}
+        run: node -e 'const f=require("./data/gold/gold-US.json");const d=(Date.now()-Date.parse(f.through))/864e5;console.log(f.rows.length+" US rows, "+f.through);if(d>4)process.exit(1)'
       - name: Email price-drop alerts
         continue-on-error: true
         env:

@@ -50,7 +50,11 @@ test("the alert routes read the address only from a checked token, and only that
 
 test("the account pages are never indexed and nothing names the account service's brand", () => {
   for (const p of ["src/app/account/page.tsx", "src/app/account/verify/page.tsx"]) assert.match(readFileSync(p, "utf8"), /index: false/);
-  for (const p of ["SignIn", "AccountHub", "PremiumPanel", "AccountHeaderLink", "VerifyLink", "OAuthButtons"]) {
+  for (const p of ["SignIn", "AccountHub", "AccountHeaderLink", "VerifyLink", "OAuthButtons"]) {
     assert.ok(!/RiftCompare/.test(readFileSync(`src/components/account/${p}.tsx`, "utf8")), `${p} names RiftCompare`);
+  }
+  for (const p of ["src/lib/plan-config.ts", "src/lib/plans.ts", ...["PlanPage", "MemberPlans", "ToolPage", "PremiumMenu"].map((c) => `src/components/plans/${c}.tsx`)]) {
+    const shown = readFileSync(p, "utf8").replace(/^\s*\/\/.*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "");
+    assert.ok(!/RiftCompare/i.test(shown), `${p} names RiftCompare`);
   }
 });

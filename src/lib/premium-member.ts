@@ -4,6 +4,7 @@
 // ask what it is worth (it re-reads the account every time, so nothing about a membership is copied here). Our own server checks the
 // same token against the service's public key for the member's price alerts (lib/member-token.ts, /api/alerts/mine), which stay in
 // Compare Empire's own table. The visitor never leaves this site to sign in by email; nothing names another site. DECISIONS.md, 2026-11-28.
+import type { PlanLevel } from "./plans";
 import { popupUpsellFunnel } from "./popup-upsell";
 
 export const PREMIUM_SERVICE = "https://riftcompare.com";
@@ -23,6 +24,8 @@ export interface StoredPremium {
   checkedAt: number;
   /** Where the Premium comes from (RiftCompare lib/premium-pass.ts): a one-off pass just ends, a lifetime never does. */
   source?: PremiumSource;
+  /** Silver, Gold or Diamond (owner, 2026-12-25); left out by an answer from before the levels, which means Silver. */
+  level?: PlanLevel;
 }
 
 /** "pass" = a one-off Day/Week/Month pass (ends, never renews, no billing to manage); "lifetime" = Founder; else a plan. */
@@ -31,6 +34,8 @@ export type PremiumSource = "pass" | "lifetime" | "subscription" | null;
 function parseSource(v: unknown): PremiumSource {
   return v === "pass" || v === "lifetime" || v === "subscription" ? v : null;
 }
+
+const parseLevel = (v: unknown): PlanLevel | undefined => (v === "silver" || v === "gold" || v === "diamond" ? v : undefined);
 
 /** A cached "member" stops counting the moment its end passes (a pass ends to the minute), whatever the cache's age. */
 function stillActive(until: string | null): boolean {
@@ -49,7 +54,7 @@ export function readStored(): StoredPremium | null {
   try {
     const v = JSON.parse(localStorage.getItem(PREMIUM_STORE_KEY) || "null") as Partial<StoredPremium> | null;
     if (!v || typeof v.t !== "string" || !v.t) return null;
-    return { t: v.t, premium: v.premium === true && stillActive(typeof v.until === "string" ? v.until : null), until: typeof v.until === "string" ? v.until : null, source: "source" in v ? parseSource(v.source) : undefined, who: typeof v.who === "string" ? v.who : "", checkedAt: Number(v.checkedAt) || 0 };
+    return { t: v.t, premium: v.premium === true && stillActive(typeof v.until === "string" ? v.until : null), until: typeof v.until === "string" ? v.until : null, source: "source" in v ? parseSource(v.source) : undefined, level: parseLevel(v.level), who: typeof v.who === "string" ? v.who : "", checkedAt: Number(v.checkedAt) || 0 };
   } catch {
     return null;
   }
@@ -64,7 +69,7 @@ export function writeStored(v: StoredPremium | null): void {
   }
 }
 
-export type CheckResult = { kind: "ok"; premium: boolean; until: string | null; who: string; source: PremiumSource } | { kind: "invalid" } | { kind: "error" };
+export type CheckResult = { kind: "ok"; premium: boolean; until: string | null; who: string; source: PremiumSource; level?: PlanLevel } | { kind: "invalid" } | { kind: "error" };
 
 /** Ask RiftCompare what this token is worth right now. "invalid" = sign in again; "error" = could not tell (keep what we had). */
 export async function checkToken(token: string): Promise<CheckResult> {
@@ -76,8 +81,8 @@ export async function checkToken(token: string): Promise<CheckResult> {
       credentials: "omit",
     });
     if (r.status === 401) return { kind: "invalid" };
-    const j = (await r.json().catch(() => ({}))) as { ok?: boolean; premium?: boolean; until?: string | null; who?: string; source?: unknown };
-    return r.ok && j.ok ? { kind: "ok", premium: j.premium === true, until: j.until ?? null, who: j.who ?? "", source: parseSource(j.source) } : { kind: "error" };
+    const j = (await r.json().catch(() => ({}))) as { ok?: boolean; premium?: boolean; until?: string | null; who?: string; source?: unknown; level?: unknown };
+    return r.ok && j.ok ? { kind: "ok", premium: j.premium === true, until: j.until ?? null, who: j.who ?? "", source: parseSource(j.source), level: j.premium === true ? (parseLevel(j.level) ?? "silver") : undefined } : { kind: "error" };
   } catch {
     return { kind: "error" };
   }
@@ -89,14 +94,14 @@ export async function refreshPremium(force = false): Promise<StoredPremium | nul
   if (!cur) return null;
   // Ask again early when a member's end has passed (a pass ran out) or the cache predates the source field.
   const expired = !!cur.until && !stillActive(cur.until);
-  if (!force && !expired && !(cur.premium && cur.source === undefined) && Date.now() - cur.checkedAt < PREMIUM_RECHECK_MS) return cur;
+  if (!force && !expired && !(cur.premium && (cur.source === undefined || cur.level === undefined)) && Date.now() - cur.checkedAt < PREMIUM_RECHECK_MS) return cur;
   const res = await checkToken(cur.t);
   if (res.kind === "invalid") {
     writeStored(null);
     return null;
   }
   if (res.kind === "error") return cur;
-  const next = { t: cur.t, premium: res.premium, until: res.until, who: res.who, source: res.source, checkedAt: Date.now() };
+  const next = { t: cur.t, premium: res.premium, until: res.until, who: res.who, source: res.source, level: res.level, checkedAt: Date.now() };
   writeStored(next);
   return next;
 }
@@ -181,8 +186,8 @@ export async function signInWithCode(code: string): Promise<SignInResult> {
 }
 
 /** Open Stripe Checkout for the signed-in member (charged at once: no trial). Returns the URL to go to, or a message. */
-export async function startCheckout(token: string, plan: "monthly" | "annual"): Promise<{ url: string } | { message: string; signIn?: boolean }> {
-  const { status, j } = await premiumApi("checkout", { token, plan });
+export async function startCheckout(token: string, plan: "monthly" | "annual", tier: PlanLevel = "silver", store?: { storeName: string; storeUrl: string }): Promise<{ url: string } | { message: string; signIn?: boolean }> {
+  const { status, j } = await premiumApi("checkout", { token, plan, ...(tier === "silver" ? {} : { tier }), ...store });
   if (j.url) return { url: j.url };
   if (status === 401) {
     writeStored(null);
@@ -200,12 +205,12 @@ export async function openBilling(token: string): Promise<{ url: string } | { me
 // A MEMBER STILL SEES THE PLANS (owner, 2026-12-17: "we should still have the prices and page home despite saying you're premium
 // so people have the option to change plans"). The plan card asks which plan the member pays, and a monthly plan moves to yearly
 // IN PLACE through the shared service (RiftCompare's api/sister-premium/plan): never a checkout, so never a second subscription.
-export type MemberPlanInfo = { plan: "monthly" | "annual" | null; canSwitchAnnual: boolean };
+export type MemberPlanInfo = { plan: "monthly" | "annual" | null; canSwitchAnnual: boolean; canUpgradeGold: boolean };
 export async function loadMemberPlan(token: string): Promise<MemberPlanInfo | null> {
   const { j } = await premiumApi("plan", { token });
-  const a = j as unknown as { ok?: boolean; plan?: unknown; canSwitchAnnual?: unknown };
+  const a = j as unknown as { ok?: boolean; plan?: unknown; canSwitchAnnual?: unknown; canUpgradeGold?: unknown };
   if (!a.ok) return null;
-  return { plan: a.plan === "monthly" || a.plan === "annual" ? a.plan : null, canSwitchAnnual: a.canSwitchAnnual === true };
+  return { plan: a.plan === "monthly" || a.plan === "annual" ? a.plan : null, canSwitchAnnual: a.canSwitchAnnual === true, canUpgradeGold: a.canUpgradeGold === true };
 }
 /** Move the member's monthly plan to yearly in place: billed the year now, with credit for the rest of the month. */
 export async function switchToAnnual(token: string): Promise<{ ok: true } | { message: string }> {
@@ -229,4 +234,20 @@ export function trackPremium(event: string, params: Record<string, unknown> = {}
   }
   // A checkout the pop-up's Premium line started also reads in the pop-up's own funnel (lib/popup-upsell.ts).
   popupUpsellFunnel(event, params);
+}
+
+// 30-day money-back guarantee (owner, 2026-12-16): the first monthly or yearly payment of the shared account, on request.
+export const MONEY_BACK_LINE = "30-day money-back guarantee";
+
+/** Silver to Gold on the same subscription (owner, 2026-12-25): the difference for the time left is charged, never a second plan. */
+export async function upgradeToGold(token: string): Promise<{ ok: true } | { message: string }> {
+  const { j } = await premiumApi("plan", { token, action: "upgrade-gold" });
+  const a = j as unknown as { ok?: boolean; error?: unknown };
+  return a.ok ? { ok: true } : { message: typeof a.error === "string" ? a.error : "Couldn't change your plan. Try again." };
+}
+/** A one-off pass (Day, Week, Month): charged once, never renews. */
+export async function buyPassFor(token: string, pass: string): Promise<{ url: string } | { message: string; signIn?: boolean }> {
+  const { status, j } = await premiumApi("pass", { token, pass });
+  if (j.url) return { url: j.url };
+  return { message: j.error || "Couldn't open checkout. Try again.", signIn: status === 401 };
 }
