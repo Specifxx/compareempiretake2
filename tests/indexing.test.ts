@@ -2,7 +2,7 @@
 // sitemap, each page's real lastmod, and the clean slug an entity-mangled URL redirects to.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { brandIndexable, cleanedSlug, indexNowGroups, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productTitle, searchOffer, SITEMAP_MIN_STORES } from "../src/lib/indexing";
+import { brandIndexable, cleanedSlug, indexNowGroups, latest, productDescription, productIndexable, productInIndexNow, productInSitemap, productLastmod, productRobots, productTitle, searchOffer, SITEMAP_MIN_STORES } from "../src/lib/indexing";
 import { cleanTitle } from "../scripts/lib/http";
 import type { Phone } from "../src/lib/types";
 
@@ -19,37 +19,37 @@ test("a product page asks to be indexed with three stores, one in stock; two sto
   assert.equal(productIndexable(product([offer("a", 10), offer("b", 11), offer("c", 12)])), true);
 });
 
-test("Australia's sitemap lists the strongest tier only: three or more stores, in stock", () => {
+test("Australia's sitemap lists the strongest tier only: five or more stores, in stock", () => {
   assert.equal(SITEMAP_MIN_STORES, 3);
   assert.equal(productInSitemap(product([offer("a", 10), offer("b", 11)])), false);
-  assert.equal(productInSitemap(product([offer("a", 10), offer("b", 11), offer("c", 12)])), true);
+  assert.equal(productInSitemap(product([..."abcde"].map((s, i) => offer(s, 10 + i)))), true);
   assert.equal(productInSitemap(product([offer("a", 10, false), offer("b", 11, false), offer("c", 12, false)])), false);
 });
 
-test("Canada and Singapore index (and list) three-store pages only (2026-11-07)", () => {
+test("Canada and Singapore index (and list) no two-store page", () => {
   for (const region of ["ca", "sg"] as const) {
     const at = (p: Phone) => ({ ...p, region });
     assert.equal(productIndexable(at(product([offer("a", 10), offer("b", 11)]))), false, `${region}: two stores is noindex`);
     assert.equal(productInSitemap(at(product([offer("a", 10), offer("b", 11)]))), false, `${region}: …and out of the sitemap`);
     assert.equal(productIndexable(at(product([offer("a", 10), offer("b", 11), offer("c", 12)]))), true, `${region}: three`);
-    assert.equal(productInSitemap(at(product([offer("a", 10), offer("b", 11), offer("c", 12)]))), true, `${region}: three listed`);
+    assert.equal(productInSitemap(at(product([..."abcde"].map((s, i) => offer(s, 10 + i))))), true, `${region}: five listed`);
   }
 });
 
 test("the product page's hreflang lists only regions where its copy is indexable, and a noindex page lists none", async () => {
   const { readFileSync } = await import("node:fs");
   const src = readFileSync(new URL("../src/views/ProductView.tsx", import.meta.url), "utf8");
-  assert.match(src, /if \(!productIndexable\(p, productFound\(p\)\)\) return \{ canonical: productHref\(p\) \};/);
-  assert.match(src, /return !!q && productIndexable\(q, productFound\(q\)\);/);
+  assert.match(src, /if \(!productForGoogle\(p, productFound\(p\)\)\) return \{ canonical: productHref\(p\) \};/);
+  assert.match(src, /return !!q && productForGoogle\(q, productFound\(q\)\);/);
 });
 
-test("the US and UK sitemaps list every product that asks to be indexed: three stores, or two that search finds (2026-11-19)", () => {
+test("the US and UK sitemaps list every product that asks to be indexed: five stores, or two that search finds (2026-12-25)", () => {
   for (const region of ["us", "uk"] as const) {
     const at = (p: Phone) => ({ ...p, region });
     assert.equal(productInSitemap(at(product([offer("a", 10)]))), false, `${region}: one store stays out`);
     assert.equal(productInSitemap(at(product([offer("a", 10), offer("b", 11)]))), false, `${region}: two stores, not found`);
     assert.equal(productInSitemap(at(product([offer("a", 10), offer("b", 11)])), true), true, `${region}: two stores, found`);
-    assert.equal(productInSitemap(at(product([offer("a", 10), offer("b", 11), offer("c", 12)]))), true, `${region}: three stores`);
+    assert.equal(productInSitemap(at(product([..."abcde"].map((s, i) => offer(s, 10 + i))))), true, `${region}: five stores`);
     assert.equal(productInSitemap(at(product([offer("a", 10, false), offer("b", 11, false)]))), false, `${region}: sold out`);
   }
   assert.equal(productInSitemap({ ...product([offer("a", 10), offer("b", 11)]), region: "au" }), false, "Australia keeps three");
@@ -63,7 +63,8 @@ test("IndexNow keeps the three-store tier in every region (Vercel cost)", () => 
 test("a brand page is indexed when one of its products is", () => {
   assert.equal(brandIndexable([product([offer("a", 10)]), product([offer("b", 10)])]), false);
   assert.equal(brandIndexable([product([offer("a", 10)]), product([offer("a", 10), offer("b", 12)])]), false, "two stores no longer asks (2026-11-19)");
-  assert.equal(brandIndexable([product([offer("a", 10)]), product([offer("a", 10), offer("b", 12), offer("c", 13)])]), true);
+  assert.equal(brandIndexable([product([offer("a", 10)]), product([offer("a", 10), offer("b", 12), offer("c", 13)])]), false, "three stores is not offered to Google (2026-12-25)");
+  assert.equal(brandIndexable([product([offer("a", 10)]), product([..."abcde"].map((s, i) => offer(s, 10 + i)))]), true);
 });
 
 test("lastmod is the last day a price moved, else the day the product was first seen; never the build time", () => {
@@ -135,4 +136,14 @@ test("indexNowGroups streams small groups and bounds the run", () => {
   assert.deepEqual(indexNowGroups(urls, 50, 10).map((g) => g.length), [50, 50, 20]);
   assert.deepEqual(indexNowGroups(urls, 50, 2).map((g) => g.length), [50, 70]);
   assert.deepEqual(indexNowGroups([], 50, 2), []);
+});
+
+test("Google is offered five-store pages and the ones search finds; three and four stores stay open to every other engine (2026-12-25)", () => {
+  const stores = (n: number) => product([..."abcdefg"].slice(0, n).map((s, i) => offer(s, 10 + i)));
+  assert.equal(productRobots(stores(5)), undefined, "offered to everyone");
+  assert.equal(productRobots(stores(3), true), undefined, "found in search");
+  assert.deepEqual(productRobots(stores(4)), { index: true, follow: true, googleBot: { index: false, follow: true } }, "Google only is asked to leave it out");
+  assert.deepEqual(productRobots(stores(1)), { index: false, follow: true });
+  assert.equal(productInSitemap(stores(4)), false);
+  assert.equal(productInIndexNow(stores(4)), true, "Bing still hears of it");
 });

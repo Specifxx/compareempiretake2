@@ -35,7 +35,23 @@ export const productIndexable = (p: Phone, found = false) => p.retailerCount >= 
 export const ASK_INDEX_MIN_STORES = 3;
 
 /**
- * Which indexable product pages the sitemap lists. Australia lists only the strongest tier (three or more stores, in
+ * Google's own, higher bar (2026-12-25, DECISIONS.md). Of about 1,450 product pages offered to it, Google had kept 2 of a
+ * sample of 90 and shown almost none in 90 days, so it is offered the few hundred strongest: GOOGLE_MIN_STORES stores, or a
+ * page search already finds. A three or four store page stays live, linked, and open to Bing and every other engine
+ * (IndexNow still sends it); only Google is asked to leave it out (views/ProductView.tsx, a googlebot tag).
+ */
+export const GOOGLE_MIN_STORES = 5;
+export const productForGoogle = (p: Phone, found = false) => productIndexable(p, found) && (found || p.retailerCount >= GOOGLE_MIN_STORES);
+
+/** The product page's robots tag: none when Google is offered it, Google only at three or four stores, everyone below that. */
+export function productRobots(p: Phone, found = false) {
+  if (productForGoogle(p, found)) return undefined;
+  if (productIndexable(p, found)) return { index: true, follow: true, googleBot: { index: false, follow: true } };
+  return { index: false, follow: true };
+}
+
+/**
+ * Which indexable product pages the sitemap lists: since 2026-12-25 the ones offered to Google (productForGoogle). Before that: Australia lists only the strongest tier (three or more stores, in
  * stock; `SITEMAP_MIN_STORES` in Vercel can widen it to 2). The US, UK, Canada and Singapore list every indexable page,
  * two or more stores (owner, 2026-11-06: the US sitemap held 245 of ~970 comparable US products, so Google could not
  * find most of them; DECISIONS.md "Every comparable US and UK product in the sitemap"). One-store pages stay out
@@ -43,7 +59,7 @@ export const ASK_INDEX_MIN_STORES = 3;
  */
 export const SITEMAP_MIN_STORES = Math.max(2, Number(process.env.SITEMAP_MIN_STORES || 3));
 const sitemapFloor = (region: RegionId) => Math.max(indexFloor(region), region === "au" ? SITEMAP_MIN_STORES : 2);
-export const productInSitemap = (p: Phone, found = false) => productIndexable(p, found) && p.retailerCount >= (found ? 2 : sitemapFloor(p.region ?? "au"));
+export const productInSitemap = (p: Phone, found = false) => productForGoogle(p, found) && p.retailerCount >= (found ? 2 : sitemapFloor(p.region ?? "au"));
 
 /**
  * IndexNow (scripts/indexnow.ts) keeps the three-store tier in every region: each URL it sends is fetched by four
@@ -64,8 +80,8 @@ export function indexNowGroups(urls: string[], size: number, maxGroups: number):
   return [...groups.slice(0, maxGroups - 1), groups.slice(maxGroups - 1).flat()];
 }
 
-/** A brand page is indexable when at least one of its products is. */
-export const brandIndexable = (products: Phone[]) => products.some((p) => productIndexable(p));
+/** A brand page is offered when at least one of its products is. */
+export const brandIndexable = (products: Phone[]) => products.some((p) => productForGoogle(p));
 
 /**
  * When a product page last changed: the most recent day any variant's best price moved (from the price series,

@@ -3167,3 +3167,12 @@ should be quite a lot more expensive", "silver should start at our lowest price 
 - **What Silver means here:** no pop-ups, and the same membership on every one of our sites. Price alerts stay free, so no plan sells them.
 - **The header and the phone menu** carry the Premium drop-down with every tool. The cheapest price and every price row stay free. `/premium` and
   `/account` belong to no country, so the tools open on the visitor's own.
+
+## 2026-12-25: The sitemap offers fewer, better pages with true dates (owner: "completely redesign the way we get SEO"; "make sure we redesign the other sites too")
+
+- **Pages for shops, partners and lawyers are not offered** (contact, creators, widgets, embed, advertise, list your store, legal), nor the Black
+  Friday and Cyber Monday pages outside 1 October to 7 December. They stay live, linked and allowed. One list: `lib/sitemap-rules.ts`,
+  `tests/sitemap-rules.test.ts`.
+- **Google is offered product pages with five or more stores, or that search already finds** (`productForGoogle`), about 430 instead of 1,450. Google
+  had kept 2 of a sample of 90. Pages with three or four stores stay live, linked and open to Bing and the rest (a googlebot tag only;
+  IndexNow still sends them). hreflang, brand pages and head-to-heads follow the same rule. To undo: `GOOGLE_MIN_STORES` back to 3.
