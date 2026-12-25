@@ -3176,3 +3176,7 @@ should be quite a lot more expensive", "silver should start at our lowest price 
 - **Google is offered product pages with five or more stores, or that search already finds** (`productForGoogle`), about 430 instead of 1,450. Google
   had kept 2 of a sample of 90. Pages with three or four stores stay live, linked and open to Bing and the rest (a googlebot tag only;
   IndexNow still sends them). hreflang, brand pages and head-to-heads follow the same rule. To undo: `GOOGLE_MIN_STORES` back to 3.
+
+## The sign-in page: a pale, drawn panel (2026-12-25)
+
+Owner: "I hate the block on the left where it's just one solid color … it should be a lighter color … even in like dark mode". The panel beside the sign-in form is pale in both themes, with drawings (`JoinArt.tsx`: sealed boxes, cards, an alert envelope) on layered washes of colour; its palette is the `--join-*` list in the `join:start … join:end` block at the end of globals.css. Never one flat colour, never red. On a phone the form comes first and the panel after it.
