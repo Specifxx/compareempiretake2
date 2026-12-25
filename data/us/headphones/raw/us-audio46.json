@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-24T00:06:44.265Z",
+ "scrapedAt": "2026-12-24T23:50:10.853Z",
  "offers": [
   {
    "retailer": "us-audio46",
@@ -3484,7 +3484,7 @@
    "url": "https://www.audio46.com/products/audeze-crbn2-electrostatic-headphone",
    "price": 5995,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/crbn2-1.png?v=1762467492",
-   "inStock": true,
+   "inStock": false,
    "brand": "Audeze",
    "mpn": "217-EX-1121-00"
   },
@@ -8140,7 +8140,7 @@
    "price": 949,
    "wasPrice": 999,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_3_4eeff01c-ad80-4ed1-85ee-658c32751537.jpg?v=1794581527",
-   "inStock": true,
+   "inStock": false,
    "brand": "Ecoute Audio",
    "mpn": "TH2-CHARCOAL-FABRIC"
   },
@@ -12974,13 +12974,24 @@
   },
   {
    "retailer": "us-audio46",
+   "sku": "68935536410857",
+   "title": "JVC Kenwood Glass Core Active Noise-Cancelling True Wireless Earbuds",
+   "url": "https://www.audio46.com/products/jvc-kenwood-glass-core-anc-true-wireless-earbuds",
+   "price": 199.95,
+   "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/product-01_1.jpg?v=1798150010",
+   "inStock": true,
+   "brand": "JVC",
+   "mpn": "KH-CRZ90T"
+  },
+  {
+   "retailer": "us-audio46",
    "sku": "51547910602985",
-   "title": "JVC Kenwood Glass Core Pro ANC True Wireless Earbuds",
+   "title": "JVC Kenwood Glass Core PRO Adaptive Noise-Cancelling True Wireless Earbuds",
    "url": "https://www.audio46.com/products/kenwood-glass-core-pro-anc-wireless-earbuds",
    "price": 299.95,
    "wasPrice": 399.95,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/Image_23_307ac081-b4c9-443f-93bb-589bda777c6f.jpg?v=1784576426",
-   "inStock": true,
+   "inStock": false,
    "brand": "JVC",
    "mpn": "KH-CRZ100T"
   },
@@ -15630,7 +15641,7 @@
    "url": "https://www.audio46.com/products/noble-audio-fokus-prestige-encore-true-wireless-iems-with-active-noise-cancellation?variant=50906951876841",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0065/4432/6771/files/noble-encore-blk-thumb-two.png?v=1776803207",
-   "inStock": true,
+   "inStock": false,
    "brand": "Noble",
    "mpn": "Prestige Encore Black"
   },

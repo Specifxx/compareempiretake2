@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-24T00:32:39.304Z",
+ "scrapedAt": "2026-12-25T00:15:26.529Z",
  "offers": [
   {
    "retailer": "uk-shokz",
@@ -203,20 +203,8 @@
   },
   {
    "retailer": "uk-shokz",
-   "sku": "S805BL",
-   "title": "OPENRUN Blue Eclipse",
-   "url": "https://uk.shokz.com/products/openrun?variant=49734533284173",
-   "price": 89,
-   "wasPrice": 129.95,
-   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/OpenRun-_Type-_C-Blue_bfd206a0-40b4-46fb-83a2-98b300c1aee1.webp?v=1771921288",
-   "inStock": false,
-   "brand": "Shokz",
-   "mpn": "S805BL"
-  },
-  {
-   "retailer": "uk-shokz",
    "sku": "S805BK",
-   "title": "OPENRUN Cosmic Black",
+   "title": "OPENRUN Black",
    "url": "https://uk.shokz.com/products/openrun?variant=49734533251405",
    "price": 89,
    "wasPrice": 129.95,
@@ -228,7 +216,7 @@
   {
    "retailer": "uk-shokz",
    "sku": "S806BK",
-   "title": "OPENRUN Cosmic Black Mini",
+   "title": "OPENRUN Black Mini",
    "url": "https://uk.shokz.com/products/openrun?variant=49734533382477",
    "price": 89,
    "wasPrice": 129.95,
@@ -236,6 +224,18 @@
    "inStock": true,
    "brand": "Shokz",
    "mpn": "S806BK"
+  },
+  {
+   "retailer": "uk-shokz",
+   "sku": "S805BL",
+   "title": "OPENRUN Iced blue",
+   "url": "https://uk.shokz.com/products/openrun?variant=49734533284173",
+   "price": 89,
+   "wasPrice": 129.95,
+   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/OpenRun-_Type-_C-Blue_bfd206a0-40b4-46fb-83a2-98b300c1aee1.webp?v=1771921288",
+   "inStock": false,
+   "brand": "Shokz",
+   "mpn": "S805BL"
   },
   {
    "retailer": "uk-shokz",
@@ -414,46 +414,6 @@
    "url": "https://uk.shokz.com/products/s820-s661?variant=55441857118541",
    "price": 162.9,
    "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/bundle_3001a6bd-c021-4ad3-8299-c53981d1c8a6.png?v=1795611352",
-   "inStock": true,
-   "brand": "Shokz"
-  },
-  {
-   "retailer": "uk-shokz",
-   "sku": "55471897805133",
-   "title": "OpenRun Pro 2 + OpenRun Black Blue Eclipse",
-   "url": "https://uk.shokz.com/products/s820-s805?variant=55471897805133",
-   "price": 500,
-   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/bundle_e665bfea-eff4-4259-8eb8-5cce18586d6b.png?v=1795611382",
-   "inStock": false,
-   "brand": "Shokz"
-  },
-  {
-   "retailer": "uk-shokz",
-   "sku": "55441681449293",
-   "title": "OpenRun Pro 2 + OpenRun Black Cosmic Black",
-   "url": "https://uk.shokz.com/products/s820-s805?variant=55441681449293",
-   "price": 193.5,
-   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/bundle_e665bfea-eff4-4259-8eb8-5cce18586d6b.png?v=1795611382",
-   "inStock": true,
-   "brand": "Shokz"
-  },
-  {
-   "retailer": "uk-shokz",
-   "sku": "55471897837901",
-   "title": "OpenRun Pro 2 + OpenRun Orange Blue Eclipse",
-   "url": "https://uk.shokz.com/products/s820-s805?variant=55471897837901",
-   "price": 500,
-   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/bundle_e665bfea-eff4-4259-8eb8-5cce18586d6b.png?v=1795611382",
-   "inStock": false,
-   "brand": "Shokz"
-  },
-  {
-   "retailer": "uk-shokz",
-   "sku": "55441681482061",
-   "title": "OpenRun Pro 2 + OpenRun Orange Cosmic Black",
-   "url": "https://uk.shokz.com/products/s820-s805?variant=55441681482061",
-   "price": 193.5,
-   "image": "https://cdn.shopify.com/s/files/1/0074/1890/4612/files/bundle_e665bfea-eff4-4259-8eb8-5cce18586d6b.png?v=1795611382",
    "inStock": true,
    "brand": "Shokz"
   },

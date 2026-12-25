@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-24T00:30:42.253Z",
+ "scrapedAt": "2026-12-25T00:13:08.788Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -62,7 +62,7 @@
    "title": "ASUS GeForce RTX 5070 12GB GDDR7 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/asus-geforce-rtx-5070-12gb-gddr7-graphics-card-90yv0m17-m0na00/version.asp",
    "price": 913.97,
-   "wasPrice": 995.99,
+   "wasPrice": 975,
    "image": "https://www.laptopsdirect.co.uk/Images/90YV0M17-M0NA00_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -104,7 +104,6 @@
    "title": "GIGABYTE GeForce RTX 3050 WINDFORCE OC V2 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/gigabyte-nvidia-geforce-rtx-3050-windforce-oc-v2-8gb-gddr6-graphics-card-gv-n3050wf2ocv2-8gd/version.asp",
    "price": 338.97,
-   "wasPrice": 361.09,
    "image": "https://www.laptopsdirect.co.uk/Images/GV-N3050WF2OCV2-8GD_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -131,12 +130,22 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "1987376",
+   "mpn": "GV-N5080GAMING OC-16GD",
+   "title": "Gigabyte GeForce RTX 5080 OC 16GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/gigabyte-geforce-rtx-5080-oc-16gb-gddr7-graphics-card-gv-n5080gaming-oc-16gd/version.asp",
+   "price": 1840.97,
+   "wasPrice": 2039.99,
+   "image": "https://www.laptopsdirect.co.uk/Images/GV-N5080GAMING%20OC-16GD_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "1845261",
    "mpn": "GV-R76GAMING OC-8GD",
    "title": "Gigabyte Radeon RX 7600 OC 8GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/gigabyte-radeon-rx-7600-8gb-gddr6-oc-graphics-card-gv-r76gaming-oc-8gd/version.asp",
    "price": 462.97,
-   "wasPrice": 486.95,
    "image": "https://www.laptopsdirect.co.uk/Images/GV-R76GAMING%20OC-8GD_1_Classic.jpg?v=5",
    "inStock": true
   },
@@ -147,7 +156,6 @@
    "title": "Gigabyte Radeon RX 9070 XT GAMING OC 16GB GDDR6 Graphics Card",
    "url": "https://www.laptopsdirect.co.uk/gigabyte-radeon-rx-9070-xt-gaming-oc-16gb-gddr6-graphics-card-gv-r9070xtgaming-oc-16gd/version.asp",
    "price": 1141.97,
-   "wasPrice": 1201.46,
    "image": "https://www.laptopsdirect.co.uk/Images/GV-R9070XTGAMING%20OC-16GD_1_Classic.png?v=5",
    "inStock": true
   },
@@ -174,6 +182,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2038453",
+   "mpn": "NE75070019K9-GB2050S",
+   "title": "Palit GeForce RTX 5070 Infinity 3 12GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5070-infinity-3-12gb-gddr7-graphics-card-ne75070019k9-gb2050s/version.asp",
+   "price": 876.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NE75070019K9-GB2050S_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2038466",
    "mpn": "NE7506T019P1-GB2062D",
    "title": "Palit GeForce RTX™ 5060 Ti Dual 8GB GDDR7 Graphics Card",
@@ -190,6 +208,46 @@
    "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5060-ti-8gb-gddr7-graphics-card-ne7506tt19p1-gb2062d/version.asp",
    "price": 591.97,
    "image": "https://www.laptopsdirect.co.uk/Images/NE7506TT19P1-GB2062D_1_16460462_Classic.jpg?v=7",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2038467",
+   "mpn": "NE75060U19P1-GB2063M",
+   "title": "Palit GeForce RTX™ 5060 White OC 8GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5060-white-oc-8gb-gddr7-graphics-card-ne75060u19p1-gb2063m/version.asp",
+   "price": 516.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NE75060U19P1-GB2063M_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2038452",
+   "mpn": "NE75070S19K9-GB2050S",
+   "title": "Palit GeForce RTX™ 5070 Infinity 3 OC 12GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5070-infinity-3-oc-nvidia-12-gb-gddr7-graphics-card-ne75070s19k9-gb2050s/version.asp",
+   "price": 892.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NE75070S19K9-GB2050S_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2038443",
+   "mpn": "NE7507TS19T2-GB2031U",
+   "title": "Palit GeForce RTX™ 5070 Ti GamingPro-S OC 16GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5070-ti-gamingpro-s-oc-16gb-gddr7-graphics-card-ne7507ts19t2-gb2031u/version.asp",
+   "price": 1451.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NE7507TS19T2-GB2031U_1_Classic.jpg?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2038451",
+   "mpn": "NE75070U19K9-GB2050W",
+   "title": "Palit GeForce RTX™ 5070 White OC 12GB GDDR7 Graphics Card",
+   "url": "https://www.laptopsdirect.co.uk/palit-geforce-rtx-5070-white-oc-12gb-gddr7-graphics-card-ne75070u19k9-gb2050w/version.asp",
+   "price": 892.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/NE75070U19K9-GB2050W_1_Classic.jpg?v=5",
    "inStock": true
   }
  ]

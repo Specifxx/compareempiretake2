@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T23:54:46.116Z",
+ "scrapedAt": "2026-12-24T23:38:27.317Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -206,7 +206,7 @@
    "sku": "AD00465",
    "title": "ASUS ExpertCenter P600 23.8\" All-in-One Desktop PC AMD Ryzen AI 7-350 16GB 512GB W11P",
    "url": "https://www.mwave.com.au/products/asus-expertcenter-p600-238-allinone-desktop-pc-amd-ryzen-ai-7350-16gb-512gb-w11p-ad00465",
-   "price": 1758.84,
+   "price": 1877,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/asus_expertcenter_p600_238_allinone_desktop_pc_amd_ryzen_ai_7350_16gb_512gb_w11p_ad00465_56771.jpg?v=1790126431",
    "inStock": false,
    "brand": "Asus"
@@ -1374,7 +1374,7 @@
    "sku": "184084",
    "title": "ASUS ProArt GR1X Mini PC - NVIDIA RTX Spark N1X Superchip 64GB RAM 1TB SSD W11P",
    "url": "https://www.mwave.com.au/products/asus-proart-gr1x-mini-pc-nvidia-rtx-spark-n1x-superchip-64gb-ram-1tb-ssd-w11p",
-   "price": 8999,
+   "price": 8559,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/184084_2.jpg?v=1796167635",
    "inStock": true,
    "brand": "Asus"
@@ -1664,7 +1664,7 @@
    "sku": "AC93253",
    "title": "Dell Pro Slim Desktop PC i7-14700T 16GB 512GB WiFi W11P",
    "url": "https://www.mwave.com.au/products/dell-pro-slim-desktop-pc-i714700t-16gb-512gb-wifi-w11p-ac93253",
-   "price": 2240,
+   "price": 2233.58,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_slim_desktop_pc_i714700t_16gb_512gb_wifi_w11p_ac93253_32186.jpg?v=1787796229",
    "inStock": false,
    "brand": "Dell"
@@ -1914,7 +1914,7 @@
    "sku": "AC76127",
    "title": "HP Elite 800 G9 Mini PC i5-14500T 16GB 256GB WiFi + BT W11P",
    "url": "https://www.mwave.com.au/products/hp-elite-800-g9-mini-pc-i514500t-16gb-256gb-wifi-bt-w11p-ac76127",
-   "price": 1849,
+   "price": 1742,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elite_800_g9_mini_pc_i514500t_16gb_256gb_wifi_bt_w11p_ac76127_13455.jpg?v=1787796852",
    "inStock": true,
    "brand": "Hp"
@@ -1994,7 +1994,7 @@
    "sku": "AC85287",
    "title": "HP EliteDesk 8 Mini G1i Desktop PC - Core Ultra 5-235T 16GB 512GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-elitedesk-8-mini-g1i-desktop-pc-core-ultra-5235t-16gb-512gb-w11-pro-ac85287",
-   "price": 2046,
+   "price": 2035,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_elitedesk_8_mini_g1i_desktop_pc_core_ultra_5235t_16gb_512gb_w11_pro_ac85287_65457.jpg?v=1787785627",
    "inStock": true,
    "brand": "Hp"
@@ -2204,7 +2204,7 @@
    "sku": "AC85139",
    "title": "HP Pro 400 G9 Mini PC i5-14500T 16GB 512GB W11 Pro",
    "url": "https://www.mwave.com.au/products/hp-pro-400-g9-mini-pc-i514500t-16gb-512gb-w11-pro-ac85139",
-   "price": 1779,
+   "price": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_pro_400_g9_mini_pc_i514500t_16gb_512gb_w11_pro_ac85139_27498.jpg?v=1787796943",
    "inStock": false,
    "brand": "Hp"
@@ -2604,7 +2604,7 @@
    "sku": "AC85316",
    "title": "HP Z2 TWR G1i Workstation PC- Core Ultra 9-285K 64GB 1TB RTX 4000 20GB W11 PRO",
    "url": "https://www.mwave.com.au/products/hp-z2-twr-g1i-workstation-pc-core-ultra-9285k-64gb-1tb-rtx-4000-20gb-w11-pro-ac85316",
-   "price": 8554,
+   "price": 8486.21,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/hp_z2_twr_g1i_workstation_pc_core_ultra_9285k_64gb_1tb_rtx_4000_20gb_w11_pro_ac85316_76957.jpg?v=1787796979",
    "inStock": true,
    "brand": "Hp"
@@ -2906,6 +2906,16 @@
    "url": "https://www.mwave.com.au/products/msi-cubi-nuc-1m-mini-pc-intel-core-3-16gb-ram-2tb-ssd-w11-pro",
    "price": 1794,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/product_1719557996df0d1d2a1b51e3b9d12a41d8df5a8e58_a9f73460-7daf-4a44-8cfb-c52203096ca8.jpg?v=1794962943",
+   "inStock": false,
+   "brand": "MSI"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183847",
+   "title": "MSI Cubi NUC 1M Mini PC - Intel Core 3 16GB RAM 500GB SSD W11 PRO",
+   "url": "https://www.mwave.com.au/products/msi-cubi-nuc-1m-mini-pc-intel-core-3-16gb-ram-500gb-ssd-w11-pro",
+   "price": 1444,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/product_1719557996df0d1d2a1b51e3b9d12a41d8df5a8e58.jpg?v=1794958907",
    "inStock": false,
    "brand": "MSI"
   },
@@ -4464,7 +4474,7 @@
    "sku": "AC93120",
    "title": "Thermaltake Nomad PRO Desktop Gaming PC i5-14600KF 32GB 1TB RTX5070 W11H - Bubble Pink Edition",
    "url": "https://www.mwave.com.au/products/thermaltake-nomad-pro-desktop-gaming-pc-i514600kf-32gb-1tb-rtx5070-w11h-bubble-pink-edition-ac93120",
-   "price": 3399,
+   "price": 3288.42,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/thermaltake_nomad_pro_desktop_gaming_pc_i5_14600kf_32gb_1tb_rtx5070_w11h_bubble_pink_edition_ac93120_90769.jpg?v=1787799194",
    "inStock": true,
    "brand": "Thermaltake"

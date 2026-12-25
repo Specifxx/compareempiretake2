@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-23T23:55:35.354Z",
+ "scrapedAt": "2026-12-24T23:38:36.311Z",
  "offers": [
   {
    "retailer": "ple",
@@ -36,18 +36,6 @@
    "wasPrice": 9999,
    "image": "https://plecom.imgix.net/iil-459740-682336.jpg?w=600&h=600",
    "inStock": false
-  },
-  {
-   "retailer": "ple",
-   "sku": "647132",
-   "title": "ASUS GeForce RTX 3060 Dual OC LHR 12GB GDDR6",
-   "brand": "ASUS",
-   "mpn": "DUAL-RTX3060-O12G-V2",
-   "url": "https://www.ple.com.au/products/647132/asus-geforce-rtx-3060-dual-oc-lhr-12gb-gddr6",
-   "price": 599,
-   "wasPrice": 1199,
-   "image": "https://plecom.imgix.net/iil-260883-647132.jpg?w=600&h=600",
-   "inStock": true
   },
   {
    "retailer": "ple",
@@ -149,7 +137,7 @@
    "brand": "ASUS",
    "mpn": "PRIME-RTX5060TI-O8G",
    "url": "https://www.ple.com.au/products/674700/asus-geforce-rtx-5060-ti-prime-oc-8gb-gddr7",
-   "price": 949,
+   "price": 999,
    "wasPrice": 1029,
    "image": "https://plecom.imgix.net/iil-427734-674700.jpg?w=600&h=600",
    "inStock": true
@@ -384,8 +372,7 @@
    "brand": "ASUS",
    "mpn": "TUF-RX9070XT-O16G-ONIMUSHA",
    "url": "https://www.ple.com.au/products/689386/asus-radeon-rx-9070-xt-tuf-gaming-oc-onimusha-edition-16gb-gddr6",
-   "price": 1999,
-   "wasPrice": 2049,
+   "price": 2049,
    "image": "https://plecom.imgix.net/iil-490634-689386.jpg?w=600&h=600",
    "inStock": true
   },
@@ -731,7 +718,7 @@
    "url": "https://www.ple.com.au/products/685112/gigabyte-radeon-rx-9070-gre-gaming-oc-12gb-gddr6",
    "price": 949,
    "image": "https://plecom.imgix.net/iil-471506-685112.jpg?w=600&h=600",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "ple",
@@ -1125,7 +1112,7 @@
    "url": "https://www.ple.com.au/products/677002/palit-geforce-rtx-5070-infinity-3-12gb-gddr7",
    "price": 1459,
    "image": "https://plecom.imgix.net/iil-436028-677002.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1508,7 +1495,8 @@
    "brand": "Zotac",
    "mpn": "ZT-B50600Q-10M",
    "url": "https://www.ple.com.au/products/685909/zotac-gaming-geforce-rtx-5060-twin-edge-oc-8gb-gddr7-white",
-   "price": 889,
+   "price": 649,
+   "wasPrice": 889,
    "image": "https://plecom.imgix.net/iil-474586-685909.jpg?w=600&h=600",
    "inStock": true
   },
