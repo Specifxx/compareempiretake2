@@ -999,3 +999,11 @@ html[data-wall="list"] .deck-list .kit-foot { flex: none; align-items: flex-end;
   html[data-wall="list"] .deck-list .kit-r { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .625rem; max-width: none; padding-top: .25rem; text-align: left; }
 }
 /* wall:end */
+/* stage:start  Product and guide pages (Bill, 2026-12-25): the photo stands on a lit plate, beside the name on a phone so the price is in
+   the first screen; a guide's products stand on a soft gradient. */
+.pp-photo { border: 0 !important; background: radial-gradient(90% 70% at 50% 26%, #fff 34%, #f1f4f9 74%, #dfe5ef) !important; box-shadow: 0 34px 60px -34px rgb(15 23 42 / .5); }
+.guide-photo { border: 0 !important; border-radius: 1.25rem; padding: clamp(.875rem, 3vw, 2rem) !important; gap: clamp(.625rem, 2vw, 1.5rem) !important; aspect-ratio: 5 / 2 !important; background: radial-gradient(60% 100% at 12% 0%, #bfe9e6, transparent), radial-gradient(60% 100% at 90% 100%, #d8d2fb, transparent), #e4ecfa !important; }
+.guide-photo > img { flex: 0 1 auto !important; min-width: 0; height: 100%; width: auto; max-width: 32%; aspect-ratio: 1; object-fit: contain; padding: .5rem; border-radius: 1rem; background: #fff; box-shadow: 0 20px 34px -20px rgb(15 23 42 / .5); }
+.pp-buy { border-color: rgb(20 86 214 / .28) !important; border-radius: 1.25rem !important; box-shadow: 0 24px 48px -32px rgb(20 86 214 / .55); }
+.pp-photo img { mix-blend-mode: multiply; }
+/* stage:end */

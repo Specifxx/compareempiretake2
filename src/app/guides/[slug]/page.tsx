@@ -9,6 +9,7 @@ import { REGIONS } from "@/lib/region";
 import { categoryById } from "@/lib/categories";
 import type { CategoryId } from "@/lib/types";
 import { ogImage } from "@/lib/og";
+import { sized } from "@/lib/image-size";
 import { getGuide, getGuides, GUIDE_SECTIONS, guidePhotos, guideToc, relatedGuides } from "@/lib/guides";
 import { SITE } from "@/lib/site";
 
@@ -66,6 +67,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       ],
     },
   ];
+  const photos = guidePhotos(g);
   return (
     <div className="container-x pt-5 sm:pt-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
@@ -83,6 +85,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <span>{g.readingMinutes} min read</span>
             <span className="inline-flex items-center gap-1.5 font-medium text-save"><span className="h-1.5 w-1.5 rounded-full bg-save" /> Prices checked {checked}</span>
           </div>
+          {photos.length > 0 && (
+            <div className="guide-photo mt-6 flex items-center justify-center">
+              {photos.map((ph, i) => (
+                // eslint-disable-next-line @next/next/no-img-element -- the stores' own photos, hotlinked
+                <img key={ph.src} src={sized(ph.src, 184)} alt={ph.alt} loading={i ? "lazy" : "eager"} decoding="async" />
+              ))}
+            </div>
+          )}
           {toc.length >= 3 && (
             <details className="card mt-6 p-4 lg:hidden">
               <summary className="cursor-pointer text-sm font-semibold">In this guide</summary>
