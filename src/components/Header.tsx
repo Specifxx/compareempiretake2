@@ -70,7 +70,8 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
   return (
     <>
       {/* One white bar like a big comparison site's (owner, 2026-11-10): logo, a wide search in the middle, the
-          visitor's lists and country on the right; the aisles below it. On a phone the search is its own row. */}
+          visitor's lists and country on the right; the aisles below it. On a phone it is ONE row (owner, 2026-12-26: "I don't want
+          two rows for the header"): the search is a button that opens the full-screen search. */}
       <header className="sticky top-0 z-40 border-b border-line bg-bg-card">
         <div className="container-x flex h-16 items-center gap-1.5 sm:gap-3">
           <Logo wordmark="hidden min-[480px]:inline" />
@@ -78,6 +79,9 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
             <SearchBox />
           </div>
           <div className="ml-auto flex items-center gap-0.5 md:ml-0">
+            <button onClick={() => setOpen(true)} className="grid h-11 w-10 shrink-0 place-items-center rounded-lg text-ink-soft hover:bg-bg-sunk hover:text-ink md:hidden" aria-label="Search" data-phone-search>
+              <SearchIcon className="h-5 w-5" />
+            </button>
             <Link prefetch={false} href="/saved" className="relative grid h-10 w-10 shrink-0 place-items-center rounded-lg text-ink-soft hover:bg-bg-sunk hover:text-ink" aria-label="Saved">
               <HeartIcon />
               {savedList.length > 0 && (
@@ -98,12 +102,6 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
               {menu ? <CloseIcon /> : <MenuIcon />}
             </button>
           </div>
-        </div>
-        {/* Phones: the search box is always in sight, under the logo. */}
-        <div className="container-x pb-2.5 md:hidden">
-          <button onClick={() => setOpen(true)} className="flex h-11 w-full items-center gap-2 rounded-lg border border-line bg-bg-sunk px-3 text-left text-sm text-ink-mute" aria-label="Search">
-            <SearchIcon className="h-4 w-4 shrink-0" /> <span className="truncate">Search phones, TVs, laptops…</span>
-          </button>
         </div>
         {/* Category bar: every department behind "All categories", the most visited aisles beside it. */}
         <div className="hidden border-t border-line/70 md:block">
