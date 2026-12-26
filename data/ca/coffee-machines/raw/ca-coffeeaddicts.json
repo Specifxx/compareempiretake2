@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T00:18:49.036Z",
+ "scrapedAt": "2026-12-26T23:40:58.857Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -111,7 +111,7 @@
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBambinoPlusseasalt.jpg?v=1746151144",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES500SST1BCA1"
   },
@@ -846,7 +846,7 @@
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694871292",
    "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-classic-blue.png?v=1795976171",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Blue"
   },
@@ -1169,10 +1169,9 @@
    "sku": "PLA91T",
    "title": "Lelit Victoria Espresso Machine",
    "url": "https://coffeeaddicts.ca/products/lelit-victoria-espresso-machine",
-   "price": 1495,
-   "wasPrice": 1795,
+   "price": 1795,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/victoria2_1.png?v=1746151829",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lelit",
    "mpn": "PLA91T"
   },
@@ -1236,7 +1235,8 @@
    "sku": "Prof-DRIVE-BK",
    "title": "Profitec Drive Espresso Machine Black",
    "url": "https://coffeeaddicts.ca/products/profitec-drive-espresso-machine?variant=51023356592380",
-   "price": 5029,
+   "price": 4274.65,
+   "wasPrice": 5029,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecdriveblack2.jpg?v=1787921314",
    "inStock": true,
    "brand": "Profitec"
@@ -1246,7 +1246,8 @@
    "sku": "Prof-DRIVE-SS",
    "title": "Profitec Drive Espresso Machine Stainless Steel",
    "url": "https://coffeeaddicts.ca/products/profitec-drive-espresso-machine?variant=51023356559612",
-   "price": 4929,
+   "price": 4189.65,
+   "wasPrice": 4929,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecdrivefrontangled.jpg?v=1746151192",
    "inStock": true,
    "brand": "Profitec"
@@ -1383,7 +1384,7 @@
    "url": "https://coffeeaddicts.ca/products/profitec-pro-400-espresso-machine",
    "price": 2699,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/ProfitecPro400angled.png?v=1746151573",
-   "inStock": true,
+   "inStock": false,
    "brand": "Profitec",
    "mpn": "Pro400-SS"
   },
@@ -1403,7 +1404,8 @@
    "sku": "Prof-Ride-BK",
    "title": "Profitec Ride Espresso Machine Black",
    "url": "https://coffeeaddicts.ca/products/profitec-ride-espresso-machine?variant=51023349514492",
-   "price": 3739,
+   "price": 3178.15,
+   "wasPrice": 3739,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Profitecrideblack.jpg?v=1787920972",
    "inStock": true,
    "brand": "Profitec"
@@ -1413,7 +1415,8 @@
    "sku": "Prof-Ride-SS",
    "title": "Profitec Ride Espresso Machine Stainless Steel",
    "url": "https://coffeeaddicts.ca/products/profitec-ride-espresso-machine?variant=51023349547260",
-   "price": 3699,
+   "price": 3144.15,
+   "wasPrice": 3699,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ride-angled.jpg?v=1755964156",
    "inStock": true,
    "brand": "Profitec"

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T00:19:26.183Z",
+ "scrapedAt": "2026-12-26T23:41:37.388Z",
  "offers": [
   {
    "retailer": "ca-gosselin",
@@ -30,7 +30,7 @@
    "url": "https://www.gosselinphoto.ca/products/panasonic-boite-ouverte-panasonic-lumix-s9-noir-8860517",
    "price": 1499,
    "wasPrice": 2149,
-   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/camera.jpg?v=1798187035",
+   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/camera.jpg?v=1798273421",
    "inStock": true,
    "brand": "PANASONIC"
   },
@@ -84,7 +84,7 @@
    "title": "a6700 16-50mm II",
    "url": "https://www.gosselinphoto.ca/products/sony-a6700-20064713-a6700?variant=68213333164125",
    "price": 1999,
-   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858767_1_sony-a6700-avec-16-50mm-ii.jpg?v=1798186971",
+   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858767_1_sony-a6700-avec-16-50mm-ii.jpg?v=1798273372",
    "inStock": true,
    "brand": "SONY"
   },
@@ -94,7 +94,7 @@
    "title": "a6700 Boîtier seul",
    "url": "https://www.gosselinphoto.ca/products/sony-a6700-20064713-a6700?variant=68213333000285",
    "price": 1899,
-   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8850780_1_ilce6700.jpg?v=1798186958",
+   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8850780_1_ilce6700.jpg?v=1798273358",
    "inStock": true,
    "brand": "SONY"
   },
@@ -502,7 +502,8 @@
    "sku": "8858310",
    "title": "Cube Camera Essentiel Plus v2 (pour 31L)",
    "url": "https://www.gosselinphoto.ca/products/wandrd-cube-camera-essentiel-plus-v2-pour-31l-8858310",
-   "price": 124,
+   "price": 99.95,
+   "wasPrice": 124,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858310_1_wandrd-cube-camera-essentiel-plus-v2-_31l.jpg?v=1789481502",
    "inStock": true,
    "brand": "WANDRD"
@@ -512,7 +513,8 @@
    "sku": "8858311",
    "title": "Cube Camera Essentiel Profond v2 (pour 41L)",
    "url": "https://www.gosselinphoto.ca/products/wandrd-cube-camera-essentiel-profond-v2-pour-41l-8858311",
-   "price": 139,
+   "price": 111,
+   "wasPrice": 139,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858311_1_wandrd-cube-camera-essentiel-profond-v2-_41l.jpg?v=1789481362",
    "inStock": true,
    "brand": "WANDRD"
@@ -522,7 +524,8 @@
    "sku": "8858309",
    "title": "Cube Camera Essentiel v2 (pour 21L)",
    "url": "https://www.gosselinphoto.ca/products/wandrd-cube-camera-essentiel-v2-pour-21l-8858309",
-   "price": 109,
+   "price": 87.95,
+   "wasPrice": 109,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858309_1_wandrd-cube-camera-essentiel-v2-_21l.jpg?v=1789480686",
    "inStock": true,
    "brand": "WANDRD"
@@ -532,28 +535,9 @@
    "sku": "8863168",
    "title": "Cube Camera HYKER (Large)",
    "url": "https://www.gosselinphoto.ca/products/cotton-carrier-cube-camera-hyker-large-8863168",
-   "price": 84.99,
+   "price": 63.74,
+   "wasPrice": 84.99,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8863168_1_cotton-carrier-cube-camera-hyker-_large_ff8ddb62-e089-459c-98d0-14409a698ab7.jpg?v=1789480654",
-   "inStock": true,
-   "brand": "COTTON CARRIER"
-  },
-  {
-   "retailer": "ca-gosselin",
-   "sku": "8863167",
-   "title": "Cube Camera HYKER (Moyen)",
-   "url": "https://www.gosselinphoto.ca/products/cotton-carrier-cube-camera-hyker-moyen-8863167",
-   "price": 74.99,
-   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8863167_1_cotton-carrier-cube-camera-hyker-_moyen.jpg?v=1789482374",
-   "inStock": true,
-   "brand": "COTTON CARRIER"
-  },
-  {
-   "retailer": "ca-gosselin",
-   "sku": "8863166",
-   "title": "Cube Camera HYKER (Petit)",
-   "url": "https://www.gosselinphoto.ca/products/cotton-carrier-cube-camera-hyker-petit-8863166",
-   "price": 64.99,
-   "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8863166_1_cotton-carrier-cube-camera-hyker-_petit.jpg?v=1789480629",
    "inStock": true,
    "brand": "COTTON CARRIER"
   },
@@ -573,7 +557,8 @@
    "sku": "8858314",
    "title": "Cube Camera Pro Profond v2 (pour 41L)",
    "url": "https://www.gosselinphoto.ca/products/wandrd-cube-camera-pro-profond-v2-pour-41l-8858314",
-   "price": 209,
+   "price": 167,
+   "wasPrice": 209,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858314_1_wandrd-cube-camera-pro-profond-v2-_41l.jpg?v=1789481396",
    "inStock": true,
    "brand": "WANDRD"
@@ -583,7 +568,8 @@
    "sku": "8858312",
    "title": "Cube Camera Pro v2 (pour 21L)",
    "url": "https://www.gosselinphoto.ca/products/wandrd-cube-camera-pro-v2-pour-21l-8858312",
-   "price": 159,
+   "price": 127,
+   "wasPrice": 159,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8858312_1_wandrd-cube-camera-pro-v2-_21l.jpg?v=1789481339",
    "inStock": true,
    "brand": "WANDRD"
@@ -1395,7 +1381,8 @@
    "sku": "8852308",
    "title": "Micro cravate sans-fil Duo LARK M2 Camera/Telephone (Noir)",
    "url": "https://www.gosselinphoto.ca/products/hollyland-micro-cravate-sans-fil-duo-lark-m2-camera-telephone-noir-8852308",
-   "price": 139,
+   "price": 124,
+   "wasPrice": 139,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8852308_1_hl-larkm2combo-b.jpg?v=1789197732",
    "inStock": true,
    "brand": "Hollyland"
@@ -1405,7 +1392,8 @@
    "sku": "8860292",
    "title": "Micro cravate sans-fil Duo LARK M2 Mini Combo USB-C/Camera (Noir)",
    "url": "https://www.gosselinphoto.ca/products/hollyland-micro-cravate-sans-fil-duo-lark-m2-mini-combo-usb-c-camera-noir-8860292",
-   "price": 123,
+   "price": 110,
+   "wasPrice": 123,
    "image": "https://cdn.shopify.com/s/files/1/0685/8096/6493/files/8860292_1_hollyland-micro-duo-lark-m2-mini-combo-usb-c-cam.jpg?v=1789182623",
    "inStock": true,
    "brand": "Hollyland"

@@ -1,6 +1,17 @@
 {
- "scrapedAt": "2026-12-25T23:50:55.509Z",
+ "scrapedAt": "2026-12-26T23:12:36.363Z",
  "offers": [
+  {
+   "retailer": "us-dell",
+   "sku": "alienware16area51aa16250",
+   "brand": "Alienware",
+   "title": "Alienware 16 Area-51 Gaming Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/alienware16area51aa16250",
+   "price": 3949.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/alienware-notebooks/aa16250/media-gallery/mb2/laptop-alienware-aa16250nt-mb2-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1102&qlt=100,0&resMode=sharp2&size=1102,804",
+   "inStock": true,
+   "fromPrice": true
+  },
   {
    "retailer": "us-dell",
    "sku": "alienware16auroraac16250",
@@ -20,6 +31,17 @@
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/alienware16xauroraac16251",
    "price": 2079.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/alienware-notebooks/ac16251/media-gallery/laptop-alienware-ac16251-blue-ff-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=973&qlt=100,0&resMode=sharp2&size=973,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "alienware18area51aa18250",
+   "brand": "Alienware",
+   "title": "Alienware 18 Area-51 Gaming Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/alienware18area51aa18250",
+   "price": 3949.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/alienware-notebooks/aa18250/media-gallery/laptop-alienware-aa18250nt-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=972&qlt=100,0&resMode=sharp2&size=972,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -47,12 +69,45 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "dellplus142n1laptopdb04250",
+   "brand": "Dell",
+   "title": "Dell 14 Plus 2-in-1 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus142n1laptopdb04250",
+   "price": 979.99,
+   "image": "https://i.dell.com/assetlink/img/en/2in1-dell-db04520-plus-bl-gallery-2-dl1ejhv-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1145&qlt=100,0&resMode=sharp2&size=1145,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dellplus14laptopdb14250",
    "brand": "Dell",
    "title": "Dell 14 Plus Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus14laptopdb14250",
    "price": 1399.99,
    "image": "https://i.dell.com/assetlink/img/en/laptop-dell-db14250nt-fpr-laptop-bl-gallery-1-dl1evkv-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1018&qlt=100,0&resMode=sharp2&size=1018,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellplus14laptopdb14255",
+   "brand": "Dell",
+   "title": "Dell 14 Plus Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus14laptopdb14255",
+   "price": 1299.99,
+   "image": "https://i.dell.com/assetlink/img/global/laptop-db14255t-bl-fpr-gallery-1-dl1fis0-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1018&qlt=100,0&resMode=sharp2&size=1018,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dell14sds14260",
+   "brand": "Dell",
+   "title": "Dell 14S Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell14sds14260",
+   "price": 1199.99,
+   "image": "https://i.dell.com/assetlink/img/en/notebook-ds14260t-fhd-blue-gallery-1-dl111o83-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1043&qlt=100,0&resMode=sharp2&size=1043,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -79,12 +134,78 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "dell16laptopdc16250",
+   "brand": "Dell",
+   "title": "Dell 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell16laptopdc16250",
+   "price": 1169.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell/16250/media-gallery/carbon-plastic/non-fpr/notebook-dc16250-nt-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1004&qlt=100,0&resMode=sharp2&size=1004,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dell16laptopdc16255",
+   "brand": "Dell",
+   "title": "Dell 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell16laptopdc16255",
+   "price": 1219.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell/dc16255/mg/black/non-fpr/notebook-dc16255-nt-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1035&qlt=100,0&resMode=sharp2&size=1035,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellplus162n1laptopdb06250",
+   "brand": "Dell",
+   "title": "Dell 16 Plus 2-in-1 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus162n1laptopdb06250",
+   "price": 1429.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-plus/db06250/media-gallery/blue/2n1-dell-db06250-mdnt-bl-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1179&qlt=100,0&resMode=sharp2&size=1179,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dellplus16laptopdb16250",
    "brand": "Dell",
    "title": "Dell 16 Plus Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellplus16laptopdb16250",
    "price": 1459.99,
    "image": "https://i.dell.com/assetlink/img/en/notebook-db16250nt-fpr-bl-gallery-1-dl1ezap-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1032&qlt=100,0&resMode=sharp2&size=1032,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dell16sds16260",
+   "brand": "Dell",
+   "title": "Dell 16S Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell16sds16260",
+   "price": 999.99,
+   "image": "https://i.dell.com/assetlink/img/en/laptop-ds16260t-oled-blue-gallery-1-dl111nva-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1010&qlt=100,0&resMode=sharp2&size=1010,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dell16sds16265",
+   "brand": "Dell",
+   "title": "Dell 16S Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dell16sds16265",
+   "price": 1049.99,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-ds16265nt-qhd-blue-gallery-1-dl112j4u-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1040&qlt=100,0&resMode=sharp2&size=1040,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "inspiron1474402in1",
+   "brand": "Dell",
+   "title": "Dell Inspiron 14 2-in-1 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/inspiron1474402in1",
+   "price": 829.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/14-2-in-1-7440-intel/media-gallery/notebook-inspiron-14-7440-t-ice-blue-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1261&qlt=100,0&resMode=sharp2&size=1261,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -101,12 +222,89 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "xps13dx13267",
+   "brand": "Dell",
+   "title": "Dell New XPS Googlebook Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13267",
+   "price": 999.99,
+   "image": "https://i.dell.com/assetlink/img/global/laptop-xps-dx13267-yl-gallery-1-dl12pn23-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1106&qlt=100,0&resMode=sharp2&size=1106,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpropremium13laptoppa13250",
+   "brand": "Dell",
+   "title": "Dell Pro 13 Premium Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpropremium13laptoppa13250",
+   "price": 2188,
+   "image": "https://i.dell.com/assetlink/img/global/laptop-dell-pro-pa13250nt-gy-entry-panel-pl-bezel-wlan-gallery-1-dl1evs7-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1345&qlt=100,0&resMode=sharp2&size=1345,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "dellpro14laptoppc14250",
    "brand": "Dell",
    "title": "Dell Pro 14 Laptop",
    "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro14laptoppc14250",
    "price": 1343,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc14250/media-gallery/notebook-dell-pro-pc14250-hd-fhd-gy-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1062&qlt=100,0&resMode=sharp2&size=1062,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro14laptoppc14255",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro14laptoppc14255",
+   "price": 1264,
+   "image": "https://i.dell.com/assetlink/img/en/notebook-dell-pro-pc14255-hd-fhd-gy-gallery-1-cn-dl1107re-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1061&qlt=100,0&resMode=sharp2&size=1061,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproplus14laptoppb14255",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Plus Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproplus14laptoppb14255",
+   "price": 1804,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-plus/pb14255/media-gallery/2-in-1/wlan/2in1-dellpro-pb14255t-gy-mipi-5mp-ir-wlan-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1118&qlt=100,0&resMode=sharp2&size=1118,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproplus14laptoppb14250",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Plus Laptop or 2-in-1",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproplus14laptoppb14250",
+   "price": 1305,
+   "image": "https://i.dell.com/assetlink/img/en/laptop-dellpro-pb14520nt-gy-80mm-wlan-gallery-1-dl1evog-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1153&qlt=100,0&resMode=sharp2&size=1153,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpropremium14pa14260",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Premium Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpropremium14pa14260",
+   "price": 2655,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-pa14260-nt-pro-entry-gray-gallery-1-dl11082j-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1133&qlt=100,0&resMode=sharp2&size=1133,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpropremium14laptoppa14250",
+   "brand": "Dell",
+   "title": "Dell Pro 14 Premium Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpropremium14laptoppa14250",
+   "price": 2605,
+   "image": "https://i.dell.com/assetlink/img/en/notebook-14-pa14250-nt-gy-entry-panel-plastic-bezel-wlan-cn-no-copilot-gallery-1-dl1107ei-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1163&qlt=100,0&resMode=sharp2&size=1163,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -123,6 +321,17 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "dellpro16laptoppc16255",
+   "brand": "Dell",
+   "title": "Dell Pro 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro16laptoppc16255",
+   "price": 1074,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc16255/media-gallery/gray/fpr-fhd-ir/laptop-dell-pro-pc16255-gy-fpr-fhd-ir-gallery-20.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1335&qlt=100,0&resMode=sharp2&size=1335,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "pc16250_so_24",
    "brand": "Dell",
    "title": "Dell Pro 16 Laptop - Intel Core Ultra 5 235U, 16 GB DDR5, 256 GB SSD, 16\" Non Touch IPS (1920x1200)",
@@ -130,6 +339,127 @@
    "price": 1728,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/pc16250/media-gallery/gray/hd-fhd/notebook-dell-pro-pc16250nt-hd-fhd-scr-copilot-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1333&qlt=100,0&resMode=sharp2&size=1333,804",
    "inStock": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproplus16laptoppb16250",
+   "brand": "Dell",
+   "title": "Dell Pro 16 Plus Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproplus16laptoppb16250",
+   "price": 1877,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-plus/pb16250/media-gallery/notebook-pb16250-nt-c-gy-fpr-mipi-5mp-gallery-20.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1180&qlt=100,0&resMode=sharp2&size=1180,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro316p316260",
+   "brand": "Dell",
+   "title": "Dell Pro 3 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro316p316260",
+   "price": 1857,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro/p316260/media-gallery/p316260-3-0t-wwan/notebook-pro-p316260-3-0t-wwan-gray-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1001&qlt=100,0&resMode=sharp2&size=1001,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro316p316265",
+   "brand": "Dell",
+   "title": "Dell Pro 3 Series 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro316p316265",
+   "price": 1758,
+   "image": "https://i.dell.com/assetlink/img/en/notebook-pro-p316265-3-0t-wwan-gray-gallery-1-dl111ohw-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1033&qlt=100,0&resMode=sharp2&size=1033,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro514p514260",
+   "brand": "Dell",
+   "title": "Dell Pro 5 Series 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro514p514260",
+   "price": 2193,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-5-p514260-fpr-wlan-fhd-ir-camera-gray-gallery-1-dl1107li-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=988&qlt=100,0&resMode=sharp2&size=988,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro516p516260",
+   "brand": "Dell",
+   "title": "Dell Pro 5 Series 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro516p516260",
+   "price": 2153,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-p516260-fpr-3pc-metal-wlan-fhd-ir-camera-gray-gallery-1-dl1107vk-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1039&qlt=100,0&resMode=sharp2&size=1039,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpro714p714260",
+   "brand": "Dell",
+   "title": "Dell Pro 7 Series 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpro714p714260",
+   "price": 2193,
+   "image": "https://i.dell.com/assetlink/img/global/dell-pro-p714260-laptop-c-15000ff100-gy-wwan-fhd-ir-camera-dl1zya3-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1035&qlt=100,0&resMode=sharp2&size=1035,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromax16laptopmc16250",
+   "brand": "Dell",
+   "title": "Dell Pro Max 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpromax16laptopmc16250",
+   "price": 2461,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-max/mc16250/media-gallery/fpr/notebook-16-mc16250-pro-max-t-black-fpr-gallery-20.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1007&qlt=100,0&resMode=sharp2&size=1007,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromax16laptopmc16255",
+   "brand": "Dell",
+   "title": "Dell Pro Max 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpromax16laptopmc16255",
+   "price": 3707,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-mc16255-t-black-gallery-1-dl1fn88-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1007&qlt=100,0&resMode=sharp2&size=1007,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromaxplus16laptopmb16250",
+   "brand": "Dell",
+   "title": "Dell Pro Max 16 Plus Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpromaxplus16laptopmb16250",
+   "price": 3395,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-max-plus/mb16250/media-gallery/notebook-pro-max-mb16250nt-bk-ir-fpr-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1026&qlt=100,0&resMode=sharp2&size=1026,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellpromaxplus18laptopmb18250",
+   "brand": "Dell",
+   "title": "Dell Pro Max 18 Plus Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellpromaxplus18laptopmb18250",
+   "price": 4190,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell-pro-max-plus/mb18250/media-gallery/laptop-dell-pro-max-mb18250nt-bk-ir-fpr-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1075&qlt=100,0&resMode=sharp2&size=1075,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision514pw514261",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 5 Series 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision514pw514261",
+   "price": 3458,
+   "image": "https://i.dell.com/assetlink/img/en/laptop-pw514261-gray-gallery-1-dl1106yb-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=954&qlt=100,0&resMode=sharp2&size=954,804",
+   "inStock": true,
+   "fromPrice": true
   },
   {
    "retailer": "us-dell",
@@ -144,6 +474,28 @@
   },
   {
    "retailer": "us-dell",
+   "sku": "dellproprecision516pw516261",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 5 Series 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision516pw516261",
+   "price": 4033,
+   "image": "https://i.dell.com/assetlink/img/global/laptop-precision-pro-16-pw516261-gray-gallery-1-dl1106wt-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=986&qlt=100,0&resMode=sharp2&size=986,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision516spw516260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 5 Series 16S Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision516spw516260",
+   "price": 2560,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-precision-pw516260-fpr-8mp-ir-camera-wwan-gray-gallery-1-dl11084r-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1006&qlt=100,0&resMode=sharp2&size=1006,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
    "sku": "pw516260_so_1",
    "brand": "Dell",
    "title": "Dell Pro Precision 5 Series 16S Laptop - Intel Core Ultra 5 336H, 32 GB LPCAMM Dual Channel (DC), 512 GB SSD, 16\" Non Touch FHD+ (1920x1200)",
@@ -151,6 +503,28 @@
    "price": 2890,
    "image": "https://i.dell.com/assetlink/img/global/notebook-precision-pw516260-fpr-8mp-ir-camera-wwan-gray-gallery-1-dl11084r-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1006&qlt=100,0&resMode=sharp2&size=1006,804",
    "inStock": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision714pw714260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 7 Series 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision714pw714260",
+   "price": 3430,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-pro-precision-pw714260-t-black-fpr-gallery-1-dl11083m-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1025&qlt=100,0&resMode=sharp2&size=1025,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "dellproprecision716pw716260",
+   "brand": "Dell",
+   "title": "Dell Pro Precision 7 Series 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/dellproprecision716pw716260",
+   "price": 3418,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-precision-pw716260nt-black-gallery-1-dl11080z-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1075&qlt=100,0&resMode=sharp2&size=1075,804",
+   "inStock": true,
+   "fromPrice": true
   },
   {
    "retailer": "us-dell",
@@ -172,6 +546,28 @@
    "price": 899.99,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/xps-13-dx13260/media-gallery/sky/laptop-xps-13-sky-dx13260-silver-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1043&qlt=100,0&resMode=sharp2&size=1043,804",
    "inStock": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "xps14da14260",
+   "brand": "Dell",
+   "title": "Dell XPS 14 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/xps14da14260",
+   "price": 1399.99,
+   "image": "https://i.dell.com/is/image/DellContent/content/dam/images/products/laptops-and-2-in-1s/xps/14-da14260-touch/dell-da14260t-laptop-c-15000ff100-gy-oled.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1076&qlt=100,0&resMode=sharp2&size=1076,804",
+   "inStock": true,
+   "fromPrice": true
+  },
+  {
+   "retailer": "us-dell",
+   "sku": "xps16da16260",
+   "brand": "Dell",
+   "title": "Dell XPS 16 Laptop",
+   "url": "https://www.dell.com/en-us/shop/laptop-computers/spd/xps16da16260",
+   "price": 1899.99,
+   "image": "https://i.dell.com/assetlink/img/global/notebook-da16260-t-gray-mg-1-dl12pds3-large.png?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1054&qlt=100,0&resMode=sharp2&size=1054,804",
+   "inStock": true,
+   "fromPrice": true
   }
  ]
 }
