@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-25T20:28:29.224Z",
+ "scrapedAt": "2026-12-26T19:28:20.456Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -246,17 +246,6 @@
    "price": 764,
    "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847053-Product-0-I-638973066028983538.jpg?v=1761709865",
-   "inStock": true,
-   "brand": "Audioengine"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "495791",
-   "title": "Audioengine HD6 Wireless Speakers (Black)",
-   "url": "https://www.jbhifi.com.au/products/audioengine-hd6-wireless-speakers-black",
-   "price": 799,
-   "wasPrice": 999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/495791-Product-0-I-637686209885577268.jpg?v=1632988258",
    "inStock": true,
    "brand": "Audioengine"
   },
@@ -607,7 +596,7 @@
    "url": "https://www.jbhifi.com.au/products/creative-t60-desktop-speakers",
    "price": 109,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/532360-Product-0-I-637649793778451929.jpg?v=1629346708",
-   "inStock": false,
+   "inStock": true,
    "brand": "Creative"
   },
   {
@@ -707,7 +696,7 @@
    "url": "https://www.jbhifi.com.au/products/edifier-m60-compact-powered-bluetooth-speakers-white",
    "price": 231.2,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904541-Product-0-I-639184685402754169.jpg?v=1782874549",
-   "inStock": true,
+   "inStock": false,
    "brand": "Edifier"
   },
   {
@@ -929,16 +918,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840278-Product-0-I-639168340207697868.jpg?v=1781503351",
    "inStock": true,
    "brand": "Google"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "511906",
-   "title": "Jam Bookshelf Bluetooth Speakers (Black)",
-   "url": "https://www.jbhifi.com.au/products/jam-bookshelf-bluetooth-speakers-black",
-   "price": 169,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/511906-Product-0-I-637489952536495523.jpg?v=1613358926",
-   "inStock": true,
-   "brand": "Jam"
   },
   {
    "retailer": "jbhifi",
@@ -1311,7 +1290,7 @@
    "price": 349,
    "wasPrice": 419,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/895997-Product-0-I-639166463409291126.jpg?v=1781049615",
-   "inStock": true,
+   "inStock": false,
    "brand": "Jbl"
   },
   {
@@ -1351,7 +1330,7 @@
    "sku": "842133",
    "title": "JBL PartyBox Encore Essential 2 Portable Party Speaker",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-encore-essential-2-portable-party-speaker",
-   "price": 399,
+   "price": 298,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/842133-Product-0-I-638958979223728453.jpg?v=1760302987",
    "inStock": true,
    "brand": "Jbl"
@@ -1629,16 +1608,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "919911",
-   "title": "Marley Roots Bluetooth Speaker (Black)",
-   "url": "https://www.jbhifi.com.au/products/marley-roots-bluetooth-speaker-black",
-   "price": 59,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919911-Product-0-I-639289149002435131.jpg?v=1793318166",
-   "inStock": true,
-   "brand": "Marley"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "919912",
    "title": "Marley Roots Solar Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/marley-roots-solar-bluetooth-speaker-black",
@@ -1759,17 +1728,6 @@
    "url": "https://www.jbhifi.com.au/products/marshall-emberton-iii-portable-bluetooth-speaker-hendrix-limited-edition",
    "price": 289,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/909570-Product-0-I-639238077004251543.jpg?v=1788210966",
-   "inStock": true,
-   "brand": "Marshall"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "841637",
-   "title": "Marshall Emberton III Portable Bluetooth Speaker (Midnight Blue)",
-   "url": "https://www.jbhifi.com.au/products/marshall-emberton-iii-portable-bluetooth-speaker-midnight-blue",
-   "price": 169,
-   "wasPrice": 289,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/841637-Product-0-I-638931642006882877.jpg?v=1757567466",
    "inStock": true,
    "brand": "Marshall"
   },
@@ -2055,7 +2013,8 @@
    "sku": "892631",
    "title": "Sonos Era 100 SL Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/sonos-era-100-sl-speaker-black",
-   "price": 289,
+   "price": 249,
+   "wasPrice": 289,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892631-Product-0-I-639087886802388242.jpg?v=1773191947",
    "inStock": true,
    "brand": "Sonos"
@@ -2065,7 +2024,8 @@
    "sku": "892630",
    "title": "Sonos Era 100 SL Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/sonos-era-100-sl-speaker-white",
-   "price": 289,
+   "price": 249,
+   "wasPrice": 289,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892630-Product-0-I-639087886202376443.jpg?v=1773191886",
    "inStock": true,
    "brand": "Sonos"
@@ -2139,7 +2099,7 @@
    "sku": "661725",
    "title": "Sonos Move 2 Portable Smart Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/sonos-move-2-portable-smart-speaker-black",
-   "price": 799,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/661725-Product-0-I-638859004205765263.jpg?v=1753142832",
    "inStock": true,
    "brand": "Sonos"
@@ -2149,7 +2109,7 @@
    "sku": "811183",
    "title": "Sonos Move 2 Portable Smart Speaker (Olive)",
    "url": "https://www.jbhifi.com.au/products/sonos-move-2-portable-smart-speaker-olive",
-   "price": 799,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811183-Product-0-I-638853775806096916.jpg?v=1749780855",
    "inStock": true,
    "brand": "Sonos"
@@ -2159,7 +2119,7 @@
    "sku": "661726",
    "title": "Sonos Move 2 Portable Smart Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/sonos-move-2-portable-smart-speaker-white",
-   "price": 799,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/661726-Product-0-I-638859003607149929.jpg?v=1750303636",
    "inStock": true,
    "brand": "Sonos"
@@ -2179,7 +2139,7 @@
    "sku": "892629",
    "title": "Sonos Play Portable Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/sonos-play-portable-speaker-black",
-   "price": 499,
+   "price": 394,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892629-Product-0-I-639087884402041788.jpg?v=1773191706",
    "inStock": true,
    "brand": "Sonos"
@@ -2189,7 +2149,7 @@
    "sku": "911438",
    "title": "Sonos Play Portable Speaker (Sand)",
    "url": "https://www.jbhifi.com.au/products/sonos-play-portable-speaker-sand",
-   "price": 499,
+   "price": 394,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/911438-Product-0-I-639239188804297229.jpg?v=1788322146",
    "inStock": true,
    "brand": "Sonos"
@@ -2199,7 +2159,7 @@
    "sku": "892628",
    "title": "Sonos Play Portable Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/sonos-play-portable-speaker-white",
-   "price": 499,
+   "price": 394,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/892628-Product-0-I-639087885001872477.jpg?v=1773191766",
    "inStock": true,
    "brand": "Sonos"
@@ -2209,7 +2169,7 @@
    "sku": "992401",
    "title": "Sonos Roam 2 Portable Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/sonos-roam-2-portable-bluetooth-speaker-black",
-   "price": 299,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/992401-Product-0-I-638521228809659928.jpg?v=1718487768",
    "inStock": true,
    "brand": "Sonos"
@@ -2219,7 +2179,7 @@
    "sku": "811184",
    "title": "Sonos Roam 2 Portable Bluetooth Speaker (Olive)",
    "url": "https://www.jbhifi.com.au/products/sonos-roam-2-portable-bluetooth-speaker-olive",
-   "price": 299,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811184-Product-0-I-638844303611507771.jpg?v=1749159942",
    "inStock": true,
    "brand": "Sonos"
@@ -2229,7 +2189,7 @@
    "sku": "811185",
    "title": "Sonos Roam 2 Portable Bluetooth Speaker (Sunset Red)",
    "url": "https://www.jbhifi.com.au/products/sonos-roam-2-portable-bluetooth-speaker-sunset-red",
-   "price": 299,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811185-Product-0-I-638846830203403640.jpg?v=1749086817",
    "inStock": true,
    "brand": "Sonos"
@@ -2239,7 +2199,7 @@
    "sku": "811186",
    "title": "Sonos Roam 2 Portable Bluetooth Speaker (Wave Blue)",
    "url": "https://www.jbhifi.com.au/products/sonos-roam-2-portable-bluetooth-speaker-wave-blue",
-   "price": 299,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811186-Product-0-I-638968753811718041.jpg?v=1761278649",
    "inStock": true,
    "brand": "Sonos"
@@ -2249,7 +2209,7 @@
    "sku": "992402",
    "title": "Sonos Roam 2 Portable Bluetooth Speaker (White)",
    "url": "https://www.jbhifi.com.au/products/sonos-roam-2-portable-bluetooth-speaker-white",
-   "price": 299,
+   "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/992402-Product-0-I-638521228820088665.jpg?v=1718488429",
    "inStock": true,
    "brand": "Sonos"
@@ -2457,16 +2417,6 @@
    "url": "https://www.jbhifi.com.au/products/soundboks-gen-4-wireless-bluetooth-performance-speaker-black",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747590-Product-0-I-638514106807169681.jpg?v=1715813956",
-   "inStock": true,
-   "brand": "Soundboks"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "847897",
-   "title": "SOUNDBOKS Go Portable Bluetooth Speaker (Black)",
-   "url": "https://www.jbhifi.com.au/products/soundboks-go-portable-bluetooth-speaker-black",
-   "price": 999,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/847897-Product-0-I-638979771604669859.jpg?v=1762380425",
    "inStock": true,
    "brand": "Soundboks"
   },

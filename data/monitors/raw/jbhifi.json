@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-25T20:33:10.518Z",
+ "scrapedAt": "2026-12-26T19:33:06.707Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -143,7 +143,7 @@
    "url": "https://www.jbhifi.com.au/products/aoc-ag276uz-agon-27-4k-240hz-gaming-monitor",
    "price": 799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/807627-Product-0-I-638960112006638020.jpg?v=1760414467",
-   "inStock": true,
+   "inStock": false,
    "mpn": "AG276UZ",
    "brand": "Aoc"
   },
@@ -948,7 +948,7 @@
    "price": 399,
    "wasPrice": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907054-Product-0-I-639226978215363334.jpg?v=1787101092",
-   "inStock": true,
+   "inStock": false,
    "mpn": "34W-2C",
    "brand": "Lenovo"
   },
@@ -1033,8 +1033,8 @@
    "sku": "907049",
    "title": "Lenovo LOQ 27Q-10 27\" QHD 180Hz Fast IPS Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lenovo-loq-27q-10-27-qhd-180hz-fast-ips-gaming-monitor",
-   "price": 229,
-   "wasPrice": 299,
+   "price": 197,
+   "wasPrice": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907049-Product-0-I-639226950607606161.jpg?v=1787098565",
    "inStock": true,
    "mpn": "27Q-10",
@@ -1050,17 +1050,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/907050-Product-0-I-639226952408479960.jpg?v=1787098507",
    "inStock": false,
    "mpn": "32Q-10",
-   "brand": "Lenovo"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "652403",
-   "title": "Lenovo ThinkVision M15 15.6\" Full HD Portable Monitor",
-   "url": "https://www.jbhifi.com.au/products/lenovo-thinkvision-m15-15-6-full-hd-portable-monitor",
-   "price": 299,
-   "wasPrice": 399,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/652403-Product-0-I-638719840202576126.jpg?v=1736821358",
-   "inStock": true,
    "brand": "Lenovo"
   },
   {
@@ -1216,7 +1205,7 @@
    "url": "https://www.jbhifi.com.au/products/lg-ultragear-evo-ai-32gx870b-32-4k-uhd-dual-mode-240hz-480hz-oled-gaming-monitor",
    "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899019-Product-0-I-639183815412861699.jpg?v=1782784808",
-   "inStock": false,
+   "inStock": true,
    "mpn": "32GX870B",
    "brand": "Lg"
   },
@@ -1280,7 +1269,7 @@
    "url": "https://www.jbhifi.com.au/products/msi-mag-271qp-x28-26-5-qhd-280hz-qd-oled-gaming-monitor",
    "price": 649,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/831439-Product-0-I-638912502003487351.jpg?v=1755653469",
-   "inStock": true,
+   "inStock": false,
    "mpn": "271QP",
    "brand": "Msi"
   },
@@ -1315,17 +1304,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896085-Product-0-I-639123340204280339.jpg?v=1776737285",
    "inStock": false,
    "mpn": "321UP",
-   "brand": "Msi"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "900340",
-   "title": "MSI MAG 341CQP X28 34\" UWQHD 280Hz QD-OLED Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/msi-mag-341cqp-x28-34-uwqhd-280hz-qd-oled-gaming-monitor",
-   "price": 1199,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/900340-Product-0-I-639210699604536658.jpg?v=1785473226",
-   "inStock": true,
-   "mpn": "341CQP",
    "brand": "Msi"
   },
   {
@@ -1481,7 +1459,7 @@
    "url": "https://www.jbhifi.com.au/products/philips-32e1n5800l-31-5-uhd-ergonomic-monitor-with-multiview",
    "price": 479,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/633498-Product-0-I-638375766003884632.jpg?v=1701979880",
-   "inStock": true,
+   "inStock": false,
    "mpn": "32E1N5800L",
    "brand": "Philips"
   },
@@ -1698,21 +1676,11 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "777970",
-   "title": "Samsung Odyssey G3 27\" FHD 180Hz Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g3-27-fhd-180hz-gaming-monitor",
-   "price": 259,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/777970-Product-0-I-638575678804717949.jpg?v=1721971331",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "912954",
    "title": "Samsung Odyssey G3 G30H 24\" FHD 200Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g3-g30h-24-fhd-200hz-gaming-monitor",
-   "price": 219,
-   "wasPrice": 249,
+   "price": 198,
+   "wasPrice": 219,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912954-Product-0-I-639262427404621548.jpg?v=1790646005",
    "inStock": true,
    "brand": "Samsung"
@@ -1722,8 +1690,8 @@
    "sku": "912955",
    "title": "Samsung Odyssey G3 G30H 27\" FHD 200Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/samsung-odyssey-g3-g30h-27-fhd-200hz-gaming-monitor",
-   "price": 249,
-   "wasPrice": 299,
+   "price": 228,
+   "wasPrice": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/912955-Product-0-I-639262429804024931.jpg?v=1790647566",
    "inStock": true,
    "brand": "Samsung"
