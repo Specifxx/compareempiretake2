@@ -12,7 +12,7 @@ import { rememberRegion, useRegion } from "@/lib/use-region";
 import { Flag } from "./Flag";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
 import { PremiumMenu, PremiumMenuList } from "./plans/PremiumMenu";
-import { AccountHeaderLink, PremiumHeaderLink } from "./account/AccountHeaderLink";
+import { AccountHeaderLink } from "./account/AccountHeaderLink";
 
 const AU_NAV = [
   { href: "/deals", label: "Deals" },
@@ -86,8 +86,8 @@ export function Header({ nav, regions, sale = null }: { nav: Partial<Record<Regi
             </Link>
             {/* The cart list (components/cart, owner 2026-11-06): every width, with its count. */}
             <CartHeaderLink className="shrink-0 text-ink-soft hover:text-ink" />
-            {/* Premium (owner, 2026-12-15: "more visible … like Rift Compare and Dex Compare"): the gold pill, the star alone on phones. */}
-            <PremiumHeaderLink word="hidden sm:inline" className="mx-0.5 md:hidden" />
+            {/* Premium (owner, 2026-12-15: "more visible … like Rift Compare and Dex Compare"): the star alone on phones, opening the same drop-down. */}
+            <PremiumMenu region={region} compact className="mx-0.5 md:hidden" />
             {/* The drop-down with every Premium feature (owner, 2026-12-25), here from md and in the phone menu below it. */}
             <PremiumMenu region={region} className="mx-0.5 hidden md:block" />
             {/* Accounts (owner, 2026-11-28): a quiet door to /account, never a prompt. */}
