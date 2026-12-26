@@ -96,6 +96,17 @@ export function parseTitle(raw: string, opts: { allowNoStorage?: boolean } = {})
     .replace(/\s+/g, " ")
     .trim();
 
+  // Apple sells one iPhone Duo. Betta calls it "iPhone Duo Foldable", and Clove writes its SIMs, colour and memory into
+  // the name ("iPhone Duo eSIM + eSIM Night Sky 256GB + 12GB RAM"): each made another page for the same phone
+  // (2026-12-26). The Duo only: the same clean-up would move other phones' pages, which needs redirects of its own.
+  if (/\biPhone Duo\b/i.test(t)) {
+    t = t
+      .replace(/\bDuo Foldable\b/i, "Duo")
+      .replace(/\s*\beSIM \+ eSIM\b/i, "")
+      .replace(/\s\+\s\d+\s?GB RAM$/i, "")
+      .replace(/\s(Night Sky|Star White)\s(\d+\s?[GT]B)$/i, " $2 $1");
+  }
+
   // Storage: the largest GB/TB figure (the others are RAM).
   let storageGb = 0;
   for (const m of t.matchAll(/(\d+(?:\.\d+)?)\s?(GB|TB)\b/gi)) {

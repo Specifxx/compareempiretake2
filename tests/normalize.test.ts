@@ -94,3 +94,18 @@ test("a colour written before the storage is a colour, not a model", () => {
   // Only when a number or a model suffix is left: "Mist" is not on the colour list, so the name is left alone.
   assert.equal(parseTitle("Google Pixel 10 Pro Mist Blue 256GB")!.model, "Pixel 10 Pro Mist Blue");
 });
+
+test("one iPhone Duo, whatever a store adds to its name", () => {
+  for (const [t, storage, colour] of [
+    ["Apple iPhone Duo 256GB (Night Sky)", 256, "Night Sky"],
+    ["Apple iPhone Duo Foldable Smartphone 256GB - Night Sky", 256, "Night Sky"],
+    ["Apple iPhone Duo eSIM + eSIM Night Sky 256GB + 12GB RAM", 256, "Night Sky"],
+    ["Apple iPhone Duo eSIM + eSIM Star White 1TB + 12GB RAM", 1024, "Star White"],
+  ] as const) {
+    const p = parseTitle(t)!;
+    assert.equal(p.model, "iPhone Duo", t);
+    assert.equal(p.key, "appleiphoneduo", t);
+    assert.equal(p.storageGb, storage, t);
+    assert.equal(p.colour, colour, t);
+  }
+});
