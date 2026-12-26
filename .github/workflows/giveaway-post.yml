@@ -1,0 +1,32 @@
+name: Giveaway post (Instagram)
+
+# Manual only: publishes the December giveaway graphics to @riftcompare (one photo per giveaway, see
+# social/giveaway/). Dispatch with the slug to post, or "all".
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "tcgprices, dexcompare, mtgcompare, opcompare, or all"
+        required: true
+        default: all
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      IG_ACCESS_TOKEN_RIFT: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
+      IG_USER_ID_RIFT: ${{ secrets.IG_USER_ID_RIFT }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post
+        run: |
+          slugs="${{ github.event.inputs.slug }}"
+          [ "$slugs" = all ] && slugs="tcgprices dexcompare mtgcompare opcompare"
+          for s in $slugs; do node social/giveaway/post-image.mjs "$s"; sleep 20; done

@@ -1,0 +1,49 @@
+name: Giveaway carousel (Instagram)
+
+# Manual only: publishes one carousel (slides s1..sN.jpg + caption.txt in the given folder under social/giveaway/) to
+# @riftcompare through the Instagram content-publishing API with the account's own token (IG_ACCESS_TOKEN_RIFT).
+# The slides are served by jsdelivr at this commit. A guard file on the `reels` branch stops a second post of the same folder.
+on:
+  workflow_dispatch:
+    inputs:
+      dir:
+        description: "Folder under social/giveaway/"
+        required: true
+        default: "2026-12-16"
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      IG_ACCESS_TOKEN_RIFT: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
+      IG_USER_ID_RIFT: ${{ secrets.IG_USER_ID_RIFT }}
+      DIR: social/giveaway/${{ github.event.inputs.dir }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Already posted?
+        run: |
+          git fetch -q origin reels || true
+          if git cat-file -e "origin/reels:carousel-${{ github.event.inputs.dir }}.json" 2>/dev/null; then
+            git show "origin/reels:carousel-${{ github.event.inputs.dir }}.json" > "$DIR/posted.json"
+          fi
+      - name: Post
+        run: node social/giveaway/post-carousel.mjs "$DIR"
+      - name: Remember it
+        run: |
+          [ -f "$DIR/posted.json" ] || exit 0
+          cp "$DIR/posted.json" /tmp/posted.json
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3; do
+            git fetch -q origin reels || true
+            if git rev-parse --verify -q origin/reels >/dev/null; then git checkout -q -f -B reels origin/reels; else git checkout -q -f --orphan reels && git rm -rfq .; fi
+            cp /tmp/posted.json "carousel-${{ github.event.inputs.dir }}.json"
+            git add "carousel-${{ github.event.inputs.dir }}.json"; git commit -qm "carousel ${{ github.event.inputs.dir }} posted" || break
+            git push -q origin reels && break; sleep 3
+          done

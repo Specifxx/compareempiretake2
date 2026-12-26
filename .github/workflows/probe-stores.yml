@@ -1,0 +1,83 @@
+name: Probe stores
+
+# Tries scrapers and candidate store URLs from GitHub's network (the sandbox can't reach stores) without committing
+# anything: prints each scraper's offer count and a sample, and each URL's status. Run by hand when adding a store.
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: "au, us, uk, ca or sg"
+        default: "us"
+      stores:
+        description: "Scraper file names (space separated); blank runs none"
+        default: ""
+      urls:
+        description: "Candidate URLs to fetch (space separated)"
+        default: ""
+      harvest:
+        description: "Directory pages to read for store domains (space separated, fetched one a second); blank skips"
+        default: ""
+      survey:
+        description: "Candidates file for scripts/probe-auto.ts (one '<region> <shopify base url>' per line); blank skips"
+        default: ""
+      cats:
+        description: "Survey only these categories (space separated); blank surveys every category"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Inputs
+        run: |
+          { echo "SURVEY=${{ inputs.survey }}"; echo "REGION=${{ inputs.region }}"; echo "STORES=${{ inputs.stores }}"; echo "URLS=${{ inputs.urls }}"; echo "HARVEST=${{ inputs.harvest }}"; echo "PROBE_CATS=${{ inputs.cats }}"; } >> "$GITHUB_ENV"
+      - name: Fetch candidate URLs
+        if: env.URLS != ''
+        run: |
+          mkdir -p /tmp/bodies; n=0
+          for u in $URLS; do
+            n=$((n+1)); f="/tmp/bodies/$(printf '%03d' $n)-$(echo "$u" | sed -E 's#https?://(www\.)?##; s#[^A-Za-z0-9.]+#_#g' | cut -c1-80).txt"
+            code=$(curl -s -o "$f" -D "$f.headers" -w '%{http_code}' -m 20 -L -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36' -H 'accept: text/html,application/json;q=0.9,*/*;q=0.8' -H 'accept-language: en-AU,en;q=0.9' "$u" || echo ERR)
+            size=$(wc -c < "$f" 2>/dev/null || echo 0)
+            hint=$(grep -o -m1 -E '"products":\[\{"id":[0-9]+,"title":"[^"]{0,60}|Just a moment|cf-chl|captcha|Access Denied|"price":"?[0-9.]+' "$f" | head -1)
+            echo "$code $size $u :: $hint"
+          done
+      - name: What is in each body
+        if: env.URLS != ''
+        run: node scripts/probe-bodies.mjs /tmp/bodies
+      - name: Keep the fetched bodies (download the "bodies" artifact to read them)
+        if: env.URLS != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: bodies
+          path: /tmp/bodies
+          retention-days: 3
+      - name: Harvest store domains from directory pages
+        if: env.HARVEST != ''
+        run: |
+          for u in $HARVEST; do
+            curl -s -m 20 -L -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36' "$u" \
+              | grep -oE 'https?://(www\.)?[a-z0-9-]+(\.[a-z0-9-]+)*\.(com|co\.uk|uk|com\.au|au|ca|com\.sg|sg|net|store|shop|co|io)\b' | sed -E 's#https?://(www\.)?##' || true
+            sleep 1
+          done | sort -u | sed 's/^/HARVEST /'
+      - name: Run scrapers
+        if: env.STORES != ''
+        run: |
+          npx tsx scripts/scrape-categories.ts --region "$REGION" $STORES || true
+          for f in $(ls data/${REGION/au/}/*/raw/*.json 2>/dev/null; ls data/$REGION/*/raw/*.json 2>/dev/null); do :; done
+          git status --porcelain data | awk '{print $2}' | grep 'raw/.*json$' | while read f; do
+            echo "== $f"; node -e 'const j=require("./"+process.argv[1]);console.log(j.offers.length,"offers");for(const o of j.offers.slice(0,25))console.log(o.price,"|",o.title,"|",o.sku)' "$f"
+          done
+      - name: Survey Shopify candidates
+        if: env.SURVEY != ''
+        run: npx tsx scripts/probe-auto.ts "$SURVEY"

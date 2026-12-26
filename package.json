@@ -1,0 +1,39 @@
+{
+  "name": "compare-empire",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "(tsx scripts/fetch-amazon-prices.ts || true) && next build && node scripts/check-prerender-size.mjs",
+    "check:size": "node scripts/check-prerender-size.mjs",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "scrape": "tsx scripts/scrape.ts",
+    "build:catalog": "tsx scripts/build-catalog.ts",
+    "scrape:categories": "tsx scripts/scrape-categories.ts",
+    "refresh": "tsx scripts/scrape.ts && tsx scripts/scrape-categories.ts && tsx scripts/build-catalog.ts",
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.0.2",
+    "@vercel/analytics": "^1.5.0",
+    "marked": "^15.0.12",
+    "next": "15.5.28",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "15.5.28",
+    "postcss": "^8.4.49",
+    "tailwindcss": "3.4.19",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,92 @@
+import { SPONSORED_REL } from "@/lib/ebay";
+import type { Phone } from "@/lib/types";
+import { CheckIcon, ExternalIcon } from "./icons";
+import { StoreVote } from "./StoreVote";
+import { CartAddButton } from "./cart/CartAddButton";
+
+/**
+ * The rows' marks. Since 2026-11-12 (owner: "too many colors … all the colored rows") the pinned eBay and Amazon rows carry no
+ * outline: their place on top and their "Ad" label tell them apart. The cheapest store row keeps the one mark, in the savings
+ * green (green is the colour of money on this site).
+ */
+export const PIN_OUTLINE = { ebay: "", amazon: "", cheapest: "ring-1 ring-save/60 bg-save-soft/40" } as const;
+
+/**
+ * Today's cheapest matching new eBay listing for a product, from the eBay Browse API (checked daily
+ * by scripts/ebay-prices.ts). Pinned above the store rows and drawn exactly like one (owner, 2026-11-01: "blend in"),
+ * labelled as an ad, never ranked among them.
+ */
+/** An eBay price more than 25% under the cheapest store is a wrong product, never the cheapest. */
+export const EBAY_MAX_UNDER_STORES = 0.75;
+
+/** Owner, 2026-11-18 (withdrawing "eBay is never the cheapest"): the NEW eBay listing (the daily job takes new Buy It Now only) is the cheapest when
+ *  its price with postage is under the cheapest in-stock store's and not more than 25% under it. Then the store's own "Cheapest" tag goes. */
+export function ebayIsCheapest(total: number, cheapest: number | undefined): boolean {
+  return cheapest !== undefined && total < cheapest && total >= cheapest * EBAY_MAX_UNDER_STORES;
+}
+
+export function EbayListingRow({ listing, product, money, cheapest, locale, timeZone, cart }: { listing: NonNullable<Phone["ebay"]>; product: string; money: (n: number) => string; cheapest?: number; locale: string; timeZone: string; /** The cart list (owner, 2026-11-06): like a store row, a manual line on the listing's tagged link. */ cart?: { title: string; detail?: string | null; image?: string | null; currency: string } }) {
+  const total = listing.price + (listing.shipping ?? 0);
+  const below = cheapest !== undefined && total < cheapest;
+  const winner = ebayIsCheapest(total, cheapest);
+  const add = cart ? { href: listing.url, productUrl: listing.url, storeName: "eBay", title: cart.title, detail: cart.detail ?? null, priceCents: Math.round(listing.price * 100), currency: cart.currency, image: cart.image ?? null } : null;
+  return (
+    <a
+      href={listing.url}
+      target="_blank"
+      rel={SPONSORED_REL}
+      data-buy="ebay"
+      data-buy-kind="ebay-listing"
+      data-buy-product={product}
+      data-buy-price={listing.price}
+      className={`card flex items-center gap-3 p-3.5 transition hover:border-brand/50 sm:gap-4 sm:p-4 ${PIN_OUTLINE.ebay}`}
+    >
+      <div className="min-w-0 flex-1">
+        <div className="flex flex-wrap items-center gap-2 font-semibold">
+          <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-[#E53238] ring-1 ring-black/10" /> eBay
+          <span className="rounded-full bg-bg-sunk px-2 py-0.5 text-[10px] font-semibold text-ink-soft">Ad · Paid link · New</span>
+          {below && <span className="rounded-full bg-save/15 px-2 py-0.5 text-[10px] font-bold text-save">{winner ? "Cheapest" : "Below the stores"}</span>}
+          {/* The thumbs stop the row's link (StoreVote calls preventDefault). */}
+          <StoreVote url={listing.url} name="eBay" className="font-normal text-ink-mute" />
+        </div>
+        <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-mute">
+          <span className="inline-flex items-center gap-1 text-save"><CheckIcon className="h-3.5 w-3.5" /> In stock</span>
+          <span className="min-w-0 truncate text-ink-soft" title={listing.title}>
+            {listing.seller ? `${listing.seller}${listing.feedback ? ` · ${listing.feedback}% positive` : ""} · ` : ""}
+            checked {new Date(listing.checkedAt).toLocaleDateString(locale, { day: "numeric", month: "short", timeZone })}
+          </span>
+          {add && <CartAddButton inline {...add} className="text-xs sm:hidden" />}
+        </div>
+      </div>
+      <div className="text-right">
+        <div className="price text-xl sm:text-2xl">{money(listing.price)}</div>
+        <div className="text-[11px] text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</div>
+      </div>
+      {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
+      {/* Phones (owner, 2026-12-23): the store row's small arrow, so the name and seller are not squeezed into one-word lines. */}
+      <ExternalIcon className="h-4 w-4 shrink-0 text-ink-mute sm:hidden" />
+      <span className="hidden shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink sm:inline-flex">
+        Buy on eBay <ExternalIcon className="h-3.5 w-3.5" />
+      </span>
+    </a>
+  );
+}
+
+/** When the daily job has no listing for a product: a pinned, labelled search of new eBay listings in the region. */
+export function EbaySearchRow({ href, product, sellers }: { href: string; product: string; sellers: string }) {
+  return (
+    <a href={href} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind="ebay-pinned-search" data-buy-product={product} className={`card flex items-center gap-3 p-3.5 transition hover:border-brand/50 sm:gap-4 sm:p-4 ${PIN_OUTLINE.ebay}`}>
+      <div className="min-w-0 flex-1">
+        <div className="flex flex-wrap items-center gap-2 font-semibold">
+          <span className="inline-block h-2.5 w-2.5 shrink-0 rounded-full bg-[#E53238] ring-1 ring-black/10" /> eBay
+          <span className="rounded-full bg-bg-sunk px-2 py-0.5 text-[10px] font-semibold text-ink-soft">Ad · Paid link</span>
+          <StoreVote url={href} name="eBay" className="font-normal text-ink-mute" />
+        </div>
+        <div className="mt-1 text-xs text-ink-soft">New, Buy It Now listings {sellers}, cheapest first</div>
+      </div>
+      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
+        Search eBay <ExternalIcon className="h-3.5 w-3.5" />
+      </span>
+    </a>
+  );
+}
