@@ -103,7 +103,7 @@ export function PhoneOffers({
   return (
     <div className="grid grid-cols-1 gap-5 sm:gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-12">
       <div className="lg:sticky lg:top-32 lg:self-start">
-        <div className="img-tile relative aspect-[16/10] overflow-hidden rounded-lg border border-line sm:aspect-square">
+        <div className="img-tile pp-photo relative aspect-[16/10] overflow-hidden rounded-2xl sm:aspect-square">
           {images[img] && <img src={sized(images[img], 420)} fetchPriority="high" decoding="async" alt={phone.name} className="product-img absolute inset-0 h-full w-full object-contain p-5 sm:p-10" />}
           <SaveButton slug={href} className="absolute right-4 top-4" />
         </div>
@@ -123,7 +123,7 @@ export function PhoneOffers({
         <h1 className="mt-1 font-display text-3xl font-bold tracking-tight sm:text-4xl">{phone.model}</h1>
         {/* The verdict (owner picked the redesign, 2026-12-07): the price, who has it, and one button straight to that store. The
             eBay button stays beside it as the paid link it is. */}
-        <div className="verdict mt-4 flex flex-col gap-3 rounded-xl border border-ink/70 bg-bg-card p-4 sm:p-5">
+        <div className="verdict pp-buy mt-4 flex flex-col gap-3 rounded-xl border bg-bg-card p-4 sm:p-5">
           <div>
             {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
             <div className="text-xs text-ink-mute" suppressHydrationWarning>
