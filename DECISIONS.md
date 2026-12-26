@@ -3218,3 +3218,9 @@ that we got the homepage right."
 - **Guides.** Each opens with the product photos it already used for its card and link picture; they stand as white cards on a soft gradient, under the title.
 - **Unchanged:** addresses, titles, headings, structured data, price tables, paid rows and their order, ads.
 - Styles are one block, `stage:start ... stage:end`, near the end of `globals.css`.
+
+## 2026-12-26: Pasteur Pharmacy (US) added
+
+The owner of pasteurpharmacy.com asked to be listed. A New York pharmacy on Shopify, US dollars, company name, address and phone on its terms pages,
+products online since August 2025, and `robots.txt` allows its feed. Read for hair care only, the one category here it sells.
+Undo: delete `scripts/scrapers/regions/us/pasteurpharmacy.ts` and its line in `src/lib/retailers-us.ts`.
