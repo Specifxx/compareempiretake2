@@ -96,8 +96,8 @@ export function HomeView({ region }: { region: RegionId }) {
             <>{SITE_NAME} checks {stores} {R.adjective} stores every morning. Every price saved since {since}.</>
           )}
         </p>
-        {/* Phones already have the search under the logo (Header) and the country flag beside it. */}
-        <div className="hero-search hidden md:block">
+        {/* At every width since 2026-12-26: a phone's header holds the search as a button now. */}
+        <div className="hero-search">
           <SearchBox size="lg" />
         </div>
         {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}

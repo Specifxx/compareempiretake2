@@ -3244,3 +3244,15 @@ nine-store one, and in the UK Clove's "iPhone Duo eSIM + eSIM Night Sky 256GB + 
 - The three old addresses redirect to the iPhone Duo page of their market. Enterprise Edition phones stay their own SKU.
 - Not touched: other UK phones that Clove names the same way ("iPhone 16 Dual SIM Black 128GB + 8GB RAM") keep their pages for now, because
   merging them moves many addresses and needs its own redirects.
+
+## 2026-12-26 · The phone header is one row, and Premium is one steady button
+
+Owner: "Premium is still super glitchy on mobile phones and also I don't want two rows for the header. Fix pls".
+
+- One row on a phone: the search is a button that opens the full-screen search (also what the bottom bar's Search opens), and the
+  home page's hero shows its search.
+- What glitched: the button was a `<button>` until the account answered, then a wider link in its place, so it moved under the finger
+  and a tap in between was lost; and its panel was fixed inside a blurred header, which is the box such a child is placed in.
+- `PremiumMenu` is now ONE link for everyone, the same width before and after the account answers (this browser remembers the last
+  plan). For a visitor a tap opens the list; a member goes to the dashboard. A tap before the scripts arrive still leads there. The
+  list hangs from `<body>` and on a phone is a sheet under the header with its own scroll. `tests/premium-menu-phone.test.ts`.
