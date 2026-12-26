@@ -3227,3 +3227,14 @@ Owner: "the premium button on mobile is still a bit glitchy". Tapped on every si
 - **On a phone the menu is a sheet from the header to the foot of the screen.** Its own list scrolls, never the page under it, and "See Premium plans" stays in reach above any bottom bar.
 - **A star button opens the same menu;** it does not jump to the plan page. The button never sits on another control or disappears on a common phone size.
 - Check it by tapping and scrolling at 360, 393 and 430px, not from a photo. `tests/premium-menu-phone.test.ts` pins the parts a test can read.
+
+## 2026-12-26: One iPhone Duo, one page
+
+The weekly freshness check found the iPhone Duo split by store wording: Betta's "iPhone Duo Foldable Smartphone" had its own page beside the
+nine-store one, and in the UK Clove's "iPhone Duo eSIM + eSIM Night Sky 256GB + 12GB RAM" made a page per colour and none called iPhone Duo.
+
+- `parseTitle` drops "Foldable", "eSIM + eSIM" and "+ 12GB RAM" from an iPhone Duo title and reads a colour written before the storage. Run over
+  all 2,453 phone titles we hold, only those five listings changed.
+- The three old addresses redirect to the iPhone Duo page of their market. Enterprise Edition phones stay their own SKU.
+- Not touched: other UK phones that Clove names the same way ("iPhone 16 Dual SIM Black 128GB + 8GB RAM") keep their pages for now, because
+  merging them moves many addresses and needs its own redirects.
