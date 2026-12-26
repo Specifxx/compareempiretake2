@@ -123,6 +123,10 @@ const nextConfig = {
       ["/coffee-machines/gaggia-classic-e24-coffee-machine-stainless", "/coffee-machines/gaggia-classic-e24-coffee-machine-grey"],
       ["/coffee-machines/gaggia-classic-e24-coffee-machine-black", "/coffee-machines/gaggia-classic-e24-coffee-machine-grey"],
       ["/coffee-machines/gaggia-classic-e24-coffee-machine-lobster-red", "/coffee-machines/gaggia-classic-e24-coffee-machine-grey"],
+      // 2026-12-26: one iPhone Duo, one page. Betta's "Foldable" and Clove's "eSIM + eSIM <colour>" titles had split it.
+      ["/phones/apple-iphone-duo-foldable", "/phones/apple-iphone-duo"],
+      ["/uk/phones/apple-iphone-duo-esim-plus-esim-night-sky", "/uk/phones/apple-iphone-duo"],
+      ["/uk/phones/apple-iphone-duo-esim-plus-esim-star-white", "/uk/phones/apple-iphone-duo"],
     ];
     // The root became the US home on 2026-11-01 (Australia's moved to /au), so the old US home redirects to it.
     // Brand slugs minted from an undecoded store title ("Bowers &amp; Wilkins", 2026-11-05); product URLs with the

@@ -3224,3 +3224,14 @@ that we got the homepage right."
 The owner of pasteurpharmacy.com asked to be listed. A New York pharmacy on Shopify, US dollars, company name, address and phone on its terms pages,
 products online since August 2025, and `robots.txt` allows its feed. Read for hair care only, the one category here it sells.
 Undo: delete `scripts/scrapers/regions/us/pasteurpharmacy.ts` and its line in `src/lib/retailers-us.ts`.
+
+## 2026-12-26: One iPhone Duo, one page
+
+The weekly freshness check found the iPhone Duo split by store wording: Betta's "iPhone Duo Foldable Smartphone" had its own page beside the
+nine-store one, and in the UK Clove's "iPhone Duo eSIM + eSIM Night Sky 256GB + 12GB RAM" made a page per colour and none called iPhone Duo.
+
+- `parseTitle` drops "Foldable", "eSIM + eSIM" and "+ 12GB RAM" from an iPhone Duo title and reads a colour written before the storage. Run over
+  all 2,453 phone titles we hold, only those five listings changed.
+- The three old addresses redirect to the iPhone Duo page of their market. Enterprise Edition phones stay their own SKU.
+- Not touched: other UK phones that Clove names the same way ("iPhone 16 Dual SIM Black 128GB + 8GB RAM") keep their pages for now, because
+  merging them moves many addresses and needs its own redirects.
