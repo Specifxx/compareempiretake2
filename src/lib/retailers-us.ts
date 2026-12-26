@@ -210,6 +210,7 @@ export const US_RETAILERS: (Retailer & { id: `us-${string}` })[] = [
   { id: "us-modernbarbersupply", name: "Modern Barber Supply", site: "modernbarbersupply.com", color: "#2E7D32", type: "retailer" },
   { id: "us-beautybrands", name: "Beauty Brands", site: "beautybrands.com", color: "#558B2F", type: "retailer" },
   { id: "us-beautyandcompanyonline", name: "Beauty and Company", site: "beautyandcompanyonline.com", color: "#AD1457", type: "retailer" },
+  { id: "us-pasteurpharmacy", name: "Pasteur Pharmacy", site: "pasteurpharmacy.com", color: "#1565C0", type: "retailer" },
   { id: "us-timbuktoys", name: "Timbuk Toys", site: "timbuktoys.com", color: "#00838F", type: "retailer" },
   { id: "us-timelesstoyschicago", name: "Timeless Toys", site: "timelesstoyschicago.com", color: "#00695C", type: "retailer" },
   { id: "us-moccamaster", name: "Moccamaster USA", site: "us.moccamaster.com", color: "#5D4037", type: "official" },

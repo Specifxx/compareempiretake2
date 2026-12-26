@@ -3228,6 +3228,12 @@ Owner: "the premium button on mobile is still a bit glitchy". Tapped on every si
 - **A star button opens the same menu;** it does not jump to the plan page. The button never sits on another control or disappears on a common phone size.
 - Check it by tapping and scrolling at 360, 393 and 430px, not from a photo. `tests/premium-menu-phone.test.ts` pins the parts a test can read.
 
+## 2026-12-26: Pasteur Pharmacy (US) added
+
+The owner of pasteurpharmacy.com asked to be listed. A New York pharmacy on Shopify, US dollars, company name, address and phone on its terms pages,
+products online since August 2025, and `robots.txt` allows its feed. Read for hair care only, the one category here it sells.
+Undo: delete `scripts/scrapers/regions/us/pasteurpharmacy.ts` and its line in `src/lib/retailers-us.ts`.
+
 ## 2026-12-26: One iPhone Duo, one page
 
 The weekly freshness check found the iPhone Duo split by store wording: Betta's "iPhone Duo Foldable Smartphone" had its own page beside the
