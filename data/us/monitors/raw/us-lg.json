@@ -1,17 +1,6 @@
 {
- "scrapedAt": "2026-12-24T23:54:35.675Z",
+ "scrapedAt": "2026-12-25T23:53:41.116Z",
  "offers": [
-  {
-   "retailer": "us-lg",
-   "sku": "17MT70.ASDU1",
-   "mpn": "17MT70.ASDU1",
-   "brand": "LG",
-   "title": "17 Inch LG gram +view IPS Portable Monitor, Silver",
-   "url": "https://www.lg.com/us/laptops/lg-17mt70.asdu1-portable-laptop-monitor",
-   "price": 459.99,
-   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/f14e26ce-671e-4f51-b845-03c24cb7373a/Laptops_17MT70-ASDU1_gallery-1_5000x5000",
-   "inStock": true
-  },
   {
    "retailer": "us-lg",
    "sku": "22MP410-B",
@@ -241,7 +230,7 @@
    "url": "https://www.lg.com/us/monitors/lg-27u511sb-w-smart-monitor",
    "price": 165.99,
    "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/adf470ae-9fe4-4b29-bd08-e9c40adf475d/Monitor_27U511SB-W_gallery-01_5000x5000",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "us-lg",
@@ -322,17 +311,6 @@
   },
   {
    "retailer": "us-lg",
-   "sku": "27G41WB-B",
-   "mpn": "27G41WB-B",
-   "brand": "LG",
-   "title": "27 Inch UltraGear™ G4, 144Hz FHD IPS Gaming Monitor",
-   "url": "https://www.lg.com/us/monitors/lg-27g41wb-b-gaming-monitor",
-   "price": 99.99,
-   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/b81c948d-ba48-4ac1-9f1e-1b29dcb25b3b/Monitor_27G41WB-B_gallery-1_5000x5000",
-   "inStock": true
-  },
-  {
-   "retailer": "us-lg",
    "sku": "27G411B-B",
    "mpn": "27G411B-B",
    "brand": "LG",
@@ -340,6 +318,17 @@
    "url": "https://www.lg.com/us/monitors/lg-27g411b-b-gaming-monitor",
    "price": 129.99,
    "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/00413a67-32b9-41ec-88eb-357e32d81e5d/Monitor-27G411B-B-gallery-01_5000x5000",
+   "inStock": true
+  },
+  {
+   "retailer": "us-lg",
+   "sku": "27G41WB-B",
+   "mpn": "27G41WB-B",
+   "brand": "LG",
+   "title": "27 Inch UltraGear™ G4, 144Hz FHD IPS Gaming Monitor",
+   "url": "https://www.lg.com/us/monitors/lg-27g41wb-b-gaming-monitor",
+   "price": 99.99,
+   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/b81c948d-ba48-4ac1-9f1e-1b29dcb25b3b/Monitor_27G41WB-B_gallery-1_5000x5000",
    "inStock": true
   },
   {
@@ -685,17 +674,6 @@
   },
   {
    "retailer": "us-lg",
-   "sku": "32GN550-B",
-   "mpn": "32GN550-B",
-   "brand": "LG",
-   "title": "32 Inch UltraGear FHD 165Hz HDR10 Monitor with G-SYNC Compatibility",
-   "url": "https://www.lg.com/us/monitors/lg-32gn550-b-gaming-monitor",
-   "price": 229.99,
-   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/3da7fc14-22a4-47e8-b9f6-fc4c56d80ec1/md07519941-450-jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "us-lg",
    "sku": "32GN600-B",
    "mpn": "32GN600-B",
    "brand": "LG",
@@ -916,17 +894,6 @@
   },
   {
    "retailer": "us-lg",
-   "sku": "34G630A-B",
-   "mpn": "34G630A-B",
-   "brand": "LG",
-   "title": "34 Inch UltraGear™ WQHD 1440p 240Hz 1ms AMD FreeSync™ Premium Curved Gaming Monitor with USB Type-C PD 15W",
-   "url": "https://www.lg.com/us/monitors/lg-34g630a-b-gaming-monitor",
-   "price": 349.99,
-   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/5e523333-9a63-44c3-9b54-125f0ec7a110/Monitor-34G630A-B-gallery-02-new_5000x5000",
-   "inStock": true
-  },
-  {
-   "retailer": "us-lg",
    "sku": "34G63DA-B",
    "mpn": "34G63DA-B",
    "brand": "LG",
@@ -934,6 +901,17 @@
    "url": "https://www.lg.com/us/monitors/lg-34g63da-b-gaming-monitor",
    "price": 399.99,
    "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/f209680b-5a7e-49ca-8a92-bd350d6e2576/Monitors-34G63DA-B-Gallery-01_5000x5000",
+   "inStock": true
+  },
+  {
+   "retailer": "us-lg",
+   "sku": "34G630A-B",
+   "mpn": "34G630A-B",
+   "brand": "LG",
+   "title": "34 Inch UltraGear™ WQHD 1440p 240Hz 1ms AMD FreeSync™ Premium Curved Gaming Monitor with USB Type-C PD 15W",
+   "url": "https://www.lg.com/us/monitors/lg-34g630a-b-gaming-monitor",
+   "price": 349.99,
+   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/5e523333-9a63-44c3-9b54-125f0ec7a110/Monitor-34G630A-B-gallery-02-new_5000x5000",
    "inStock": true
   },
   {
@@ -1232,6 +1210,17 @@
    "price": 1699.99,
    "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/e69815f4-d821-420b-9689-b8e1ad5f24ab/Monitors_52G930B-B_gallery-1_5000x5000",
    "inStock": true
+  },
+  {
+   "retailer": "us-lg",
+   "sku": "27GL850-B",
+   "mpn": "27GL850-B",
+   "brand": "LG",
+   "title": "LG 27GL850 27 Inch UltraGear™ 1440P Nano IPS 1ms Gaming Monitor with G-Sync® Compatibility",
+   "url": "https://www.lg.com/us/monitors/lg-27gl850-b-gaming-monitor",
+   "price": 349.99,
+   "image": "https://media.us.lg.com/transform/ecomm-PDPGalleryThumbnail-350x350/b6a7a845-3c4f-418c-b947-68a9fd82ceac/md06064916-450-jpg",
+   "inStock": false
   },
   {
    "retailer": "us-lg",
