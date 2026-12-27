@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T19:40:04.934Z",
+ "scrapedAt": "2026-12-27T19:34:17.401Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -9,7 +9,7 @@
    "price": 999,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888664-Product-0-I-639081768604284001.jpg?v=1772580185",
-   "inStock": true,
+   "inStock": false,
    "brand": "Dji"
   },
   {
@@ -148,23 +148,13 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "802806",
-   "title": "Dreame X50 Ultra Robot Vacuum with Auto Mop Cleaning and Self-Emptying Base Station",
-   "url": "https://www.jbhifi.com.au/products/dreame-x50-ultra-robot-vacuum-with-auto-mop-cleaning-and-self-emptying-base-station",
-   "price": 1297,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/802806-Product-0-I-638761397403684612.jpg?v=1742269816",
-   "inStock": true,
-   "brand": "Dreame"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "916005",
    "title": "Dreame X60 Ultra Extreme Robotic Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/dreame-x60-ultra-extreme-robotic-vacuum-cleaner",
    "price": 2797,
    "wasPrice": 3299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/916005-Product-0-I-639301396203313081.jpg?v=1794979087",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dreame"
   },
   {
@@ -235,20 +225,10 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "782448",
-   "title": "ECOVACS DEEBOT N30 Pro Omni Robot Vacuum (White)",
-   "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-n30-pro-omni-robot-vacuum-white",
-   "price": 494,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/782448-Product-0-I-638640556806932348.jpg?v=1728458953",
-   "inStock": true,
-   "brand": "Ecovacs"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "817467",
    "title": "ECOVACS DEEBOT N50 Omni Robot Vacuum (White)",
    "url": "https://www.jbhifi.com.au/products/ecovacs-deebot-n50-omni-robot-vacuum-white",
-   "price": 1599,
+   "price": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817467-Product-0-I-638881494632370666.jpg?v=1752552735",
    "inStock": true,
    "brand": "Ecovacs"
@@ -324,17 +304,6 @@
    "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/817059-Product-0-I-638876301006467472.jpg?v=1752033391",
    "inStock": false,
-   "brand": "Eufy"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "887483",
-   "title": "Eufy Omni C28 Robot Vacuum",
-   "url": "https://www.jbhifi.com.au/products/eufy-omni-c28-robot-vacuum",
-   "price": 499,
-   "wasPrice": 1499,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/887483-Product-0-I-639069642009106846.jpg?v=1771367465",
-   "inStock": true,
    "brand": "Eufy"
   },
   {
@@ -491,7 +460,7 @@
    "url": "https://www.jbhifi.com.au/products/roborock-qrevo-2-pro-robot-vacuum",
    "price": 798,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906563-Product-0-I-639215810411184395.jpg?v=1785984306",
-   "inStock": true,
+   "inStock": false,
    "brand": "Roborock"
   },
   {
@@ -511,6 +480,16 @@
    "url": "https://www.jbhifi.com.au/products/roborock-qrevo-edge-2-flow-robot-vacuum",
    "price": 1498,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914317-Product-0-I-639256443603875098.jpg?v=1790048881",
+   "inStock": true,
+   "brand": "Roborock"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "803338",
+   "title": "Roborock Qrevo Edge C Vacuum Cleaner (White)",
+   "url": "https://www.jbhifi.com.au/products/roborock-qrevo-edge-c-vacuum-cleaner-white",
+   "price": 984,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/803338-Product-0-I-638778529802349733_0dd7bb30-df03-4484-8511-9026e556a26e.jpg?v=1742256437",
    "inStock": true,
    "brand": "Roborock"
   },
@@ -540,8 +519,8 @@
    "sku": "888259",
    "title": "Roborock Saros 20 Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-saros-20-vacuum-cleaner",
-   "price": 1677,
-   "wasPrice": 1688,
+   "price": 1495,
+   "wasPrice": 1677,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888259-Product-0-I-639106103409926210.jpg?v=1775013658",
    "inStock": true,
    "brand": "Roborock"

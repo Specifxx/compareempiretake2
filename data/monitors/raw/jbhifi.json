@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T19:33:06.707Z",
+ "scrapedAt": "2026-12-27T19:22:13.188Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -308,7 +308,7 @@
    "url": "https://www.jbhifi.com.au/products/asus-proart-4k-pa279cdv-27-120hz-oled-professional-monitor",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/900360-Product-0-I-639256326604970399.jpg?v=1790042045",
-   "inStock": true,
+   "inStock": false,
    "mpn": "PA279CDV",
    "brand": "Asus"
   },
@@ -1009,6 +1009,17 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "660802",
+   "title": "Lenovo Legion Y27QF-30 27\" QHD 240Hz Gaming Monitor",
+   "url": "https://www.jbhifi.com.au/products/lenovo-legion-y27qf-30-27-qhd-240hz-gaming-monitor",
+   "price": 499,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/660802-Product-0-I-638719817403959734.jpg?v=1736385493",
+   "inStock": true,
+   "mpn": "Y27QF-30",
+   "brand": "Lenovo"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "907047",
    "title": "Lenovo LOQ 24-10 23.8\" FHD 200Hz Gaming Monitor",
    "url": "https://www.jbhifi.com.au/products/lenovo-loq-24-10-23-8-fhd-200hz-gaming-monitor",
@@ -1205,7 +1216,7 @@
    "url": "https://www.jbhifi.com.au/products/lg-ultragear-evo-ai-32gx870b-32-4k-uhd-dual-mode-240hz-480hz-oled-gaming-monitor",
    "price": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/899019-Product-0-I-639183815412861699.jpg?v=1782784808",
-   "inStock": true,
+   "inStock": false,
    "mpn": "32GX870B",
    "brand": "Lg"
   },
@@ -1530,18 +1541,6 @@
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890879-Product-0-I-639122505605716365.jpg?v=1776653827",
    "inStock": true,
    "mpn": "27M2N6500P",
-   "brand": "Philips"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "814433",
-   "title": "Philips Evnia 27M2N8500 27\" 2K QHD 360Hz QD-OLED Gaming Monitor",
-   "url": "https://www.jbhifi.com.au/products/philips-evnia-27m2n8500-27-2k-qhd-360hz-qd-oled-gaming-monitor",
-   "price": 699,
-   "wasPrice": 1399,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/814433-Product-0-I-638851124414703695.jpg?v=1749515712",
-   "inStock": true,
-   "mpn": "27M2N8500",
    "brand": "Philips"
   },
   {

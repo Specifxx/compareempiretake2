@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T19:33:07.914Z",
+ "scrapedAt": "2026-12-27T19:34:56.009Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -28,16 +28,6 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-se-3-40mm-midnight-aluminium-case-gps-sport-band-m-l-2026",
    "price": 319,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913687-Product-0-I-639246244205131388.jpg?v=1789027686",
-   "inStock": true,
-   "brand": "Apple"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "835911",
-   "title": "Apple Watch SE 3 40mm Midnight Aluminium Case GPS Sport Band (S/M) [2025]",
-   "url": "https://www.jbhifi.com.au/products/apple-watch-se-3-40mm-midnight-aluminium-case-gps-sport-band-s-m-2025",
-   "price": 319,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835911-Product-0-I-638930797803100554.jpg?v=1757483045",
    "inStock": true,
    "brand": "Apple"
   },
@@ -323,6 +313,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "835964",
+   "title": "Apple Watch Series 11 46mm Jet Black Aluminium Case GPS + Cellular Sport Band (M/L) [Black]",
+   "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-46mm-jet-black-aluminium-case-gps-cellular-sport-band-m-l-black",
+   "price": 749,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835964-Product-0-I-638935734004330524.jpg?v=1757976666",
+   "inStock": true,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "835963",
    "title": "Apple Watch Series 11 46mm Jet Black Aluminium Case GPS + Cellular Sport Band (S/M) [Black]",
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-46mm-jet-black-aluminium-case-gps-cellular-sport-band-s-m-black",
@@ -548,7 +548,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-12-42mm-space-grey-aluminium-case-gps-sport-band-m-l-navy-blue",
    "price": 579,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913701-Product-0-I-639246044406007654.jpg?v=1789007706",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1308,7 +1308,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-ultra-4-49mm-natural-titanium-case-gps-cellular-trail-loop-s-m-sand",
    "price": 1349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913767-Product-0-I-639246177017090737.jpg?v=1789020966",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1753,16 +1753,6 @@
   },
   {
    "retailer": "jbhifi",
-   "sku": "781489",
-   "title": "Garmin fenix® E 47mm Slate Grey Steel with Black Band",
-   "url": "https://www.jbhifi.com.au/products/garmin-fenix-e-47mm-slate-grey-steel-with-black-band",
-   "price": 1349,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/781489-Product-0-I-638596449006660979.jpg?v=1724117405",
-   "inStock": true,
-   "brand": "Garmin"
-  },
-  {
-   "retailer": "jbhifi",
    "sku": "781485",
    "title": "Garmin fenix® E 47mm Stainless Steel with Black Band",
    "url": "https://www.jbhifi.com.au/products/garmin-fenix-e-47mm-stainless-steel-with-black-band",
@@ -2050,7 +2040,7 @@
    "url": "https://www.jbhifi.com.au/products/garmin-venu-3s-sports-watch-sage-grey-silver",
    "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/660818-Product-0-I-638289646807633048.jpg?v=1693367954",
-   "inStock": true,
+   "inStock": false,
    "brand": "Garmin"
   },
   {
@@ -2940,7 +2930,7 @@
    "price": 97,
    "wasPrice": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/678226-Product-0-I-638562620403964778.jpg?v=1720665857",
-   "inStock": true,
+   "inStock": false,
    "brand": "Ryze"
   },
   {
