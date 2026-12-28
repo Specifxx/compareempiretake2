@@ -1,4 +1,4 @@
-import { cheapestStore, getProduct, getProducts, summarise } from "@/lib/catalog";
+import { checkVariant, cheapestStore, getProduct, getProducts, summarise } from "@/lib/catalog";
 import { parseProductQuery } from "@/lib/product-refs";
 
 /**
@@ -23,5 +23,10 @@ export function GET(req: Request) {
   // Without its traced data every answer would be an empty list the CDN keeps for a day: fail with a 500 instead, which it never caches.
   for (const region of new Set(q.refs.map((r) => r.region))) if (!getProducts(undefined, region).length) throw new Error(`no catalogue for ${region}`);
   const found = q.refs.flatMap((r) => getProduct(r.category, r.slug, r.region) ?? []);
+  // One whole product is the quick view's ask: it draws the page's own price chart too (owner, 2026-12-28).
+  if (q.view === "full" && found.length === 1) {
+    const [p] = found;
+    return Response.json({ products: [{ ...p, history: Object.fromEntries(p.variants.map((v) => [v.id, checkVariant(p, v).check.points])) }] }, { headers: CACHED });
+  }
   return Response.json({ products: q.view === "summary" ? found.map((p) => ({ ...summarise(p), bestStore: cheapestStore(p) })) : found }, { headers: CACHED });
 }

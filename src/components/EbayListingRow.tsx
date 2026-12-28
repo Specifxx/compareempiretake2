@@ -90,3 +90,54 @@ export function EbaySearchRow({ href, product, sellers }: { href: string; produc
     </a>
   );
 }
+
+/**
+ * The first thing on the right of the quick view (owner, 2026-12-28: "the ad listings ... should be at the very, very top"): today's
+ * eBay listing with its own photo, title and price, or, with no listing, a slim search row that claims no price. The price table
+ * keeps its own eBay row.
+ */
+export function EbayQuickTile({ listing, search, product, money }: { listing?: Phone["ebay"]; search: string; product: string; money: (n: number) => string }) {
+  return (
+    <section className="mb-4" aria-label="Ad: eBay" data-ad="quickview-ebay">
+      <div className="mb-1.5 flex min-h-8 items-center gap-2 lg:pr-12">
+        <h3 className="text-sm font-semibold">eBay</h3>
+        <span className="text-xs text-ink-mute">{listing ? "Ad · live listing" : "Ad"}</span>
+        {listing && (
+          <a href={search} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind="ebay-quickview-search" data-buy-product={product} className="ml-auto whitespace-nowrap text-xs font-semibold text-ink-soft underline-offset-2 hover:text-ink hover:underline">
+            Search eBay →
+          </a>
+        )}
+      </div>
+      <a
+        href={listing?.url ?? search}
+        target="_blank"
+        rel={SPONSORED_REL}
+        data-buy="ebay"
+        data-buy-kind={listing ? "ebay-quickview-tile" : "ebay-quickview-search"}
+        data-buy-product={product}
+        data-buy-price={listing?.price}
+        className="flex items-center gap-3 rounded-lg border border-line p-3 transition hover:border-brand/50 sm:gap-4"
+      >
+        {listing?.image && (
+          <span className="img-tile grid h-24 w-24 shrink-0 place-items-center overflow-hidden rounded-lg sm:h-28 sm:w-28">
+            <img src={listing.image} alt={listing.title} width={112} height={112} decoding="async" referrerPolicy="no-referrer" className="product-img h-full w-full object-contain p-1" />
+          </span>
+        )}
+        <span className="min-w-0 flex-1">
+          {listing ? (
+            <>
+              <span className="line-clamp-2 text-sm leading-snug text-ink-soft">{listing.title}</span>
+              <span className="price mt-1 block text-xl">{money(listing.price)}</span>
+              <span className="block text-xs text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</span>
+            </>
+          ) : (
+            <span className="text-sm text-ink-soft">New, Buy It Now listings</span>
+          )}
+        </span>
+        <span className={`shrink-0 items-center gap-1 whitespace-nowrap rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink ${listing ? "hidden sm:inline-flex" : "inline-flex"}`}>
+          {listing ? "Buy on eBay" : "Search eBay"} <ExternalIcon className="h-3.5 w-3.5" />
+        </span>
+      </a>
+    </section>
+  );
+}

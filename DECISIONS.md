@@ -3296,3 +3296,14 @@ place of, the gradients, medals and graphics of 25 Dec. The same change on every
 - **Home page:** one tool, two real rows and two faded ones, one button. No tabs.
 - **Dashboard:** a plain heading, and the tools as a list of names.
 - Plans, prices, what each plan includes, checkout, and every address are unchanged. `tests/premium-quiet.test.ts` keeps the look.
+
+## 2026-12-28 · Quick view: eBay's listing first (owner)
+
+"why did they add listings at the very bottom of the quick view now? They should be at the very, very top ... the ad listings take up more of
+the page on the right side ... above the price rows", with a sketch. Quick view only; product pages are unchanged.
+
+- **Computer:** photo, name and the cheapest price on the left; on the right eBay's listing (photo, title, price), the price history, the
+  rows. **Phone:** the same order in one column. With no listing the top is a slim eBay search row with no price.
+- The cheapest line and the table read the same rows (`pick`), so they name the same winner. The paid rows in the table are unchanged.
+- The chart is the product page's own (`checkVariant`): `/api/products` adds it only when asked for one whole product.
+- New click kinds: `ebay-quickview-tile`, `ebay-quickview-search`. No new eBay call. `tests/quickview-order.test.ts`.
