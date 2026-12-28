@@ -36,6 +36,7 @@ import { SideRails } from "@/components/SideRails";
 import { ADFREE_BOOT_SCRIPT } from "@/lib/premium-member";
 import { AdFreeSync } from "@/components/account/AdFreeSync";
 import { AdSeenTracker } from "@/components/AdSeenTracker";
+import { SuggestedForYou, TopAds } from "@/components/MoreAds";
 
 // Self-hosted (OFL, from Fontsource) so builds never depend on fetching Google Fonts.
 // Geist for words and Geist Mono for figures (design language v2 "Ledger", 2026-11-27; OFL, LICENSE-Geist.txt). "optional":
@@ -158,6 +159,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header nav={nav} regions={regions} sale={saleStrip(new Date().toISOString().slice(0, 10))} />
         <HolidayStrip sale={saleStrip(new Date().toISOString().slice(0, 10))} now={Date.now()} />
         <RegionNotice />
+        {/* The slim eBay row under the header and the "Suggested for you" panel (owner, 2026-12-28; components/MoreAds.tsx). */}
+        <TopAds />
         <main>{children}</main>
         <Footer />
         {/* Ad cards in the gutters from 1600px (owner, 2026-12-06): fixed, so they never move the page. */}
@@ -175,6 +178,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteTakeover />
         {/* The eBay tiles in the phone dock below 1280px: browser only (components/PhoneDock.tsx). */}
         <PhoneDock />
+        <SuggestedForYou />
         <AdFreeSync />
         <SiteAnalytics />
         <AdSeenTracker />

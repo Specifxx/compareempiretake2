@@ -19,6 +19,8 @@ import type { CategoryId } from "./types";
 
 export const MAX_TILES = 10;
 export const MIN_TILES = 2;
+/** The eBay list feeds four places (the top shelf, the panel, the rows, the side cards), so it is longer than one row. */
+export const EBAY_POOL = 24;
 
 export interface RailTile {
   id: string;
@@ -83,13 +85,13 @@ export function railsFor(region: RegionId): Rails {
       price: money(e.price + (e.shipping ?? 0), region),
       href: ebayAffiliate(e.url, `${region}-inline-ebay-${p.category}`, region),
     });
-    if (ebayTiles.length >= MAX_TILES) break;
+    if (ebayTiles.length >= EBAY_POOL) break;
   }
   // Too few live listings (Canada and Singapore, which the eBay job does not search yet): the rest of the rail is tagged
   // eBay searches for the most-compared products, by exact name with the store's photo and no price, like Amazon's tiles.
   const have = new Set(ebayTiles.map((t) => t.id));
   for (const p of popular) {
-    if (ebayTiles.length >= MAX_TILES) break;
+    if (ebayTiles.length >= EBAY_POOL) break;
     const id = `${p.category}/${p.slug}`;
     if (have.has(id) || !p.image) continue;
     ebayTiles.push({ id, name: p.name, img: p.image, price: null, href: ebaySearch(p.name, { condition: "new", customid: `${region}-inline-ebay-${p.category}`, region }) });

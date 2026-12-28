@@ -14,7 +14,7 @@ test("rails: eBay tiles are live listings or exact-name searches; Amazon tiles a
   const code = `import { railsFor } from "./src/lib/side-rails.ts"; console.log(JSON.stringify(["au","us","uk","ca","sg"].map(railsFor)));`;
   const all = JSON.parse(execFileSync(process.execPath, ["--conditions=react-server", "--import", "tsx", "--input-type=module", "-e", code], { encoding: "utf8", maxBuffer: 64 << 20 }).trim().split("\n").pop()!);
   for (const r of all) {
-    assert.ok(r.ebay.tiles.length <= 10);
+    assert.ok(r.ebay.tiles.length <= 24, "one list feeds the top shelf, the panel and the rows");
     for (const t of r.ebay.tiles) {
       assert.ok(t.img, `${r.region}: a photo`);
       assert.match(t.href, /campid=5339155912/);
