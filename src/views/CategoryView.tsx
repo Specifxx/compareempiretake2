@@ -1,3 +1,4 @@
+import { MoreRow } from "@/components/MoreRow";
 import { brandDirectory } from "@/lib/brand-directory";
 import { productFound } from "@/lib/search-found";
 import { productInSitemap } from "@/lib/indexing";
@@ -126,7 +127,8 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
       {(siblings.length > 0 || (c.id === "lego" && (LEGO_POKEMON_REGIONS.includes(region) || HOT_TOYS_REGIONS.includes(region)))) && (
         <nav className="link-row" aria-label="Related lists">
           <p>See also</p>
-          <div>
+          <MoreRow className="flex-1">
+          <div className="link-list">
           <Link prefetch={false} href={withRegion(`/deals/${c.id}`, region)}>{c.name} deals</Link>
           {c.id === "consoles" && GTA6_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/gta-6", region)}>GTA 6 console prices</Link>}
           {c.id === "lego" && LEGO_POKEMON_REGIONS.includes(region) && <Link prefetch={false} href={withRegion("/lego-pokemon", region)}>LEGO Pokémon prices</Link>}
@@ -135,6 +137,7 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
             <Link prefetch={false} key={s.id} href={categoryHref(s.id, region)}>{s.name}</Link>
           ))}
           </div>
+          </MoreRow>
         </nav>
       )}
       <div>

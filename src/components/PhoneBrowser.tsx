@@ -1,4 +1,5 @@
 "use client";
+import { MoreRow } from "@/components/MoreRow";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { facetDefs, facetValue, isSort, PAGE_SIZE, SORT_FNS, SORTS, unpackGrid, type GridFile, type GridItem, type GridProps } from "@/lib/browse";
@@ -366,13 +367,15 @@ function Browser({ initial, total, options, src, fixedBrand, category = "phones"
   return (
     <div data-grid-fallback={fallback ? "" : undefined}>
       {pills.length > 1 && (
-        <div className="deck-row" role="group" aria-label={showCategory ? "Category" : "Brand"}>
-          {pills.map((x) => (
-            <button key={x.id} type="button" className="type-pill" aria-pressed={x.on} onClick={x.pick}>
-              {x.name} <small>{x.n}</small>
-            </button>
-          ))}
-        </div>
+        <MoreRow>
+          <div className="deck-row" role="group" aria-label={showCategory ? "Category" : "Brand"}>
+            {pills.map((x) => (
+              <button key={x.id} type="button" className="type-pill" aria-pressed={x.on} onClick={x.pick}>
+                {x.name} <small>{x.n}</small>
+              </button>
+            ))}
+          </div>
+        </MoreRow>
       )}
       <div className="deck-bar">
         <label className="deck-search">

@@ -1,3 +1,4 @@
+import { MoreRow } from "@/components/MoreRow";
 import Link from "next/link";
 import { activeCategories, getCatalog, getDeals, type Deal } from "@/lib/catalog";
 import { categoryById } from "@/lib/categories";
@@ -58,18 +59,20 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
           <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent hover:underline">Is this a good price?</Link>
         </p>
       </ListHead>
-      <nav className="deck-row" aria-label="Deal categories">
-        <Link prefetch={false} href={withRegion("/deals", region)} className="type-pill" aria-current={!category ? "page" : undefined}>All deals</Link>
-        {tabs.map((t) => {
-          const image = categoryPhoto(t.id as CategoryId, region);
-          return (
-            <Link prefetch={false} key={t.id} href={withRegion(`/deals/${t.id}`, region)} className="type-pill" aria-current={category === t.id ? "page" : undefined}>
-              {image && <PillPhoto photo={image} />}
-              {t.name}
-            </Link>
-          );
-        })}
-      </nav>
+      <MoreRow>
+        <nav className="deck-row" aria-label="Deal categories">
+          <Link prefetch={false} href={withRegion("/deals", region)} className="type-pill" aria-current={!category ? "page" : undefined}>All deals</Link>
+          {tabs.map((t) => {
+            const image = categoryPhoto(t.id as CategoryId, region);
+            return (
+              <Link prefetch={false} key={t.id} href={withRegion(`/deals/${t.id}`, region)} className="type-pill" aria-current={category === t.id ? "page" : undefined}>
+                {image && <PillPhoto photo={image} />}
+                {t.name}
+              </Link>
+            );
+          })}
+        </nav>
+      </MoreRow>
       {/* The three kinds of deal, folded away (2026-11-14): same words, in the HTML, one tap to read. */}
       <details className="group mt-3 text-sm text-ink-soft">
         <summary className="inline-flex min-h-[2.5rem] cursor-pointer list-none items-center gap-1.5 font-medium text-ink-mute hover:text-ink [&::-webkit-details-marker]:hidden">
