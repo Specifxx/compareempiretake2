@@ -45,7 +45,9 @@ export function blockTiles(rails: Pick<Rails, "ebay" | "amazon">): BlockTile[] {
 /** One partner's row: its own tiles only, at most ROW_TILES, and only when there are two or more. Pure. */
 export function rowTiles(rails: Pick<Rails, "ebay" | "amazon">, source: "ebay" | "amazon"): BlockTile[] {
   const list = source === "ebay" ? rails.ebay.tiles : rails.amazon?.tiles ?? [];
-  const out = list.slice(0, ROW_TILES).map((t) => ({ ...t, source }));
+  // The top shelf already shows the first eBay tiles on this page: the row goes on from there when the list is long enough.
+  const from = source === "ebay" && list.length >= ROW_TILES + 8 ? 8 : 0;
+  const out = list.slice(from, from + ROW_TILES).map((t) => ({ ...t, source }));
   return out.length >= 2 ? out : [];
 }
 
@@ -59,8 +61,8 @@ const BOTH_H = "min-h-[716px] sm:min-h-[668px]";
  * The ad rows. `only` draws one partner's row; without it both rows sit in one block, eBay first.
  * `pos` names where the page placed it, sent with every click (data-buy-kind inline-<pos>).
  */
-/** OFF since 2026-12-03 (owner: "remove any of the other ads that aren't getting clicks"): under the bar of 2 clicks per 100 viewers or A$20 a week outside a sale. DECISIONS.md, 2026-12-03. */
-export const INLINE_ADS_ON = (false) && ADS_ON; // traffic gate (owner, 19 Dec 2026)
+/** ON again since 2026-12-28 (owner: "For our non-TCG websites ... go much, much harder on all of the ads"); it was off from 3 to 28 Dec. */
+export const INLINE_ADS_ON = true && ADS_ON; // traffic gate (owner, 19 Dec 2026)
 
 export function InlineAds(props: { only?: Only; pos?: string; className?: string }) {
   if (!INLINE_ADS_ON) return null;
