@@ -41,11 +41,11 @@ export default function NetworkPage() {
                 {s.id === "empire" ? (
                   <Link prefetch={false} href="/" className="font-semibold hover:underline">{s.name}</Link>
                 ) : (
-                  <a href={c === "hobby" && s.id === "gundam" ? `${s.url}/kits` : s.url} rel="noopener" className="font-semibold hover:underline">{s.name}</a>
+                  <a href={c === "hobby" && s.id === "gundam" ? `${s.url}/kits` : s.url} rel="noopener nofollow" className="font-semibold hover:underline">{s.name}</a>
                 )}
                 <div className="text-sm text-ink-soft">{c === "hobby" && s.id === "gundam" ? "Gunpla model kit prices" : s.label}</div>
                 {s.report && c === s.clusters[0] ? (
-                  <a href={`${s.url}${s.report}`} rel="noopener" className="mt-1 inline-block text-xs text-ink-mute hover:text-ink">Monthly price report →</a>
+                  <a href={`${s.url}${s.report}`} rel="noopener nofollow" className="mt-1 inline-block text-xs text-ink-mute hover:text-ink">Monthly price report →</a>
                 ) : null}
               </li>
             ))}

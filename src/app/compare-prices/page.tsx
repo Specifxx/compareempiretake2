@@ -114,7 +114,7 @@ export default function ComparePricesPage() {
             {COMPARE_DIRECTORY.filter((s) => s.cluster === c).map((s) => (
               <li key={s.name} className="card p-4">
                 {s.compareUrl ? (
-                  <a href={s.compareUrl} className="font-semibold hover:underline">Compare {s.label} →</a>
+                  <a href={s.compareUrl} rel="nofollow" className="font-semibold hover:underline">Compare {s.label} →</a>
                 ) : (
                   <span className="font-semibold">{s.name}</span>
                 )}

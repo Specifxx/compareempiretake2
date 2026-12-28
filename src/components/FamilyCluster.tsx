@@ -27,14 +27,14 @@ export function FamilyCluster({ region }: { region: RegionId }) {
             {item.image ? <img src={sized(item.image, 64)} alt={item.title} className="h-16 w-16 shrink-0 object-contain" loading="lazy" /> : null}
             <div className="min-w-0 text-sm">
               <div className="text-xs text-ink-mute">{site.name}</div>
-              <a href={item.url} rel="noopener" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
+              <a href={item.url} rel="noopener nofollow" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
               <div><b>{familyMoney(item.cents, item.currency)}</b> <span className="text-ink-mute">at {item.store}</span></div>
               <div className="text-xs text-ink-mute">{tileNote(item)}</div>
             </div>
           </li>
         ))}
       </ul>
-      {more ? <p className="mt-3 text-sm"><a href={more} rel="noopener" className="font-semibold hover:underline">More camera deals on CamCompare →</a></p> : null}
+      {more ? <p className="mt-3 text-sm"><a href={more} rel="noopener nofollow" className="font-semibold hover:underline">More camera deals on CamCompare →</a></p> : null}
     </section>
   );
 }
