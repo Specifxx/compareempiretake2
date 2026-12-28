@@ -1,6 +1,6 @@
 import { money, type RegionId } from "@/lib/region";
-/** A compact best-price line for one variant. Server-rendered SVG, no chart library. */
-export function PriceChart({ points, region = "au" }: { points: [string, number][]; region?: RegionId }) {
+/** A compact best-price line for one variant. Plain SVG, no chart library. `compact`: the quick view's shorter one. */
+export function PriceChart({ points, region = "au", compact = false }: { points: [string, number][]; region?: RegionId; compact?: boolean }) {
   const $ = (n: number) => money(n, region);
   if (points.length < 2) {
     return (
@@ -13,7 +13,7 @@ export function PriceChart({ points, region = "au" }: { points: [string, number]
       </div>
     );
   }
-  const W = 600, H = 160, P = 8;
+  const W = 600, H = compact ? 110 : 160, P = 8;
   const xs = points.map(([d]) => Date.parse(d));
   const ys = points.map(([, p]) => p);
   const [x0, x1] = [Math.min(...xs), Math.max(...xs)];
@@ -29,7 +29,7 @@ export function PriceChart({ points, region = "au" }: { points: [string, number]
   const minI = ys.indexOf(lo);
   return (
     <figure>
-      <svg viewBox={`0 0 ${W} ${H}`} className="h-40 w-full overflow-visible" role="img" aria-label={`Best price from ${fmtDate(points[0][0])} to ${fmtDate(points.at(-1)![0])}, lowest ${$(lo)}`}>
+      <svg viewBox={`0 0 ${W} ${H}`} className={`${compact ? "h-auto" : "h-40"} w-full overflow-visible`} role="img" aria-label={`Best price from ${fmtDate(points[0][0])} to ${fmtDate(points.at(-1)![0])}, lowest ${$(lo)}`}>
         <defs>
           <linearGradient id="pc-fill" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="rgb(var(--brand))" stopOpacity=".22" />
@@ -41,7 +41,7 @@ export function PriceChart({ points, region = "au" }: { points: [string, number]
         <circle cx={X(xs[minI])} cy={Y(lo)} r="4.5" fill="rgb(var(--save))" stroke="rgb(var(--card))" strokeWidth="2" />
         <circle cx={X(xs.at(-1)!)} cy={Y(ys.at(-1)!)} r="4.5" fill="rgb(var(--brand))" stroke="rgb(var(--card))" strokeWidth="2" />
       </svg>
-      <figcaption className="mt-2 flex justify-between text-xs text-ink-mute">
+      <figcaption className="mt-2 flex justify-between gap-2 text-xs text-ink-mute">
         <span>{fmtDate(points[0][0])}</span>
         <span>Lowest <b className="text-save">{$(lo)}</b> · Highest {$(hi)}</span>
         <span>{fmtDate(points.at(-1)![0])}</span>

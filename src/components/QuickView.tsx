@@ -2,8 +2,8 @@
 // The quick view (owner, 2026-10-30: "I really like the kaeyoung quick view pop ups", ported from K Young). A plain
 // click on a product card (a[data-qv]) opens this panel at once with what the card already knows (photo, brand,
 // model), then fills in the product from /api/products (CDN-cached for a day, the same answer the compare table
-// reads) and draws the product page's own rows: the cheapest store, then the eBay ad, then every other store's outright price,
-// cheapest in stock first. The card stays a real link: crawlers, new tabs and modified clicks go to the product page,
+// reads). Its order is the owner's sketch (2026-12-28): photo, name and cheapest price on the left; eBay's listing first on the
+// right, then the price history, then every store's row, cheapest in stock first. A phone stacks them in the same order. The card stays a real link: crawlers, new tabs and modified clicks go to the product page,
 // whose server HTML keeps every price. The card's own buttons (save, compare) keep working.
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
@@ -11,6 +11,9 @@ import type { Phone } from "@/lib/types";
 import { parseHref } from "@/lib/product-refs";
 import { useRegionKit } from "@/lib/use-region";
 import { defaultVariant, groupByRetailer, OutrightRow, PinnedMarketplaces } from "./PhoneOffers";
+import { EbayQuickTile, ebayIsCheapest } from "./EbayListingRow";
+import { PriceChart } from "./PriceChart";
+import { ebaySearch } from "@/lib/ebay";
 import { ShareButton } from "./ShareButton";
 import { closeQuickViewUrl, onQuickViewHistory, openQuickViewUrl } from "@/lib/quick-view-url";
 import { shareText } from "@/lib/share-link";
@@ -146,29 +149,32 @@ export function QuickView() {
   return (
     <div className="fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-6" role="dialog" aria-modal="true" aria-label={name}>
       <button type="button" aria-label="Close" tabIndex={-1} className="qv-backdrop absolute inset-0 bg-black/45 backdrop-blur-[2px]" onClick={close} />
-      <div className="qv-panel relative flex max-h-[92vh] w-full max-w-2xl flex-col overflow-hidden rounded-t-3xl border border-line bg-bg-card shadow-2xl sm:rounded-xl">
-        <div className="flex items-start gap-4 border-b border-line p-4 sm:p-5">
-          <div className="img-tile relative h-24 w-24 shrink-0 overflow-hidden rounded-lg">
-            {img ? <img src={sized(img, 220)} alt="" className="product-img absolute inset-0 h-full w-full object-contain p-2" /> : <div className="grid h-full place-items-center text-xs text-ink-mute">No image</div>}
+      <div className="qv-panel relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-t-3xl border border-line bg-bg-card shadow-2xl sm:rounded-xl">
+        <button ref={closeRef} type="button" onClick={close} aria-label="Close" className="absolute right-2 top-2 z-10 grid h-11 w-11 place-items-center rounded-full bg-bg-card/90 text-ink-mute hover:bg-bg-sunk hover:text-ink">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+            <path d="M6 6l12 12M18 6 6 18" />
+          </svg>
+        </button>
+        <div className="min-h-0 flex-1 overflow-y-auto lg:grid lg:grid-cols-[280px_minmax(0,1fr)]">
+          <div className="flex items-start gap-4 border-b border-line p-4 pr-14 sm:p-5 sm:pr-14 lg:block lg:border-b-0 lg:border-r lg:pr-5">
+            <div className="img-tile relative h-24 w-24 shrink-0 overflow-hidden rounded-lg lg:aspect-square lg:h-auto lg:w-full">
+              {img ? <img src={sized(img, 280)} alt="" className="product-img absolute inset-0 h-full w-full object-contain p-2" /> : <div className="grid h-full place-items-center text-xs text-ink-mute">No image</div>}
+            </div>
+            <div className="min-w-0 flex-1 lg:mt-4">
+              {brand && <div className="text-sm font-semibold text-brand">{brand}</div>}
+              <h2 className="mt-0.5 break-words font-display text-lg font-bold leading-snug">{name || <span className="qv-shimmer inline-block h-5 w-48 rounded" />}</h2>
+              {got ? <CheapestLine phone={got} vid={vid} /> : phone === "loading" && <span className="qv-shimmer mt-1 block h-7 w-32 rounded" aria-hidden />}
+            </div>
           </div>
-          <div className="min-w-0 flex-1">
-            {brand && <div className="text-sm font-semibold text-brand">{brand}</div>}
-            <h2 className="mt-0.5 font-display text-lg font-bold leading-snug">{name || <span className="qv-shimmer inline-block h-5 w-48 rounded" />}</h2>
+          <div className="min-w-0 p-4 sm:p-5">
+            {phone === "loading" ? (
+              <Skeleton />
+            ) : phone ? (
+              <Prices phone={phone} href={head.href} vid={vid} setVid={setVid} />
+            ) : (
+              <p className="rounded-lg border border-line p-4 text-sm text-ink-mute lg:mr-12">Prices did not load. The full page has every store&apos;s price.</p>
+            )}
           </div>
-          <button ref={closeRef} type="button" onClick={close} aria-label="Close" className="-mr-1 -mt-1 grid h-11 w-11 shrink-0 place-items-center rounded-full text-ink-mute hover:bg-bg-sunk hover:text-ink">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
-              <path d="M6 6l12 12M18 6 6 18" />
-            </svg>
-          </button>
-        </div>
-        <div className="flex-1 overflow-y-auto p-4 sm:p-5">
-          {phone === "loading" ? (
-            <Skeleton />
-          ) : phone ? (
-            <Prices phone={phone} href={head.href} vid={vid} setVid={setVid} />
-          ) : (
-            <p className="rounded-lg border border-line p-4 text-sm text-ink-mute">Prices did not load. The full page has every store&apos;s price.</p>
-          )}
         </div>
         <div className="border-t border-line p-4 sm:px-5">
           <Link href={phone && phone !== "loading" && vid ? `${head.href}?v=${vid}` : head.href} prefetch={false} onClick={hide} data-quickview-fullpage className="btn-primary flex min-h-11 w-full justify-center text-[15px]">
@@ -180,15 +186,52 @@ export function QuickView() {
   );
 }
 
-function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid: string | null; setVid: (v: string) => void }) {
-  const { $, R, region } = useRegionKit();
+/** The variant shown and its store rows: one reading for the cheapest line and the table, so they never disagree. */
+function pick(phone: Phone, vid: string | null) {
   const variant = phone.variants.find((v) => v.id === vid) ?? defaultVariant(phone);
   const rows = groupByRetailer(variant.offers.filter((o) => o.kind !== "plan"));
+  const best = rows[0]?.best;
+  return { variant, rows, best, ebayWins: !!phone.ebay && ebayIsCheapest(phone.ebay.price + (phone.ebay.shipping ?? 0), best?.price) };
+}
+
+/** The cheapest price beside the name: the row the table below calls the cheapest. Nothing when no store has it. */
+function CheapestLine({ phone, vid }: { phone: Phone; vid: string | null }) {
+  const { $ } = useRegionKit();
+  const { best, ebayWins } = pick(phone, vid);
+  if (!best?.inStock) return null;
+  const eb = ebayWins ? phone.ebay! : null;
+  return (
+    <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
+      <span className="text-xs text-ink-mute">Cheapest price</span>
+      <span className="price text-xl leading-7">{$(eb ? eb.price : best.price)}</span>
+      <span className="text-sm font-semibold">{eb ? "eBay" : RETAILERS[best.retailer].name}</span>
+      {eb && !!eb.shipping && <span className="text-xs text-ink-mute">+ {$(eb.shipping)} postage</span>}
+    </p>
+  );
+}
+
+function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid: string | null; setVid: (v: string) => void }) {
+  const { $, R, region } = useRegionKit();
+  const { variant, rows, best, ebayWins } = pick(phone, vid);
   const plans = new Set(variant.offers.filter((o) => o.kind === "plan").map((o) => o.retailer)).size;
   const mq = `${phone.name}${variant.storageGb ? ` ${variant.label.split(" ·")[0]}` : ""}`;
-  const best = rows[0]?.best;
+  const points = phone.history?.[variant.id] ?? [];
+  const phones = phone.category === "phones";
   return (
     <>
+      {/* eBay first (owner, 2026-12-28): today's listing with its photo, or the tagged search when there is none. */}
+      <EbayQuickTile
+        listing={phone.ebay}
+        search={ebaySearch(mq, { condition: "new", customid: `p-${phone.category}-${phone.slug}-pinned`, phones, region })}
+        product={href}
+        money={$}
+      />
+      {points.length > 1 && (
+        <section className="mb-4" aria-label="Price history">
+          <h3 className="mb-1.5 text-sm font-semibold">Price history</h3>
+          <PriceChart points={points} region={region} compact />
+        </section>
+      )}
       {phone.variants.length > 1 && (
         <div className="mb-4 flex flex-wrap gap-2">
           {phone.variants.map((v) => (
@@ -215,7 +258,7 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
           {rows.map(({ best: o, colours }, i) => (
             <Fragment key={o.retailer}>
               <li>
-                <OutrightRow o={o} colours={colours} rank={i} best={best} product={href} rrp={variant.rrp} cart={{ title: phone.name, detail: phone.variants.length > 1 || variant.storageGb ? variant.label : null, image: phone.image ?? phone.images[0] ?? null }} />
+                <OutrightRow o={o} colours={colours} rank={i} ebayCheapest={i === 0 && ebayWins} best={best} product={href} rrp={variant.rrp} cart={{ title: phone.name, detail: phone.variants.length > 1 || variant.storageGb ? variant.label : null, image: phone.image ?? phone.images[0] ?? null }} />
               </li>
             </Fragment>
           ))}
@@ -250,6 +293,7 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
 function Skeleton() {
   return (
     <div className="space-y-2.5" aria-label="Loading prices" aria-busy="true">
+      <div className="qv-shimmer mb-4 h-32 rounded-lg" />
       {[0, 1, 2, 3, 4].map((i) => (
         <div key={i} className="flex items-center gap-3 rounded-lg border border-line p-4">
           <div className="flex-1 space-y-1.5">

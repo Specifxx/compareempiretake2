@@ -288,7 +288,9 @@ export interface Phone {
   codes?: string[];
   firstSeen: string;
   /** Today's cheapest matching new eBay listing (data/<region>/ebay.json), attached at load. */
-  ebay?: { price: number; shipping?: number; title: string; url: string; seller?: string; feedback?: number; checkedAt: string };
+  ebay?: { price: number; shipping?: number; title: string; url: string; image?: string; seller?: string; feedback?: number; checkedAt: string };
+  /** The page's price chart per variant id, [date, price] pairs: only on /api/products' answer for one product (the quick view). */
+  history?: Record<string, [string, number][]>;
   /**
    * Amazon per variant id (lib/amazon-live.ts): the ASIN's tagged link, and a Creators API price only while
    * under 24 hours old. Attached by the product page alone (never the catalogue, deals, sorts or the quick view).
