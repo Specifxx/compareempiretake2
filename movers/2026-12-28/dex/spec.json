@@ -1,0 +1,98 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "dex",
+ "siteName": "DexCompare",
+ "topic": "Pokémon TCG",
+ "host": "dexcompare.app",
+ "accent": "#ffcb05",
+ "page": "dexcompare.app/us/price-moves",
+ "from": "2026-12-21",
+ "to": "2026-12-28",
+ "range": "21 Dec → 28 Dec",
+ "basis": "Cheapest in-stock US store price",
+ "cardsArt": false,
+ "up": [
+  {
+   "name": "30th Celebration - Tech Sticker Collection - Lucario",
+   "sub": "Collection",
+   "before": 2093,
+   "after": 2746,
+   "pct": 31,
+   "stores": 13,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704146_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-tech-sticker-collection-lucario",
+   "imgFile": "img/u0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Ascended Heroes - 2 Packs Blister",
+   "sub": "Collection",
+   "before": 1999,
+   "after": 2599,
+   "pct": 30,
+   "stores": 7,
+   "image": "https://cdn.shopify.com/s/files/1/0620/7658/4128/files/Pokemon-MegaEvolution-AscendedHeroesCollection-Larry_sKomala_590x_7a7f6163-f1d4-4be2-969c-09aeb5b39222.webp?v=1771533768",
+   "link": "https://dexcompare.app/us/p/ascended-heroes-2-packs-blister",
+   "imgFile": "img/u1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "30th Celebration Mewtwo Figure Collection",
+   "sub": "Collection",
+   "before": 3750,
+   "after": 4633,
+   "pct": 24,
+   "stores": 40,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/704194_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/30th-celebration-mewtwo-figure-collection",
+   "imgFile": "img/u2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "down": [
+  {
+   "name": "Black Bolt Japanese Booster Box (SV11B)",
+   "sub": "Japanese Booster Box",
+   "before": 13393,
+   "after": 10890,
+   "pct": -19,
+   "stores": 10,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/637384_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/black-bolt-sv11b-japanese-booster-box",
+   "imgFile": "img/d0",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Surging Sparks Booster Box",
+   "sub": "Booster Box",
+   "before": 28799,
+   "after": 24589,
+   "pct": -15,
+   "stores": 27,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/565606_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/surging-sparks-booster-box",
+   "imgFile": "img/d1",
+   "imgType": "image/jpeg"
+  },
+  {
+   "name": "Flowing Fists Elite Trainer Box",
+   "sub": "Elite Trainer Box",
+   "before": 6995,
+   "after": 5999,
+   "pct": -14,
+   "stores": 12,
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/735050_in_1000x1000.jpg",
+   "link": "https://dexcompare.app/us/p/flowing-fists-elite-trainer-box",
+   "imgFile": "img/d2",
+   "imgType": "image/jpeg"
+  }
+ ],
+ "fine": "Cheapest in-stock US store price, 21 Dec vs 28 Dec 2026. Prices change. Not affiliated with Nintendo, The Pokémon Company or Creatures."
+}

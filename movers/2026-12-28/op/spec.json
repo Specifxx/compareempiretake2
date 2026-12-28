@@ -1,0 +1,110 @@
+{
+ "stage": "movers/stage.html",
+ "coverAt": 2.2,
+ "stills": [
+  2.2,
+  6.5,
+  12.8,
+  18.5
+ ],
+ "site": "op",
+ "siteName": "OP Compare",
+ "topic": "One Piece Card Game",
+ "host": "opcompare.app",
+ "accent": "#e0454a",
+ "page": "opcompare.app/movers",
+ "from": "2026-12-21",
+ "to": "2026-12-28",
+ "range": "21 Dec → 28 Dec",
+ "basis": "TCGplayer market price",
+ "cardsArt": true,
+ "up": [
+  {
+   "name": "Kuzan · Alternate Art",
+   "sub": "The Time of Battle",
+   "before": 334,
+   "after": 632,
+   "pct": 89,
+   "image": null,
+   "tile": {
+    "number": "OP16-063",
+    "rarity": "R"
+   },
+   "link": "https://opcompare.app/card/kuzan-op16-063-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Lucy · Alternate Art",
+   "sub": "OP15-EB04: Adventure on Kami's Island",
+   "before": 1705,
+   "after": 3113,
+   "pct": 83,
+   "image": null,
+   "tile": {
+    "number": "OP15-002",
+    "rarity": "L"
+   },
+   "link": "https://opcompare.app/card/lucy-op15-002-alternate-art",
+   "card": true
+  },
+  {
+   "name": "Nefeltari Vivi",
+   "sub": "OP14-EB04: The Azure Sea's Seven",
+   "before": 461,
+   "after": 825,
+   "pct": 79,
+   "image": null,
+   "tile": {
+    "number": "EB04-025",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/nefeltari-vivi-eb04-025",
+   "card": true
+  }
+ ],
+ "down": [
+  {
+   "name": "Portgas.D.Ace · Full Art",
+   "sub": "Starter Deck 37: The Desert Princess and the Pirates",
+   "before": 992,
+   "after": 505,
+   "pct": -49,
+   "image": null,
+   "tile": {
+    "number": "ST37-006",
+    "rarity": "C"
+   },
+   "link": "https://opcompare.app/card/portgas-d-ace-st37-006-full-art",
+   "card": true
+  },
+  {
+   "name": "Ms. All Sunday · Full Art",
+   "sub": "Starter Deck 38: Baroque Works",
+   "before": 1971,
+   "after": 1309,
+   "pct": -34,
+   "image": null,
+   "tile": {
+    "number": "ST38-003",
+    "rarity": "SR"
+   },
+   "link": "https://opcompare.app/card/ms-all-sunday-st38-003-full-art",
+   "card": true
+  },
+  {
+   "name": "Nami · Full Art",
+   "sub": "Starter Deck 37: The Desert Princess and the Pirates",
+   "before": 1097,
+   "after": 738,
+   "pct": -33,
+   "image": null,
+   "tile": {
+    "number": "ST37-005",
+    "rarity": "C"
+   },
+   "link": "https://opcompare.app/card/nami-st37-005-full-art",
+   "card": true
+  }
+ ],
+ "fine": "TCGplayer market price, 21 Dec vs 28 Dec 2026. Prices change. Not affiliated with Bandai or Toei Animation."
+}
