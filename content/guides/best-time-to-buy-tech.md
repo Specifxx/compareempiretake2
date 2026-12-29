@@ -4,6 +4,7 @@ description: When TVs, phones, laptops and appliances are cheapest in the US, UK
 section: save
 category: tvs
 date: 2026-11-06
+updated: 2026-12-29
 tags: Shop smarter, Sales
 hero: tvs/samsung-s90h-oled-4k-smart-tv-65-2026, headphones/sony-wh-1000xm6-wireless-noise-canceling-headphones, speakers/bose-soundlink-flex-portable-speaker
 ---
@@ -41,4 +42,4 @@ These are today's real price drops at the stores in your country: below the prod
 
 Every product page on Compare Empire has a price chart going back as far as we have tracked it, and lists every store's price side by side. Before you buy, check two things: is today's price near the bottom of the chart, and is anyone else cheaper today? If both are yes, it's a good time to buy, whatever the calendar says.
 
-For the next big sale, see [how to tell a real Black Friday deal](/guides/black-friday-2026-real-tech-deals). Buying now? See [which laptop to buy](/guides/best-laptops-2026) and [which graphics card to buy](/guides/best-graphics-cards-2026).
+Wondering whether to hold out? We checked [what got cheaper and what may cost more in 2027](/guides/will-tech-get-cheaper-in-2027). For the next big sale, see [how to tell a real Black Friday deal](/guides/black-friday-2026-real-tech-deals). Buying now? See [which laptop to buy](/guides/best-laptops-2026) and [which graphics card to buy](/guides/best-graphics-cards-2026).

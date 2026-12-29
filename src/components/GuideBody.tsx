@@ -6,6 +6,7 @@ import { money, REGIONS, type RegionId } from "@/lib/region";
 import { DealCard } from "./DealCard";
 import { blockArgs, cheapestBy, cheapestStore, parseCats, planVsOutright, PRICE_TWINS, storeWins, topOptions, topProducts } from "@/lib/guide-data";
 import { headingId } from "@/lib/guides";
+import { STORIES } from "@/lib/guide-stories";
 import type { CategoryId, Phone, RetailerId } from "@/lib/types";
 import { storageLabel } from "@/lib/normalize";
 import { RETAILERS } from "@/lib/retailers";
@@ -38,6 +39,7 @@ const n0 = (n: number) => n.toLocaleString("en-US");
  *   [[deals:cat=tvs,n=6]]                                                today's real deals (DealsView rules)
  *   [[build:cpus/slug|CPU,graphics-cards/slug|Graphics card,...]]          a parts list with today's total
  *   [[plans:n=10]]                                                       outright vs carrier repayments
+ *   [[story:name]]                                                       a scroll-driven block (lib/guide-stories.ts)
  *   {{count:tvs}}  {{storecount:tvs}}                                       catalogue numbers, inline
  * Price amounts (max=, min=) are in each region's own currency, so posts for every region leave them out.
  * A block with no data in a region says so in one line there, so a post degrades instead of showing a stale price.
@@ -51,7 +53,10 @@ export function GuideBody({ body, regions = ["au"] }: { body: string; regions?: 
     if (parts[i + 1]) {
       const kind = parts[i + 1];
       const arg = parts[i + 2];
-      if (regions.length === 1) out.push(<div key={`b${i}`}>{Block(kind, arg, regions[0])}</div>);
+      if (kind === "story") {
+        // The same dated figures in every region (lib/guide-stories.ts): drawn once.
+        if (STORIES[arg]) out.push(<div key={`b${i}`} dangerouslySetInnerHTML={{ __html: STORIES[arg] }} />);
+      } else if (regions.length === 1) out.push(<div key={`b${i}`}>{Block(kind, arg, regions[0])}</div>);
       else
         out.push(
           <div key={`b${i}`}>
