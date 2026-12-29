@@ -20,6 +20,8 @@ import { ChristmasBanner } from "@/components/season/ChristmasBanner";
 import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
 import { sized } from "@/lib/image-size";
 import { HeroHand, HomeHero, WaysIn } from "@/components/HomeHero";
+import { HomeStory, heroTries } from "@/components/home/HomeStory";
+import { SearchTries } from "@/components/home/SearchTries";
 import { HeroBoard } from "@/components/HeroBoard";
 import { homeLine } from "@/lib/price-label";
 import { RETAILERS } from "@/lib/retailers";
@@ -99,6 +101,7 @@ export function HomeView({ region }: { region: RegionId }) {
         {/* At every width since 2026-12-26: a phone's header holds the search as a button now. */}
         <div className="hero-search">
           <SearchBox size="lg" />
+          <SearchTries words={heroTries()} />
         </div>
         {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}
         {popular.length >= 4 && (
@@ -137,7 +140,9 @@ export function HomeView({ region }: { region: RegionId }) {
         </ul>
       </div>
 
-      <section className="container-x mt-8">
+      <HomeStory region={region} categories={cats.map(({ c }) => c.id as CategoryId)} className="container-x mt-12" />
+
+      <section className="container-x mt-12">
         <SectionHead title="Popular categories" href={to("/browse")} cta="All categories" />
         <div className="home-cats grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
           {cats.map(({ c, count, image }) => (
