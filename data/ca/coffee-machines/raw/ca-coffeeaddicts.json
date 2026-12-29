@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T23:42:56.035Z",
+ "scrapedAt": "2026-12-29T03:13:53.566Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -207,7 +207,7 @@
    "price": 879.99,
    "wasPrice": 1149.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaExpressImpress.jpg?v=1746151138",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES876BSS1BNA1"
   },
@@ -243,7 +243,7 @@
    "price": 1949.99,
    "wasPrice": 2499.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Touch_Impress_SS_brass.jpg?v=1786380832",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881BSB1BNA1"
   },
@@ -279,7 +279,7 @@
    "price": 1949.99,
    "wasPrice": 2499.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BaristaTouchImpress-SeaSaltBrass.jpg?v=1746152275",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881SSB1BNA1"
   },
@@ -291,7 +291,7 @@
    "price": 1699.99,
    "wasPrice": 2199.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaTouchImpressblacktruffle.jpg?v=1746151133",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES881BTR1BNA1"
   },
@@ -857,7 +857,7 @@
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694936828",
    "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-industrial-grey.png?v=1795976171",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-Grey"
   },
@@ -1083,7 +1083,7 @@
    "price": 2295,
    "wasPrice": 2695,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/LelitElizabeth.jpg?v=1746152102",
-   "inStock": true,
+   "inStock": false,
    "brand": "Lelit",
    "mpn": "PL92T"
   },
@@ -1194,7 +1194,7 @@
    "price": 219.99,
    "wasPrice": 274.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/MinoSpaceGrey.webp?v=1790980274",
-   "inStock": true,
+   "inStock": false,
    "brand": "OutIn"
   },
   {
@@ -1309,61 +1309,21 @@
   },
   {
    "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go-Black",
-   "title": "Profitec Go Espresso Machine Black",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-espresso-machine?variant=44214612951292",
-   "price": 1679,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/Profitecgoblack.png?v=1759514934",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go-Blue",
-   "title": "Profitec Go Espresso Machine Blue",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-espresso-machine?variant=46290886492412",
-   "price": 1679,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/Profitecgoblue.png?v=1759514934",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go-Red",
-   "title": "Profitec Go Espresso Machine Red",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-espresso-machine?variant=46290886459644",
-   "price": 1679,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/Profitecgored.png?v=1759514934",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go-SS",
-   "title": "Profitec Go Espresso Machine Stainless Steel",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-espresso-machine?variant=46754833727740",
-   "price": 1679,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/ProfitecGOSS.jpg?v=1759514934",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
-   "sku": "Prof-Go-Yellow",
-   "title": "Profitec Go Espresso Machine Yellow",
-   "url": "https://coffeeaddicts.ca/products/profitec-go-espresso-machine?variant=46290886525180",
-   "price": 1679,
-   "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/Profitecgoyellow.png?v=1759514934",
-   "inStock": false,
-   "brand": "Profitec"
-  },
-  {
-   "retailer": "ca-coffeeaddicts",
    "sku": "PROF-JUMP",
    "title": "Profitec Jump Espresso Machine",
    "url": "https://coffeeaddicts.ca/products/profitec-jump-espresso-machine",
    "price": 2899,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/profitec-jump-schraeg.jpg?v=1797278813",
+   "inStock": false,
+   "brand": "Profitec"
+  },
+  {
+   "retailer": "ca-coffeeaddicts",
+   "sku": "Prof-Move-Base",
+   "title": "Profitec Move Base Espresso Machine",
+   "url": "https://coffeeaddicts.ca/products/profitec-move-base-espresso-machine",
+   "price": 2999,
+   "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/Move-Base-02.jpg?v=1798481168",
    "inStock": false,
    "brand": "Profitec"
   },

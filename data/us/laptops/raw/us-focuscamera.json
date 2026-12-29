@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T23:16:20.167Z",
+ "scrapedAt": "2026-12-29T02:46:34.288Z",
  "offers": [
   {
    "retailer": "us-focuscamera",
@@ -67,7 +67,7 @@
    "price": 1399,
    "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3703868.jpg?v=1797433648",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple",
    "mpn": "MDVH4LLA"
   },
@@ -636,6 +636,28 @@
   },
   {
    "retailer": "us-focuscamera",
+   "sku": "51623498317872",
+   "title": "Lenovo ThinkPad P14s G6 14.5 Inch Touch Ultra 7 255H 16GB 512GB RTX PRO 500 W11P",
+   "url": "https://www.focuscamera.com/products/lenovo-21qt002mus-computers-tablets-laptops",
+   "price": 1799,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3706870.jpg?v=1798125577",
+   "inStock": false,
+   "brand": "Lenovo",
+   "mpn": "21QT002MUS"
+  },
+  {
+   "retailer": "us-focuscamera",
+   "sku": "51670511517744",
+   "title": "Lenovo ThinkPad P14s G6 14.5 Inch Ultra 7-255H 32GB 1TB SSD RTX PRO 500 W11 Pro",
+   "url": "https://www.focuscamera.com/products/lenovo-21qt006wus-computers-tablets-laptops",
+   "price": 2199,
+   "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3707289.jpg?v=1798470660",
+   "inStock": false,
+   "brand": "Lenovo",
+   "mpn": "21QT006WUS"
+  },
+  {
+   "retailer": "us-focuscamera",
    "sku": "51168950812720",
    "title": "Lenovo ThinkPad P14s Gen 6 14.5 Inch WUXGA 60 Hz Intel Core Ultra 7 255H 32GB 1TB Win 11 Pro (Black)",
    "url": "https://www.focuscamera.com/products/lenovo-21qt0028us-computers-tablets-laptops",
@@ -683,7 +705,8 @@
    "sku": "51327284215856",
    "title": "Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition 14 Inch Intel Ultra 7 258V 32GB 512GB SSD Win 11 Pro",
    "url": "https://www.focuscamera.com/products/lenovo-21ns0166us-computers-tablets-laptops",
-   "price": 2599,
+   "price": 1999,
+   "wasPrice": 2599,
    "image": "https://cdn.shopify.com/s/files/1/0622/3219/9216/files/3699678.jpg?v=1796752222",
    "inStock": true,
    "brand": "Lenovo",

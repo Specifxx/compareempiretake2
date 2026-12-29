@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T23:02:28.775Z",
+ "scrapedAt": "2026-12-29T02:32:58.002Z",
  "offers": [
   {
    "retailer": "ple",
@@ -560,7 +560,7 @@
    "price": 2309,
    "wasPrice": 2399,
    "image": "https://plecom.imgix.net/iil-475450-686222.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -582,7 +582,7 @@
    "url": "https://www.ple.com.au/products/672373/gigabyte-geforce-rtx-5070-ti-gaming-oc-16gb-gddr7",
    "price": 2299,
    "image": "https://plecom.imgix.net/iil-418435-672373.jpg?w=600&h=600",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "ple",
@@ -1473,8 +1473,7 @@
    "brand": "Zotac",
    "mpn": "ZT-B50600Q-10M",
    "url": "https://www.ple.com.au/products/685909/zotac-gaming-geforce-rtx-5060-twin-edge-oc-8gb-gddr7-white",
-   "price": 649,
-   "wasPrice": 889,
+   "price": 889,
    "image": "https://plecom.imgix.net/iil-474586-685909.jpg?w=600&h=600",
    "inStock": true
   },

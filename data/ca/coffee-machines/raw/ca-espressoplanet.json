@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T23:42:59.275Z",
+ "scrapedAt": "2026-12-29T03:13:56.520Z",
  "offers": [
   {
    "retailer": "ca-espressoplanet",
@@ -103,13 +103,25 @@
   },
   {
    "retailer": "ca-espressoplanet",
+   "sku": "Breville Bambino450SS",
+   "title": "Breville - Bambino Manual Espresso Machine Stainless Steel - BES450BSS",
+   "url": "https://www.espressoplanet.com/products/breville-the-bambino-manual-espresso-machine-stainless-steel-bes450bss",
+   "price": 359.99,
+   "wasPrice": 449.99,
+   "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/image-02.jpg?v=1782469193",
+   "inStock": false,
+   "brand": "Breville",
+   "mpn": "Breville Bambino450SS"
+  },
+  {
+   "retailer": "ca-espressoplanet",
    "sku": "BrevilleBambinoPlusBlk",
    "title": "Breville - Bambino Plus Black Truffle Espresso Machine - BES500BTR",
    "url": "https://www.espressoplanet.com/products/breville-bambino-plus-bes500btr-espresso-machine-black-truffle",
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/0337BES500BTR.jpg?v=1782467266",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville"
   },
   {
@@ -120,7 +132,7 @@
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/Artboard4_1200x_1df90f3f-936f-4d3f-a398-b10ce857820c.jpg?v=1782476132",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville"
   },
   {
@@ -131,7 +143,7 @@
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/BES500DBL_1300x1300_a51405c5-4195-4787-babe-7224e144a31c.webp?v=1782474924",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville"
   },
   {
@@ -142,7 +154,7 @@
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/pdp.jpg?v=1782464031",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BrevilleBambino-1"
   },
@@ -154,7 +166,7 @@
    "price": 479.99,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/BES500DBL_1300x1300_f46fcd28-fdd9-46a8-b5bd-5e22d319c7a9.jpg?v=1782477640",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BrevilleBambino-2"
   },
@@ -193,23 +205,10 @@
   },
   {
    "retailer": "ca-espressoplanet",
-   "sku": "Breville Bambino450SS",
-   "title": "Breville - The Bambino Manual Espresso Machine Stainless Steel - BES450BSS",
-   "url": "https://www.espressoplanet.com/products/breville-the-bambino-manual-espresso-machine-stainless-steel-bes450bss",
-   "price": 299.99,
-   "wasPrice": 449.99,
-   "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/image-02.jpg?v=1782469193",
-   "inStock": true,
-   "brand": "Breville",
-   "mpn": "Breville Bambino450SS"
-  },
-  {
-   "retailer": "ca-espressoplanet",
    "sku": "BrevLUXEBrewerGlass416",
    "title": "Breville - The Luxe Brewer Drip Coffee Maker - BDC415BSS / BDC465BSS Glass",
    "url": "https://www.espressoplanet.com/products/breville-the-luxe-brewer-drip-coffee-maker-bdc415bss-bdc465bss?variant=50222804074800",
-   "price": 319.99,
-   "wasPrice": 449.99,
+   "price": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/Breville_-_The_Luxe_Brewer_Drip_Coffee_Maker_-_BDC415BSS_BDC465BSS_5.jpg?v=1782476379",
    "inStock": true,
    "brand": "Breville",
@@ -220,8 +219,7 @@
    "sku": "BrevLUXEBrewerGlass415",
    "title": "Breville - The Luxe Brewer Drip Coffee Maker - BDC415BSS / BDC465BSS Thermal",
    "url": "https://www.espressoplanet.com/products/breville-the-luxe-brewer-drip-coffee-maker-bdc415bss-bdc465bss?variant=50222804042032",
-   "price": 349.99,
-   "wasPrice": 479.99,
+   "price": 479.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/Breville_-_The_Luxe_Brewer_Drip_Coffee_Maker_-_BDC415BSS_BDC465BSS_1.jpg?v=1782476373",
    "inStock": true,
    "brand": "Breville",
@@ -232,7 +230,7 @@
    "sku": "BrevilleORACLEDual995BSS",
    "title": "Breville - The Oracle Dual Boiler Semi Automatic Combo Espresso Machine Brushed Stainless Steel - BES995BSS",
    "url": "https://www.espressoplanet.com/products/breville-the-oracle-dual-boiler",
-   "price": 2999.99,
+   "price": 3299.99,
    "wasPrice": 4399.99,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/breville-oracle-jet-stainless-steel-1.webp?v=1782477884",
    "inStock": true,
@@ -1181,7 +1179,8 @@
    "sku": "JuraE6G2-Platinum15465",
    "title": "Jura - E6 New 2023 Platinum Superautomatic Espresso Machine - #15465",
    "url": "https://www.espressoplanet.com/products/jura-e6-new-2023-platinum-superautomatic-espresso-machine-15465",
-   "price": 2095,
+   "price": 1995,
+   "wasPrice": 2095,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/e6_ec_platin_image2.jpg?v=1782477687",
    "inStock": true,
    "brand": "Jura",
@@ -1192,7 +1191,8 @@
    "sku": "JuraE6G2-White15559",
    "title": "Jura - E6 New 2023 White Superautomatic Espresso Machine - #15559",
    "url": "https://www.espressoplanet.com/products/jura-e6-new-2023-white-superautomatic-espresso-machine-15559",
-   "price": 2095,
+   "price": 1995,
+   "wasPrice": 2095,
    "image": "https://cdn.shopify.com/s/files/1/0810/3605/0736/files/e6_ec_pianowhite_image2.jpg?v=1782475481",
    "inStock": true,
    "brand": "Jura",
