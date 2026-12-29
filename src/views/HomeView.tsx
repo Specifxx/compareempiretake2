@@ -140,8 +140,6 @@ export function HomeView({ region }: { region: RegionId }) {
         </ul>
       </div>
 
-      <HomeStory region={region} categories={cats.map(({ c }) => c.id as CategoryId)} className="container-x mt-12" />
-
       <section className="container-x mt-12">
         <SectionHead title="Popular categories" href={to("/browse")} cta="All categories" />
         <div className="home-cats grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
@@ -210,6 +208,10 @@ export function HomeView({ region }: { region: RegionId }) {
 
 
       <div className="container-x"><PartnerOffers region={region} placement="home" /></div>
+
+      {/* What the site does, shown while the page scrolls: after the ads, the prices and the guides, which stay the page's
+          main focus (owner, 2026-12-29). */}
+      <HomeStory region={region} categories={cats.map(({ c }) => c.id as CategoryId)} className="container-x mt-12" />
 
       <section className="container-x mt-12">
         <NewsletterSignup />
