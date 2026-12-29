@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T19:18:47.113Z",
+ "scrapedAt": "2026-12-29T00:12:11.951Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -148,7 +148,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-homepod-mini-2-red",
    "price": 229,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/920605-Product-0-I-639317553004913380.jpg?v=1796158567",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -585,7 +585,7 @@
    "url": "https://www.jbhifi.com.au/products/creative-t60-desktop-speakers",
    "price": 109,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/532360-Product-0-I-637649793778451929.jpg?v=1629346708",
-   "inStock": true,
+   "inStock": false,
    "brand": "Creative"
   },
   {
@@ -825,7 +825,7 @@
    "url": "https://www.jbhifi.com.au/products/edifier-s1000mkii-premium-bluetooth-speakers-brown",
    "price": 463.2,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904548-Product-0-I-639184597205478191.jpg?v=1782875408",
-   "inStock": true,
+   "inStock": false,
    "brand": "Edifier"
   },
   {
@@ -1319,7 +1319,7 @@
    "sku": "842133",
    "title": "JBL PartyBox Encore Essential 2 Portable Party Speaker",
    "url": "https://www.jbhifi.com.au/products/jbl-partybox-encore-essential-2-portable-party-speaker",
-   "price": 298,
+   "price": 399,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/842133-Product-0-I-638958979223728453.jpg?v=1760302987",
    "inStock": true,
    "brand": "Jbl"
@@ -1597,6 +1597,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "919911",
+   "title": "Marley Roots Bluetooth Speaker (Black)",
+   "url": "https://www.jbhifi.com.au/products/marley-roots-bluetooth-speaker-black",
+   "price": 59,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/919911-Product-0-I-639289149002435131.jpg?v=1793318166",
+   "inStock": true,
+   "brand": "Marley"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "919912",
    "title": "Marley Roots Solar Bluetooth Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/marley-roots-solar-bluetooth-speaker-black",
@@ -1758,17 +1768,6 @@
    "url": "https://www.jbhifi.com.au/products/marshall-middleton-ii-portable-speaker-black-brass",
    "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840249-Product-0-I-638925552607164220.jpg?v=1756958526",
-   "inStock": true,
-   "brand": "Marshall"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "656624",
-   "title": "Marshall Stanmore III Wireless Bluetooth Speaker (Cream)",
-   "url": "https://www.jbhifi.com.au/products/marshall-stanmore-iii-wireless-bluetooth-speaker-cream",
-   "price": 449,
-   "wasPrice": 679,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/656624-Product-0-I-638259374418183976.jpg?v=1690340714",
    "inStock": true,
    "brand": "Marshall"
   },
@@ -2404,7 +2403,8 @@
    "sku": "747590",
    "title": "Soundboks Gen 4 Wireless Bluetooth Performance Speaker (Black)",
    "url": "https://www.jbhifi.com.au/products/soundboks-gen-4-wireless-bluetooth-performance-speaker-black",
-   "price": 1499,
+   "price": 1249,
+   "wasPrice": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/747590-Product-0-I-638514106807169681.jpg?v=1715813956",
    "inStock": true,
    "brand": "Soundboks"
