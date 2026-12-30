@@ -1,3 +1,4 @@
+import { DayBar } from "@/components/plans/DayBar";
 import Link from "next/link";
 import { DealCard } from "@/components/DealCard";
 import { ArrowRight } from "@/components/icons";
@@ -140,6 +141,8 @@ export function HomeView({ region }: { region: RegionId }) {
         </ul>
       </div>
 
+      {/* A free day of Premium for coming back (owner, 2026-12-30; components/plans/DayBar.tsx): one slim row, as tall in every state. */}
+      <div className="container-x"><DayBar place="home" className="pl-daily-home pl-daily-gap" /></div>
       <section className="container-x mt-12">
         <SectionHead title="Popular categories" href={to("/browse")} cta="All categories" />
         <div className="home-cats grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
