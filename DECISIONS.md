@@ -3443,3 +3443,9 @@ Every feature was told twice before the plans, and the plans started more than s
 - The scroll show keeps the list of its features in view and changes only what is inside one still card. One feature leaves before the next arrives, and each
   takes about half a screen of scroll. A screen under 620px high, no scripts or reduced motion: plain cards one under the other.
 - `PremiumShow.tsx` and `show.css` are the same files on every site (OP Compare's import differs). `tests/premium-open.test.ts` pins the order.
+
+## 2026-12-30 · Our widgets' credit line is our name, nofollow
+
+Google counts a keyword-rich, followed link handed out inside a widget as link spam, and every snippet we gave away had one ("X price on
+Compare Empire"). The line under each widget now names only Compare Empire, with `rel="nofollow"`, and so does the store badge. It still brings readers; it no
+longer asks search engines for anything. Links worth having come from pages people quote, not from widgets.
