@@ -6,20 +6,14 @@ import { SaveButton } from "./SaveButton";
 import { money } from "@/lib/region";
 import { Currency } from "./RegionTag";
 import { sized } from "@/lib/image-size";
-import { RETAILERS } from "@/lib/retailers";
-import { storeLink } from "@/lib/store-links";
-import { ExternalIcon } from "./icons";
-import { XpSeen, XpShow } from "./Xp";
 
 /**
  * One product in a grid, drawn like a big comparison site's listing (owner, 2026-11-10): its photo on a lit plate with no box around it (2026-12-25), name,
  * the lowest price and how many stores it was compared across. A click opens the product page (no quick view).
- * Since 2026-12-07 (owner picked the redesign) the card also carries "Buy at <store>": the cheapest in-stock store's own
- * listing, one click from any grid. The card is an article with a stretched link, so the button is a real link of its own.
+ * No "Buy at <store>" button (owner, 2026-12-30: no area spotlights the cheapest store): the button opens the product's every price.
  */
 export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority?: boolean; showCategory?: boolean }) {
   const pct = p.saving > 0 ? Math.round((p.saving / (p.bestPrice + p.saving)) * 100) : 0;
-  const buy = p.buy && RETAILERS[p.buy.r] ? { ...storeLink(p.buy.u, "card"), id: p.buy.r, name: RETAILERS[p.buy.r].name } : null;
   return (
     <article className="card kit group" data-k={categoryById(p.category)?.department}>
       <div className="kit-i">
@@ -64,24 +58,9 @@ export function PhoneCard({ p, priority, showCategory }: { p: CardItem; priority
         </div>
       </div>
       <div className="kit-foot">
-        {buy && (
-          <XpShow id="c1" arm="on">
-            <XpSeen id="c1" />
-          <a
-            href={buy.href}
-            target="_blank"
-            rel={buy.rel}
-            data-buy={buy.id}
-            data-buy-product={p.href}
-            data-buy-price={p.bestPrice}
-            data-buy-kind="card"
-            className="btn-primary relative z-10 min-h-[2.5rem] min-w-0 gap-1.5 px-2.5 py-2 text-[13px]"
-          >
-            <span className="truncate">Buy at {buy.name}</span>
-            <ExternalIcon className="h-3.5 w-3.5 shrink-0" />
-          </a>
-          </XpShow>
-        )}
+        <Link href={p.href} prefetch={false} className="btn-ghost relative z-10 min-h-[2.5rem] min-w-0 px-2.5 py-2 text-[13px]">
+          See all prices
+        </Link>
         <div className="relative z-10 -mx-2 flex justify-start">
           <CompareToggle slug={p.href} />
         </div>

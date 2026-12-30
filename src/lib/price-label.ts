@@ -44,13 +44,13 @@ export interface NamedPrice {
   price: string;
   store: string;
 }
-const called = (o: NamedPrice) =>
+const called = (o: Pick<NamedPrice, "product" | "option">) =>
   o.option && !/^standard$/i.test(o.option) && !o.product.toLowerCase().includes(o.option.toLowerCase()) ? `${o.product} (${o.option})` : o.product;
 
-/** A home page's first sentence: "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics." */
-export function homeLine(o: NamedPrice & { region: RegionId; readAt?: string }): string {
+/** A home page's first sentence: "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99." No store is named (owner, 2026-12-30). */
+export function homeLine(o: Omit<NamedPrice, "store"> & { region: RegionId; readAt?: string }): string {
   const day = readDay(o.readAt, o.region);
-  return `Cheapest ${called(o)} in ${REGIONS[o.region].adjective} stores${day ? ` on ${day}` : ""}: ${o.price} at ${o.store}.`;
+  return `Cheapest ${called(o)} in ${REGIONS[o.region].adjective} stores${day ? ` on ${day}` : ""}: ${o.price}.`;
 }
 
 /** A deals or sale page's first sentence, one or two deals in words: "Top deals in Australia on 22 December 2026: <product>, $1,098 at

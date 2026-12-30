@@ -104,7 +104,6 @@ export function SavedList() {
         {mine.map((p) => (
           <div key={p.href} className="flex flex-col">
             <PhoneCard p={p} showCategory />
-            {p.bestStore && <div className="mt-1.5 px-1 text-xs text-ink-mute">Cheapest at {p.bestStore}</div>}
           </div>
         ))}
       </div>

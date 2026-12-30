@@ -15,9 +15,9 @@ test("the share message names a real gap between two stores, or none", () => {
   assert.equal(priceGap([{ price: 100, store: "A" }, { price: 120, store: "A" }]), null);
   assert.equal(
     shareText("Pixel 10", [{ price: 1000, store: "B" }, { price: 800, store: "A" }], $),
-    "Pixel 10: $800 at A vs $1000 at B. Same product, 20% less.",
+    "Pixel 10: $800 to $1000 depending on the store. Same product, up to 20% less.",
   );
-  assert.equal(shareText("Pixel 10", [{ price: 800, store: "A" }], $), "Pixel 10: $800 at A, prices compared across stores.");
+  assert.equal(shareText("Pixel 10", [{ price: 800, store: "A" }], $), "Pixel 10: from $800, prices compared across stores.");
   assert.equal(shareText("Pixel 10", [], $), "Pixel 10: prices compared across stores.");
 });
 

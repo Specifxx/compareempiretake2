@@ -39,15 +39,15 @@ test("the category line keeps the counts and adds the cheapest, the day and our 
   assert.equal(categoryLine({ region: "uk", products: 1, stores: 1, from: null }), "1 product across 1 UK store (Compare Empire).");
 });
 
-test("the home line: the product, its option, the stores' country, the day, the price and the store", () => {
-  const iphone = { product: "Apple iPhone 17 Pro", option: "256GB", price: "$1,139.99", store: "Swiftronics" };
-  assert.equal(homeLine({ region: "us", readAt: at, ...iphone }), "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99 at Swiftronics.");
+test("the home line: the product, its option, the stores' country, the day and the price, no store named", () => {
+  const iphone = { product: "Apple iPhone 17 Pro", option: "256GB", price: "$1,139.99" };
+  assert.equal(homeLine({ region: "us", readAt: at, ...iphone }), "Cheapest Apple iPhone 17 Pro (256GB) in US stores on December 21, 2026: $1,139.99.");
   assert.equal(
-    homeLine({ region: "ca", readAt: at, product: "Lelit Bianca Espresso Machine V3", option: "Standard", price: "$4,594.99", store: "Consiglio's Kitchenware" }),
-    "Cheapest Lelit Bianca Espresso Machine V3 in Canadian stores on December 21, 2026: $4,594.99 at Consiglio's Kitchenware.",
+    homeLine({ region: "ca", readAt: at, product: "Lelit Bianca Espresso Machine V3", option: "Standard", price: "$4,594.99" }),
+    "Cheapest Lelit Bianca Espresso Machine V3 in Canadian stores on December 21, 2026: $4,594.99.",
     "\"Standard\" is not an option a shopper picks",
   );
-  assert.doesNotMatch(homeLine({ region: "au", product: "Galaxy S26 256GB", option: "256GB", price: "$1", store: "Y" }), /\(256GB\)/, "never said twice");
+  assert.doesNotMatch(homeLine({ region: "au", product: "Galaxy S26 256GB", option: "256GB", price: "$1" }), /\(256GB\)/, "never said twice");
 });
 
 test("the deals line names up to two deals, each with its price, store and reason", () => {
@@ -68,9 +68,9 @@ test("the home, deals and sale pages open with a price another store backs up", 
   assert.ok(deals.indexOf("Sales and store gaps") < deals.indexOf("<SaleAbout slug"), "what the sale is stands under its deals");
 });
 
-test("the price and the store beside it are one listing, with a space between them for a reader", () => {
+test("the price under the name is the first row's own, and names no store", () => {
   const src = read("src/components/PhoneOffers.tsx");
   assert.match(src, /const low = best\?\.price \?\? variant\.bestPrice;/);
-  assert.match(src, /\{\$\(low\)\}<\/span>\{" "\}/);
+  assert.match(src, /\{\$\(low\)\}<\/span>\n/);
   assert.match(src, /priceLabel\(\{ region, readAt: best && checkedAt\[best\.retailer\]/, "the day that store was read, not the day of the build");
 });
