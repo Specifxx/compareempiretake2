@@ -1,7 +1,19 @@
 {
   "publisherId": 3144410,
-  "checkedAt": "2026-12-29T22:52:48.136Z",
+  "checkedAt": "2026-12-30T22:59:24.583Z",
   "promotions": [
+    {
+      "id": 4226129,
+      "advertiserId": 1205,
+      "type": "promotion",
+      "title": "Up to 70% off Sale",
+      "description": "End of Year Sale up to 70% off",
+      "start": "2026-12-30T12:50:00.000Z",
+      "end": "2027-01-31T23:59:00.000Z",
+      "regions": [
+        "GB"
+      ]
+    },
     {
       "id": 3806300,
       "advertiserId": 1205,
@@ -568,6 +580,17 @@
       "end": "2027-01-01T15:59:00.000Z",
       "regions": "all",
       "code": "AFFJUL22B"
+    },
+    {
+      "id": 4225958,
+      "advertiserId": 23223,
+      "type": "voucher",
+      "title": "K-Beauty First - Promos du Nouvel An JUSQU'À - 50%",
+      "description": "Utilisez le code pour EXTRA -15% de réduction 109€+ -11% de réduction 59€+ POUR LES MEMBRES UNIQUEMENT Code: [SVNYS]",
+      "start": "2026-12-30T09:32:47.000Z",
+      "end": "2027-01-05T23:59:00.000Z",
+      "regions": "all",
+      "code": "SVNYS"
     },
     {
       "id": 4205979,
