@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T21:54:05.728Z",
+ "scrapedAt": "2026-12-30T21:25:04.031Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -140,6 +140,17 @@
    "url": "https://www.jbhifi.com.au/products/breville-the-barista-express-coffee-machine-sea-salt",
    "price": 588,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/909166-Product-0-I-639301288803346888.jpg?v=1794532103",
+   "inStock": true,
+   "brand": "Breville"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "588966",
+   "title": "Breville the Barista Express™ Impress Coffee Machine  (Sea Salt)",
+   "url": "https://www.jbhifi.com.au/products/breville-the-barista-express-impress-coffee-machine-sea-salt",
+   "price": 688,
+   "wasPrice": 798,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/588966-Product-0-I-639305701205224344.jpg?v=1794980966",
    "inStock": true,
    "brand": "Breville"
   },
@@ -419,8 +430,7 @@
    "sku": "889991",
    "title": "De'Longhi Classic Manual Coffee Machine",
    "url": "https://www.jbhifi.com.au/products/delonghi-classic-manual-coffee-machine",
-   "price": 188,
-   "wasPrice": 199,
+   "price": 199,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/889991-Product-0-I-639104433002573168.jpg?v=1774846565",
    "inStock": false,
    "brand": "Delonghi"
@@ -637,7 +647,7 @@
    "sku": "665890",
    "title": "De'Longhi Magnifica Fully Automatic Coffee Machine (Black)",
    "url": "https://www.jbhifi.com.au/products/delonghi-magnifica-fully-automatic-coffee-machine-black",
-   "price": 489,
+   "price": 499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/665890-Product-0-I-638308496404660282.jpg?v=1791492311",
    "inStock": true,
    "brand": "Delonghi"
@@ -684,6 +694,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "677020",
+   "title": "De'Longhi Rivelia Fully Automatic Coffee Machine (Onyx Black)",
+   "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-fully-automatic-coffee-machine-onyx-black",
+   "price": 1144,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/677020-Product-0-I-638469280805136016.jpg?v=1790718331",
+   "inStock": true,
+   "brand": "Delonghi"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "677021",
    "title": "De'Longhi Rivelia Fully Automatic Coffee Machine (Pebble Grey)",
    "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-fully-automatic-coffee-machine-pebble-grey",
@@ -697,8 +717,7 @@
    "sku": "906409",
    "title": "De'Longhi Rivelia Start Fully Automatic Coffee Machine (Beige)",
    "url": "https://www.jbhifi.com.au/products/delonghi-rivelia-start-fully-automatic-coffee-machine-beige",
-   "price": 899,
-   "wasPrice": 1499,
+   "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/906409-Product-0-I-639202811405584820.jpg?v=1784684406",
    "inStock": true,
    "brand": "Delonghi"
@@ -768,8 +787,7 @@
    "sku": "797517",
    "title": "Jura C8 Fully Automatic Coffee Machine (Piano Black)",
    "url": "https://www.jbhifi.com.au/products/jura-c8-fully-automatic-coffee-machine-piano-black",
-   "price": 998,
-   "wasPrice": 1899,
+   "price": 1899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/797517-Product-0-I-638808887404735938.jpg?v=1745292009",
    "inStock": true,
    "brand": "Jura"
@@ -1015,8 +1033,7 @@
    "sku": "844125",
    "title": "Outin Nano Portable Espresso Maker (Space Grey)",
    "url": "https://www.jbhifi.com.au/products/outin-nano-portable-espresso-maker-space-grey",
-   "price": 194,
-   "wasPrice": 249,
+   "price": 249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/844125-Product-0-I-638971193410007053.jpg?v=1761522606",
    "inStock": true,
    "brand": "Outin"
@@ -1048,8 +1065,7 @@
    "sku": "886203",
    "title": "Philips Baristina Compact Bean-to-Cup Espresso Coffee Machine (Silhouette Black)",
    "url": "https://www.jbhifi.com.au/products/philips-baristina-compact-bean-to-cup-espresso-coffee-machine-silhouette-black",
-   "price": 394,
-   "wasPrice": 599,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/886203-Product-0-I-639225366608453822.jpg?v=1786939945",
    "inStock": true,
    "brand": "Philips"
