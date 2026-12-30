@@ -90,7 +90,7 @@ test("the query is refused as a whole, with a fixed message that never repeats t
     if (!r.ok) errors.add(r.error);
   }
   // Four fixed messages, whatever was sent.
-  assert.deepEqual([...errors].sort(), ["p is required", "p must list product paths like /phones/apple-iphone-17-pro", "too many products", "view must be full or summary"]);
+  assert.deepEqual([...errors].sort(), ["p is required", "p must list product paths like /phones/apple-iphone-17-pro", "too many products", "view must be full, summary or history"]);
   assert.equal(parseProductQuery(Array.from({ length: MAX_REFS }, (_, i) => `/phones/p${i}`).join(","), null).ok, true, "exactly MAX_REFS is fine");
 });
 

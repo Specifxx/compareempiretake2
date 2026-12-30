@@ -23,7 +23,7 @@ export function PriceCheckCard({ check, onOpenHistory }: { check: PriceCheck; on
         <div className="mt-1 text-sm font-semibold leading-snug">{check.headline}</div>
         <p className="mt-0.5 text-xs leading-snug text-ink-mute">{check.detail}</p>
         {onOpenHistory && (
-          <button onClick={onOpenHistory} className="mt-1 text-xs font-semibold text-brand hover:underline">See full history ↓</button>
+          <button onClick={onOpenHistory} className="mt-1 text-xs font-semibold text-brand hover:underline">See price history ↓</button>
         )}
       </div>
       <div className="w-24 shrink-0 sm:w-28">
