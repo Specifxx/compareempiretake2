@@ -96,14 +96,15 @@ export function EbaySearchRow({ href, product, sellers }: { href: string; produc
  * eBay listing with its own photo, title and price, or, with no listing, a slim search row that claims no price. The price table
  * keeps its own eBay row.
  */
-export function EbayQuickTile({ listing, search, product, money }: { listing?: Phone["ebay"]; search: string; product: string; money: (n: number) => string }) {
+export function EbayQuickTile({ listing, search, product, money, page = false }: { listing?: Phone["ebay"]; search: string; product: string; money: (n: number) => string; /** On the product page (owner, 2026-12-30): the page's own heading and click names. */ page?: boolean }) {
+  const kind = page ? "ebay-item" : "ebay-quickview";
   return (
-    <section className="mb-4" aria-label="Ad: eBay" data-ad="quickview-ebay">
-      <div className="mb-1.5 flex min-h-8 items-center gap-2 lg:pr-12">
-        <h3 className="text-sm font-semibold">eBay</h3>
+    <section className={page ? undefined : "mb-4"} aria-label="Ad: eBay" data-ad={page ? "item-ebay" : "quickview-ebay"}>
+      <div className={`mb-1.5 flex min-h-8 items-center gap-2 ${page ? "" : "lg:pr-12"}`}>
+        {page ? <h2 className="font-display text-xl font-bold">Live on eBay</h2> : <h3 className="text-sm font-semibold">eBay</h3>}
         <span className="text-xs text-ink-mute">{listing ? "Ad · live listing" : "Ad"}</span>
         {listing && (
-          <a href={search} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind="ebay-quickview-search" data-buy-product={product} className="ml-auto whitespace-nowrap text-xs font-semibold text-ink-soft underline-offset-2 hover:text-ink hover:underline">
+          <a href={search} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind={`${kind}-search`} data-buy-product={product} className="ml-auto whitespace-nowrap text-xs font-semibold text-ink-soft underline-offset-2 hover:text-ink hover:underline">
             Search eBay →
           </a>
         )}
@@ -113,7 +114,7 @@ export function EbayQuickTile({ listing, search, product, money }: { listing?: P
         target="_blank"
         rel={SPONSORED_REL}
         data-buy="ebay"
-        data-buy-kind={listing ? "ebay-quickview-tile" : "ebay-quickview-search"}
+        data-buy-kind={listing ? `${kind}-tile` : `${kind}-search`}
         data-buy-product={product}
         data-buy-price={listing?.price}
         className="flex items-center gap-3 rounded-lg border border-line p-3 transition hover:border-brand/50 sm:gap-4"
