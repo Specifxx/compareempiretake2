@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T03:13:53.566Z",
+ "scrapedAt": "2026-12-30T01:21:59.367Z",
  "offers": [
   {
    "retailer": "ca-coffeeaddicts",
@@ -51,7 +51,7 @@
    "price": 299.99,
    "wasPrice": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBambino.png?v=1746151145",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES450BSS1BCA1"
   },
@@ -231,7 +231,7 @@
    "price": 1199.99,
    "wasPrice": 1599.99,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/BrevilleBaristaTouch.jpg?v=1746151134",
-   "inStock": true,
+   "inStock": false,
    "brand": "Breville",
    "mpn": "BES880BSS1BCA1"
   },
@@ -879,7 +879,7 @@
    "url": "https://coffeeaddicts.ca/products/gaggia-classic-pro-e24?variant=46646694805756",
    "price": 849,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/gaggia-classic-pro-e24-polar-white.png?v=1795976171",
-   "inStock": true,
+   "inStock": false,
    "brand": "Gaggia",
    "mpn": "GCP-E24-White"
   },
@@ -980,7 +980,7 @@
    "price": 2240,
    "wasPrice": 2800,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/files/celliniEvolutionangled.jpg?v=1752718899",
-   "inStock": true,
+   "inStock": false,
    "brand": "La Pavoni",
    "mpn": "LPSCVS01US"
   },
@@ -1080,8 +1080,7 @@
    "sku": "PL92T",
    "title": "Lelit Elizabeth Espresso Machine",
    "url": "https://coffeeaddicts.ca/products/lelit-elizabeth",
-   "price": 2295,
-   "wasPrice": 2695,
+   "price": 2695,
    "image": "https://cdn.shopify.com/s/files/1/2275/9941/products/LelitElizabeth.jpg?v=1746152102",
    "inStock": false,
    "brand": "Lelit",

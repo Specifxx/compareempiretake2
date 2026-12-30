@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:31:43.222Z",
+ "scrapedAt": "2026-12-30T00:37:19.851Z",
  "offers": [
   {
    "retailer": "hp",
@@ -10,6 +10,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-laptop-15-fc0786au-d3xj8pa.html",
    "price": 599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08434622_7.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
+   "sku": "D6MY6PA",
+   "mpn": "D6MY6PA",
+   "brand": "HP",
+   "title": "HP 15.6 inch Laptop 15-fc0822AU, Black",
+   "url": "https://www.hp.com/au-en/shop/hp-laptop-15-fc0822au-d6my6pa.html",
+   "price": 749,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08434622_8.png",
    "inStock": true
   },
   {
@@ -275,17 +286,6 @@
    "price": 3899,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_elitebook_8_16_g1a_lapaz16n_front.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "C86PCPA",
-   "mpn": "C86PCPA",
-   "brand": "HP",
-   "title": "HP EliteBook 8 G1i 14 inch Laptop Next Gen AI PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-elitebook-8-g1i-14-inch-notebook-next-gen-ai-pc-c86pcpa.html",
-   "price": 2769,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_elitebook_8_14_inch_g1i_ai_machu14n_front.png",
-   "inStock": false
   },
   {
    "retailer": "hp",
@@ -613,7 +613,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 16 inch Laptop AI 16-ct0030QU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-3-laptop-ai-16-ct0030qu-e5hs8pa.html",
-   "price": 799,
+   "price": 899,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-3-16-inch-laptop-pc-bantiea-glacier-silver-front_1_1.png",
    "inStock": true
   },
@@ -646,19 +646,8 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17.3 inch Laptop 17-dk0026TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-3-laptop-17-dk0026tu-e75rqpa.html",
-   "price": 999,
+   "price": 799,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-17.3-inch-laptop-pc-costaa-glacier-silver-front_2.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "E75RMPA",
-   "mpn": "E75RMPA",
-   "brand": "HP",
-   "title": "HP OmniBook 3 17.3 inch Laptop AI 17-dg0026TU, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-3-laptop-ai-17-dg0026tu-e75rmpa.html",
-   "price": 1999,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-17.3-inch-laptop-pc-costaa-glacier-silver-front_3.png",
    "inStock": true
   },
   {
@@ -668,7 +657,7 @@
    "brand": "HP",
    "title": "HP OmniBook 3 17.3 inch Laptop AI 17-dg0027TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-3-laptop-ai-17-dg0027tu-e75rnpa.html",
-   "price": 1699,
+   "price": 1199,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-17.3-inch-laptop-pc-costaa-glacier-silver-front_2_1.png",
    "inStock": true
   },
@@ -701,7 +690,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14 inch Laptop AI 14-kf0014TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-5-laptopai-14-kf0014tu-dg6c9pa.html",
-   "price": 999,
+   "price": 1299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-5-14-inch-laptop-next-gen-ai-pc-deso-glacier-silver-front.png",
    "inStock": true
   },
@@ -723,7 +712,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14 inch Laptop AI 14-mh0005TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-5-laptopai-14-mh0005tu-e70c7pa.html",
-   "price": 1299,
+   "price": 1499,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/8/_/8_1.png",
    "inStock": true
   },
@@ -745,7 +734,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 14 inch Laptop AI 14-mh0009TU, Green",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-5-laptopai-14-mh0009tu-e70c9pa.html",
-   "price": 1299,
+   "price": 1499,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/8/_/8_1__2.png",
    "inStock": true
   },
@@ -778,7 +767,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 16 inch Laptop Next Gen AI 16-bm0062TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-5-laptop-next-gen-ai-16-bm0062tu-d95c3pa.html",
-   "price": 1299,
+   "price": 2599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-5-16-inch-laptop-next-gen-ai-pc-esa-glacier-silver-front_1.png",
    "inStock": false
   },
@@ -800,7 +789,7 @@
    "brand": "HP",
    "title": "HP OmniBook 5 Flip 2-in-1 14 inch Laptop Next Gen AI 14-km0006TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-5-flip-2-in-1-laptop-next-gen-ai-14-km0006tu-d46wppa.html",
-   "price": 2699,
+   "price": 1699,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp0e57_1_5.png",
    "inStock": true
   },
@@ -811,7 +800,7 @@
    "brand": "HP",
    "title": "HP OmniBook 7 14 inch Laptop Next Gen AI 14-hg0047TU, Pink",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-14-hg0047tu-dd6l0pa.html",
-   "price": 4999,
+   "price": 3199,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-7-14-inch-laptop-ngai-pc-agusta-powderpink-front.png",
    "inStock": true
   },
@@ -828,23 +817,12 @@
   },
   {
    "retailer": "hp",
-   "sku": "DD6L2PA",
-   "mpn": "DD6L2PA",
-   "brand": "HP",
-   "title": "HP OmniBook 7 14 inch Laptop Next Gen AI 14-hg0049TU, Glacier Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-14-hg0049tu-dd6l2pa.html",
-   "price": 4999,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-7-14-inch-laptop-ngai-pc-agusta-glaciersilver-front.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "D78GPPA",
    "mpn": "D78GPPA",
    "brand": "HP",
    "title": "HP OmniBook 7 14 inch Laptop Next Gen AI 14-kh0020AU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-14-kh0020au-d78gppa.html",
-   "price": 3899,
+   "price": 2699,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omn_1_10_7.png",
    "inStock": true
   },
@@ -857,28 +835,6 @@
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-14-kh0021au-d78gqpa.html",
    "price": 3299,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omn_1_8_30.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "D32YTPA",
-   "mpn": "D32YTPA",
-   "brand": "HP",
-   "title": "HP OmniBook 7 16 inch Laptop Next Gen AI 16-bh0001TU, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-16-bh0001tu-d32ytpa.html",
-   "price": 4099,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-7-16-inch-laptop-ai-pc-trekker-meteorsilver-front_1.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "D78GXPA",
-   "mpn": "D78GXPA",
-   "brand": "HP",
-   "title": "HP OmniBook 7 16 inch Laptop Next Gen AI 16-bh0006TX, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-laptop-next-gen-ai-16-bh0006tx-d78gxpa.html",
-   "price": 4499,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-7-16-inch-laptop-ai-pc-trekker-meteorsilver-front-touch_1.png",
    "inStock": true
   },
   {
@@ -899,7 +855,7 @@
    "brand": "HP",
    "title": "HP OmniBook 7 Aero 13.3 inch Laptop Next Gen AI 13-bg1041AU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-7-aero-laptop-next-gen-ai-13-bg1041au-cj1b8pa.html",
-   "price": 2999,
+   "price": 1799,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omn_2_14.png",
    "inStock": true
   },
@@ -987,7 +943,7 @@
    "brand": "HP",
    "title": "HP OmniBook Ultra 14 inch Laptop Next Gen AI 14-kg0017QU, Blue",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-ultra-laptop-next-gen-ai-14-kg0017qu-d78gmpa.html",
-   "price": 3999,
+   "price": 4999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-ultra-14-ngai-grahamq-stone-blue-front-touchicon.png",
    "inStock": true
   },
@@ -1086,7 +1042,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14 inch Laptop Next Gen AI 14-ka0063TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-laptop-next-gen-ai-14-ka0063tu-d78fgpa.html",
-   "price": 3999,
+   "price": 2799,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omn_1_10_10.png",
    "inStock": true
   },
@@ -1097,7 +1053,7 @@
    "brand": "HP",
    "title": "HP OmniBook X 14 inch Laptop Next Gen AI 14-ka0064TU, Silver",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-laptop-next-gen-ai-14-ka0064tu-d78fhpa.html",
-   "price": 3699,
+   "price": 2599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omn_1_8_33.png",
    "inStock": true
   },
@@ -1136,17 +1092,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "BD5R0PA",
-   "mpn": "BD5R0PA",
-   "brand": "HP",
-   "title": "HP OmniBook X Flip 16 inch Laptop Next Gen AI 16-as0003TU, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-flipngai-16-as0003tu-bd5r0pa.html",
-   "price": 2499,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-clipperx-glacier-silver-tent-touchicon_3.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "D79TRPA",
    "mpn": "D79TRPA",
    "brand": "HP",
@@ -1174,7 +1119,7 @@
    "brand": "HP",
    "title": "HP OmniBook X Flip 2-in-1 14 inch Laptop Next Gen AI 14-kc0049AU, Brown",
    "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-flip-2-in-1-laptop-next-gen-ai-14-kc0049au-d78flpa.html",
-   "price": 1999,
+   "price": 2499,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-x-flip-14-inch-2-in-1-laptop-next-gen-ai-pc-kentoa-deep-espresso-tent-touchicon.png",
    "inStock": true
   },
@@ -1308,17 +1253,6 @@
    "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1i-16-inch-notebook-ai-pc-bp9d1pt.html",
    "price": 2339,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_probook_4_g1i_16_inch_notebook_ai_pc-front_1_1.png",
-   "inStock": false
-  },
-  {
-   "retailer": "hp",
-   "sku": "C86M3PA",
-   "mpn": "C86M3PA",
-   "brand": "HP",
-   "title": "HP ProBook 4 G1i 16 inch Laptop AI PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1i-16-inch-notebook-ai-pc-c86m3pa.html",
-   "price": 1799,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_probook_4_g1i_16_inch_notebook_ai_pc-front_4_1.png",
    "inStock": false
   },
   {
@@ -1598,17 +1532,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "DB3C8PT",
-   "mpn": "DB3C8PT",
-   "brand": "HP",
-   "title": "HP ZBook Power 16 inch G11 A Mobile Workstation PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-zbook-power-16-inch-g11-a-mobile-workstation-pc-db3c8pt-2.html",
-   "price": 3299,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/z/b/zbook_power_1_2_1.png",
-   "inStock": false
-  },
-  {
-   "retailer": "hp",
    "sku": "C25L1AT",
    "mpn": "C25L1AT",
    "brand": "HP",
@@ -1738,17 +1661,6 @@
    "price": 4999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/x/hx_omen_max_16_vibrance_shadowblack_oled_ir_rgbpkey_coreset_front.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "D91K5PA",
-   "mpn": "D91K5PA",
-   "brand": "HP",
-   "title": "HyperX OMEN MAX 16 inch Gaming Laptop PC 16-ak1001AX",
-   "url": "https://www.hp.com/au-en/shop/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ak1001ax-d91k5pa.html",
-   "price": 7799,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/x/hx_omen_max_16_vibrance_shadowblack_oled_ir_rgbpkey_coreset_front_1.png",
-   "inStock": false
   },
   {
    "retailer": "hp",

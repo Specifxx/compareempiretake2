@@ -1,16 +1,6 @@
 {
- "scrapedAt": "2026-12-27T23:34:16.702Z",
+ "scrapedAt": "2026-12-30T01:13:26.354Z",
  "offers": [
-  {
-   "retailer": "uk-hughes",
-   "sku": "ath-m20x",
-   "brand": "Audio Technica",
-   "title": "Audio Technica ATH-M20X Professional Monitor Headphones - Black",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/audio-technica/ath-m20x",
-   "price": 42.97,
-   "image": "https://cdn6.hughes.co.uk/media/13/a7/g0/1708440399/AUD-ATH-M20X-A.jpg",
-   "inStock": false
-  },
   {
    "retailer": "uk-hughes",
    "sku": "ath-m20xbt",
@@ -163,6 +153,16 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "livepro2twsblk",
+   "brand": "Jbl",
+   "title": "JBL Live Pro 2 TWS Bluetooth Earbuds - Black",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/livepro2twsblk",
+   "price": 79.97,
+   "image": "https://cdn6.hughes.co.uk/media/22/e9/77/1695218839/JBL-LIVEPRO2TWSBLK.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "touronem3-ltt",
    "brand": "Jbl",
    "title": "JBL Tour One M3 Noise Cancelling Headphones - Latte",
@@ -243,6 +243,16 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "wflex2blk",
+   "brand": "Jbl",
+   "title": "JBL Wave Flex 2 True Wireless In-Ear Headphones Noise Cancelling - Black",
+   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/jbl/wflex2blk",
+   "price": 49.99,
+   "image": "https://cdn6.hughes.co.uk/media/45/99/9d/1761749897/JBL-WFLEX2BLK-A.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "wflexwht",
    "brand": "Jbl",
    "title": "JBL Wave Flex Bluetooth Earbuds - White",
@@ -303,26 +313,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "aceulww1blk",
-   "brand": "Sonos",
-   "title": "Sonos ACE Ultra Over Ear Wireless Headphones Bluetooth - Black",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/sonos/aceulww1blk",
-   "price": 359,
-   "image": "https://cdn6.hughes.co.uk/media/e9/6d/6b/1788278630/SNS-ACE-ULTRA-BLK-1.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "aceulww1",
-   "brand": "Sonos",
-   "title": "Sonos ACE Ultra Over Ear Wireless Headphones Bluetooth - White",
-   "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/sonos/aceulww1",
-   "price": 359,
-   "image": "https://cdn6.hughes.co.uk/media/a1/73/0e/1788278799/SNS-ACE-ULTRA-WHT-1.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "whult900nw",
    "brand": "Sony",
    "title": "Sony ULT WEAR WH-ULT900NW Noise Cancelling Wireless Bluetooth Headphones - White",
@@ -359,7 +349,7 @@
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz100es",
    "price": 179,
    "image": "https://cdn6.hughes.co.uk/media/e9/14/54/1739204018/TEC-EAHAZ100ES-A.jpg",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -367,7 +357,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80EA Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80ea",
-   "price": 129,
+   "price": 149,
    "image": "https://cdn6.hughes.co.uk/media/6f/01/57/1727169179/TEC-EAHAZ80EA-F.jpg",
    "inStock": false
   },
@@ -377,7 +367,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80EK Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80ek",
-   "price": 129,
+   "price": 149,
    "image": "https://cdn6.hughes.co.uk/media/4f/70/c6/1697794882/TEC-EAHAZ80EK-L.jpg",
    "inStock": false
   },
@@ -387,7 +377,7 @@
    "brand": "Technics",
    "title": "Technics EAHAZ80ES Wireless Earbuds with Noise Cancelling",
    "url": "https://www.hughes.co.uk/product/audio/headphones/all-headphones/technics/eahaz80es",
-   "price": 129,
+   "price": 149,
    "image": "https://cdn6.hughes.co.uk/media/27/3c/e6/1697795819/TEC-EAHAZ80ES-J.jpg",
    "inStock": false
   }
