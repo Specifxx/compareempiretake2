@@ -17,6 +17,8 @@ export interface PlanState {
   ready: boolean;
   signedIn: boolean;
   level: PlanLevel | null;
+  /** False once the account has had its free days; left out while we do not know, which means offer them. */
+  trial?: boolean;
 }
 export interface MemberInfo {
   level: PlanLevel;
@@ -44,7 +46,7 @@ export interface MyWatches {
 
 export function usePlan(): PlanState {
   const v = usePremium();
-  return { ready: v.status !== "loading", signedIn: v.status === "member" || v.status === "free", level: v.status === "member" ? (v.info.level ?? "silver") : null };
+  return { ready: v.status !== "loading", signedIn: v.status === "member" || v.status === "free", level: v.status === "member" ? (v.info.level ?? "silver") : null, trial: v.status === "free" ? v.info.trial : undefined };
 }
 
 /** The member's own plan, asked from the shared service once they are known to be one. */
@@ -124,7 +126,7 @@ function follow(r: Went, back: string): string | null {
 
 async function checkout(tier: PlanLevel, interval: "month" | "year", store?: { storeName: string; storeUrl: string }): Promise<string | null> {
   const plan = interval === "year" ? "annual" : "monthly";
-  const back = `/premium?plan=${tier}${interval === "month" ? "&billing=monthly" : ""}`;
+  const back = `/premium?plan=${tier}&billing=${interval === "month" ? "monthly" : "yearly"}&go=1`;
   const cur = readStored();
   trackPremium("premium_trial_click", { plan, tier, signed_in: !!cur, feature: lockedFrom() });
   if (!cur) return signIn(back);
