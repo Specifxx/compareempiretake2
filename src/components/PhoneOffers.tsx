@@ -8,7 +8,7 @@ import { bigStoresFor } from "@/lib/big-stores";
 import { AMAZON_PRICE_DISCLAIMER } from "./AmazonLivePrice";
 import { amazonLink, amazonStore } from "@/lib/amazon";
 import { BEST_TAG_CLASS, bestPriceHint, bestTreatment } from "@/lib/best-price";
-import { EbayListingRow, EbaySearchRow, PIN_OUTLINE, ebayIsCheapest } from "./EbayListingRow";
+import { EbayListingRow, EbayQuickTile, EbaySearchRow, PIN_OUTLINE, ebayIsCheapest } from "./EbayListingRow";
 import { REGIONS, withRegion } from "@/lib/region";
 import { ebaySearch, ebaySellers, SPONSORED_REL } from "@/lib/ebay";
 import { RETAILERS } from "@/lib/retailers";
@@ -20,7 +20,6 @@ import { shareText } from "@/lib/share-link";
 import { RetailerDot } from "./RetailerChip";
 import { SaveButton } from "./SaveButton";
 import { CompareToggle } from "./CompareToggle";
-import { PriceCheckCard } from "./PriceCheckCard";
 import { StoreVote } from "./StoreVote";
 import { CartAddButton } from "./cart/CartAddButton";
 import { PriceAlertButton } from "./PriceAlertButton";
@@ -86,12 +85,10 @@ export function PhoneOffers({
     return [...new Set([...fromColour, ...phone.images])].slice(0, 6);
   }, [colour, shown, phone.images]);
   const best = rows[0]?.best;
-  // The verdict's own button and the phone buy bar: the cheapest store, only while it has stock.
+  // The line under the name and the phone buy bar: the cheapest store, only while it has stock.
   const topBuy = best?.inStock ? best : undefined;
   // The first row's own price, so the figure and the store beside it are the same listing when a colour is picked.
   const low = best?.price ?? variant.bestPrice;
-  const sharing = topBuy ? rows.filter((r) => r.best.inStock && r.best.price === topBuy.price).length : 0;
-  const top = rows.length > 1 ? Math.max(...rows.map((r) => r.best.price)) : undefined;
 
   // Word of mouth: the message names the real gap between two stores, in-stock outright prices only.
   const shareMsg = shareText(
@@ -101,117 +98,90 @@ export function PhoneOffers({
   );
 
   return (
-    <div className="grid grid-cols-1 gap-5 sm:gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-12">
-      <div className="lg:sticky lg:top-32 lg:self-start">
-        <div className="img-tile pp-photo relative aspect-[16/10] overflow-hidden rounded-2xl sm:aspect-square">
-          {images[img] && <img src={sized(images[img], 420)} fetchPriority="high" decoding="async" alt={phone.name} className="product-img absolute inset-0 h-full w-full object-contain p-5 sm:p-10" />}
-          <SaveButton slug={href} className="absolute right-4 top-4" />
-        </div>
-        {images.length > 1 && (
-          <div className="mt-2.5 flex gap-2 overflow-x-auto scrollbar-none">
-            {images.map((src, i) => (
-              <button key={src} onClick={() => setImg(i)} className={`img-tile h-12 w-12 shrink-0 overflow-hidden rounded-lg border-2 sm:h-16 sm:w-16 ${i === img ? "border-brand" : "border-transparent"}`}>
-                <img src={sized(src, 80)} alt={`${phone.name}, photo ${i + 1}`} className="product-img h-full w-full object-contain p-1.5" loading="lazy" />
-              </button>
-            ))}
+    // The quick view's order (owner, 2026-12-30: "I want that structure for our item pages as well"): the photo, the name, the options and
+    // the alert on the left; eBay, the price history and then the price rows on the right. No best-price box: the price is one line under
+    // the name. A phone reads one column: product, eBay, options, history, alert, rows.
+    <div data-item-page="" className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,340px)_minmax(0,1fr)] lg:items-start lg:gap-10">
+      <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-5">
+        <div data-item="head" className="order-1 min-w-0 lg:order-none">
+          <div className="img-tile pp-photo relative aspect-[16/10] overflow-hidden rounded-2xl lg:aspect-square">
+            {images[img] && <img src={sized(images[img], 420)} fetchPriority="high" decoding="async" alt={phone.name} className="product-img absolute inset-0 h-full w-full object-contain p-5 sm:p-10" />}
+            <SaveButton slug={href} className="absolute right-4 top-4" />
           </div>
-        )}
-      </div>
-
-      <div className="min-w-0">
-        <div className="text-sm font-semibold text-brand">{phone.brand}</div>
-        <h1 className="mt-1 font-display text-3xl font-bold tracking-tight sm:text-4xl">{phone.model}</h1>
-        {/* The verdict (owner picked the redesign, 2026-12-07): the price, who has it, and one button straight to that store. The
-            eBay button stays beside it as the paid link it is. */}
-        <div className="verdict pp-buy mt-4 flex flex-col gap-3 rounded-xl border bg-bg-card p-4 sm:p-5">
-          <div>
-            {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
-            <div className="text-xs text-ink-mute" suppressHydrationWarning>
-              {priceLabel({ region, readAt: best && checkedAt[best.retailer], variant: vLabel, stores: rows.length, inStock: !!topBuy })}
-            </div>
-            <div className="flex flex-wrap items-baseline gap-x-3">
-              <span className="price text-4xl sm:text-[2.75rem]">{$(low)}</span>{" "}
-              {topBuy && <span className="text-sm text-ink-soft">at {RETAILERS[topBuy.retailer].name}</span>}
-            </div>
-            {top && top > low && (
-              <div className="mt-1 text-xs font-semibold text-save">Save {$((top - low))} vs dearest store</div>
-            )}
-            {topBuy && sharing > 1 && <div className="mt-1 text-xs text-ink-mute">{sharing} stores share this price</div>}
-          </div>
-          <div className="flex flex-wrap items-start gap-x-3 gap-y-2">
-          {topBuy && (
-            <a
-              href={storeLink(topBuy.url, "top").href}
-              target="_blank"
-              rel={storeLink(topBuy.url, "top").rel}
-              data-buy={topBuy.retailer}
-              data-buy-product={href}
-              data-buy-price={topBuy.price}
-              data-buy-kind="top-store"
-              className="btn-primary min-h-[3rem] flex-1 px-5 text-base sm:flex-none"
-            >
-              Go to {RETAILERS[topBuy.retailer].name}
-              <ExternalIcon className="h-4 w-4" />
-            </a>
-          )}
-          <div className="flex flex-col gap-1.5">
-          <a
-            href={phone.ebay?.url ?? ebaySearch(mq, { condition: "new", customid: `p-${phone.category}-${phone.slug}-top`, phones: phone.category === "phones", region })}
-            target="_blank"
-            rel={SPONSORED_REL}
-            data-buy="ebay"
-            data-buy-product={href}
-            data-buy-kind="ebay-top"
-            className={topBuy ? "btn-ghost min-h-[3rem] shrink-0" : "inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-brand-ink shadow-sm transition hover:opacity-90"}
-          >
-            <span className="inline-block h-2.5 w-2.5 rounded-full bg-[#E53238] ring-1 ring-white/70" />
-            {phone.ebay ? <>Buy on eBay {$(phone.ebay.price)}</> : "Check eBay"}
-            <ExternalIcon className="h-3.5 w-3.5" />
-          </a>
-          <span className="text-center text-[10px] text-ink-mute">Ad · Paid link</span>
-          </div>
-          </div>
-          {checks[variant.id] && (
-            <PriceCheckCard check={checks[variant.id].check} onOpenHistory={() => document.getElementById("history")?.scrollIntoView({ behavior: "smooth", block: "center" })} />
-          )}
-        </div>
-
-        {phone.variants.length > 1 && (
-        <div className="mt-6">
-          <div className="eyebrow mb-2">{phone.category === "tablets" ? "Storage & connectivity" : phone.category === "phones" ? "Storage" : "Options"}</div>
-          <div className="flex flex-wrap gap-2">
-            {phone.variants.map((v) => (
-              <button
-                key={v.id}
-                onClick={() => {
-                  setVid(v.id);
-                  setImg(0);
-                  history.replaceState(null, "", `?v=${v.id}`);
-                }}
-                className={`rounded-xl border px-4 py-2.5 text-left transition ${v.id === variant.id ? "border-brand bg-brand-soft" : "border-line bg-bg-card hover:border-ink/25"}`}
-              >
-                <div className={`text-sm font-semibold ${v.id === variant.id ? "text-brand" : ""}`}>{v.label}</div>
-                <div className="text-xs text-ink-mute">from {$(v.bestPrice)}</div>
-              </button>
-            ))}
-          </div>
-        </div>
-        )}
-
-        {colours.length > 1 && (
-          <div className="mt-5">
-            <div className="eyebrow mb-2">Colour</div>
-            {/* One sideways row on phones (design pass 2026-12-16): six long colour names wrapped to four rows above the stores. */}
-            <div className="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
-              <button className={`chip shrink-0 whitespace-nowrap text-xs ${!colour ? "chip-on" : ""}`} onClick={() => { setColour(null); setImg(0); }}>Any colour</button>
-              {colours.map((c) => (
-                <button key={c} className={`chip shrink-0 whitespace-nowrap text-xs ${colour === c ? "chip-on" : ""}`} onClick={() => { setColour(c); setImg(0); }}>{c}</button>
+          {images.length > 1 && (
+            <div className="mt-2.5 flex gap-2 overflow-x-auto scrollbar-none">
+              {images.map((src, i) => (
+                <button key={src} onClick={() => setImg(i)} className={`img-tile h-12 w-12 shrink-0 overflow-hidden rounded-lg border-2 sm:h-16 sm:w-16 ${i === img ? "border-brand" : "border-transparent"}`}>
+                  <img src={sized(src, 80)} alt={`${phone.name}, photo ${i + 1}`} className="product-img h-full w-full object-contain p-1.5" loading="lazy" />
+                </button>
               ))}
             </div>
+          )}
+          <div className="mt-4 text-sm font-semibold text-brand">{phone.brand}</div>
+          <h1 className="mt-1 font-display text-2xl font-bold tracking-tight">{phone.model}</h1>
+          {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
+          <p className="mt-2 text-sm text-ink-soft" suppressHydrationWarning>
+            {priceLabel({ region, readAt: best && checkedAt[best.retailer], variant: vLabel, stores: rows.length, inStock: !!topBuy })}{" "}
+            <span className="font-semibold text-ink">{$(low)}</span>{" "}
+            {topBuy && <>at {RETAILERS[topBuy.retailer].name}</>}
+          </p>
+        </div>
+        {(phone.variants.length > 1 || colours.length > 1) && (
+          <div data-item="options" className="order-3 min-w-0 space-y-5 lg:order-none">
+            {phone.variants.length > 1 && (
+            <div>
+              <div className="eyebrow mb-2">{phone.category === "tablets" ? "Storage & connectivity" : phone.category === "phones" ? "Storage" : "Options"}</div>
+              <div className="flex flex-wrap gap-2">
+                {phone.variants.map((v) => (
+                  <button
+                    key={v.id}
+                    onClick={() => {
+                      setVid(v.id);
+                      setImg(0);
+                      history.replaceState(null, "", `?v=${v.id}`);
+                    }}
+                    className={`rounded-xl border px-4 py-2.5 text-left transition ${v.id === variant.id ? "border-brand bg-brand-soft" : "border-line bg-bg-card hover:border-ink/25"}`}
+                  >
+                    <div className={`text-sm font-semibold ${v.id === variant.id ? "text-brand" : ""}`}>{v.label}</div>
+                    <div className="text-xs text-ink-mute">from {$(v.bestPrice)}</div>
+                  </button>
+                ))}
+              </div>
+            </div>
+            )}
+            {colours.length > 1 && (
+              <div>
+                <div className="eyebrow mb-2">Colour</div>
+                {/* One sideways row on phones (design pass 2026-12-16): six long colour names wrapped to four rows above the stores. */}
+                <div className="flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0">
+                  <button className={`chip shrink-0 whitespace-nowrap text-xs ${!colour ? "chip-on" : ""}`} onClick={() => { setColour(null); setImg(0); }}>Any colour</button>
+                  {colours.map((c) => (
+                    <button key={c} className={`chip shrink-0 whitespace-nowrap text-xs ${colour === c ? "chip-on" : ""}`} onClick={() => { setColour(c); setImg(0); }}>{c}</button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
+        <div data-item="alert" className="order-5 flex flex-wrap gap-2 lg:order-none">
+          <PriceAlertButton key={variant.id} product={href} productName={phone.name} variant={variant.id} variantLabel={vLabel || undefined} price={variant.bestPrice} />
+          <CompareToggle slug={href} block />
+          <ShareButton title={phone.name} path={`${href}?v=${variant.id}`} text={shareMsg} />
+        </div>
+      </div>
 
-        <div className="mt-8">
+      <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-8">
+        <div data-item="ebay" className="order-2 min-w-0 lg:order-none">
+          <EbayQuickTile page listing={phone.ebay} search={ebaySearch(mq, { condition: "new", customid: `p-${phone.category}-${phone.slug}-top`, phones: phone.category === "phones", region })} product={href} money={$} />
+        </div>
+        <section data-item="history" className="order-4 min-w-0 scroll-mt-24 lg:order-none" id="history">
+          <h2 className="mb-3 font-display text-xl font-bold">Price history{vLabel ? ` · ${vLabel}` : ""}</h2>
+          <div className="card p-5">
+            {checks[variant.id] && <p className="mb-3 text-sm"><b className="font-semibold">{checks[variant.id].check.headline}</b> <span className="text-ink-mute">{checks[variant.id].check.detail}</span></p>}
+            {chart[variant.id]}
+          </div>
+        </section>
+        <section data-item="rows" className="order-6 min-w-0 lg:order-none">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             {planRows.length > 0 ? (
             <div className="inline-flex rounded-xl border border-line bg-bg-sunk p-1" role="tablist">
@@ -315,22 +285,11 @@ export function PhoneOffers({
             {" · "}
             <Link prefetch={false} href="/contact#suggest" className="underline underline-offset-2 hover:text-ink">Missing a store? Suggest one</Link>
           </p>
-        </div>
-
-        <div className="mt-6 flex flex-wrap gap-2">
-          <PriceAlertButton key={variant.id} product={href} productName={phone.name} variant={variant.id} variantLabel={vLabel || undefined} price={variant.bestPrice} />
-          <CompareToggle slug={href} block />
-          <ShareButton title={phone.name} path={`${href}?v=${variant.id}`} text={shareMsg} />
-        </div>
-
-        <div className="mt-10 scroll-mt-24" id="history">
-          <h2 className="mb-3 font-display text-xl font-bold">Price history{vLabel ? ` · ${vLabel}` : ""}</h2>
-          <div className="card p-5">{chart[variant.id]}</div>
-        </div>
+        </section>
       </div>
       {/* The phone buy bar (2026-12-07): the price and the cheapest store, slid up only once the visitor has scrolled past the
           store list (owner, 2026-12-22: calmer pages). `data-buybar` (BuyBarReveal) tells the bottom nav and the ad dock to step
-          aside while it shows. Under lg only; the desktop has the verdict beside the photo. */}
+          aside while it shows. Under lg only. */}
       {topBuy && (
         <BuyBarReveal className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-1.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.375rem + env(safe-area-inset-bottom))" }}>
           <p className="min-w-0 flex-1 truncate text-sm text-ink-mute">

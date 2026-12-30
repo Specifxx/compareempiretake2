@@ -32,10 +32,9 @@ test("cards: the buy button is its own tracked link, never nested in the card's 
   }
 });
 
-test("product page: one store button in the verdict, the eBay button kept, and a phone buy bar", () => {
+test("product page: eBay first, and a phone buy bar", () => {
   const s = read("components/PhoneOffers.tsx");
-  assert.match(s, /data-buy-kind="top-store"/);
-  assert.match(s, /data-buy-kind="ebay-top"/, "the paid eBay button stays");
+  assert.match(s, /<EbayQuickTile page /, "eBay leads the right column (owner, 2026-12-30); the store button went with the best-price box");
   assert.match(s, /<BuyBarReveal className="buybar[^"]*lg:hidden/, "the buy bar is for phones and tablets, and waits until the store list has scrolled away (owner, 2026-12-22)");
   assert.match(s, /data-price-table=""/, "the store list is what the bar waits for");
   assert.match(s, /const topBuy = best\?\.inStock \? best : undefined/, "never a button to a store without stock");
