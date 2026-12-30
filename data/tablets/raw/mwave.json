@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:32:37.961Z",
+ "scrapedAt": "2026-12-30T00:38:14.285Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -268,7 +268,7 @@
    "url": "https://www.mwave.com.au/products/apple-ipad-air-11inch-8th-gen-m4-wifi-5g-128gb-blue-ac96022",
    "price": 1499,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/apple_ipad_air_11inch_8th_gen_m4_wifi_5g_128gb_blue_ac96022_83682.jpg?v=1787791412",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -598,7 +598,7 @@
    "url": "https://www.mwave.com.au/products/apple-ipad-air-13inch-8th-gen-m4-wifi-5g-128gb-blue-ac96054",
    "price": 1849,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/apple_ipad_air_13inch_8th_gen_m4_wifi_5g_128gb_blue_ac96054_18207.jpg?v=1787799983",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -618,7 +618,7 @@
    "url": "https://www.mwave.com.au/products/apple-ipad-air-13inch-8th-gen-m4-wifi-5g-128gb-space-grey-ac96053",
    "price": 1848,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/apple_ipad_air_13inch_8th_gen_m4_wifi_5g_128gb_space_grey_ac96053_68593.jpg?v=1787791411",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -778,7 +778,7 @@
    "url": "https://www.mwave.com.au/products/apple-ipad-air-13inch-8th-gen-m4-wifi-128gb-space-grey-ac96037",
    "price": 1598,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/apple_ipad_air_13inch_8th_gen_m4_wifi_128gb_space_grey_ac96037_55038.jpg?v=1787799966",
-   "inStock": false,
+   "inStock": true,
    "brand": "Apple"
   },
   {
@@ -923,11 +923,51 @@
   },
   {
    "retailer": "mwave",
+   "sku": "183076",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 128GB Starlight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-128gb-starlight",
+   "price": 1349,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/183081_1.webp?v=1793892543",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183077",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 256GB Midnight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-256gb-midnight-1",
+   "price": 1547,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/Midnightmini.png?v=1793689234",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183095",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 256GB Midnight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-256gb-midnight",
+   "price": 1747,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/83085_1.webp?v=1793880911",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
    "sku": "183096",
    "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 256GB Starlight",
    "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-256gb-starlight",
    "price": 1747,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/STARLIGHT.png?v=1793683703",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183078",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 256GB Starlight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-256gb-starlight-1",
+   "price": 1547,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/183081_1.webp?v=1793892543",
    "inStock": false,
    "brand": "Apple"
   },
@@ -948,6 +988,16 @@
    "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-512gb-midnight-1",
    "price": 2097,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/83085_1_5bb160a5-8abe-404f-b34a-d29bd38ffaf3.webp?v=1793917159",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183082",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi + Cellular 512GB Starlight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-cellular-512gb-starlight",
+   "price": 1897,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/STARLIGHT_c7b05dc6-b072-44bc-8004-5d1f1a9b7374.png?v=1793942244",
    "inStock": false,
    "brand": "Apple"
   },
@@ -983,11 +1033,51 @@
   },
   {
    "retailer": "mwave",
+   "sku": "183093",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 256GB Midnight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-256gb-midnight-1",
+   "price": 1497,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/Midnightmini_3e8634ab-6ca3-4bc6-be77-cd4a73c4167c.png?v=1793940244",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183085",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 256GB Midnight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-256gb-midnight",
+   "price": 1297,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/83085_1.webp?v=1793880911",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183094",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 256GB Starlight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-256gb-starlight-1",
+   "price": 1497,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/183081_1.webp?v=1793892543",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
    "sku": "183086",
    "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 256GB Starlight",
    "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-256gb-starlight",
    "price": 1264.93,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/183081_1.webp?v=1793892543",
+   "inStock": false,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183089",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 512GB Midnight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-512gb-midnight-1",
+   "price": 1847,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/midnight_2.webp?v=1793926201",
    "inStock": false,
    "brand": "Apple"
   },
@@ -999,6 +1089,16 @@
    "price": 1647,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/Midnightmini_a402607b-12ef-4fe6-9d3b-0fda7d4cc378.png?v=1793937213",
    "inStock": true,
+   "brand": "Apple"
+  },
+  {
+   "retailer": "mwave",
+   "sku": "183088",
+   "title": "Apple iPad mini A20 Pro (8th Gen) Wi-Fi 512GB Starlight",
+   "url": "https://www.mwave.com.au/products/apple-ipad-mini-a20-pro-8th-gen-wi-fi-512gb-starlight",
+   "price": 1647,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/183081_1.webp?v=1793892543",
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -1658,7 +1758,7 @@
    "url": "https://www.mwave.com.au/products/microsoft-surface-pro-12-snapdragon-x-plus-16gb-512gb-w11p-commercial-platinum-copilot-pc-ac86505",
    "price": 2319,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/microsoft_surface_pro_for_business_copilot_pc_12_snapdragon_x_plus_16gb_512gb_w11p_platinum_ac86505_44774.jpg?v=1787797671",
-   "inStock": false,
+   "inStock": true,
    "brand": "Microsoft"
   },
   {

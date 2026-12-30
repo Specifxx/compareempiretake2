@@ -215,7 +215,7 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
   const { variant, rows, best, ebayWins } = pick(phone, vid);
   const plans = new Set(variant.offers.filter((o) => o.kind === "plan").map((o) => o.retailer)).size;
   const mq = `${phone.name}${variant.storageGb ? ` ${variant.label.split(" ·")[0]}` : ""}`;
-  const points = phone.history?.[variant.id] ?? [];
+  const history = phone.history?.[variant.id];
   const phones = phone.category === "phones";
   return (
     <>
@@ -226,10 +226,10 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
         product={href}
         money={$}
       />
-      {points.length > 1 && (
+      {history && history.recorded > 1 && (
         <section className="mb-4" aria-label="Price history">
           <h3 className="mb-1.5 text-sm font-semibold">Price history</h3>
-          <PriceChart points={points} region={region} compact />
+          <PriceChart key={variant.id} history={history} href={href.split(/[?#]/)[0]} variant={variant.id} region={region} compact />
         </section>
       )}
       {phone.variants.length > 1 && (

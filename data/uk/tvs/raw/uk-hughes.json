@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-27T23:34:01.256Z",
+ "scrapedAt": "2026-12-30T01:13:15.327Z",
  "offers": [
   {
    "retailer": "uk-hughes",
@@ -113,12 +113,23 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "100e7stuk-pro",
+   "mpn": "100E7STUK-PRO",
+   "brand": "Hisense",
+   "title": "Hisense E7STUK-PRO 100\" 4K Ultra HD Hi-QLED Freely Smart TV - 100E7STUK-PRO",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/100e7stuk-pro",
+   "price": 1699,
+   "image": "https://cdn6.hughes.co.uk/media/f7/eb/2b/1786976144/HIS-100E7STUK-PRO-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "43e7stuk-pro",
    "mpn": "43E7STUK-PRO",
    "brand": "Hisense",
    "title": "Hisense E7STUK-PRO 43\" 4K Ultra HD Hi-QLED Freely Smart TV - 43E7STUK-PRO",
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/43e7stuk-pro",
-   "price": 459,
+   "price": 429,
    "image": "https://cdn6.hughes.co.uk/media/ea/76/50/1786975949/HIS-43E7STUK-PRO-EL.jpg",
    "inStock": false
   },
@@ -131,17 +142,6 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/50e7stuk-pro",
    "price": 449,
    "image": "https://cdn6.hughes.co.uk/media/fc/8c/bc/1786975986/HIS-50E7STUK-PRO-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "55e7stuk-pro",
-   "mpn": "55E7STUK-PRO",
-   "brand": "Hisense",
-   "title": "Hisense E7STUK-PRO 55\" 4K Ultra HD Hi-QLED Freely Smart TV - 55E7STUK-PRO",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/55e7stuk-pro",
-   "price": 545,
-   "image": "https://cdn6.hughes.co.uk/media/bc/g0/7a/1786976011/HIS-55E7STUK-PRO-EL.jpg",
    "inStock": true
   },
   {
@@ -230,7 +230,7 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/75q7stuk",
    "price": 745,
    "image": "https://cdn6.hughes.co.uk/media/6a/9d/a3/1789124207/HIS-75Q7STUK-EL.jpg",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -289,14 +289,14 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "55u7stuk",
-   "mpn": "55U7STUK",
+   "sku": "75u7stuk",
+   "mpn": "75U7STUK",
    "brand": "Hisense",
-   "title": "Hisense U7S 55\" 4K Ultra HD ULED MiniLED Smart TV - 55U7STUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/55u7stuk",
-   "price": 649,
-   "image": "https://cdn6.hughes.co.uk/media/ce/e9/5b/1786704235/HIS-55U7STUK-EL.jpg",
-   "inStock": true
+   "title": "Hisense U7S 75\" 4K Ultra HD ULED MiniLED Smart TV - 75U7STUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/75u7stuk",
+   "price": 1099,
+   "image": "https://cdn6.hughes.co.uk/media/92/d8/5c/1786704066/HIS-75U7STUK-EL.jpg",
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -322,6 +322,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "55u7stuk-pro",
+   "mpn": "55U7STUK-PRO",
+   "brand": "Hisense",
+   "title": "Hisense U7STUK-PRO 55\" 4K Ultra HD ULED Freely Smart TV - 55U7STUK-PRO",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/55u7stuk-pro",
+   "price": 719,
+   "image": "https://cdn6.hughes.co.uk/media/2a/80/3a/1786724936/HIS-55U7STUK-PRO-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "75u7stuk-pro",
    "mpn": "75U7STUK-PRO",
    "brand": "Hisense",
@@ -329,7 +340,7 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/75u7stuk-pro",
    "price": 1299,
    "image": "https://cdn6.hughes.co.uk/media/bf/98/5d/1786725038/HIS-75U7STUK-PRO-EL.jpg",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -362,7 +373,7 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/65ur8stuk",
    "price": 1299,
    "image": "https://cdn6.hughes.co.uk/media/9b/15/71/1789123303/HIS-65UR8STUK-EL.jpg",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -384,28 +395,6 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/hisense/85ur8stuk",
    "price": 2499,
    "image": "https://cdn6.hughes.co.uk/media/8e/be/5c/1789122988/HIS-85UR8STUK-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "oled42c66lb",
-   "mpn": "OLED42C66LB",
-   "brand": "Lg",
-   "title": "LG C66LB 42\" 4K Ultra HD OLED HDR evo AI Smart TV - OLED42C66LB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/oled42c66lb",
-   "price": 999,
-   "image": "https://cdn6.hughes.co.uk/media/a0/01/3e/1778487140/LG-OLED42C66LB-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "oled48c66lb",
-   "mpn": "OLED48C66LB",
-   "brand": "Lg",
-   "title": "LG C66LB 48\" 4K Ultra HD OLED HDR evo AI Smart TV - OLED48C66LB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/oled48c66lb",
-   "price": 1099,
-   "image": "https://cdn6.hughes.co.uk/media/68/67/21/1787922661/LG-OLED48C66LB-EL.jpg",
    "inStock": true
   },
   {
@@ -465,6 +454,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "oled77g64lw",
+   "mpn": "OLED77G64LW",
+   "brand": "Lg",
+   "title": "LG G64 Evo AI 77\" 4K Ultra HD OLED 120Hz Smart TV - OLED77G64LW",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/oled77g64lw",
+   "price": 3599,
+   "image": "https://cdn6.hughes.co.uk/media/a7/27/92/1787916613/LG-OLED77G64LW-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "43nu900b6la",
    "mpn": "43NU900B6LA",
    "brand": "Lg",
@@ -509,6 +509,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "75nu900b6la",
+   "mpn": "75NU900B6LA",
+   "brand": "Lg",
+   "title": "LG NU900 75\" 4K Ultra HD LED HDR Smart TV - 75NU900B6LA",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/75nu900b6la",
+   "price": 709,
+   "image": "https://cdn6.hughes.co.uk/media/72/4d/ae/1787934499/LG-75NU900B6LA-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "85nu900b6la",
    "mpn": "85NU900B6LA",
    "brand": "Lg",
@@ -527,6 +538,17 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/98nu900b6lb",
    "price": 1699,
    "image": "https://cdn6.hughes.co.uk/media/6a/65/be/1785235789/LG-98NU900B6LB-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "100qned87b6",
+   "mpn": "100QNED87B6A",
+   "brand": "Lg",
+   "title": "LG QNED87 100\" 4K QNED Mini LED Smart TV - 100QNED87B6A",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/100qned87b6",
+   "price": 3299,
+   "image": "https://cdn6.hughes.co.uk/media/60/1a/ba/1778246259/LG-100QNED87B6-EL.jpg",
    "inStock": false
   },
   {
@@ -564,13 +586,13 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "75qned87b6a",
-   "mpn": "75QNED87B6A",
+   "sku": "115qned93b6",
+   "mpn": "115QNED93B6",
    "brand": "Lg",
-   "title": "LG QNED87 75\" 4K QNED Mini LED Smart TV - 75QNED87B6A",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/75qned87b6a",
-   "price": 1299,
-   "image": "https://cdn6.hughes.co.uk/media/2a/fc/64/1778245998/LG-75QNED87B6A-EL.jpg",
+   "title": "LG QNED93B6 115\" 4K Ultra HD HDR Smart TV - 115QNED93B6",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/lg/115qned93b6",
+   "price": 7999,
+   "image": "https://cdn6.hughes.co.uk/media/68/43/28/1788275022/LG-115QNED93B6-EL.jpg",
    "inStock": false
   },
   {
@@ -608,14 +630,25 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "tb43w61aeyc",
-   "mpn": "TB-43W61AEY",
+   "sku": "tb50w61aeyc",
+   "mpn": "TB-50W61AEY",
    "brand": "Panasonic",
-   "title": "Panasonic W61AEY 43\" 4K Ultra HD LED HDR Smart TV - TB-43W61AEY",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tb43w61aeyc",
-   "price": 299.99,
-   "image": "https://cdn6.hughes.co.uk/media/ed/e2/63/1788440862/PAN-TB43W61AEYC-EL.jpg",
+   "title": "Panasonic W61AEY 50\" 4K Ultra HD LED HDR Smart TV - TB-50W61AEY",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tb50w61aeyc",
+   "price": 349.99,
+   "image": "https://cdn6.hughes.co.uk/media/2c/91/cd/1790598773/Pan_50W61A_1.jpg",
    "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "tb55w61aeyc",
+   "mpn": "TB-55W61AEY",
+   "brand": "Panasonic",
+   "title": "Panasonic W61AEY 55\" 4K Ultra HD LED HDR Smart TV - TB-55W61AEY",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tb55w61aeyc",
+   "price": 399.99,
+   "image": "https://cdn6.hughes.co.uk/media/2c/f2/32/1788439671/PAN-TB55W61AEYC-EL.jpg",
+   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -652,17 +685,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "tv55w85beyc",
-   "mpn": "TV-55W85BEY",
-   "brand": "Panasonic",
-   "title": "Panasonic W85BEY 55\" 4K Ultra HD QLED Fire TV - TV-55W85BEY",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv55w85beyc",
-   "price": 549,
-   "image": "https://cdn6.hughes.co.uk/media/cb/0d/29/1754491144/Televisions%20and%20electronic%20displays%20-%20Panasonic%20-%20TV-55W85BEY.jpeg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "tv65w85beyc",
    "mpn": "TV-65W85BEY",
    "brand": "Panasonic",
@@ -670,17 +692,6 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv65w85beyc",
    "price": 649,
    "image": "https://cdn6.hughes.co.uk/media/1e/00/7c/1755001838/PAN-TV65W85BEY_E.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "tv65w85bey",
-   "mpn": "TV65W85BEY",
-   "brand": "Panasonic",
-   "title": "Panasonic W85BEY 65\" 4K Ultra HD QLED Fire TV - TV65W85BEY",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv65w85bey",
-   "price": 699,
-   "image": "https://cdn6.hughes.co.uk/media/a5/c3/f6/1754490720/W85BEY-Series-B.jpg",
    "inStock": false
   },
   {
@@ -718,6 +729,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "tv65z90beba",
+   "mpn": "TV-65Z90BEB",
+   "brand": "Panasonic",
+   "title": "Panasonic Z90 Series 65\" 4K Ultra HD OLED Freely Fire TV - TV-65Z90BEB",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv65z90beba",
+   "price": 1499,
+   "image": "https://cdn6.hughes.co.uk/media/a8/2c/5d/1748945461/PAN-TV65Z90BEB-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "tv55z95beba",
    "mpn": "TV-55Z95BEB",
    "brand": "Panasonic",
@@ -725,17 +747,6 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv55z95beba",
    "price": 1599.99,
    "image": "https://cdn6.hughes.co.uk/media/23/09/b1/1793266105/TV55Z95BEBA-Main.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "tv65z95beba",
-   "mpn": "TV-65Z95BEB",
-   "brand": "Panasonic",
-   "title": "Panasonic Z95 Series 65\" 4K Ultra HD OLED Freely Fire TV - TV-65Z95BEB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/panasonic/tv65z95beba",
-   "price": 1899,
-   "image": "https://cdn6.hughes.co.uk/media/b8/25/71/1782394012/PAN-TV65Z95BEBA-EL.jpg",
    "inStock": false
   },
   {
@@ -762,13 +773,13 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "ue55m70h",
-   "mpn": "UE55M70H",
+   "sku": "ue65m70h",
+   "mpn": "UE65M70H",
    "brand": "Samsung",
-   "title": "Samsung M70H 55\" 4K Ultra HD Mini LED HDR Vision AI Smart TV - UE55M70H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/ue55m70h",
-   "price": 399,
-   "image": "https://cdn6.hughes.co.uk/media/13/cc/38/1779449155/SAM-UE55M70H-EL.jpg",
+   "title": "Samsung M70H 65\" 4K Ultra HD Mini LED HDR Vision AI Smart TV - UE65M70H",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/ue65m70h",
+   "price": 529,
+   "image": "https://cdn6.hughes.co.uk/media/c8/09/c8/1779449197/SAM-UE65M70H-EL.jpg",
    "inStock": true
   },
   {
@@ -828,39 +839,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "qe55qn73h",
-   "mpn": "QE55QN73H",
-   "brand": "Samsung",
-   "title": "Samsung QN73H 55\" 4K Ultra HD Neo QLED Smart TV - QE55QN73H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe55qn73h",
-   "price": 699,
-   "image": "https://cdn6.hughes.co.uk/media/63/5d/9b/1779811589/SAM-QE55QN73H-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe75qn73h",
-   "mpn": "QE75QN73H",
-   "brand": "Samsung",
-   "title": "Samsung QN73H 75\" 4K Ultra HD Neo QLED Smart TV - QE75QN73H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe75qn73h",
-   "price": 1299,
-   "image": "https://cdn6.hughes.co.uk/media/73/12/47/1779812136/SAM-QE75QN73H-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe85qn73h",
-   "mpn": "QE85QN73H",
-   "brand": "Samsung",
-   "title": "Samsung QN73H 85\" 4K Ultra HD Neo QLED Smart TV - QE85QN73H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe85qn73h",
-   "price": 1799,
-   "image": "https://cdn6.hughes.co.uk/media/ff/1c/52/1779812448/SAM-QE85QN73H-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "qe100qn80h",
    "mpn": "QE100QN80H",
    "brand": "Samsung",
@@ -890,7 +868,7 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe55qn80h",
    "price": 799,
    "image": "https://cdn6.hughes.co.uk/media/6e/fb/2d/1779884090/SAM-QE55QN80H-EL.jpg",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -905,35 +883,13 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "qe85qn80h",
-   "mpn": "QE85QN80H",
-   "brand": "Samsung",
-   "title": "Samsung QN80H 85\" 4K Ultra HD Neo QLED Smart TV - QE85QN80H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe85qn80h",
-   "price": 2099,
-   "image": "https://cdn6.hughes.co.uk/media/6e/9d/16/1779884569/SAM-QE85QN80H-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "mre55r85h",
    "mpn": "MRE55R85H",
    "brand": "Samsung",
    "title": "Samsung R85H 55\" 4K Ultra HD Micro RGB Vision AI Smart TV - MRE55R85H",
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/mre55r85h",
-   "price": 769,
+   "price": 749,
    "image": "https://cdn6.hughes.co.uk/media/13/d1/66/1788515880/SAM-MRE55R85H-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "mre65r85h",
-   "mpn": "MRE65R85H",
-   "brand": "Samsung",
-   "title": "Samsung R85H 65\" 4K Ultra HD Micro RGB Vision AI Smart TV - MRE65R85H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/mre65r85h",
-   "price": 999,
-   "image": "https://cdn6.hughes.co.uk/media/ef/66/8b/1788515681/SAM-MRE65R85H-EL.jpg",
    "inStock": true
   },
   {
@@ -949,25 +905,14 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "mre85r85h",
-   "mpn": "MRE85R85H",
+   "sku": "qe48s85h",
+   "mpn": "QE48S85H",
    "brand": "Samsung",
-   "title": "Samsung R85H 85\" 4K Ultra HD Micro RGB Vision AI Smart TV - MRE85R85H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/mre85r85h",
-   "price": 2299,
-   "image": "https://cdn6.hughes.co.uk/media/32/14/ff/1788515233/SAM-MRE85R85H-EL.jpg",
+   "title": "Samsung S85H 48\" 4K Ultra HD OLED Vision AI Smart TV - QE48S85H",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe48s85h",
+   "price": 799,
+   "image": "https://cdn6.hughes.co.uk/media/b6/73/72/1790868655/SAM-QE48S85H-EL.jpg",
    "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe55s85h",
-   "mpn": "QE55S85H",
-   "brand": "Samsung",
-   "title": "Samsung S85H 55\" 4K Ultra HD OLED Vision AI Smart TV - QE55S85H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe55s85h",
-   "price": 999,
-   "image": "https://cdn6.hughes.co.uk/media/03/c6/03/1790869201/SAM-QE65S85H-EL.jpg",
-   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -976,7 +921,7 @@
    "brand": "Samsung",
    "title": "Samsung S85H 65\" 4K Ultra HD OLED Vision AI Smart TV - QE65S85H",
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe65s85h",
-   "price": 1399,
+   "price": 1299,
    "image": "https://cdn6.hughes.co.uk/media/03/c6/03/1790869201/SAM-QE65S85H-EL.jpg",
    "inStock": true
   },
@@ -993,36 +938,14 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "qe55s90h",
-   "mpn": "QE55S90H",
+   "sku": "qe83s90h",
+   "mpn": "QE83S90H",
    "brand": "Samsung",
-   "title": "Samsung S90H 55\" 4K Ultra HD OLED HDR Vision AI Smart TV - QE55S90H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe55s90h",
-   "price": 1199,
-   "image": "https://cdn6.hughes.co.uk/media/10/07/ef/1779465500/SAM-QE55S90H-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe65s90h",
-   "mpn": "QE65S90H",
-   "brand": "Samsung",
-   "title": "Samsung S90H 65\" 4K Ultra HD OLED HDR Vision AI Smart TV - QE65S90H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe65s90h",
-   "price": 1699,
-   "image": "https://cdn6.hughes.co.uk/media/54/25/d5/1779465533/SAM-QE65S90H-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe48s95h",
-   "mpn": "QE48S95H",
-   "brand": "Samsung",
-   "title": "Samsung S95H 48\" 4K Ultra HD OLED HDR Smart TV - QE48S95H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe48s95h",
-   "price": 1299,
-   "image": "https://cdn6.hughes.co.uk/media/4d/01/35/1788514377/SAM-QE48S95H-EL.jpg",
-   "inStock": true
+   "title": "Samsung S90H 83\" 4K Ultra HD OLED HDR Vision AI Smart TV - QE83S90H",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe83s90h",
+   "price": 3799,
+   "image": "https://cdn6.hughes.co.uk/media/28/58/54/1779465598/SAM-QE83S90H-EL.jpg",
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -1070,6 +993,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "qe65ls03ha",
+   "mpn": "QE65LS03HA",
+   "brand": "Samsung",
+   "title": "Samsung The Frame 65\" LS03HA 4K Ultra HD 100Hz Smart TV - QE65LS03HA",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe65ls03ha",
+   "price": 1115,
+   "image": "https://cdn6.hughes.co.uk/media/52/8b/49/1789973483/QELS03HA-Series-2.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "qe55ls03hw",
    "mpn": "QE55LS03HW",
    "brand": "Samsung",
@@ -1089,28 +1023,6 @@
    "price": 1499,
    "image": "https://cdn6.hughes.co.uk/media/g0/d8/ee/1788452352/SAM-QE65LS03HW-EL.jpg",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "qe75ls03hw",
-   "mpn": "QE75LS03HW",
-   "brand": "Samsung",
-   "title": "Samsung The Frame Pro LS03HW 75\" 4K Ultra HD HDR Smart TV - QE75LS03HW",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/qe75ls03hw",
-   "price": 1879,
-   "image": "https://cdn6.hughes.co.uk/media/38/9d/9b/1788451559/SAM-QE75LS03HW-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "ue43u8020h",
-   "mpn": "UE43U8020H",
-   "brand": "Samsung",
-   "title": "Samsung U8020H 43\" 4K Ultra HD Vision AI Smart TV - UE43U8020H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/ue43u8020h",
-   "price": 249,
-   "image": "https://cdn6.hughes.co.uk/media/6a/7b/00/1788448514/SAM-UE43U8020H-EL.jpg",
-   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -1158,17 +1070,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "ue85u8020h",
-   "mpn": "UE85U8020H",
-   "brand": "Samsung",
-   "title": "Samsung U8020H 85\" 4K Ultra HD Vision AI Smart TV - UE85U8020H",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/samsung/ue85u8020h",
-   "price": 949,
-   "image": "https://cdn6.hughes.co.uk/media/f3/75/db/1788447444/SAM-UE85U8020H-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "k43s25m2pb",
    "mpn": "K43S25M2",
    "brand": "Sony",
@@ -1176,6 +1077,28 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k43s25m2pb",
    "price": 424.69,
    "image": "https://cdn6.hughes.co.uk/media/89/a3/ba/1778682149/SON-K43S25M2PB-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "k55s25m2pb",
+   "mpn": "K55S25M2",
+   "brand": "Sony",
+   "title": "Sony BRAVIA 2 II 55\" 4K Ultra HD Direct LED Google TV - K55S25M2",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k55s25m2pb",
+   "price": 559,
+   "image": "https://cdn6.hughes.co.uk/media/fb/5f/5e/1778682341/SON-K55S25M2PB-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "k65s25m2pb",
+   "mpn": "K65S25M2",
+   "brand": "Sony",
+   "title": "Sony BRAVIA 2 II 65\" 4K Ultra HD Direct LED Google TV - K65S25M2",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k65s25m2pb",
+   "price": 769,
+   "image": "https://cdn6.hughes.co.uk/media/d5/e5/da/1778682419/SON-K65S25M2PB-EL.jpg",
    "inStock": true
   },
   {
@@ -1188,6 +1111,28 @@
    "price": 629,
    "image": "https://cdn6.hughes.co.uk/media/45/70/65/1795086727/SON-K43XR38M2PB-11.jpg",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "k50xr38m2pb",
+   "mpn": "K50XR38M2PB",
+   "brand": "Sony",
+   "title": "Sony BRAVIA 3 II 50\" 4K Ultra HD LED HDR Smart TV - K50XR38M2PB",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k50xr38m2pb",
+   "price": 699,
+   "image": "https://cdn6.hughes.co.uk/media/9e/1d/ef/1795086766/SON-K50XR38M2PB-11.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "k55xr38m2pb",
+   "mpn": "K55XR38M2PB",
+   "brand": "Sony",
+   "title": "Sony BRAVIA 3 II 55\" 4K Ultra HD LED HDR Smart TV - K55XR38M2PB",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k55xr38m2pb",
+   "price": 799,
+   "image": "https://cdn6.hughes.co.uk/media/c8/e1/ba/1795086801/SON-K55XR38M2PB-11.jpg",
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -1213,17 +1158,6 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "k85s38bp.uka",
-   "mpn": "K85S38B",
-   "brand": "Sony",
-   "title": "Sony BRAVIA 3 KS38B 85\" 4K Ultra HD LED HDR Smart TV - K85S38B",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k85s38bp.uka",
-   "price": 1229,
-   "image": "https://cdn6.hughes.co.uk/media/18/bf/37/1749727306/SON-K85S38BP-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
    "sku": "k55xr55b.uka",
    "mpn": "K55XR55B",
    "brand": "Sony",
@@ -1232,17 +1166,6 @@
    "price": 938.79,
    "image": "https://cdn6.hughes.co.uk/media/a7/c5/66/1743771507/SON-K55XR55B-EL.jpg",
    "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "k50xr75m2pb",
-   "mpn": "K50XR75M2PB",
-   "brand": "Sony",
-   "title": "Sony BRAVIA 7 II XR75M2PB 50\" 4K Ultra HD RGB LED HDR Smart TV - K50XR75M2PB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k50xr75m2pb",
-   "price": 1349,
-   "image": "https://cdn6.hughes.co.uk/media/99/0c/46/1788785546/SON-K50XR75M2PB-EL.jpg",
-   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -1257,47 +1180,14 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "k65xr75m2b",
-   "mpn": "K65XR75M2PB",
+   "sku": "k85xr75m2pb",
+   "mpn": "K85XR75M2PB",
    "brand": "Sony",
-   "title": "Sony BRAVIA 7 II XR75M2PB 65\" 4K Ultra HD RGB LED HDR Smart TV - K65XR75M2PB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k65xr75m2b",
-   "price": 1749,
-   "image": "https://cdn6.hughes.co.uk/media/b9/6f/4e/1788788649/SON-K65XR75M2B-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "k75xr75m2pb",
-   "mpn": "K75XR75M2PB",
-   "brand": "Sony",
-   "title": "Sony BRAVIA 7 II XR75M2PB 75\" 4K Ultra HD RGB LED HDR Smart TV - K75XR75M2PB",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k75xr75m2pb",
-   "price": 2235,
-   "image": "https://cdn6.hughes.co.uk/media/dd/7f/3d/1788790211/SON-K75XR75M2PB-EL.jpg",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "k55xr8m25bp.uka",
-   "mpn": "K55XR8M25BP",
-   "brand": "Sony",
-   "title": "Sony BRAVIA 8 II 55\" 4K QD-OLED Google TV with Acoustic Surface Audio+ - K55XR8M25BP",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k55xr8m25bp.uka",
-   "price": 1699,
-   "image": "https://cdn6.hughes.co.uk/media/e8/0c/dd/1743782550/SON-K55XR8M25BP-EL.jpg",
+   "title": "Sony BRAVIA 7 II XR75M2PB 85\" 4K Ultra HD RGB LED HDR Smart TV - K85XR75M2PB",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k85xr75m2pb",
+   "price": 2899,
+   "image": "https://cdn6.hughes.co.uk/media/e0/b5/83/1788792668/SON-K85XR75M2PB-EL.jpg",
    "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "k65xr8m25b.uka",
-   "mpn": "K65XR8M25B",
-   "brand": "Sony",
-   "title": "Sony BRAVIA 8 II 65\" 4K QD-OLED Google TV with Acoustic Surface Audio+ - K65XR8M25B",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/sony/k65xr8m25b.uka",
-   "price": 2099,
-   "image": "https://cdn6.hughes.co.uk/media/1c/09/4a/1743782647/SON-K65XR8M25B-EL.jpg",
-   "inStock": true
   },
   {
    "retailer": "uk-hughes",
@@ -1377,46 +1267,24 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "65a400muk",
-   "mpn": "65A400M",
+   "sku": "55a400muk",
+   "mpn": "55A400M",
    "brand": "Tcl",
-   "title": "TCL A400M 65\" 4K Ultra HD QD-Mini LED HDR Smart TV - 65A400M",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/65a400muk",
-   "price": 649,
-   "image": "https://cdn6.hughes.co.uk/media/9a/21/1b/1788949444/TCL-65A400MUK-EL.jpg",
-   "inStock": false
+   "title": "TCL A400M 55\" 4K Ultra HD QD-Mini LED HDR Smart TV - 55A400M",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/55a400muk",
+   "price": 549,
+   "image": "https://cdn6.hughes.co.uk/media/df/85/48/1788946752/TCL-55A400MUK-EL.jpg",
+   "inStock": true
   },
   {
    "retailer": "uk-hughes",
-   "sku": "75a400muk",
-   "mpn": "75A400M",
+   "sku": "43a400pro-uk",
+   "mpn": "43A400PRO-UK",
    "brand": "Tcl",
-   "title": "TCL A400M 75\" 4K Ultra HD QD-Mini LED HDR Smart TV - 75A400M",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75a400muk",
-   "price": 999,
-   "image": "https://cdn6.hughes.co.uk/media/09/55/e3/1788952117/TCL-75A400MUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "85a400muk",
-   "mpn": "85A400M",
-   "brand": "Tcl",
-   "title": "TCL A400M 85\" 4K Ultra HD QD-Mini LED HDR Smart TV - 85A400M",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85a400muk",
-   "price": 1299,
-   "image": "https://cdn6.hughes.co.uk/media/8e/ea/d9/1780412538/TCL_85_A400M_HERO_FRONT.png",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "98a400muk",
-   "mpn": "98A400M",
-   "brand": "Tcl",
-   "title": "TCL A400M 98\" 4K Ultra HD QD-Mini LED HDR Smart TV - 98A400M",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/98a400muk",
-   "price": 1799,
-   "image": "https://cdn6.hughes.co.uk/media/85/0e/a2/1788957855/TCL-98A400MUK-EL.jpg",
+   "title": "TCL A400PRO 43\" 4K Ultra HD QD-Mini LED HDR Google Smart TV - 43A400PRO-UK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/43a400pro-uk",
+   "price": 469,
+   "image": "https://cdn6.hughes.co.uk/media/80/1b/6c/1788944483/TCL-43A400PRO-UK-EL.jpg",
    "inStock": false
   },
   {
@@ -1429,6 +1297,28 @@
    "price": 749,
    "image": "https://cdn6.hughes.co.uk/media/8e/93/b8/1788946980/TCL-55A400PRO-UK-EL.jpg",
    "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "65a400pro-uk",
+   "mpn": "65A400PRO-UK",
+   "brand": "Tcl",
+   "title": "TCL A400PRO 65\" 4K Ultra HD QD-Mini LED HDR Google Smart TV - 65A400PRO-UK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/65a400pro-uk",
+   "price": 899,
+   "image": "https://cdn6.hughes.co.uk/media/94/76/97/1788949643/TCL-65A400PRO-UK-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "75a400pro-uk",
+   "mpn": "75A400PRO-UK",
+   "brand": "Tcl",
+   "title": "TCL A400PRO 75\" 4K Ultra HD QD-Mini LED HDR Google Smart TV - 75A400PRO-UK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75a400pro-uk",
+   "price": 1099,
+   "image": "https://cdn6.hughes.co.uk/media/85/d2/74/1788952376/TCL-75A400PRO-UK-EL.jpg",
+   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -1476,46 +1366,13 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "55c8luk",
-   "mpn": "55C8LUK",
+   "sku": "98c8luk",
+   "mpn": "98C8LUK",
    "brand": "Tcl",
-   "title": "TCL C8LUK 55\" 4K Ultra HD SQD-Mini LED Smart TV - 55C8LUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/55c8luk",
-   "price": 899,
-   "image": "https://cdn6.hughes.co.uk/media/16/4c/ab/1788947648/TCL-55C8LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "65c8luk",
-   "mpn": "65C8LUK",
-   "brand": "Tcl",
-   "title": "TCL C8LUK 65\" 4K Ultra HD SQD-Mini LED Smart TV - 65C8LUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/65c8luk",
-   "price": 1299,
-   "image": "https://cdn6.hughes.co.uk/media/3f/9d/0c/1788950959/TCL-65C8LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "75c8luk",
-   "mpn": "75C8LUK",
-   "brand": "Tcl",
-   "title": "TCL C8LUK 75\" 4K Ultra HD SQD-Mini LED Smart TV - 75C8LUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75c8luk",
-   "price": 1799,
-   "image": "https://cdn6.hughes.co.uk/media/05/70/35/1788952667/TCL-75C8LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "85c8luk",
-   "mpn": "85C8LUK",
-   "brand": "Tcl",
-   "title": "TCL C8LUK 85\" 4K Ultra HD SQD-Mini LED Smart TV - 85C8LUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85c8luk",
-   "price": 2499,
-   "image": "https://cdn6.hughes.co.uk/media/70/b2/b4/1788956730/TCL-85C8LUK-EL.jpg",
+   "title": "TCL C8LUK 98\" 4K Ultra HD SQD-Mini LED Smart TV - 98C8LUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/98c8luk",
+   "price": 2799,
+   "image": "https://cdn6.hughes.co.uk/media/2f/fd/f7/1780480333/01%20Hero%20Front%20UK%20C8L_98_1600x1100.jpg",
    "inStock": false
   },
   {
@@ -1542,6 +1399,17 @@
   },
   {
    "retailer": "uk-hughes",
+   "sku": "50p7luk",
+   "mpn": "50P7L-UK",
+   "brand": "Tcl",
+   "title": "TCL P7L 50\" 4K Smart QLED Google AI TV - 50P7L-UK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/50p7luk",
+   "price": 349,
+   "image": "https://cdn6.hughes.co.uk/media/dc/22/84/1788945240/TCL-50P7LUK-EL.jpg",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-hughes",
    "sku": "55p7luk",
    "mpn": "55P7L-UK",
    "brand": "Tcl",
@@ -1549,39 +1417,6 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/55p7luk",
    "price": 379,
    "image": "https://cdn6.hughes.co.uk/media/55/06/61/1788948576/TCL-55P7LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "65p7luk",
-   "mpn": "65P7L-UK",
-   "brand": "Tcl",
-   "title": "TCL P7L 65\" 4K Smart QLED Google AI TV - 65P7L-UK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/65p7luk",
-   "price": 549,
-   "image": "https://cdn6.hughes.co.uk/media/9d/af/71/1788951102/TCL-65P7LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "75p7luk",
-   "mpn": "75P7L-UK",
-   "brand": "Tcl",
-   "title": "TCL P7L 75\" 4K Smart QLED Google AI TV - 75P7L-UK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75p7luk",
-   "price": 729,
-   "image": "https://cdn6.hughes.co.uk/media/5d/c1/5d/1788952856/TCL-75P7LUK-EL.jpg",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "85p7luk",
-   "mpn": "85P7L-UK",
-   "brand": "Tcl",
-   "title": "TCL P7L 85\" 4K Smart QLED Google AI TV - 85P7L-UK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85p7luk",
-   "price": 999,
-   "image": "https://cdn6.hughes.co.uk/media/7f/8b/a6/1786364435/TCL-85P7LUK-EL.jpg",
    "inStock": false
   },
   {
@@ -1597,13 +1432,35 @@
   },
   {
    "retailer": "uk-hughes",
-   "sku": "98rm9luk",
-   "mpn": "98RM9L-UK",
+   "sku": "75rm7luk",
+   "mpn": "75RM7LUK",
    "brand": "Tcl",
-   "title": "TCL RM9L 98\" 4K Smart RGB-Mini LED Google AI TV - 98RM9L-UK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/98rm9luk",
-   "price": 6299,
-   "image": "https://cdn6.hughes.co.uk/media/1d/9e/84/1788958347/TCL-98RM9LUK-EL.jpg",
+   "title": "TCL RM7L 75\" 4K Ultra HD RGB-Mini LED TV - 75RM7LUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75rm7luk",
+   "price": 1199,
+   "image": "https://cdn6.hughes.co.uk/media/b3/80/38/1788953064/TCL-75RM7LUK-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "85rm7luk",
+   "mpn": "85RM7LUK",
+   "brand": "Tcl",
+   "title": "TCL RM7L 85\" 4K Ultra HD RGB-Mini LED TV - 85RM7LUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85rm7luk",
+   "price": 1699,
+   "image": "https://cdn6.hughes.co.uk/media/8f/f3/49/1788957073/TCL-85RM7LUK-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "85rm9luk",
+   "mpn": "85RM9L-UK",
+   "brand": "Tcl",
+   "title": "TCL RM9L 85\" 4K Smart RGB-Mini LED Google AI TV - 85RM9L-UK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85rm9luk",
+   "price": 4999,
+   "image": "https://cdn6.hughes.co.uk/media/c2/08/ef/1788957209/TCL-85RM9LUK-EL.jpg",
    "inStock": false
   },
   {
@@ -1649,17 +1506,6 @@
    "price": 199,
    "image": "https://cdn6.hughes.co.uk/media/e8/82/66/1784200584/TCL-43V5DUK-EL.jpg",
    "inStock": true
-  },
-  {
-   "retailer": "uk-hughes",
-   "sku": "55v6cuk",
-   "mpn": "55V6CUK",
-   "brand": "Tcl",
-   "title": "TCL V6CUK 55\" 4K Ultra HD DLED HDR Google Smart TV - 55V6CUK",
-   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/55v6cuk",
-   "price": 289,
-   "image": "https://cdn6.hughes.co.uk/media/fe/6f/04/1737473708/tcl-55v6c-uk-EL.jpg",
-   "inStock": false
   },
   {
    "retailer": "uk-hughes",
@@ -1714,6 +1560,28 @@
    "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75v6duk",
    "price": 549,
    "image": "https://cdn6.hughes.co.uk/media/0d/48/9f/1788953287/TCL-75V6DUK-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "75x11luk",
+   "mpn": "75X11LUK",
+   "brand": "Tcl",
+   "title": "TCL X11L 75\" 4K Ultra HD SQD-Mini LED Smart TV - 75X11LUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/75x11luk",
+   "price": 3499,
+   "image": "https://cdn6.hughes.co.uk/media/e6/c1/1f/1788956168/TCL-75X11LUK-EL.jpg",
+   "inStock": false
+  },
+  {
+   "retailer": "uk-hughes",
+   "sku": "85x11luk",
+   "mpn": "85X11LUK",
+   "brand": "Tcl",
+   "title": "TCL X11L 85\" 4K Ultra HD SQD-Mini LED Smart TV - 85X11LUK",
+   "url": "https://www.hughes.co.uk/product/tv-and-entertainment/televisions/all-televisions/tcl/85x11luk",
+   "price": 4999,
+   "image": "https://cdn6.hughes.co.uk/media/59/56/d4/1788957440/TCL-85X11LUK-EL.jpg",
    "inStock": false
   }
  ]

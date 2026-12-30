@@ -7,7 +7,7 @@ import { PhoneCard } from "@/components/PhoneCard";
 import { PhoneOffers } from "@/components/PhoneOffers";
 import { ReportPrice } from "@/components/ReportForms";
 import { PriceChart } from "@/components/PriceChart";
-import { checkVariant, getProduct, storeCheckedAt, getProducts, getSeries, getVsPairs, regionUpdatedAt, similarPhones, summarise, productHref, categoryHref } from "@/lib/catalog";
+import { checkVariant, weekOnly, getProduct, storeCheckedAt, getProducts, getSeries, getVsPairs, regionUpdatedAt, similarPhones, summarise, productHref, categoryHref } from "@/lib/catalog";
 import { HOME_PATH, money, withXDefault, REGION_IDS, REGIONS, withRegion, type RegionId } from "@/lib/region";
 import { categoryById } from "@/lib/categories";
 import type { CategoryId, Phone, RetailerId } from "@/lib/types";
@@ -24,6 +24,7 @@ import { cleanedSlug, searchOffer, productDescription, productForGoogle, product
 import { productFound } from "@/lib/search-found";
 import { guidesForCategory } from "@/lib/guides";
 import { categoryPosition, priceMove } from "@/lib/product-facts";
+import { weekOfHistory } from "@/lib/history-week";
 
 export type ProductParams = Promise<{ category: string; slug: string }>;
 const load = async (params: ProductParams, region: RegionId) => {
@@ -146,7 +147,7 @@ export async function ProductView({ params, region }: { params: ProductParams; r
       v.id,
       <div key={v.id}>
         <div className="mb-3 text-xs font-medium text-ink-mute">{checks[v.id].check.chartLabel}</div>
-        <PriceChart points={checks[v.id].check.points} region={region} />
+        <PriceChart history={weekOfHistory(checks[v.id].check.points)!} href={productHref(phone)} variant={v.id} region={region} />
       </div>,
     ]),
   );
@@ -280,7 +281,7 @@ export async function ProductView({ params, region }: { params: ProductParams; r
       </nav>
 
       <Suspense>
-        <PhoneOffers phone={withAmazon(phone, region)} chart={chart} checks={checks} checkedAt={storeCheckedAt(phone.category, region)} />
+        <PhoneOffers phone={withAmazon(phone, region)} chart={chart} checks={weekOnly(checks)} checkedAt={storeCheckedAt(phone.category, region)} />
       </Suspense>
       <ReportPrice
         product={`${phone.brand} ${phone.model}`}
