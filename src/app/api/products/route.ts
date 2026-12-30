@@ -1,4 +1,4 @@
-import { checkVariant, cheapestStore, getProduct, getProducts, summarise } from "@/lib/catalog";
+import { checkVariant, getProduct, getProducts, summarise } from "@/lib/catalog";
 import { weekOfHistory } from "@/lib/history-week";
 import { parseProductQuery } from "@/lib/product-refs";
 
@@ -31,5 +31,5 @@ export function GET(req: Request) {
     const [p] = found;
     return Response.json({ products: [{ ...p, history: Object.fromEntries(p.variants.map((v) => [v.id, weekOfHistory(checkVariant(p, v).check.points)])) }] }, { headers: CACHED });
   }
-  return Response.json({ products: q.view === "summary" ? found.map((p) => ({ ...summarise(p), bestStore: cheapestStore(p) })) : found }, { headers: CACHED });
+  return Response.json({ products: q.view === "summary" ? found.map((p) => summarise(p)) : found }, { headers: CACHED });
 }

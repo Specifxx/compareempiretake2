@@ -10,8 +10,7 @@
  */
 import type { PhoneSummary } from "./catalog";
 import type { RegionId } from "./region";
-import type { CategoryId, Offer, Phone, RetailerId } from "./types";
-import { RETAILERS } from "./retailers";
+import type { CategoryId } from "./types";
 
 /** Products per page of the grid, and the number the server renders. */
 export const PAGE_SIZE = 48;
@@ -36,8 +35,6 @@ export interface CardItem {
   ebayPrice?: number;
   network?: "5G" | "4G";
   foldable?: boolean;
-  /** The cheapest in-stock store's listing, for the card's "Buy at" button (lib/catalog.ts buyTarget). */
-  buy?: { r: RetailerId; u: string };
 }
 
 /** A card plus what the grid filters and sorts on. */
@@ -47,13 +44,6 @@ export interface GridItem extends CardItem {
   storages: number[];
   /** Only the specs this category filters on (FACETS); absent when it has none. */
   facets?: Record<string, string>;
-}
-
-/** The listing a card's buy button opens: in stock, outright, and priced at the product's best price. */
-export function buyTarget(p: Pick<Phone, "bestPrice" | "variants">): { r: RetailerId; u: string } | undefined {
-  let best: Offer | undefined;
-  for (const v of p.variants) for (const o of v.offers) if (o.inStock && o.kind !== "plan" && o.url && (!best || o.price < best.price)) best = o;
-  return best && best.price === p.bestPrice && RETAILERS[best.retailer] ? { r: best.retailer, u: best.url } : undefined;
 }
 
 export const SORTS = {
@@ -244,7 +234,6 @@ export function toGridItem(p: PhoneSummary, category: string): GridItem {
     ...(p.atLowest ? { atLowest: true } : {}),
     ...(p.inStock ? { inStock: true } : {}),
     ...(p.foldable ? { foldable: true } : {}),
-    ...(p.buy ? { buy: p.buy } : {}),
     ...(Object.keys(facets).length ? { facets } : {}),
   };
 }

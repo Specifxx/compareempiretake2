@@ -25,7 +25,6 @@ import { HomeStory, heroTries } from "@/components/home/HomeStory";
 import { SearchTries } from "@/components/home/SearchTries";
 import { HeroBoard } from "@/components/HeroBoard";
 import { homeLine } from "@/lib/price-label";
-import { RETAILERS } from "@/lib/retailers";
 import { SITE_NAME } from "@/lib/site";
 import { firstBacked } from "@/lib/store-rows";
 
@@ -89,7 +88,6 @@ export function HomeView({ region }: { region: RegionId }) {
                 product: named.product.name,
                 option: named.option,
                 price: $(named.offer.price),
-                store: RETAILERS[named.offer.retailer].name,
               })}{" "}
             </>
           )}

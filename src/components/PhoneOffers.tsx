@@ -85,8 +85,9 @@ export function PhoneOffers({
     return [...new Set([...fromColour, ...phone.images])].slice(0, 6);
   }, [colour, shown, phone.images]);
   const best = rows[0]?.best;
-  // The line under the name and the phone buy bar: the cheapest store, only while it has stock.
+  // The line under the name and the phone price bar: the lowest price, only while a store has stock.
   const topBuy = best?.inStock ? best : undefined;
+  const inStockRows = rows.filter((r) => r.best.inStock).length;
   // The first row's own price, so the figure and the store beside it are the same listing when a colour is picked.
   const low = best?.price ?? variant.bestPrice;
 
@@ -122,8 +123,7 @@ export function PhoneOffers({
           {/* Country, day and our name with the price: often all an AI answer sees of the page (lib/price-label.ts). */}
           <p className="mt-2 text-sm text-ink-soft" suppressHydrationWarning>
             {priceLabel({ region, readAt: best && checkedAt[best.retailer], variant: vLabel, stores: rows.length, inStock: !!topBuy })}{" "}
-            <span className="font-semibold text-ink">{$(low)}</span>{" "}
-            {topBuy && <>at {RETAILERS[topBuy.retailer].name}</>}
+            <span className="font-semibold text-ink">{$(low)}</span>
           </p>
         </div>
         {(phone.variants.length > 1 || colours.length > 1) && (
@@ -181,7 +181,7 @@ export function PhoneOffers({
             {chart[variant.id]}
           </div>
         </section>
-        <section data-item="rows" className="order-6 min-w-0 lg:order-none">
+        <section data-item="rows" className="order-6 min-w-0 scroll-mt-24 lg:order-none" id="prices">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             {planRows.length > 0 ? (
             <div className="inline-flex rounded-xl border border-line bg-bg-sunk p-1" role="tablist">
@@ -275,7 +275,7 @@ export function PhoneOffers({
           <PinnedMarketplaces phone={phone} variantId={variant.id} variantQuery={mq} product={href} cheapest={best?.price} part="after" />
           <p className="mt-3 text-xs text-ink-mute">
             Repayments are for the phone only; you also pay for a mobile plan from that carrier. Leaving early usually means paying off the rest of the phone.
-            {rows.length > 0 && best && <> Buying outright from {RETAILERS[best.retailer].name} at {$(best.price)} and adding any SIM-only plan is often cheaper.</>}
+            {rows.length > 0 && best && <> Buying outright from {$(best.price)} and adding any SIM-only plan is often cheaper.</>}
           </p>
           </>
           )}
@@ -287,27 +287,15 @@ export function PhoneOffers({
           </p>
         </section>
       </div>
-      {/* The phone buy bar (2026-12-07): the price and the cheapest store, slid up only once the visitor has scrolled past the
+      {/* The phone price bar: the lowest price, how many stores and a way back to every price, naming no store (owner, 2026-12-30), slid up only once the visitor has scrolled past the
           store list (owner, 2026-12-22: calmer pages). `data-buybar` (BuyBarReveal) tells the bottom nav and the ad dock to step
           aside while it shows. Under lg only. */}
       {topBuy && (
         <BuyBarReveal className="buybar fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-line bg-bg-card px-4 pt-1.5 shadow-[0_-10px_30px_-18px_rgb(0_0_0/0.45)] lg:hidden" style={{ paddingBottom: "calc(0.375rem + env(safe-area-inset-bottom))" }}>
           <p className="min-w-0 flex-1 truncate text-sm text-ink-mute">
-            <span className="price text-base">{$(topBuy.price)}</span> at {RETAILERS[topBuy.retailer].name}
+            From <span className="price text-base">{$(topBuy.price)}</span> · {inStockRows} {inStockRows === 1 ? "store" : "stores"} in stock
           </p>
-          <a
-            href={storeLink(topBuy.url, "buybar").href}
-            target="_blank"
-            rel={storeLink(topBuy.url, "buybar").rel}
-            data-buy={topBuy.retailer}
-            data-buy-product={href}
-            data-buy-price={topBuy.price}
-            data-buy-kind="buybar"
-            className="btn-primary min-h-[2.5rem] shrink-0 px-4"
-          >
-            Go to store
-            <ExternalIcon className="h-4 w-4" />
-          </a>
+          <a href="#prices" className="btn-primary min-h-[2.5rem] shrink-0 px-4">See all prices</a>
         </BuyBarReveal>
       )}
     </div>

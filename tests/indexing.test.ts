@@ -93,28 +93,28 @@ test("store titles are decoded before they name a brand or mint a slug", () => {
   assert.equal(cleanTitle("Sony WH-1000XM6 — Black"), "Sony WH-1000XM6 — Black", "a plain title is untouched");
 });
 
-test("product titles say the price, the store and the stores compared, within 70 characters", () => {
-  const t = productTitle({ name: 'Apple iPad Air 11" (M4)', place: "Australia", price: "$987", store: "Harvey Norman", stores: 10 });
+test("product titles say the price and the stores compared, never one store, within 70 characters", () => {
+  const t = productTitle({ name: 'Apple iPad Air 11" (M4)', place: "Australia", price: "$987", stores: 10 });
   assert.equal(t, 'Apple iPad Air 11" (M4) price in Australia: $987, 10 stores compared');
   assert.ok(t.length <= 70, t);
-  assert.equal(productTitle({ name: "Google Pixel 11", place: "Australia", price: "$1,099", store: "JB Hi-Fi", stores: 6 }), "Google Pixel 11 price in Australia: $1,099, 6 stores compared", "the store form is 74 characters, so the next rung");
+  assert.equal(productTitle({ name: "Google Pixel 11", place: "Australia", price: "$1,099", stores: 6 }), "Google Pixel 11 price in Australia: $1,099, 6 stores compared");
   assert.match(t, /\$987/);
   assert.match(t, /10 stores/);
-  const one = productTitle({ name: "Google Pixel 11", place: "the UK", price: "£699", store: "Currys", stores: 1 });
-  assert.equal(one, "Google Pixel 11 price in the UK: £699 at Currys");
-  const long = productTitle({ name: "Samsung Galaxy Tab S9 Ultra 14.6 inch Wi-Fi Tablet 12GB 256GB Graphite", place: "the UK", price: "£899", store: "Argos", stores: 4 });
+  const one = productTitle({ name: "Google Pixel 11", place: "the UK", price: "£699", stores: 1 });
+  assert.equal(one, "Google Pixel 11 price in the UK: from £699");
+  const long = productTitle({ name: "Samsung Galaxy Tab S9 Ultra 14.6 inch Wi-Fi Tablet 12GB 256GB Graphite", place: "the UK", price: "£899", stores: 4 });
   assert.ok(long.length <= 70 || long.endsWith("price in the UK"), long);
 });
 
-test("a product's search snippet names the cheapest store and the next ones by price, within 160 characters", () => {
-  const d = productDescription({ name: "Apple iPhone 16e", price: "$899", store: "JB Hi-Fi", others: ["The Good Guys", "Harvey Norman", "Officeworks", "Bing Lee"], stores: 9, adjective: "Australian", variants: ["128GB", "256GB", "512GB"] });
+test("a product's search snippet lists stores that sell it, none as the cheapest, within 160 characters", () => {
+  const d = productDescription({ name: "Apple iPhone 16e", price: "$899", others: ["The Good Guys", "Harvey Norman", "Officeworks", "Bing Lee"], stores: 9, adjective: "Australian", variants: ["128GB", "256GB", "512GB"] });
   assert.ok(d.length <= 160, `${d.length}: ${d}`);
-  assert.match(d, /^Apple iPhone 16e from \$899 at JB Hi-Fi\. Also at The Good Guys/);
+  assert.match(d, /^Apple iPhone 16e from \$899\. Sold at The Good Guys/);
   assert.match(d, /compare 9 Australian stores/);
   assert.doesNotMatch(d, /Bing Lee/, "the fourth store does not fit");
-  const solo = productDescription({ name: "Google Pixel 11", price: "£699", store: "Currys", others: [], stores: 1, adjective: "UK", variants: [] });
-  assert.equal(solo, "Google Pixel 11 from £699 at Currys. Compare 1 UK store. Price history and whether today's price is a good one.");
-  const long = productDescription({ name: "Samsung Galaxy Tab S9 Ultra 14.6 inch Wi-Fi Tablet 12GB 256GB Graphite Edition Bundle", price: "£899", store: "Argos", others: ["Currys", "John Lewis", "Very"], stores: 4, adjective: "UK", variants: ["256GB", "512GB"] });
+  const solo = productDescription({ name: "Google Pixel 11", price: "£699", others: [], stores: 1, adjective: "UK", variants: [] });
+  assert.equal(solo, "Google Pixel 11 from £699. Compare 1 UK store. Price history and whether today's price is a good one.");
+  const long = productDescription({ name: "Samsung Galaxy Tab S9 Ultra 14.6 inch Wi-Fi Tablet 12GB 256GB Graphite Edition Bundle", price: "£899", others: ["Currys", "John Lewis", "Very"], stores: 4, adjective: "UK", variants: ["256GB", "512GB"] });
   assert.ok(long.length <= 160, long);
 });
 
@@ -127,7 +127,7 @@ test("the quoted price belongs to the available outright variant only", () => {
   assert.equal(pick?.label, "256GB · Wi-Fi");
   assert.equal(pick?.offer.price, 1289.99);
   assert.equal(searchOffer({ variants: variants.slice(0, 1) }), null);
-  const title = productTitle({ name: 'Apple iPad Pro 11" (M5)', variant: pick?.label, place: "the UK", price: "£1,289.99", store: "Direct Computers", stores: 2 });
+  const title = productTitle({ name: 'Apple iPad Pro 11" (M5)', variant: pick?.label, place: "the UK", price: "£1,289.99", stores: 2 });
   assert.ok(title.length <= 70 && title.includes("256GB · Wi-Fi") && title.includes("£1,289.99"));
 });
 

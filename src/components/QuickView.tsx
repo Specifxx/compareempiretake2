@@ -202,9 +202,8 @@ function CheapestLine({ phone, vid }: { phone: Phone; vid: string | null }) {
   const eb = ebayWins ? phone.ebay! : null;
   return (
     <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-      <span className="text-xs text-ink-mute">Cheapest price</span>
+      <span className="text-xs text-ink-mute">From</span>
       <span className="price text-xl leading-7">{$(eb ? eb.price : best.price)}</span>
-      <span className="text-sm font-semibold">{eb ? "eBay" : RETAILERS[best.retailer].name}</span>
       {eb && !!eb.shipping && <span className="text-xs text-ink-mute">+ {$(eb.shipping)} postage</span>}
     </p>
   );

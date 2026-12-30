@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 
 // The phone buy bar stays out of the way until the visitor has scrolled PAST the price table (owner, 2026-12-22: "I want all
 // the intrusive stuff removed", then "make it better"). While the table is on screen, or still below, nothing covers the page;
-// once it has gone above the screen the bar slides up so the cheapest store is one tap away again. Hidden, it is
+// once it has gone above the screen the bar slides up so the full price list is one tap away again. Hidden, it is
 // data-buybar="hidden", aria-hidden and inert, so the bottom nav, screen readers and the keyboard all ignore it.
 
 /** The element the bar waits for by default: the product page's price table column. */

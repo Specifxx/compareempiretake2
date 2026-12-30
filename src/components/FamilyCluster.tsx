@@ -28,7 +28,7 @@ export function FamilyCluster({ region }: { region: RegionId }) {
             <div className="min-w-0 text-sm">
               <div className="text-xs text-ink-mute">{site.name}</div>
               <a href={item.url} rel="noopener nofollow" className="line-clamp-2 font-semibold hover:underline">{item.title}</a>
-              <div><b>{familyMoney(item.cents, item.currency)}</b> <span className="text-ink-mute">at {item.store}</span></div>
+              <div><b>{familyMoney(item.cents, item.currency)}</b></div>
               <div className="text-xs text-ink-mute">{tileNote(item)}</div>
             </div>
           </li>

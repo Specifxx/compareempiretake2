@@ -43,10 +43,10 @@ test("a paid store link is a paid goal", () => {
   assert.deepEqual(buyStages("ebay"), ["buy", "paid", "ebay"]);
 });
 
-test("wired: boot script and XpRoot in the layout, both card buttons in c1's arm, buy clicks counted", () => {
+test("wired: boot script and XpRoot in the layout, the deal card's button in c1's arm, buy clicks counted", () => {
   const layout = read("app/layout.tsx");
   assert.match(layout, /__html: XP_BOOT_SCRIPT/);
   assert.match(layout, /<XpRoot \/>/);
-  for (const f of ["components/PhoneCard.tsx", "components/DealCard.tsx"]) assert.match(read(f), /<XpShow id="c1" arm="on">\s*<XpSeen id="c1" \/>\s*<a/, f);
+  for (const f of ["components/DealCard.tsx"]) assert.match(read(f), /<XpShow id="c1" arm="on">\s*<XpSeen id="c1" \/>\s*<a/, f);
   assert.match(read("components/SiteAnalytics.tsx"), /xpBuy\(d\.buy!, props\.paid === 1\)/);
 });
