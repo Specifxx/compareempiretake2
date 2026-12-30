@@ -43,17 +43,18 @@ export function compareGroup(s: string): string | null {
   return r ? `${r.region}/${r.category}` : null;
 }
 
-/** "full": whole products (the compare table); "summary": what a product card shows (the saved list). */
+/** "full": whole products (the compare table); "summary": what a product card shows (the saved list). The endpoint also takes "history":
+ *  one product's full price history, asked for by a Premium member's chart (components/PriceChart.tsx). */
 export type ProductView = "full" | "summary";
 
-export type ProductQuery = { ok: true; refs: ProductRef[]; view: ProductView } | { ok: false; error: string };
+export type ProductQuery = { ok: true; refs: ProductRef[]; view: ProductView | "history" } | { ok: false; error: string };
 
 /**
- * `p` is a comma-separated list of product paths, `view` is absent, "full" or "summary". Anything
+ * `p` is a comma-separated list of product paths, `view` is absent, "full", "summary" or "history" (one product). Anything
  * else is refused as a whole, with a fixed message: the input is never echoed back.
  */
 export function parseProductQuery(p: string | null, view: string | null): ProductQuery {
-  if (view !== null && view !== "full" && view !== "summary") return { ok: false, error: "view must be full or summary" };
+  if (view !== null && view !== "full" && view !== "summary" && view !== "history") return { ok: false, error: "view must be full, summary or history" };
   if (!p) return { ok: false, error: "p is required" };
   if (p.length > MAX_QUERY) return { ok: false, error: "too many products" };
   const hrefs = [...new Set(p.split(",").filter(Boolean))];
@@ -65,7 +66,8 @@ export function parseProductQuery(p: string | null, view: string | null): Produc
     if (!r) return { ok: false, error: "p must list product paths like /phones/apple-iphone-17-pro" };
     refs.push(r);
   }
-  return { ok: true, refs, view: view === "summary" ? "summary" : "full" };
+  if (view === "history" && refs.length > 1) return { ok: false, error: "history is one product at a time" };
+  return { ok: true, refs, view: view ?? "full" };
 }
 
 /**

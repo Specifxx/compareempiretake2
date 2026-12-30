@@ -5,6 +5,7 @@ import path from "node:path";
 import { dataVersion } from "./browse";
 import { CATEGORIES } from "./categories";
 import { storageLabel } from "./normalize";
+import { weekOfHistory } from "./history-week";
 import { priceCheck, storePriceKind, storeRrp, wasCheck, type PriceCheck, type StorePrice, type WasCheck } from "./price-check";
 import { RETAILERS } from "./retailers";
 import { ebayAffiliate } from "./ebay";
@@ -191,6 +192,10 @@ export function checkVariant(p: Phone, v: Variant): { check: PriceCheck; was: Pa
   }
   return { check, was, kinds };
 }
+
+/** The checks as a page sends them to the browser: each verdict in full, its chart points for the last 7 days only (lib/history-access.ts). */
+export const weekOnly = <T extends { check: PriceCheck }>(checks: Record<string, T>): Record<string, T> =>
+  Object.fromEntries(Object.entries(checks).map(([id, c]) => [id, { ...c, check: { ...c.check, points: weekOfHistory(c.check.points)?.week ?? [] } }]));
 
 /** What the browser needs to list, filter and search phones. */
 export interface PhoneSummary {
