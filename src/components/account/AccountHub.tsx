@@ -1,5 +1,6 @@
 "use client";
 
+import { DayBar } from "@/components/plans/DayBar";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { loadMyAlerts, untilLine, writeStored, trackPremium, type MyAlert, type StoredPremium } from "@/lib/premium-member";
@@ -65,6 +66,7 @@ export function AccountHub({ info }: { info: StoredPremium }) {
         </div>
       </section>
 
+      <DayBar place="account" />
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-3">
         <Tile href="#alerts" label="Price alerts" value={alerts.s === "ok" ? String(list.length) : "–"} sub={alerts.s === "ok" ? `${live} live` : alerts.s === "error" ? "Couldn't load" : "Loading…"} />
         <Tile href="/saved" label="Saved" value={String(savedList.length)} sub="On this device" />

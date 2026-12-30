@@ -29,6 +29,7 @@ import "@/components/plans/member.css";
 import "@/components/cart/cart.css";
 import "@/components/cart/cart-drawer.css";
 import "@/components/site-reviews/site-reviews.css";
+import "@/components/plans/day-bar.css";
 import { CHRISTMAS_FESTIVE_LAYER, SEASON_BOOT_SCRIPT } from "@/lib/season";
 import { BottomNav } from "@/components/BottomNav";
 import { BOTTOM_NAV } from "@/lib/bottom-nav";
