@@ -1,6 +1,23 @@
+"use client";
+import { lastDays, type DayPrice, type WeekOfHistory } from "@/lib/history-week";
 import { money, type RegionId } from "@/lib/region";
-/** A compact best-price line for one variant. Plain SVG, no chart library. `compact`: the quick view's shorter one. */
-export function PriceChart({ points, region = "au", compact = false }: { points: [string, number][]; region?: RegionId; compact?: boolean }) {
+import { changeText, HistoryRanges } from "./HistoryRanges";
+
+/** /api/products?view=history: every variant's full series, asked for by a Premium member's browser only. */
+type Full = { history: Record<string, DayPrice[]> };
+
+/** One variant's best price under the 1D to All buttons (HistoryRanges.tsx). `compact`: the quick view's shorter one. */
+export function PriceChart({ history, href, variant, region = "au", compact = false }: { history: WeekOfHistory; href: string; variant: string; region?: RegionId; compact?: boolean }) {
+  if (history.recorded < 2) return <Line points={history.week} region={region} compact={compact} days={7} />;
+  return (
+    <HistoryRanges<Full> recorded={history.recorded} since={history.since} src={`/api/products?p=${href}&view=history`}>
+      {(days, full) => <Line points={lastDays(full?.history[variant] ?? history.week, days)} region={region} compact={compact} days={days} />}
+    </HistoryRanges>
+  );
+}
+
+/** Plain SVG, no chart library. */
+function Line({ points, region, compact, days }: { points: DayPrice[]; region: RegionId; compact: boolean; days: number }) {
   const $ = (n: number) => money(n, region);
   if (points.length < 2) {
     return (
@@ -27,8 +44,10 @@ export function PriceChart({ points, region = "au", compact = false }: { points:
   for (let i = 1; i < xs.length; i++) d += ` H${X(xs[i])} V${Y(ys[i])}`;
   const area = `${d} V${H} H${X(xs[0])} Z`;
   const minI = ys.indexOf(lo);
+  const change = changeText(ys[0], ys[ys.length - 1], Math.min(days, Math.round((x1 - x0) / 86400e3)));
   return (
     <figure>
+      <p className="mb-1.5 text-xs text-ink-mute">{change}</p>
       <svg viewBox={`0 0 ${W} ${H}`} className={`${compact ? "h-auto" : "h-40"} w-full overflow-visible`} role="img" aria-label={`Best price from ${fmtDate(points[0][0])} to ${fmtDate(points.at(-1)![0])}, lowest ${$(lo)}`}>
         <defs>
           <linearGradient id="pc-fill" x1="0" y1="0" x2="0" y2="1">
