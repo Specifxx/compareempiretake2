@@ -38,7 +38,7 @@ export default function EmbedPage() {
         <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-soft">
           <li>Change <code>{path}</code> (in both places) to the address of any product page on {SITE_NAME}, without the domain.</li>
           <li>The address picks the country: <code>/us/…</code> for the US, <code>/uk/…</code> for the UK, no prefix for Australia.</li>
-          <li>The plain link under the widget is optional; it is the part that tells search engines where the price comes from.</li>
+          <li>The credit line under the widget is optional.</li>
         </ul>
       </section>
 

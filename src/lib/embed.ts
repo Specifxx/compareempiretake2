@@ -47,12 +47,12 @@ export function badgeHtml(b: Badge): string {
 <body><a class="c" href="${esc(b.href)}" target="_blank" rel="noopener">${img}<div class="b"><div class="n" title="${esc(b.name)}">${esc(b.name)}</div><div class="m">${esc(b.meta)}</div><div class="p">${b.price ? esc(b.price) : "—"}</div><div class="s">${esc(b.sub)}</div></div><div class="t">Compare&nbsp;→</div></a><div class="f">Live prices by ${esc(b.site)}</div></body></html>`;
 }
 
-/** The snippet a site owner copies: the iframe, then one plain text link (the part search engines credit). */
+/** The snippet a site owner copies: the iframe, then one plain credit line: our name only, nofollow, as Google asks of a widget's link. */
 export function embedSnippet(siteUrl: string, siteName: string, path: string, name: string): string {
-  return `<iframe src="${siteUrl}/embed/price?p=${path}" width="100%" height="130" style="border:0" loading="lazy" title="${esc(name)} price"></iframe>\n<p style="font-size:12px;margin:2px 0 0"><a href="${siteUrl}${path}">${esc(name)} price comparison on ${siteName}</a></p>`;
+  return `<iframe src="${siteUrl}/embed/price?p=${path}" width="100%" height="130" style="border:0" loading="lazy" title="${esc(name)} price"></iframe>\n<p style="font-size:12px;margin:2px 0 0">Prices from <a href="${siteUrl}${path}" rel="nofollow">${siteName}</a></p>`;
 }
 
 /** The plain-HTML "compare prices" link for a page about a product type: no iframe, no script. */
 export function textBadge(siteUrl: string, siteName: string, path: string, label: string): string {
-  return `<a href="${siteUrl}${path}" style="display:inline-block;padding:6px 10px;border:1px solid #d6dae1;border-radius:8px;font:600 12px system-ui,sans-serif;color:#0f172a;text-decoration:none;background:#fff">${esc(label)} price comparison · ${siteName}</a>`;
+  return `<a href="${siteUrl}${path}" rel="nofollow" style="display:inline-block;padding:6px 10px;border:1px solid #d6dae1;border-radius:8px;font:600 12px system-ui,sans-serif;color:#0f172a;text-decoration:none;background:#fff">Prices compared on ${siteName}</a>`;
 }

@@ -24,10 +24,10 @@ test("the badge escapes everything, is noindex and carries no script", () => {
   assert.equal(esc(`<&">`), "&lt;&amp;&quot;&gt;");
 });
 
-test("the snippet is an iframe plus one plain link to the same product page", () => {
+test("the snippet is an iframe plus one credit line to the same product page", () => {
   const s = embedSnippet("https://compareempire.com", "Compare Empire", "/us/tvs/lg", "LG");
   assert.match(s, /<iframe src="https:\/\/compareempire\.com\/embed\/price\?p=\/us\/tvs\/lg"/);
-  assert.match(s, /<a href="https:\/\/compareempire\.com\/us\/tvs\/lg">/);
+  assert.match(s, /<a href="https:\/\/compareempire\.com\/us\/tvs\/lg" rel="nofollow">Compare Empire<\/a>/);
   assert.doesNotMatch(textBadge("https://compareempire.com", "Compare Empire", "/us/tvs", "tv"), /<iframe|<script/);
 });
 
