@@ -31,9 +31,9 @@ export function priceGap(rows: readonly GapRow[]): { low: GapRow; high: GapRow; 
 /** The share message: the gap when there is one, else the cheapest price and the store count. */
 export function shareText(name: string, rows: readonly GapRow[], fmt: (n: number) => string): string {
   const g = priceGap(rows);
-  if (g) return `${name}: ${fmt(g.low.price)} at ${g.low.store} vs ${fmt(g.high.price)} at ${g.high.store}. Same product, ${g.pct}% less.`;
+  if (g) return `${name}: ${fmt(g.low.price)} to ${fmt(g.high.price)} depending on the store. Same product, up to ${g.pct}% less.`;
   const live = rows.filter((r) => r.price > 0).sort((a, b) => a.price - b.price);
-  return live.length ? `${name}: ${fmt(live[0].price)} at ${live[0].store}, prices compared across stores.` : `${name}: prices compared across stores.`;
+  return live.length ? `${name}: from ${fmt(live[0].price)}, prices compared across stores.` : `${name}: prices compared across stores.`;
 }
 
 // A shared saved list (/saved?l=/phones/a,/us/tvs/b…): the products travel in the link, nothing is stored.

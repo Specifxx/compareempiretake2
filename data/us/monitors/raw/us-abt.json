@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:43:39.783Z",
+ "scrapedAt": "2026-12-31T00:48:16.622Z",
  "offers": [
   {
    "retailer": "us-abt",
@@ -83,7 +83,7 @@
    "sku": "242434",
    "title": "ASUS ProArt 32-Inch Professional Monitor 4K IPS in Black - PA329CRV",
    "url": "https://www.abt.com/ASUS-ProArt-32-Inch-Professional-Monitor-4K-IPS-in-Black-PA329CRV/p/242434.html",
-   "price": 586.95,
+   "price": 599,
    "image": "https://content.abt.com/image.php/b753220f9a62138233035352b7ac6655?image=/images/products/BDP_Images/asus-monitor-PA329CRV.jpg&ck=2&width=165&height=150&canvas",
    "inStock": true,
    "brand": "ASUS",
@@ -129,7 +129,7 @@
    "url": "https://www.abt.com/ASUS-ROG-Swift-27-Inch-QHD-OLED-Gaming-Monitor-PG27AQWPW/p/239544.html",
    "price": 1099,
    "image": "https://content.abt.com/image.php/2670bece0866371fa346292395db6f62?image=/images/products/BDP_Images/asus-gaming-monitor-PG27AQWP-W-front.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": true,
+   "inStock": false,
    "brand": "ASUS",
    "mpn": "PG27AQWP-W"
   },
@@ -388,6 +388,17 @@
   },
   {
    "retailer": "us-abt",
+   "sku": "221019",
+   "title": "MSI MAG 276CXF Curved Gaming Monitor 27-inch FHD 280Hz in Black - MAG276CXF",
+   "url": "https://www.abt.com/MSI-MAG-276CXF-Curved-Gaming-Monitor-27-inch-FHD-280Hz-in-Black-MAG276CXF/p/221019.html",
+   "price": 129.99,
+   "image": "https://content.abt.com/image.php/f5731aecf68f0d3016cd3fa90ec84615?image=/images/products/BDP_Images/msi-gaming-monitor-MAG276CXF.jpg&ck=2&width=165&height=150&canvas",
+   "inStock": true,
+   "brand": "MSI",
+   "mpn": "MAG276CXF"
+  },
+  {
+   "retailer": "us-abt",
    "sku": "210977",
    "title": "MSI MAG 32C6X Curved Computer Monitor 32-Inch FHD 1500R 250Hz 1ms with Adaptive Sync in Black - MAG32C6X",
    "url": "https://www.abt.com/MSI-MAG-32C6X-Curved-Computer-Monitor-32-Inch-FHD-1500R-250Hz-1ms-with-Adaptive-Sync-in-Black-MAG32C6X/p/210977.html",
@@ -426,7 +437,7 @@
    "url": "https://www.abt.com/MSI-PRO-MP341CQW-E12-34-Inch-Curved-UWQHD-Monitor-in-White-PROMP341CQWE12/p/248121.html",
    "price": 199.99,
    "image": "https://content.abt.com/image.php/8cec90d6f8b0656347000863e805ea96?image=/images/products/BDP_Images/msi-computer-monitors-PROMP341CQWE12-white-34-in-curved-uwqhd-monitor-product-view.jpg&ck=2&width=165&height=150&canvas",
-   "inStock": true,
+   "inStock": false,
    "brand": "MSI",
    "mpn": "PROMP341CQWE12"
   },

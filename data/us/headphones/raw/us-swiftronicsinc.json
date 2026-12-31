@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:50:38.509Z",
+ "scrapedAt": "2026-12-31T00:54:58.954Z",
  "offers": [
   {
    "retailer": "us-swiftronicsinc",
@@ -318,7 +318,7 @@
    "url": "https://swiftronicsinc.com/products/nothing-ear-a-b162?variant=51669879193966",
    "price": 69.99,
    "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/NothingEarAYlw1.jpg?v=1769459847",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nothing",
    "mpn": "NOT-B162-YLW"
   },
@@ -566,6 +566,17 @@
   },
   {
    "retailer": "us-swiftronicsinc",
+   "sku": "OP-E522A-BLK",
+   "title": "OnePlus Nord Buds 4 (E522A) Stellar Black",
+   "url": "https://swiftronicsinc.com/products/oneplus-nord-buds-4-e522a",
+   "price": 29.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/images-design-img-right-black-1-6fbcee_jpg.webp?v=1798150834",
+   "inStock": true,
+   "brand": "OnePlus",
+   "mpn": "OP-E522A-BLK"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
    "sku": "OP-E518A-BLK",
    "title": "OnePlus Nord Buds 4 Pro (E518A) Raven Black",
    "url": "https://swiftronicsinc.com/products/oneplus-nord-buds-4-pro-e518a?variant=54223157100910",
@@ -585,6 +596,39 @@
    "inStock": true,
    "brand": "OnePlus",
    "mpn": "OP-E518A-GRY"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2546E1-BLU",
+   "title": "Redmi Headphones Neo (M2546E1) Mist Blue",
+   "url": "https://swiftronicsinc.com/products/redmi-headphones-neo-m2546e1?variant=69518296351086",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/61nras5G27L.jpg?v=1798049298",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2546E1-BLU"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2546E1-BLK",
+   "title": "Redmi Headphones Neo (M2546E1) Obsidian Black",
+   "url": "https://swiftronicsinc.com/products/redmi-headphones-neo-m2546e1?variant=69518296285550",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/61FFi6MlBXL.jpg?v=1798049298",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2546E1-BLK"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2546E1-WHT",
+   "title": "Redmi Headphones Neo (M2546E1) Sand White",
+   "url": "https://swiftronicsinc.com/products/redmi-headphones-neo-m2546e1?variant=69518296318318",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/images_7.jpg?v=1798049298",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2546E1-WHT"
   },
   {
    "retailer": "us-swiftronicsinc",
@@ -753,6 +797,105 @@
    "inStock": true,
    "brand": "Xiaomi",
    "mpn": "XIA-BHR8776GL-WHT"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2544E1-BLK",
+   "title": "Xiaomi Redmi Buds 8 (M2544E1) Black",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-m2544e1?variant=69517977583982",
+   "price": 49.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/1793531673992-465441482.webp?v=1798047559",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2544E1-BLK"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2544E1-GRN",
+   "title": "Xiaomi Redmi Buds 8 (M2544E1) Green",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-m2544e1?variant=69517977649518",
+   "price": 49.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/945d3a2002cb6d89ed8512e741a0a05c.avif?v=1798047559",
+   "inStock": false,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2544E1-GRN"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2544E1-WHT",
+   "title": "Xiaomi Redmi Buds 8 (M2544E1) White",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-m2544e1?variant=69517977616750",
+   "price": 49.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/New-Project-11-19.jpg?v=1798047559",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2544E1-WHT"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2537E1-BLK",
+   "title": "Xiaomi Redmi Buds 8 Active Black",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-active?variant=69496686182766",
+   "price": 29.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/REDMI-Buds-8-Active-Black.webp?v=1797976120",
+   "inStock": false,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2537E1-BLK"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2537E1-BLU",
+   "title": "Xiaomi Redmi Buds 8 Active Blue",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-active?variant=69496686215534",
+   "price": 29.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/REDMI-Buds-8-Active-Blue.webp?v=1797976119",
+   "inStock": false,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2537E1-BLU"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2537E1-WHT",
+   "title": "Xiaomi Redmi Buds 8 Active White",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-active?variant=69496686248302",
+   "price": 29.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/REDMI-Buds-8-Active-White.webp?v=1797976118",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2537E1-WHT"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2535E1-WHT",
+   "title": "Xiaomi Redmi Buds 8 Pro (M2535E1) Cloud White",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-pro-m2535e1?variant=69517909918062",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/4e2035f9-9c0d-4b4a-8ff8-8ce5a654d74b-800x800.jpg?v=1798046346",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2535E1-WHT"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2535E1-BLU",
+   "title": "Xiaomi Redmi Buds 8 Pro (M2535E1) Glacier Blue",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-pro-m2535e1?variant=69517909852526",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/REDMI-Buds-8-Pro-Glacier-Blue.webp?v=1798046346",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2535E1-BLU"
+  },
+  {
+   "retailer": "us-swiftronicsinc",
+   "sku": "XIA-M2535E1-BLK",
+   "title": "Xiaomi Redmi Buds 8 Pro (M2535E1) Obsidian Black",
+   "url": "https://swiftronicsinc.com/products/xiaomi-redmi-buds-8-pro-m2535e1?variant=69517909885294",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0708/3566/7238/files/61PnZVh94jL.jpg?v=1798046345",
+   "inStock": true,
+   "brand": "Xiaomi",
+   "mpn": "XIA-M2535E1-BLK"
   },
   {
    "retailer": "us-swiftronicsinc",

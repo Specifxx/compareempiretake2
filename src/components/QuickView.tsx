@@ -202,9 +202,8 @@ function CheapestLine({ phone, vid }: { phone: Phone; vid: string | null }) {
   const eb = ebayWins ? phone.ebay! : null;
   return (
     <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-      <span className="text-xs text-ink-mute">Cheapest price</span>
+      <span className="text-xs text-ink-mute">From</span>
       <span className="price text-xl leading-7">{$(eb ? eb.price : best.price)}</span>
-      <span className="text-sm font-semibold">{eb ? "eBay" : RETAILERS[best.retailer].name}</span>
       {eb && !!eb.shipping && <span className="text-xs text-ink-mute">+ {$(eb.shipping)} postage</span>}
     </p>
   );
@@ -215,7 +214,7 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
   const { variant, rows, best, ebayWins } = pick(phone, vid);
   const plans = new Set(variant.offers.filter((o) => o.kind === "plan").map((o) => o.retailer)).size;
   const mq = `${phone.name}${variant.storageGb ? ` ${variant.label.split(" ·")[0]}` : ""}`;
-  const points = phone.history?.[variant.id] ?? [];
+  const history = phone.history?.[variant.id];
   const phones = phone.category === "phones";
   return (
     <>
@@ -226,10 +225,10 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
         product={href}
         money={$}
       />
-      {points.length > 1 && (
+      {history && history.recorded > 1 && (
         <section className="mb-4" aria-label="Price history">
           <h3 className="mb-1.5 text-sm font-semibold">Price history</h3>
-          <PriceChart points={points} region={region} compact />
+          <PriceChart key={variant.id} history={history} href={href.split(/[?#]/)[0]} variant={variant.id} region={region} compact />
         </section>
       )}
       {phone.variants.length > 1 && (

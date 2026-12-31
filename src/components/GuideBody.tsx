@@ -4,7 +4,7 @@ import { categoryHref, getCatalog, getDeals, getPhones, getProduct, getProducts,
 import { categoryById } from "@/lib/categories";
 import { money, REGIONS, type RegionId } from "@/lib/region";
 import { DealCard } from "./DealCard";
-import { blockArgs, cheapestBy, cheapestStore, parseCats, planVsOutright, PRICE_TWINS, storeWins, topOptions, topProducts } from "@/lib/guide-data";
+import { blockArgs, cheapestBy, parseCats, planVsOutright, PRICE_TWINS, storeWins, topOptions, topProducts } from "@/lib/guide-data";
 import { headingId } from "@/lib/guides";
 import { STORIES } from "@/lib/guide-stories";
 import type { CategoryId, Phone, RetailerId } from "@/lib/types";
@@ -216,7 +216,6 @@ function TopTable({ rows, $ }: { rows: Phone[]; $: Money }) {
     <div className="card not-prose my-6 overflow-hidden">
       <ol className="divide-y divide-line">
         {rows.map((p, i) => {
-          const store = cheapestStore(p);
           return (
             <li key={p.slug}>
               <Link href={href(p)} prefetch={false} className="flex items-center gap-3 px-3 py-3 transition hover:bg-bg-sunk sm:gap-4 sm:px-4">
@@ -227,7 +226,7 @@ function TopTable({ rows, $ }: { rows: Phone[]; $: Money }) {
                 <span className="min-w-0 flex-1">
                   <span className="line-clamp-2 text-sm font-semibold leading-snug">{p.name}</span>
                   <span className="mt-0.5 block text-xs text-ink-mute">
-                    {p.retailerCount} {p.retailerCount === 1 ? "store" : "stores"}{store && <> · cheapest at {RETAILERS[store].name}</>}
+                    {p.retailerCount} {p.retailerCount === 1 ? "store" : "stores"}
                   </span>
                 </span>
                 <span className="shrink-0 text-right">
@@ -257,13 +256,11 @@ function ByTable({ rows, label, $ }: { rows: ReturnType<typeof cheapestBy>; labe
         </thead>
         <tbody>
           {rows.map((r) => {
-            const store = cheapestStore(r.cheapest);
             return (
               <tr key={r.value} className="border-b border-line last:border-0">
                 <td className="whitespace-nowrap px-4 py-3 font-semibold">{r.value}</td>
                 <td className="px-4 py-3">
                   <Link href={href(r.cheapest)} prefetch={false} className="line-clamp-2 hover:text-brand">{r.cheapest.name}</Link>
-                  {store && <span className="text-xs text-ink-mute">at {RETAILERS[store].name}</span>}
                 </td>
                 <td className="whitespace-nowrap px-4 py-3 text-right font-bold tabular-nums">{$(r.cheapest.bestPrice)}</td>
                 <td className="px-4 py-3 text-right tabular-nums text-ink-mute">{r.models}</td>
@@ -283,11 +280,10 @@ function BuildTable({ parts, $ }: { parts: { role: string; p: Phone }[]; $: Mone
       <table className="w-full min-w-[520px] text-sm">
         <tbody>
           {parts.map(({ role, p }) => {
-            const store = cheapestStore(p);
             return (
               <tr key={p.slug} className="border-b border-line">
                 <td className="whitespace-nowrap px-4 py-3 font-medium text-ink-mute">{role}</td>
-                <td className="px-4 py-3"><Link href={href(p)} prefetch={false} className="font-medium hover:text-brand">{p.name}</Link>{store && <span className="block text-xs text-ink-mute">cheapest at {RETAILERS[store].name}</span>}</td>
+                <td className="px-4 py-3"><Link href={href(p)} prefetch={false} className="font-medium hover:text-brand">{p.name}</Link></td>
                 <td className="whitespace-nowrap px-4 py-3 text-right font-semibold tabular-nums">{$(p.bestPrice)}</td>
               </tr>
             );

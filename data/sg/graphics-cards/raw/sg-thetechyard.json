@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T03:15:02.590Z",
+ "scrapedAt": "2026-12-31T01:19:24.018Z",
  "offers": [
   {
    "retailer": "sg-thetechyard",
@@ -11,6 +11,28 @@
    "inStock": true,
    "brand": "ASRock",
    "mpn": "ASR-90-GA5XZZ-00UANF"
+  },
+  {
+   "retailer": "sg-thetechyard",
+   "sku": "90-GA5MZZ-00UANF",
+   "title": "ASRock Radeon RX 9060 | Challenger 8GB GPU",
+   "url": "https://www.thetechyard.com/products/asrock-radeon-rx-9060-challenger-8gb-gpu",
+   "price": 539,
+   "image": "https://cdn.shopify.com/s/files/1/0736/3864/1973/files/Radeon_20RX_209060_20Challenger_208GB_L1.png?v=1798541330",
+   "inStock": true,
+   "brand": "ASRock",
+   "mpn": "90-GA5MZZ-00UANF"
+  },
+  {
+   "retailer": "sg-thetechyard",
+   "sku": "90-GA6TZZ-00UANZ",
+   "title": "ASRock Radeon RX 9070 GRE Challenger 12GB GPU",
+   "url": "https://www.thetechyard.com/products/asrock-radeon-rx-9070-gre-challenger-12gb-gpu",
+   "price": 1099,
+   "image": "https://cdn.shopify.com/s/files/1/0736/3864/1973/files/Radeon_20RX_209070_20GRE_20Challenger_2012GB_L1.png?v=1798541135",
+   "inStock": false,
+   "brand": "ASRock",
+   "mpn": "90-GA6TZZ-00UANZ"
   },
   {
    "retailer": "sg-thetechyard",
@@ -39,7 +61,8 @@
    "sku": "90YV0PN1-M0NA00",
    "title": "ASUS Prime Radeon RX 9070 GRE EVO OC Edition 12GB GDDR6",
    "url": "https://www.thetechyard.com/products/asus-prime-radeon™-rx-9070-gre-evo-oc-edition-12gb-gddr6",
-   "price": 1179,
+   "price": 1399,
+   "wasPrice": 1599,
    "image": "https://cdn.shopify.com/s/files/1/0736/3864/1973/files/prime-rx9070gre-o12g-evo_1.png?v=1784177264",
    "inStock": true,
    "brand": "ASUS",
@@ -408,6 +431,17 @@
    "inStock": false,
    "brand": "Powercolor",
    "mpn": "RX9060XT 16G-A/White"
+  },
+  {
+   "retailer": "sg-thetechyard",
+   "sku": "RX9070GRE 12G-A",
+   "title": "PowerColor Radeon RX 9070 GRE | Reaper 12GB GPU",
+   "url": "https://www.thetechyard.com/products/powercolor-radeon-rx-9070-gre-reaper-12gb-gpu",
+   "price": 1299,
+   "image": "https://cdn.shopify.com/s/files/1/0736/3864/1973/files/powercolor-rx9070gre-reaper-5.webp?v=1798559448",
+   "inStock": false,
+   "brand": "Powercolor",
+   "mpn": "RX9070GRE 12G-A"
   },
   {
    "retailer": "sg-thetechyard",

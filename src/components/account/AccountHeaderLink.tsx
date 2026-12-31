@@ -1,5 +1,6 @@
 "use client";
 
+import { CheckInDot } from "@/components/plans/DayBar";
 import Link from "next/link";
 import { usePremium } from "./usePremium";
 
@@ -14,7 +15,7 @@ export function AccountHeaderLink() {
       href="/account"
       aria-label={signedIn ? "Your account" : "Sign in"}
       title={signedIn ? "Your account" : "Sign in: alerts that follow you"}
-      className="grid h-10 w-10 shrink-0 place-items-center rounded-lg text-ink-soft hover:bg-bg-sunk hover:text-ink"
+      className="relative grid h-10 w-10 shrink-0 place-items-center rounded-lg text-ink-soft hover:bg-bg-sunk hover:text-ink"
     >
       {signedIn ? (
         <span aria-hidden className={`grid h-7 w-7 place-items-center rounded-full bg-brand text-[13px] font-bold text-brand-ink ${v.status === "member" ? "ring-2 ring-[#F5A524] ring-offset-2 ring-offset-bg-card" : ""}`}>{initial}</span>
@@ -24,6 +25,7 @@ export function AccountHeaderLink() {
           <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
         </svg>
       )}
+      <CheckInDot pin />
     </Link>
   );
 }

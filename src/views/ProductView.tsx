@@ -7,7 +7,7 @@ import { PhoneCard } from "@/components/PhoneCard";
 import { PhoneOffers } from "@/components/PhoneOffers";
 import { ReportPrice } from "@/components/ReportForms";
 import { PriceChart } from "@/components/PriceChart";
-import { checkVariant, getProduct, storeCheckedAt, getProducts, getSeries, getVsPairs, regionUpdatedAt, similarPhones, summarise, productHref, categoryHref } from "@/lib/catalog";
+import { checkVariant, weekOnly, getProduct, storeCheckedAt, getProducts, getSeries, getVsPairs, regionUpdatedAt, similarPhones, summarise, productHref, categoryHref } from "@/lib/catalog";
 import { HOME_PATH, money, withXDefault, REGION_IDS, REGIONS, withRegion, type RegionId } from "@/lib/region";
 import { categoryById } from "@/lib/categories";
 import type { CategoryId, Phone, RetailerId } from "@/lib/types";
@@ -24,6 +24,7 @@ import { cleanedSlug, searchOffer, productDescription, productForGoogle, product
 import { productFound } from "@/lib/search-found";
 import { guidesForCategory } from "@/lib/guides";
 import { categoryPosition, priceMove } from "@/lib/product-facts";
+import { weekOfHistory } from "@/lib/history-week";
 
 export type ProductParams = Promise<{ category: string; slug: string }>;
 const load = async (params: ProductParams, region: RegionId) => {
@@ -80,20 +81,19 @@ export async function productMetadata(params: ProductParams, region: RegionId): 
   const $ = (n: number) => money(n, region);
   const pick = searchOffer(p);
   const cheapest = pick?.offer;
-  const store = cheapest ? RETAILERS[cheapest.retailer].name : "";
   const name = nameFor(p, region);
   const variant = pick?.label && !/^standard$/i.test(pick.label) && !name.toLowerCase().includes(pick.label.toLowerCase()) ? pick.label : "";
-  // The next cheapest stores after the headline one, by their lowest in-stock price (lib/indexing.ts productDescription).
+  // The stores the snippet lists, A to Z: none is singled out as the cheapest (owner, 2026-12-30).
   const byStore = new Map<RetailerId, number>();
   for (const o of p.variants.flatMap((v) => v.offers)) if (o.inStock && o.kind !== "plan" && Number.isFinite(o.price) && o.price > 0) byStore.set(o.retailer, Math.min(byStore.get(o.retailer) ?? Infinity, o.price));
-  const others = [...byStore].filter(([r]) => r !== cheapest?.retailer).sort((a, b) => a[1] - b[1]).map(([r]) => RETAILERS[r]?.name).filter((n): n is string => !!n && n !== store);
+  const others = [...byStore.keys()].map((r) => RETAILERS[r]?.name).filter((n): n is string => !!n).sort((a, b) => a.localeCompare(b));
   const place = ({ au: "Australia", us: "the US", uk: "the UK", ca: "Canada", sg: "Singapore" } as const)[region];
   const title = cheapest
-    ? productTitle({ name, variant, place, price: $(cheapest.price), store, stores: byStore.size })
+    ? productTitle({ name, variant, place, price: $(cheapest.price), stores: byStore.size })
     : `${name} availability in ${place}`;
   const description = cheapest
     ? productDescription({
-        name: variant ? `${name} ${variant}` : name, price: $(cheapest.price), store,
+        name: variant ? `${name} ${variant}` : name, price: $(cheapest.price),
         others: variant ? [] : [...new Set(others)], stores: byStore.size, adjective: R.adjective,
         variants: [], acrossOptions: p.variants.length > 1,
       })
@@ -146,7 +146,7 @@ export async function ProductView({ params, region }: { params: ProductParams; r
       v.id,
       <div key={v.id}>
         <div className="mb-3 text-xs font-medium text-ink-mute">{checks[v.id].check.chartLabel}</div>
-        <PriceChart points={checks[v.id].check.points} region={region} />
+        <PriceChart history={weekOfHistory(checks[v.id].check.points)!} href={productHref(phone)} variant={v.id} region={region} />
       </div>,
     ]),
   );
@@ -218,21 +218,18 @@ export async function ProductView({ params, region }: { params: ProductParams; r
     ? [
         [
           `What is the cheapest price for the ${phone.name}?`,
-          `${$(cheapest.price)} at ${RETAILERS[cheapest.retailer].name}${cheapest.v.label && phone.variants.length > 1 ? ` (${cheapest.v.label})` : ""}, the lowest ${cheapest.inStock ? "in-stock " : ""}price across the ${phone.retailerCount} ${R.adjective} ${phone.retailerCount === 1 ? "store" : "stores"} we checked on ${new Date(updatedAt).toLocaleDateString(R.locale, { timeZone: R.timeZone, day: "numeric", month: "long", year: "numeric" })}.`,
+          `${$(cheapest.price)}${cheapest.v.label && phone.variants.length > 1 ? ` (${cheapest.v.label})` : ""}, the lowest ${cheapest.inStock ? "in-stock " : ""}price across the ${phone.retailerCount} ${R.adjective} ${phone.retailerCount === 1 ? "store" : "stores"} we checked on ${new Date(updatedAt).toLocaleDateString(R.locale, { timeZone: R.timeZone, day: "numeric", month: "long", year: "numeric" })}.`,
         ],
         [`Which stores sell the ${phone.name}?`, `${stores.slice(0, 8).join(", ")}${stores.length > 8 ? ` and ${stores.length - 8} more` : ""}.`],
         ...(mainCheck && mainCheck.verdict !== "new" ? ([[`Is now a good time to buy the ${phone.name}?`, `${mainCheck.headline}. ${mainCheck.detail}`]] as [string, string][]) : []),
         ...(lowestEver < cheapest.price ? ([[`What is the lowest price the ${phone.name} has been?`, `The lowest price we've recorded is ${$(lowestEver)}.`]] as [string, string][]) : []),
       ]
     : [];
-  // Store by store, cheapest first: the one paragraph no two product pages share (Search Console, 2026-11-05).
+  // How many stores have it and the gap between them, naming none (owner, 2026-12-30).
   const byStore = [...new Map(inStock.filter((o) => !cheapest || o.v.id === cheapest.v.id).sort((a, b) => a.price - b.price).map((o) => [o.retailer, o])).values()];
   const storeLine =
     byStore.length >= 2
-      ? `Cheapest in stock today${cheapest && phone.variants.length > 1 && cheapest.v.label ? ` (${cheapest.v.label})` : ""} is ${RETAILERS[byStore[0].retailer].name} at ${$(byStore[0].price)}, then ${byStore
-          .slice(1, 5)
-          .map((o) => `${RETAILERS[o.retailer].name} (${$(o.price)})`)
-          .join(", ")}${byStore.length > 5 ? ` and ${byStore.length - 5} more` : ""}${dearest && dearest.price > byStore[0].price ? `: a ${$(dearest.price - byStore[0].price)} gap between the cheapest and dearest store` : ""}.`
+      ? `In stock today${cheapest && phone.variants.length > 1 && cheapest.v.label ? ` (${cheapest.v.label})` : ""} at ${byStore.length} stores, from ${$(byStore[0].price)}${dearest && dearest.price > byStore[0].price ? ` to ${$(dearest.price)}: a ${$(dearest.price - byStore[0].price)} gap for the same product` : ""}.`
       : null;
   // Where this price sits in the category, and how it moved in our history: facts no other page carries.
   const peers = getProducts(phone.category, region).filter((q) => q.variants.some((v) => v.offers.some((o) => o.inStock && o.kind !== "plan")));
@@ -280,7 +277,7 @@ export async function ProductView({ params, region }: { params: ProductParams; r
       </nav>
 
       <Suspense>
-        <PhoneOffers phone={withAmazon(phone, region)} chart={chart} checks={checks} checkedAt={storeCheckedAt(phone.category, region)} />
+        <PhoneOffers phone={withAmazon(phone, region)} chart={chart} checks={weekOnly(checks)} checkedAt={storeCheckedAt(phone.category, region)} />
       </Suspense>
       <ReportPrice
         product={`${phone.brand} ${phone.model}`}
@@ -345,7 +342,7 @@ export async function ProductView({ params, region }: { params: ProductParams; r
             <h2 className="mb-3 text-xl font-bold tracking-tight sm:text-2xl">{phone.model} price summary</h2>
             <dl className="card divide-y divide-line">
               {([
-                ["Cheapest today", `${$(cheapest.price)} at ${RETAILERS[cheapest.retailer].name}`],
+                ["Lowest price today", $(cheapest.price)],
                 ...(dearest && dearest.price > cheapest.price ? ([["Price range across stores", `${$(cheapest.price)} to ${$(dearest.price)}`]] as [string, string][]) : []),
                 ...(phone.variants.length > 1 ? ([["Options", phone.variants.map((v) => `${v.label} from ${$(v.bestPrice)}`).join(" · ")]] as [string, string][]) : []),
                 ...(rrpOf ? ([["RRP", `${$(rrpOf.price)}, as ${rrpOf.stores} stores list it`]] as [string, string][]) : []),

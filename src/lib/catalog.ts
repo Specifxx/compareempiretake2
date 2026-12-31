@@ -5,6 +5,7 @@ import path from "node:path";
 import { dataVersion } from "./browse";
 import { CATEGORIES } from "./categories";
 import { storageLabel } from "./normalize";
+import { weekOfHistory } from "./history-week";
 import { priceCheck, storePriceKind, storeRrp, wasCheck, type PriceCheck, type StorePrice, type WasCheck } from "./price-check";
 import { RETAILERS } from "./retailers";
 import { ebayAffiliate } from "./ebay";
@@ -12,7 +13,6 @@ import { ebayTitleMatches } from "./ebay-match";
 import { inFocus } from "./focus";
 import { foldBrands, tidyName } from "./product-names";
 import { dataPath, money, REGION_IDS, REGIONS, withRegion, type RegionId } from "./region";
-import { buyTarget } from "./browse";
 import type { Catalog, CategoryId, Offer, Phone, Retailer, RetailerId, StoreSeries, Variant } from "./types";
 
 /**
@@ -192,6 +192,10 @@ export function checkVariant(p: Phone, v: Variant): { check: PriceCheck; was: Pa
   return { check, was, kinds };
 }
 
+/** The checks as a page sends them to the browser: each verdict in full, its chart points for the last 7 days only (lib/history-access.ts). */
+export const weekOnly = <T extends { check: PriceCheck }>(checks: Record<string, T>): Record<string, T> =>
+  Object.fromEntries(Object.entries(checks).map(([id, c]) => [id, { ...c, check: { ...c.check, points: weekOfHistory(c.check.points)?.week ?? [] } }]));
+
 /** What the browser needs to list, filter and search phones. */
 export interface PhoneSummary {
   slug: string;
@@ -224,10 +228,6 @@ export interface PhoneSummary {
   region?: RegionId;
   /** Today's cheapest new eBay listing, when the daily eBay job found one. */
   ebayPrice?: number;
-  /** The store with the cheapest in-stock outright price: set by /api/products only (the saved list), never in a page. */
-  bestStore?: string;
-  /** Where the card's "Buy at" button goes: the cheapest in-stock outright listing, only when it is the card's own price. */
-  buy?: { r: RetailerId; u: string };
 }
 
 /** The store selling the product cheapest today, outright and in stock (any variant). */
@@ -269,7 +269,6 @@ export function summarise(p: Phone): PhoneSummary {
     ebayPrice: p.ebay?.price,
     atLowest: p.variants.some((v) => v.previousBest !== undefined && v.bestPrice <= (v.lowestEver ?? Infinity) && v.bestPrice < v.previousBest),
     codes: p.codes,
-    buy: buyTarget(p),
   };
 }
 

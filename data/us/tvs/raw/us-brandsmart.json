@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:45:07.503Z",
+ "scrapedAt": "2026-12-31T00:49:40.310Z",
  "offers": [
   {
    "retailer": "us-brandsmart",
@@ -215,17 +215,6 @@
    "inStock": true,
    "brand": "Samsung Electronics America",
    "mpn": "UN43M70HAFXZA"
-  },
-  {
-   "retailer": "us-brandsmart",
-   "sku": "43NU700BPUC",
-   "title": "43\" Class Nano 4K UHD NU70 AI Smart TV",
-   "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-40-49-inch-43nu700bpuc",
-   "price": 179.99,
-   "wasPrice": 249.99,
-   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/356765b6-cb78-4d59-b288-ce6e496ecc6f_0a54a97b-5007-45b5-b188-0548ac2310a5.jpg?v=1796756820",
-   "inStock": true,
-   "mpn": "43NU700BPUC"
   },
   {
    "retailer": "us-brandsmart",
@@ -947,7 +936,7 @@
    "sku": "65A300W",
    "title": "65\" Class NXTFRAME 4K QLED Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-60-69-inch-65a300w",
-   "price": 799.99,
+   "price": 899.99,
    "wasPrice": 1299.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/9d30a103-cbdb-461a-a533-77626346dd94.jpg?v=1794353314",
    "inStock": true,
@@ -1016,6 +1005,17 @@
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/2261fd57-fa8f-445a-9fdf-adcf0fd2bbe3.jpg?v=1797026446",
    "inStock": true,
    "mpn": "65QNED85BUA"
+  },
+  {
+   "retailer": "us-brandsmart",
+   "sku": "65S55LR",
+   "title": "65\" Class S55LR Series 4K UHD HDR LED Roku Smart TV",
+   "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-60-69-inch-65s55lr",
+   "price": 369.99,
+   "wasPrice": 469.99,
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/87ad8bc9-2e83-46fc-a76f-fb99372004a5.jpg?v=1798464650",
+   "inStock": true,
+   "mpn": "65S55LR"
   },
   {
    "retailer": "us-brandsmart",
@@ -1238,7 +1238,7 @@
    "sku": "75A300W",
    "title": "75\" Class NXTFRAME 4K QLED Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-70-79-inch-75a300w",
-   "price": 1099.99,
+   "price": 1299.99,
    "wasPrice": 1799.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/9d30a103-cbdb-461a-a533-77626346dd94.jpg?v=1794353314",
    "inStock": true,
@@ -1374,7 +1374,7 @@
    "sku": "75S551G",
    "title": "75\" S Class 4K UHD HDR LED Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-70-79-inch-75s551g",
-   "price": 399.99,
+   "price": 349.77,
    "wasPrice": 649.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/08adb4fb-445f-4423-89d3-8c4ff498c692.jpg?v=1795198144",
    "inStock": true,
@@ -1510,7 +1510,7 @@
    "sku": "85A6SV",
    "title": "85'' A6S Series LED UHD 4K Vidaa Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-80-inches-85a6sv",
-   "price": 599.99,
+   "price": 599.77,
    "wasPrice": 999.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/e167a6c9-bab5-4724-addc-4006aeb41b8c.jpg?v=1794352793",
    "inStock": true,
@@ -1577,6 +1577,17 @@
   },
   {
    "retailer": "us-brandsmart",
+   "sku": "85QNED75BUA",
+   "title": "85\" Class LG QNED AI QNED75B Mini LED 4K Smart TV",
+   "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-80-inches-85qned75bua",
+   "price": 799.99,
+   "wasPrice": 1299.99,
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/4baa16df-8696-4ca9-8445-321e0a190947.jpg?v=1795200183",
+   "inStock": true,
+   "mpn": "85QNED75BUA"
+  },
+  {
+   "retailer": "us-brandsmart",
    "sku": "QN85LS03FW",
    "title": "85” Class LS03FW The Frame Pro Series Neo QLED 4K UHD Art Mode SamsungVision AI Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-type-4k-ultra-hd-85-class-ls03fw-the-frame-pro-series-neo-qled-4k-uhd-art-mode-samsungvision-ai-smart-tv",
@@ -1614,7 +1625,7 @@
    "sku": "85A300W",
    "title": "85\" Class NXTFRAME 4K QLED Smart TV",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-80-inches-85a300w",
-   "price": 1499.99,
+   "price": 1999.99,
    "wasPrice": 2999.9,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/9d30a103-cbdb-461a-a533-77626346dd94_4cfff5c7-d977-484f-9c05-b612ebc3cddc.jpg?v=1794357715",
    "inStock": true,
@@ -2034,10 +2045,22 @@
   },
   {
    "retailer": "us-brandsmart",
+   "sku": "S32VAFW",
+   "title": "Sansui 32\" VA Series Full HD Frameless Design Smart TV with Dolby Vision HDR, Dolby Atmos, WebOS",
+   "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-30-39-inch-s32vafw",
+   "price": 49.77,
+   "wasPrice": 129.99,
+   "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/d5f2214c-8e4c-48a7-b294-4e549e3dae98.jpg?v=1790272859",
+   "inStock": true,
+   "brand": "EliteLux Technologies",
+   "mpn": "S32VAFW"
+  },
+  {
+   "retailer": "us-brandsmart",
    "sku": "75QM8K",
    "title": "TCL 75\" Q Class 4K Mini-LED LED HDR Smart TV - Black",
    "url": "https://www.brandsmartusa.com/products/tv-home-theater-tvs-by-size-70-79-inch-75qm8k",
-   "price": 1499.99,
+   "price": 1199.77,
    "wasPrice": 2499.99,
    "image": "https://cdn.shopify.com/s/files/1/0802/4332/7234/files/a38b3a27-0126-4615-83a6-6acd0c2d9d0b.jpg?v=1795197551",
    "inStock": true,

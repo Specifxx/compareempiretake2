@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:32:36.378Z",
+ "scrapedAt": "2026-12-31T00:36:46.838Z",
  "offers": [
   {
    "retailer": "hp",
@@ -52,7 +52,7 @@
    "brand": "HP",
    "title": "HP 27 inch All-in-One Desktop PC 27-cr0027a",
    "url": "https://www.hp.com/au-en/shop/hp-27-inch-all-in-one-27-cr0027a-pc-d9uc0pa.html",
-   "price": 2599,
+   "price": 1199,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08666968_3_1.png",
    "inStock": true
   },
@@ -285,7 +285,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-eliteone-870-g9-all-in-one-touchscreen-pc-d80cjpt.html",
    "price": 4587,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/c/0/c08762467-touch_7.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -326,7 +326,7 @@
    "mpn": "C0UN6PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 27 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-27-inch-desktop-ai-pc-c0un6pt-4.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-27-inch-desktop-ai-pc-c0un6pt.html",
    "price": 3194,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-8-aio-g1i-27-pc-front_1_2.png",
    "inStock": false
@@ -371,7 +371,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop M05-0000a PC",
    "url": "https://www.hp.com/au-en/shop/hp-omnidesk-mini-desktop-m05-0000a-pc-e5ht0pa.html",
-   "price": 3299,
+   "price": 3099,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/m/e/messi_omnidesk_mini_mainstream_cps_smoke_silver_catalog_front_7080550.png",
    "inStock": true
   },
@@ -382,7 +382,7 @@
    "brand": "HP",
    "title": "HP OmniDesk Mini Desktop M05-0001a PC",
    "url": "https://www.hp.com/au-en/shop/hp-omnidesk-mini-desktop-m05-0001a-pc-e44ltpa.html",
-   "price": 2199,
+   "price": 1999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/E/4/E44LTPA-1_T1786597169.png",
    "inStock": true
   },
@@ -437,7 +437,7 @@
    "brand": "HP",
    "title": "HP OmniStudio X All-in-One 31.5 inch Desktop PC 32-c1000a",
    "url": "https://www.hp.com/au-en/shop/hp-omnistudio-x-all-in-one-32-c1000a-desktop-pc-bd0r6pa.html",
-   "price": 2799,
+   "price": 2199,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnistudio-x-32-ir-cam-front_1.png",
    "inStock": true
   },
@@ -498,17 +498,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "D88BMPT",
-   "mpn": "D88BMPT",
-   "brand": "HP",
-   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-d88bmpt.html",
-   "price": 1999,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BMPT-1_T1777948840.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "B29XLPT",
    "mpn": "B29XLPT",
    "brand": "HP",
@@ -516,6 +505,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-b29xlpt.html",
    "price": 2149,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/B/2/B29XLPT-1_T1748419835.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
+   "sku": "D88BMPT",
+   "mpn": "D88BMPT",
+   "brand": "HP",
+   "title": "HP Pro Small Form Factor 400 G9 Desktop PC",
+   "url": "https://www.hp.com/au-en/shop/hp-pro-small-form-factor-400-g9-desktop-pc-d88bmpt.html",
+   "price": 1999,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/8/D88BMPT-1_T1777948840.png",
    "inStock": true
   },
   {
@@ -615,7 +615,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-z1-tower-g1i-desktop-pc-d0vl1at.html",
    "price": 2999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/D/0/D0VL1AT-1_T1766123982.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",

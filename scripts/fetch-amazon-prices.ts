@@ -3,8 +3,8 @@
  * ASINs scripts/amazon-asins.ts found, written to data/amazon-live/<region>.json (git-ignored). Amazon's licence lets a price be kept for 24 hours and
  * shown with its time, so prices are fetched by each build and never committed; the product page shows one
  * only while under 24 hours old (lib/amazon-live.ts), and the browser hides it after that.
- * Most-compared products first, AMAZON_BUILD_CALLS getItems calls (ten ASINs each, one a second; 100 by
- * default a region, under two minutes of build each). A price far from the variant's store median (under 60%
+ * Most-compared products first, AMAZON_BUILD_CALLS getItems calls (ten ASINs each, one a second; BUILD_CALLS
+ * by default a region). A price far from the variant's store median (under 60%
  * or over 160%) is dropped. Without credentials, or on any error, it writes nothing and never fails the build;
  * a store whose account has no API access yet (403) is skipped and the next region still runs.
  *   npx tsx scripts/fetch-amazon-prices.ts
@@ -16,6 +16,8 @@ import type { AmazonMarket } from "../src/lib/amazon-creators";
 import { AmazonRefused, credentialsFor, creatorsClient, CURRENCY, pickListing, PRICE_RESOURCES } from "../src/lib/amazon-creators";
 import { productsFor, storeMedian } from "./amazon-shared";
 
+/** getItems calls a build, ten ASINs each (owner, 2026-12-29: each site's share of the network's Amazon calls is its share of buy clicks). */
+const BUILD_CALLS = { us: 40, other: 30 };
 const REGIONS: AmazonMarket[] = ["au", "us", "uk", "ca"];
 const asinsFile = (r: AmazonMarket) => path.join(process.cwd(), "data", "amazon", `asins-${r}.json`);
 const outFile = (r: AmazonMarket) => path.join(process.cwd(), "data", "amazon-live", `${r}.json`);
@@ -38,7 +40,8 @@ async function region(r: AmazonMarket) {
   const byKey = new Map(products.flatMap((p) => p.variants.map((v) => [`${p.category}/${p.slug}/${v.id}`, { p, v: v.id }] as const)));
   // In catalogue order (most-compared first); one ASIN may serve two keys (a variant listed twice).
   const wanted = [...byKey.keys()].filter((k) => known[k]?.asin);
-  const cap = Math.min(30, Number(process.env.AMAZON_BUILD_CALLS || 30)) * 10;
+  const share = r === "us" ? BUILD_CALLS.us : BUILD_CALLS.other;
+  const cap = Math.min(share, Number(process.env.AMAZON_BUILD_CALLS || share)) * 10;
   const keys = wanted.slice(0, cap);
   const api = await creatorsClient(r, amazonStore(r)!.tag, creds);
   const fetchedAt = new Date().toISOString();

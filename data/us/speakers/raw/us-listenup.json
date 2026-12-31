@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-29T02:48:21.813Z",
+ "scrapedAt": "2026-12-31T00:52:45.925Z",
  "offers": [
   {
    "retailer": "us-listenup",
@@ -722,7 +722,7 @@
    "price": 299.99,
    "wasPrice": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/90fd4eb0-d9fa-4751-a798-5aec8bbbeb2f.jpg?v=1729890101",
-   "inStock": true,
+   "inStock": false,
    "brand": "Kanto",
    "mpn": "KAN-ORA4MB-BLK"
   },
@@ -988,7 +988,7 @@
    "url": "https://www.listenup.com/products/yu4-powered-desktop-speakers?variant=41999735554207",
    "price": 479.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/Kanto-YU4-Powered-Speakers-Matte-White.jpg?v=1747334914",
-   "inStock": false,
+   "inStock": true,
    "brand": "Kanto",
    "mpn": "KAN-YU4MW-WHI"
   },
@@ -2112,7 +2112,7 @@
    "price": 338,
    "wasPrice": 438,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/e57d24ce-4fba-40e2-884c-9b720104fd00.jpg?v=1770667814",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sonos",
    "mpn": "SSN-ERA100PR-BLK"
   },
@@ -2124,7 +2124,7 @@
    "price": 298,
    "wasPrice": 378,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/8316a151-03f0-4f49-8d20-5ccb2edc6e1a.jpg?v=1776712165",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sonos",
    "mpn": "SSN-2ROOMSETSL-BLK"
   },
@@ -2203,7 +2203,7 @@
    "url": "https://www.listenup.com/products/era100?variant=43003318829215",
    "price": 219,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/3ad9d4b4-9fa5-429d-b86a-7cca8ce27187.jpg?v=1748621719",
-   "inStock": true,
+   "inStock": false,
    "brand": "Sonos",
    "mpn": "SSN-ERA100-BLK"
   },
@@ -2799,8 +2799,7 @@
    "sku": "TIV-M2D-BLK",
    "title": "Tivoli Audio Model 2 Digital Wi-Fi / Bluetooth Speaker Black",
    "url": "https://www.listenup.com/products/tivoli-model-2-digital-wi-fi-bluetooth-speaker?variant=44502839230623",
-   "price": 339.99,
-   "wasPrice": 399.99,
+   "price": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/72a2fe31-8593-4da2-8062-e7d89a1ab067.jpg?v=1747404331",
    "inStock": true,
    "brand": "Tivoli",
@@ -2811,8 +2810,7 @@
    "sku": "TIV-M2D-GLD",
    "title": "Tivoli Audio Model 2 Digital Wi-Fi / Bluetooth Speaker Gold",
    "url": "https://www.listenup.com/products/tivoli-model-2-digital-wi-fi-bluetooth-speaker?variant=44502839197855",
-   "price": 339.99,
-   "wasPrice": 399.99,
+   "price": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/f145ccdd-926e-4c4f-9666-49669a82d90e.jpg?v=1747404331",
    "inStock": true,
    "brand": "Tivoli",
@@ -2823,8 +2821,7 @@
    "sku": "TIV-M2D-WHI",
    "title": "Tivoli Audio Model 2 Digital Wi-Fi / Bluetooth Speaker White",
    "url": "https://www.listenup.com/products/tivoli-model-2-digital-wi-fi-bluetooth-speaker?variant=44502839263391",
-   "price": 339.99,
-   "wasPrice": 399.99,
+   "price": 399.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/a3ee161b-2da5-4419-8304-dced0b0dc12c.jpg?v=1747404331",
    "inStock": true,
    "brand": "Tivoli",
@@ -2835,8 +2832,7 @@
    "sku": "TIV-SONGBOOKMX-BLK",
    "title": "Tivoli Audio SongBook Max Portable Bluetooth Speaker with FM Tuner Black",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-max-portable-bluetooth-speaker-with-fm-tuner?variant=62204916629663",
-   "price": 509.99,
-   "wasPrice": 599.99,
+   "price": 599.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/4fffbea1-5b4a-4e4a-9ed8-06fa32276999.jpg?v=1749133455",
    "inStock": true,
    "brand": "Tivoli"
@@ -2846,8 +2842,7 @@
    "sku": "TIV-SONGBOOKMX-BRO",
    "title": "Tivoli Audio SongBook Max Portable Bluetooth Speaker with FM Tuner Brown Cream",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-max-portable-bluetooth-speaker-with-fm-tuner?variant=62204916564127",
-   "price": 509.99,
-   "wasPrice": 599.99,
+   "price": 599.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/7df963e4-b0e8-44e9-93ed-18516f835fc4_9ee10c04-0c68-4128-8ee9-189bc86aff7f.jpg?v=1754593978",
    "inStock": true,
    "brand": "Tivoli"
@@ -2857,8 +2852,7 @@
    "sku": "TIV-SONGBOOKMX-BLU",
    "title": "Tivoli Audio SongBook Max Portable Bluetooth Speaker with FM Tuner Gold",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-max-portable-bluetooth-speaker-with-fm-tuner?variant=62204916662431",
-   "price": 509.99,
-   "wasPrice": 599.99,
+   "price": 599.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/c76fe52c-1ff1-4834-9069-3a4f4fee0b6a_9af65b4e-3e39-4078-a6d8-71dc195de2dc.jpg?v=1749133455",
    "inStock": true,
    "brand": "Tivoli"
@@ -2868,8 +2862,7 @@
    "sku": "TIV-SONGBOOKMK-GRN",
    "title": "Tivoli Audio SongBook Max Portable Bluetooth Speaker with FM Tuner Green",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-max-portable-bluetooth-speaker-with-fm-tuner?variant=62204916596895",
-   "price": 509.99,
-   "wasPrice": 599.99,
+   "price": 599.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/b89c8248-00f9-4814-80ad-9a700c4b7b25.jpg?v=1749133455",
    "inStock": true,
    "brand": "Tivoli"
@@ -2879,8 +2872,7 @@
    "sku": "TIV-SONGBOOK-BLK",
    "title": "Tivoli Audio SongBook Portable Bluetooth Speaker Black",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-portable-bluetooth-speaker?variant=62204917153951",
-   "price": 382.49,
-   "wasPrice": 449.99,
+   "price": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/f5417712-c9a1-481a-a0a1-9c0c1d3a4264.jpg?v=1749133581",
    "inStock": true,
    "brand": "Tivoli"
@@ -2890,8 +2882,7 @@
    "sku": "TIV-SONGBOOK-BRO",
    "title": "Tivoli Audio SongBook Portable Bluetooth Speaker Brown Cream",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-portable-bluetooth-speaker?variant=62204917055647",
-   "price": 382.49,
-   "wasPrice": 449.99,
+   "price": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/973c79b6-13d7-4cbd-941c-c020f11d5d43_300c2bd3-e831-4018-8cd0-13107cfbeedf.jpg?v=1754594152",
    "inStock": true,
    "brand": "Tivoli"
@@ -2901,8 +2892,7 @@
    "sku": "TIV-SONGBOOK-BLU",
    "title": "Tivoli Audio SongBook Portable Bluetooth Speaker Gold",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-portable-bluetooth-speaker?variant=62204917121183",
-   "price": 382.49,
-   "wasPrice": 449.99,
+   "price": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/40a6bd76-22b9-406b-9cd1-947a3620bdda.jpg?v=1749133581",
    "inStock": true,
    "brand": "Tivoli"
@@ -2912,8 +2902,7 @@
    "sku": "TIV-SONGBOOK-GRN",
    "title": "Tivoli Audio SongBook Portable Bluetooth Speaker Green",
    "url": "https://www.listenup.com/products/tivoli-audio-songbook-portable-bluetooth-speaker?variant=62204917088415",
-   "price": 382.49,
-   "wasPrice": 449.99,
+   "price": 449.99,
    "image": "https://cdn.shopify.com/s/files/1/0495/6910/4031/files/6c14da99-58eb-4647-a80f-6c450566c962.jpg?v=1749133581",
    "inStock": true,
    "brand": "Tivoli"

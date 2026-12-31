@@ -1,3 +1,4 @@
+import { DayBar } from "@/components/plans/DayBar";
 import Link from "next/link";
 import { DealCard } from "@/components/DealCard";
 import { ArrowRight } from "@/components/icons";
@@ -20,9 +21,10 @@ import { ChristmasBanner } from "@/components/season/ChristmasBanner";
 import { CreatorsCornerBadge } from "@/components/creators/CreatorsCornerBadge";
 import { sized } from "@/lib/image-size";
 import { HeroHand, HomeHero, WaysIn } from "@/components/HomeHero";
+import { HomeStory, heroTries } from "@/components/home/HomeStory";
+import { SearchTries } from "@/components/home/SearchTries";
 import { HeroBoard } from "@/components/HeroBoard";
 import { homeLine } from "@/lib/price-label";
-import { RETAILERS } from "@/lib/retailers";
 import { SITE_NAME } from "@/lib/site";
 import { firstBacked } from "@/lib/store-rows";
 
@@ -86,7 +88,6 @@ export function HomeView({ region }: { region: RegionId }) {
                 product: named.product.name,
                 option: named.option,
                 price: $(named.offer.price),
-                store: RETAILERS[named.offer.retailer].name,
               })}{" "}
             </>
           )}
@@ -99,6 +100,7 @@ export function HomeView({ region }: { region: RegionId }) {
         {/* At every width since 2026-12-26: a phone's header holds the search as a button now. */}
         <div className="hero-search">
           <SearchBox size="lg" />
+          <SearchTries words={heroTries()} />
         </div>
         {/* Straight to the products people open most (2026-12-07): real product pages, not searches. */}
         {popular.length >= 4 && (
@@ -137,7 +139,9 @@ export function HomeView({ region }: { region: RegionId }) {
         </ul>
       </div>
 
-      <section className="container-x mt-8">
+      {/* A free day of Premium for coming back (owner, 2026-12-30; components/plans/DayBar.tsx): one slim row, as tall in every state. */}
+      <div className="container-x"><DayBar place="home" className="pl-daily-home pl-daily-gap" /></div>
+      <section className="container-x mt-12">
         <SectionHead title="Popular categories" href={to("/browse")} cta="All categories" />
         <div className="home-cats grid grid-cols-3 gap-2.5 sm:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
           {cats.map(({ c, count, image }) => (
@@ -205,6 +209,10 @@ export function HomeView({ region }: { region: RegionId }) {
 
 
       <div className="container-x"><PartnerOffers region={region} placement="home" /></div>
+
+      {/* What the site does, shown while the page scrolls: after the ads, the prices and the guides, which stay the page's
+          main focus (owner, 2026-12-29). */}
+      <HomeStory region={region} categories={cats.map(({ c }) => c.id as CategoryId)} className="container-x mt-12" />
 
       <section className="container-x mt-12">
         <NewsletterSignup />
