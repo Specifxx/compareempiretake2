@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-30T01:18:39.034Z",
+ "scrapedAt": "2026-12-31T01:15:06.747Z",
  "offers": [
   {
    "retailer": "uk-stuartwestmoreland",
@@ -17,7 +17,8 @@
    "sku": "HHR32A",
    "title": "Dreame T12 Pro Wet and Dry Cordless Vacuum Cleaner - Black - HHR32A",
    "url": "https://www.stuartwestmoreland.co.uk/products/dreame-t12-pro-wet-dry-cordless-vacuum-cleaner-hhr32a",
-   "price": 279,
+   "price": 199,
+   "wasPrice": 279,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/HHR32A-1.jpg?v=1789483867",
    "inStock": true,
    "brand": "Dreame",
@@ -83,7 +84,7 @@
    "sku": "BIGBALL",
    "title": "Dyson Big Ball Cylinder Vacuum Cleaner - Red - BIGBALL",
    "url": "https://www.stuartwestmoreland.co.uk/products/dyson-big-ball-cylinder-vacuum-cleaner-red-bigball",
-   "price": 349.99,
+   "price": 299.99,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/BIGBALL-1.jpg?v=1790072629",
    "inStock": true,
    "brand": "Dyson"
@@ -368,7 +369,6 @@
    "title": "Miele Boost CX1 Bagless Cylinder Vacuum Cleaner",
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-boost-cx1-bagless-cylinder-vacuum-cleaner",
    "price": 229,
-   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/f00dfcc8-CX1BOOST-1.jpg?v=1755270895",
    "inStock": true,
    "brand": "Miele",
@@ -421,17 +421,6 @@
   },
   {
    "retailer": "uk-stuartwestmoreland",
-   "sku": "GUARDL1FLEX",
-   "title": "Miele Guard L1 Flex Cylinder Vacuum Cleaner - Sunset Yellow",
-   "url": "https://www.stuartwestmoreland.co.uk/products/miele-guard-l1-flex-cylinder-vacuum-cleaner-sunset-yellow",
-   "price": 349,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/0d34f5bb-GUARDL1FLEX-1.jpg?v=1755271094",
-   "inStock": false,
-   "brand": "Miele",
-   "mpn": "GUARDL1FLEX"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
    "sku": "GUARDM1C_DFLEX",
    "title": "Miele Guard M1 Cat & Dog Flex Cylinder Vacuum Cleaner - Obsidian Black",
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-guard-m1-cat-dog-flex-cylinder-vacuum-cleaner-obsidian-black",
@@ -472,7 +461,7 @@
    "url": "https://www.stuartwestmoreland.co.uk/products/miele-triflex-hx3-cat-and-dog-cordless-vacuum-cleaner-obsidian-black",
    "price": 549,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/TRIFLEXHX3C_D-4.jpg?v=1781084905",
-   "inStock": false,
+   "inStock": true,
    "brand": "Miele",
    "mpn": "TRIFLEXHX3C_D"
   },
@@ -702,8 +691,7 @@
    "sku": "HZ500UKT",
    "title": "Shark Anti Hair Wrap Corded Stick Vacuum Cleaner with Flexology & TruePet – Rose Gold | HZ500UKT",
    "url": "https://www.stuartwestmoreland.co.uk/products/shark-anti-hair-wrap-corded-stick-vacuum-cleaner-flexology-truepet-hz500ukt-rose-gold",
-   "price": 179.99,
-   "wasPrice": 209.99,
+   "price": 299,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/HZ500UKT-1.jpg?v=1781772231",
    "inStock": false,
    "brand": "Shark",
@@ -738,7 +726,6 @@
    "title": "Shark Classic Upright Pet Vacuum Cleaner - Grey and Plum - NV603UKT",
    "url": "https://www.stuartwestmoreland.co.uk/products/shark-classic-upright-pet-vacuum-cleaner-grey-plum-nv603ukt",
    "price": 239,
-   "wasPrice": 299,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/NV603UKT-1.jpg?v=1788882770",
    "inStock": true,
    "brand": "Shark",
@@ -769,40 +756,6 @@
   },
   {
    "retailer": "uk-stuartwestmoreland",
-   "sku": "SV2000UK",
-   "title": "Shark Cordless Upright Vacuum Cleaner in Stone - SV2000UK",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-cordless-upright-vacuum-cleaner-in-stone-sv2000uk",
-   "price": 99,
-   "wasPrice": 159,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/SV2000UK-1.jpg?v=1768297285",
-   "inStock": false,
-   "brand": "Shark",
-   "mpn": "SV2000UK"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "LA791UKT",
-   "title": "Shark Detect Pet Pro Upright Vacuum Cleaner in Adriatic Teal / Silver - LA791UKT",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-detect-pet-pro-upright-vacuum-cleaner-la791ukt",
-   "price": 229.99,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/LA791UKT-1.jpg?v=1768296922",
-   "inStock": false,
-   "brand": "Shark",
-   "mpn": "LA791UKT"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "LA400UKT",
-   "title": "Shark DuoClean Lift-Away Upright Vacuum Cleaner – Navy - LA400UKT",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-la400ukt-duoclean-lift-away-upright-vacuum-navy",
-   "price": 319.99,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/LA400UKT-1.jpg?v=1787216417",
-   "inStock": true,
-   "brand": "Shark",
-   "mpn": "LA400UKT"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
    "sku": "IZ202UK",
    "title": "Shark IZ202UK Anti Hair Wrap Cordless Vacuum Cleaner with Flexology – 40 Minute Runtime – Blue",
    "url": "https://www.stuartwestmoreland.co.uk/products/shark-iz202uk-cordless-vacuum-cleaner-blue",
@@ -829,10 +782,9 @@
    "sku": "IA1241UK",
    "title": "Shark Phoenix Power Detect Light Cordless Vacuum Cleaner - Ultramarine - IA1241UK",
    "url": "https://www.stuartwestmoreland.co.uk/products/shark-powerdetect-cordless-vacuum-cleaner-ia1241uk",
-   "price": 229.99,
-   "wasPrice": 419.99,
+   "price": 449,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/IA1241UK-1.jpg?v=1776418672",
-   "inStock": true,
+   "inStock": false,
    "brand": "Shark",
    "mpn": "IA1241UK"
   },
@@ -849,37 +801,14 @@
   },
   {
    "retailer": "uk-stuartwestmoreland",
-   "sku": "IP1251UK",
-   "title": "Shark PowerDetect Cordless Vacuum Cleaner - IP1251UK",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-powerdetect-cordless-vacuum-cleaner-ip1251uk",
-   "price": 489.99,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/IP1251UK-1.jpg?v=1784128333",
-   "inStock": true,
-   "brand": "Shark",
-   "mpn": "IP1251UK"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
    "sku": "AZ3900UKT",
    "title": "Shark PowerDetect Powered Lift-Away Upright Vacuum Cleaner - Dark Teal - AZ3900UKT",
    "url": "https://www.stuartwestmoreland.co.uk/products/shark-powerdetect-upright-vacuum-cleaner-az3900ukt",
-   "price": 279.99,
-   "wasPrice": 419.99,
+   "price": 419.99,
    "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/AZ3900UKT-1.jpg?v=1776348239",
    "inStock": true,
    "brand": "Shark",
    "mpn": "AZ3900UKT"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "IA3241UKT",
-   "title": "Shark PowerDetect Speed Clean and Empty Pet Pro Cordless Vacuum Cleaner - IA3241UKT",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-powerdetect-auto-empty-cordless-vacuum-cleaner-ia3241ukt",
-   "price": 519.99,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/IA3241UKT-1.jpg?v=1776423672",
-   "inStock": true,
-   "brand": "Shark",
-   "mpn": "IA3241UKT"
   },
   {
    "retailer": "uk-stuartwestmoreland",
@@ -904,28 +833,6 @@
    "inStock": true,
    "brand": "Shark",
    "mpn": "PX200UKT"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "IZ420UKT",
-   "title": "Shark Stratos Cordless Stick Vacuum Cleaner - 120 Minutes Run Time - Silver IZ420UKT",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-stratos-cordless-stick-vacuum-cleaner-iz420ukt",
-   "price": 549,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/799c3029-IZ420UKT-1.jpg?v=1755270914",
-   "inStock": true,
-   "brand": "Shark",
-   "mpn": "IZ420UKT"
-  },
-  {
-   "retailer": "uk-stuartwestmoreland",
-   "sku": "IZ400UKT",
-   "title": "Shark Stratos Cordless Stick Vacuum Cleaner - Pet Pro Model - 60 Minutes Run Time - Copper IZ400UKT",
-   "url": "https://www.stuartwestmoreland.co.uk/products/shark-stratos-cordless-stick-vacuum-cleaner-pet-pro-model-iz400ukt",
-   "price": 449.99,
-   "image": "https://cdn.shopify.com/s/files/1/0971/0177/5189/files/66df7c2c-IZ400UKT-1.jpg?v=1755270913",
-   "inStock": false,
-   "brand": "Shark",
-   "mpn": "IZ400UKT"
   },
   {
    "retailer": "uk-stuartwestmoreland",

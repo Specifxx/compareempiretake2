@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-30T01:14:32.444Z",
+ "scrapedAt": "2026-12-31T01:11:11.751Z",
  "offers": [
   {
    "retailer": "uk-laptopsdirect",
@@ -24,24 +24,23 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2089308",
+   "mpn": "DQ.BSBEK.001",
+   "title": "Acer Aspire S24-B Intel Core Ultra 5 16GB RAM 512GB SSD 23.8 Inch Windows 11 All-in-One PC",
+   "url": "https://www.laptopsdirect.co.uk/acer-aspire-s24-b-intel-core-ultra-5-16gb-ram-512gb-ssd-23.8-inch-windows-1-dq.bsbek.001/version.asp",
+   "price": 949.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DQ.BSBEK.001_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2723231",
    "mpn": "DG.E5VEK.003",
    "title": "Acer Nitro 20 N20-101 Intel Core 5 210H 16GB RAM 512GB SSD RTX 5050 Windows 11 Gaming PC",
    "url": "https://www.laptopsdirect.co.uk/acer-nitro-20-n20-101-intel-core-5-210h-16gb-ram-512gb-ssd-rtx-5050-windows-dg.e5vek.003/version.asp",
    "price": 899.97,
-   "wasPrice": 1399,
+   "wasPrice": 1449,
    "image": "https://www.laptopsdirect.co.uk/Images/DG.E5VEK.003_1_Classic.jpg?v=5",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2723232",
-   "mpn": "DG.E5VEK.005",
-   "title": "Acer Nitro 20 N20-101 Intel Core 5 210H 16GB RAM 512GB SSD RTX 5060 Windows 11 Gaming PC",
-   "url": "https://www.laptopsdirect.co.uk/acer-nitro-20-n20-101-intel-core-5-210h-16gb-ram-512gb-ssd-rtx-5060-windows-dg.e5vek.005/version.asp",
-   "price": 1499.97,
-   "wasPrice": 1599.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DG.E5VEK.005_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -77,22 +76,23 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2075608",
-   "mpn": "DT.R61EK.001",
-   "title": "Acer Veriton 2000 Mid Tower Intel Core i3-14100 8GB RAM 256GB SSD Windows 11 Pro Desktop PC",
-   "url": "https://www.laptopsdirect.co.uk/acer-veriton-s-intel-core-i3-14100-8gb-ram-256gb-ssd-windows-11-pro-desktop-dt.r61ek.001/version.asp",
-   "price": 479.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/DT.R61EK.001_1_Classic.png?v=19",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2089303",
    "mpn": "DT.R61EK.002",
    "title": "Acer Veriton 2000 VS2722G Mid Tower Intel Core i5 14400 8GB RAM 256GB SSD Windows 11 Pro Desktop PC",
    "url": "https://www.laptopsdirect.co.uk/acer-veriton-2000-vs2722g-mid-tower-intel-core-i5-14400-8gb-ram-256gb-ssd-w-dt.r61ek.002/version.asp",
    "price": 529.97,
    "image": "https://www.laptopsdirect.co.uk/Images/DT.R61EK.002_1_Classic.jpg?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2089305",
+   "mpn": "DT.R61EK.003",
+   "title": "Acer Veriton 2000 VS2722G Mid Tower Intel Core i5 14400 8GB RAM 512GB SSD Windows 11 Pro Desktop PC",
+   "url": "https://www.laptopsdirect.co.uk/acer-veriton-2000-vs2722g-mid-tower-intel-core-i5-14400-8gb-ram-512-gb-ssd-dt.r61ek.003/version.asp",
+   "price": 549.97,
+   "wasPrice": 579.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/DT.R61EK.003_1_Classic.jpg?v=3",
    "inStock": true
   },
   {
@@ -397,16 +397,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "1781522",
-   "mpn": "LD22222",
-   "title": "CyberPowerPC Blaze AMD Ryzen 5 4500 16GB RAM 500GB SSD RTX 3050 Windows 11 Gaming PC",
-   "url": "https://www.laptopsdirect.co.uk/cyberpowerpc-blaze-amd-ryzen-5-4500-nvidia-geforce-rtx-3050-16gb-ram-500gb-ld22222/version.asp",
-   "price": 749,
-   "image": "https://www.laptopsdirect.co.uk/Images/LD22222_1_Classic.png?v=5",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "1781523",
    "mpn": "LD22223",
    "title": "CyberPowerPC Blaze AMD Ryzen 5 4500 16GB RAM 500GB SSD RTX 5060 Windows 11 Gaming PC",
@@ -479,16 +469,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2036070",
-   "mpn": "D83J5",
-   "title": "Dell Pro Max FCM2250 Intel Core Ultra 7 265 16GB RAM 512GB SSD RTX A400 Windows 11 Pro Mini PC",
-   "url": "https://www.laptopsdirect.co.uk/dell-pro-max-fcm2250-intel-core-ultra-7-265-16gb-ram-512gb-ssd-nvidia-rtx-a-d83j5/version.asp",
-   "price": 1999.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/D83J5_1_Classic.jpg?v=1",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2079984",
    "mpn": "1HM31",
    "title": "Dell Pro Max FCM2250 Intel Core Ultra 7 265 32GB RAM 1TB SSD Windows 11 Pro Mini PC",
@@ -517,6 +497,16 @@
    "price": 2249.97,
    "wasPrice": 3215.98,
    "image": "https://www.laptopsdirect.co.uk/Images/006MD_1_Classic.jpg?v=1",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2036198",
+   "mpn": "G69HK",
+   "title": "Dell Pro Max Micro FCM2250 Intel Core Ultra 7 265 32GB RAM 1TB SSD RTX A1000 Windows 11 Pro Desktop PC",
+   "url": "https://www.laptopsdirect.co.uk/dell-pro-max-micro-fcm2250-intel-core-ultra-7-265-32gb-ram-1tb-ssd-rtx-a100-g69hk/version.asp",
+   "price": 3099.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/G69HK_1_Classic.png?v=5",
    "inStock": true
   },
   {
@@ -960,7 +950,7 @@
    "title": "HP EliteDesk 8 G1a AMD Ryzen AI 5 340 32GB RAM 1TB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/hp-elite-desk-8-g1a-ai-ryzen-5-340-32gb-ram-1tb-ssd-windows-11-pro-desktop-998x8et/version.asp",
    "price": 999.97,
-   "wasPrice": 1667.99,
+   "wasPrice": 1631.98,
    "image": "https://www.laptopsdirect.co.uk/Images/998X8ET_1_Classic.jpg?v=1",
    "inStock": true
   },
@@ -1562,6 +1552,7 @@
    "title": "Lenovo ThinkCentre M75q Gen 5 AMD Ryzen 5 8500G 8GB RAM 256GB SSD Windows 11 Pro Mini PC",
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-m75q-gen-5-ryzen-5-8500ge-8gb-ram-256gb-ssd-windows-11-p-12rq003xuk/version.asp",
    "price": 549.97,
+   "wasPrice": 637.19,
    "image": "https://www.laptopsdirect.co.uk/Images/12RQ003XUK_1_Classic.png?v=5",
    "inStock": true
   },
@@ -1634,17 +1625,6 @@
    "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-neo-30s-gen-5-intel-core-i5-13420h-16gb-ram-512gb-ssd-wi-13dk002auk/version.asp",
    "price": 799.97,
    "image": "https://www.laptopsdirect.co.uk/Images/A213DK002AUK_2_Classic.png?v=11",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2002911",
-   "mpn": "13DK0010UK",
-   "title": "Lenovo ThinkCentre neo 30s Gen 5 SFF Intel Core i5-13420H 8GB RAM 256GB SSD Windows 11 Pro Desktop PC",
-   "url": "https://www.laptopsdirect.co.uk/lenovo-thinkcentre-neo-30s-intel-core-i5-13420h-8gb-ram-256gb-ssd-windows-1-13dk0010uk/version.asp",
-   "price": 549.97,
-   "wasPrice": 602.39,
-   "image": "https://www.laptopsdirect.co.uk/Images/13DK0010UK_1_Classic.jpg?v=5",
    "inStock": true
   },
   {
@@ -2001,6 +1981,16 @@
   },
   {
    "retailer": "uk-laptopsdirect",
+   "sku": "2742435",
+   "mpn": "10026313",
+   "title": "Medion ERAZER Recon E40 Intel Core i5-13450HX 16GB RAM 1TB SSD RTX 5060 Windows 11 Gaming PC",
+   "url": "https://www.laptopsdirect.co.uk/medion-erazer-recon-e40-intel-core-i5-13450hx-16gb-ram-1tb-ssd-rtx-5060-win-10026313/version.asp",
+   "price": 1199.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/10036313_4_Classic.png?v=3",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
    "sku": "2043962",
    "mpn": "10026038",
    "title": "Medion ERAZER Recon E45 AMD Ryzen 5-5500 16GB RAM 1TB SSD RTX 5060 Windows 11 Gaming PC",
@@ -2051,16 +2041,6 @@
    "price": 2298.97,
    "wasPrice": 2499.97,
    "image": "https://www.laptopsdirect.co.uk/Images/A110026054_1_Classic.png?v=27",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-laptopsdirect",
-   "sku": "2736229",
-   "mpn": "10026239",
-   "title": "Medion Picoworx T80 III Intel Core Ultra 5 226V 16GB RAM 512GB SSD Windows 11 Mini PC",
-   "url": "https://www.laptopsdirect.co.uk/medion-picoworx-t80-iii-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-windows-10026239/version.asp",
-   "price": 579.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/10026239_1_Classic.png?v=3",
    "inStock": true
   },
   {
@@ -2178,16 +2158,6 @@
   },
   {
    "retailer": "uk-laptopsdirect",
-   "sku": "2734132",
-   "mpn": "51-0035",
-   "title": "Stormforce Defiance AMD Ryzen 7 5700X 32GB RAM 1TB SSD RX 9070 XT Windows 11 Gaming PC",
-   "url": "https://www.laptopsdirect.co.uk/stormforce-defiance-amd-ryzen-7-5700x-32gb-ram-1tb-ssd-rx-9070-xt-windows-1-51-0035/version.asp",
-   "price": 1799.97,
-   "image": "https://www.laptopsdirect.co.uk/Images/7873-1456_1_Classic.png?v=5",
-   "inStock": false
-  },
-  {
-   "retailer": "uk-laptopsdirect",
    "sku": "2734133",
    "mpn": "99-1298",
    "title": "Stormforce Defiance AMD Ryzen 7 7700 32GB RAM 1TB SSD RTX 5070 Windows 11 Gaming PC",
@@ -2254,6 +2224,16 @@
    "url": "https://www.laptopsdirect.co.uk/stormforce-recoil-intel-core-i5-12400f-16gb-ram-1tb-ssd-rtx-5050-windows-11-51-0034/version.asp",
    "price": 1099.97,
    "image": "https://www.laptopsdirect.co.uk/Images/7873-1450_1_Classic.png?v=5",
+   "inStock": true
+  },
+  {
+   "retailer": "uk-laptopsdirect",
+   "sku": "2734130",
+   "mpn": "99-1296",
+   "title": "Stormforce Recoil Intel Core i5 14400F 16GB RAM 1TB SSD RTX 5060 Ti Windows 11 Gaming PC",
+   "url": "https://www.laptopsdirect.co.uk/stormforce-recoil-intel-core-i5-14400f-16gb-ram-1tb-ssd-rtx-5060-ti-windows-99-1296/version.asp",
+   "price": 1249.97,
+   "image": "https://www.laptopsdirect.co.uk/Images/7873-1454_1_Classic.png?v=5",
    "inStock": true
   },
   {

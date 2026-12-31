@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-30T01:16:12.623Z",
+ "scrapedAt": "2026-12-31T01:12:48.093Z",
  "offers": [
   {
    "retailer": "uk-overclockers",
@@ -89,7 +89,7 @@
    "url": "https://www.overclockers.co.uk/asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-pci-express-graphics-card/GRA-ASR-05280.html",
    "price": 698.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw78e3c9ac/images/data/product/9d/a5d5ac/895035a46603f4cccdf98df07daff1a786a8517c.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -137,7 +137,7 @@
    "brand": "ASRock",
    "title": "Asrock Radeon RX 9070 GRE Challenger 12GB GDDR6 PCI-Express Graphics Card",
    "url": "https://www.overclockers.co.uk/asrock-radeon-rx-9070-gre-challenger-12gb-gddr6-pci-express-graphics-card/GRA-ASR-09782.html",
-   "price": 659.99,
+   "price": 679.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw8a75c371/images/data/product/d9/4e856e/1d3022f2c15d4dc1d940f4d35e2e0035ce7334c3.png?sw=500",
    "inStock": true
   },
@@ -469,7 +469,7 @@
    "url": "https://www.overclockers.co.uk/asus-geforce-rtx-5060-tuf-gaming-oc-8gb-gddr7-pci-express-graphics-card/GRA-ASU-05131.html",
    "price": 479.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe46eb5a9/images/data/product/33/d7b07f/b9847f8d0b9c99df7566aa69e9ba0d1e8d5f0e80.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -1628,7 +1628,7 @@
    "url": "https://www.overclockers.co.uk/gigabyte-geforce-rtx-5060-ti-gaming-oc-16gb-gddr7-pci-express-graphics-card/GRA-GIG-05034.html",
    "price": 779.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw323f5cf1/images/data/product/ae/6ba94f/7bc3ea29e0ba0a80459cce3d2f30d4b3548b0ae1.jpg?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -1817,7 +1817,7 @@
    "url": "https://www.overclockers.co.uk/gigabyte-geforce-rtx-5070-ti-eagle-oc-sff-16gb-gddr7-pci-express-graphics-card/GRA-GIG-04141.html",
    "price": 1369.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwc5c76d94/images/data/product/e1/5eaf98/ee80ca70ca753a4a8ee015a78ef280866804d3c5.png?sw=500",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "uk-overclockers",
@@ -2910,16 +2910,6 @@
   },
   {
    "retailer": "uk-overclockers",
-   "sku": "GRA-NVI-05591",
-   "brand": "NVIDIA",
-   "title": "NVIDIA RTX PRO 5000 Blackwell 24GB GDDR7 PCI-Express Graphics Card - Retail",
-   "url": "https://www.overclockers.co.uk/nvidia-rtx-pro-5000-blackwell-24gb-gddr7-pci-express-graphics-card-retail/GRA-NVI-05591.html",
-   "price": 7099.99,
-   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe0b6465c/images/data/product/2f/f7b864/7bf08dfd307aecce473d9ca08f0e4c4408138273.jpg?sw=500",
-   "inStock": true
-  },
-  {
-   "retailer": "uk-overclockers",
    "sku": "GRA-NVI-05611",
    "brand": "NVIDIA",
    "title": "NVIDIA RTX PRO 5000 Blackwell 48GB GDDR7 Graphics Card - Retail",
@@ -2927,6 +2917,16 @@
    "price": 7199.99,
    "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dw9384f71e/images/data/product/e0/bd590a/0456c9476a930d76cb3c6901c7f3e42077a5346d.jpg?sw=500",
    "inStock": false
+  },
+  {
+   "retailer": "uk-overclockers",
+   "sku": "GRA-NVI-05591",
+   "brand": "NVIDIA",
+   "title": "NVIDIA RTX PRO 5000 Blackwell 48GB GDDR7 PCI-Express Graphics Card - Retail",
+   "url": "https://www.overclockers.co.uk/nvidia-rtx-pro-5000-blackwell-48gb-gddr7-pci-express-graphics-card-retail/GRA-NVI-05591.html",
+   "price": 7999.99,
+   "image": "https://www.overclockers.co.uk/dw/image/v2/BLRM_PRD/on/demandware.static/-/Sites-master-catalog-ocuk/default/dwe0b6465c/images/data/product/2f/f7b864/7bf08dfd307aecce473d9ca08f0e4c4408138273.jpg?sw=500",
+   "inStock": true
   },
   {
    "retailer": "uk-overclockers",

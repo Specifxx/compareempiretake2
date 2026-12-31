@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-30T00:38:15.818Z",
+ "scrapedAt": "2026-12-31T00:37:00.629Z",
  "offers": [
   {
    "retailer": "mwave",
@@ -50,9 +50,9 @@
    "sku": "AC92443",
    "title": "Acer Nitro ED270X0 27\" 200Hz FHD 1ms FreeSync Curved VA Gaming Monitor - Eco Packaging",
    "url": "https://www.mwave.com.au/products/acer-nitro-ed270x0-27-200hz-fhd-1ms-freesync-curved-va-gaming-monitor-eco-packaging-ac92443",
-   "price": 164.55,
+   "price": 145.08,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/acer_nitro_ed270x0_27_200hz_fhd_1ms_freesync_curved_va_gaming_monitor_eco_packaging_ac92443_95405.jpg?v=1787744427",
-   "inStock": false,
+   "inStock": true,
    "mpn": "ED270X0",
    "brand": "Acer"
   },
@@ -116,7 +116,7 @@
    "sku": "AC92445",
    "title": "Acer Nitro XZ322QUV3 31.5\" 180Hz QHD 1ms FreeSync Curved VA Gaming Monitor",
    "url": "https://www.mwave.com.au/products/acer-nitro-xz322quv3-315-180hz-qhd-1ms-freesync-curved-va-gaming-monitor-ac92445",
-   "price": 271.65,
+   "price": 261.92,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/acer_nitro_xz322quv3_315_180hz_qhd_1ms_freesync_curved_va_gaming_monitor_eco_packaging_ac92445_10264.jpg?v=1787744432",
    "inStock": false,
    "mpn": "XZ322QUV3",
@@ -499,7 +499,7 @@
    "url": "https://www.mwave.com.au/products/asus-rog-strix-oled-xg32uqwms-32-4k-dual-mode-240hz-480hz-woled-gaming-monitor",
    "price": 1549,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/f19e2f81-99ea-4392-81ff-c44d2101.jpg?v=1794371439",
-   "inStock": true,
+   "inStock": false,
    "mpn": "XG32UQWMS",
    "brand": "Asus"
   },
@@ -1067,7 +1067,7 @@
    "url": "https://www.mwave.com.au/products/dell-pro-plus-p1425-14-wuxga-portable-ips-monitor-ac84893",
    "price": 429,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/dell_pro_plus_p1425_14_wuxga_portable_ips_monitor_ac84893_12281.jpg?v=1787745492",
-   "inStock": false,
+   "inStock": true,
    "mpn": "P1425",
    "brand": "Dell"
   },
@@ -2087,7 +2087,7 @@
    "sku": "AC89440",
    "title": "LG 24U411A-B 23.8\" 120Hz Full HD 1ms HDR10 99% sRGB IPS Monitor",
    "url": "https://www.mwave.com.au/products/lg-24u411ab-238-120hz-full-hd-1ms-hdr10-99-srgb-ips-monitor-ac89440",
-   "price": 159,
+   "price": 149,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_24u411ab_24_fhd_ips_5ms_hdmi_vga_vesa_monitor_black_ac89440_82615.jpg?v=1787797470",
    "inStock": false,
    "mpn": "24U411A-B",
@@ -2164,7 +2164,7 @@
    "sku": "AC92138",
    "title": "LG 27MS570B-B 27\" 100Hz FHD IPS Business Monitor with 65W PD - Height Adjustable",
    "url": "https://www.mwave.com.au/products/lg-27ms570bb-27-100hz-fhd-ips-business-monitor-with-65w-pd-height-adjustable-ac92138",
-   "price": 229.26,
+   "price": 235,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_27ms570bb_27_100hz_full_hd_ips_monitor_with_65w_usbc_ac92138_61534.jpg?v=1787797470",
    "inStock": false,
    "mpn": "27MS570B-B",
@@ -2263,7 +2263,7 @@
    "sku": "AC99705",
    "title": "LG 34U601B-B 34\" 120Hz WQHD 5ms HDR10 UltraWide Curved VA Monitor",
    "url": "https://www.mwave.com.au/products/lg-34u601bb-34-120hz-wqhd-5ms-hdr10-ultrawide-curved-va-monitor-ac99705",
-   "price": 420.32,
+   "price": 438.84,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/lg_34u601bb_34_120hz_wqhd_5ms_hdr10_ultrawide_curved_va_monitor_ac99705_17170.jpg?v=1787797478",
    "inStock": true,
    "mpn": "34U601B-B",
@@ -3337,6 +3337,17 @@
   },
   {
    "retailer": "mwave",
+   "sku": "AC94712",
+   "title": "Samsung M7 32\" 4K UHD 65W USB-C HDR10 4ms VA Smart Monitor",
+   "url": "https://www.mwave.com.au/products/samsung-m7-32-4k-uhd-65w-usbc-hdr10-4ms-va-smart-monitor-ac94712",
+   "price": 546.98,
+   "wasPrice": 699,
+   "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_m7_32_4k_uhd_65w_usbc_hdr10_4ms_va_smart_monitor_ac94712_20734.jpg?v=1793161011",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "mwave",
    "sku": "AD00747",
    "title": "Samsung M7 M70F 32\" 4K UHD Vision AI Smart Monitor",
    "url": "https://www.mwave.com.au/products/samsung-m7-m70f-32-4k-uhd-vision-ai-smart-monitor",
@@ -3665,7 +3676,7 @@
    "sku": "AC99778",
    "title": "Samsung ViewFinity S7 S70H 32\" 4K UHD HDR10 VA Monitor",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s7-s70h-32-4k-uhd-hdr10-va-monitor-ac99778",
-   "price": 359.27,
+   "price": 360.54,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s7_s70h_32_4k_uhd_hdr10_va_monitor_ac99778_49115.jpg?v=1787798296",
    "inStock": true,
    "brand": "Samsung"
@@ -3675,7 +3686,7 @@
    "sku": "AC87117",
    "title": "Samsung ViewFinity S80PB 27\" 4K UHD DCI-P3 98% IPS Monitor w/ 90W USB-C",
    "url": "https://www.mwave.com.au/products/samsung-viewfinity-s80pb-27-4k-uhd-dcip3-98-ips-monitor-w-90w-usbc-ac87117",
-   "price": 599,
+   "price": 644.95,
    "image": "https://cdn.shopify.com/s/files/1/0708/6633/7923/files/samsung_viewfinity_s80pb_27_4k_uhd_dcip3_98_ips_monitor_w_90w_usbc_ac87117_3274.jpg?v=1787798313",
    "inStock": true,
    "mpn": "S80PB",
