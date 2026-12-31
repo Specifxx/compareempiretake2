@@ -3327,6 +3327,15 @@ the page on the right side ... above the price rows", with a sketch. Quick view 
 - The chart is the product page's own (`checkVariant`): `/api/products` adds it only when asked for one whole product.
 - New click kinds: `ebay-quickview-tile`, `ebay-quickview-search`. No new eBay call. `tests/quickview-order.test.ts`.
 
+## Will tech get cheaper in 2027, and scroll-driven blocks in guides (2026-12-29)
+
+Bill, 29 Dec: new-year guides on every site, "make them really cool, dynamic, like have some scroll animations". The guide uses our own
+series: early November, Black Friday weekend and 28 December, 3,939 products in the US, UK and Australia. Shares only, never a typed price.
+
+- `[[story:name]]` places a block from `src/lib/guide-stories.ts` (`src/lib/story.ts`, `src/app/story.css`): plain HTML and CSS scroll
+  timelines, no script, readable without motion, still for reduced motion. The figures are dated counts, the same in every region.
+- Forecasts are TrendForce's, named and linked. We make none of our own.
+
 ## 2026-12-29 · The home page shows what the site does while you scroll, and the search box can be tried with a tap (owner)
 
 "when you scroll down, it visually like shows you like what our website does ... like the price rows and everything in a very, very like very cool

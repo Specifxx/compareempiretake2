@@ -98,3 +98,10 @@ test("every retired guide 301s somewhere real, and no live guide is redirected",
     else assert.ok(to === "/guides" || cats.includes(to.replace(/^\/us\//, "/").slice(1)), `${from} → ${to} is neither a guide nor a category page`);
   }
 });
+
+test("every [[story:]] block a guide places exists, and every story is placed (2026-12-29)", async () => {
+  const { STORIES } = await import("../src/lib/guide-stories");
+  const used = new Set(guides.flatMap((g) => [...g.body.matchAll(/^\[\[story:([^\]]+)\]\]$/gm)].map((m) => m[1])));
+  for (const name of used) assert.ok(STORIES[name], `no story named ${name}`);
+  for (const name of Object.keys(STORIES)) assert.ok(used.has(name), `${name} is in no guide`);
+});
