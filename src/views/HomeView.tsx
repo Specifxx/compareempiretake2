@@ -111,7 +111,8 @@ export function HomeView({ region }: { region: RegionId }) {
             ))}
           </div>
         )}
-        <div className="hero-markets hidden sm:block">
+        {/* The region row, on phones too (owner, 2027-01-01): one line under the search, globals.css `region-strip`. */}
+        <div className="region-strip hero-markets">
           <HomeRegionPicker region={region} regions={liveRegions()} />
         </div>
         {/* The creators hub stays above the fold (owner, 2026-11-03), as a quiet link beside the season's one line. */}

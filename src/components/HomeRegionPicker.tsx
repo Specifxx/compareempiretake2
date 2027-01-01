@@ -28,8 +28,9 @@ export function HomeRegionPicker({ region, regions }: { region: RegionId; region
             }`}
           >
             <Flag code={r} />
-            {REGIONS[r].name}
-            {on && <span className="text-xs font-medium text-ink-mute lg:hidden">{REGIONS[r].currency}</span>}
+            <span className="sm:hidden" aria-hidden="true">{r.toUpperCase()}</span>
+            <span className="max-sm:sr-only">{REGIONS[r].name}</span>
+            {on && <span className="text-xs font-medium text-ink-mute max-sm:hidden lg:hidden">{REGIONS[r].currency}</span>}
           </Link>
         );
       })}
