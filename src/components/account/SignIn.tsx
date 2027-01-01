@@ -1,5 +1,6 @@
 "use client";
 
+import { TrialNote } from "@/components/plans/TrialNote";
 import Link from "next/link";
 import { useEffect, useState, type FormEvent } from "react";
 import { emailSignInLink, trackPremium } from "@/lib/premium-member";
@@ -65,6 +66,7 @@ export function SignIn() {
         </div>
       </div>
       <div className="order-1 p-6 sm:p-8 md:order-2">
+        <TrialNote />
         <h2 className="text-lg font-bold">Sign in or create your account</h2>
         <p className="mt-1 text-sm text-ink-mute">One tap, no password. New here? This makes your free account.</p>
         <OAuthButtons className="mt-5" />
