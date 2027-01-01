@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T00:49:39.713Z",
+ "scrapedAt": "2027-01-01T00:44:26.632Z",
  "offers": [
   {
    "retailer": "us-beachcamera",
@@ -21,7 +21,7 @@
    "price": 649,
    "wasPrice": 829.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1105102_1_8fc70d4a-76d4-4ff2-964e-e90ba0b2ecae.jpg?v=1790669487",
-   "inStock": false,
+   "inStock": true,
    "brand": "Canon",
    "mpn": "CNEOSR1002DZLK"
   },
@@ -531,6 +531,17 @@
   },
   {
    "retailer": "us-beachcamera",
+   "sku": "LOG961000521",
+   "title": "Logitech Core Mevo Core for Business Camera - 961-000521",
+   "url": "https://www.beachcamera.com/products/logitech-core-mevo-core-for-business-camera-961-000521",
+   "price": 1115.55,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1244250_1.jpg?v=1798761327",
+   "inStock": true,
+   "brand": "Logitech Core",
+   "mpn": "LOG961000521"
+  },
+  {
+   "retailer": "us-beachcamera",
    "sku": "LOG961000508",
    "title": "Logitech Core Mevo Core Wireless Live Streaming Camera in Black - 961-000508",
    "url": "https://www.beachcamera.com/products/logitech-core-mevo-core-wireless-live-streaming-camera-in-black-961-000508",
@@ -546,7 +557,7 @@
    "sku": "LOG960001225",
    "title": "Logitech Rally Plus Conference Camera - 960-001225",
    "url": "https://www.beachcamera.com/products/logitech-rally-plus-conference-camera-960-001225",
-   "price": 3154.99,
+   "price": 3159.99,
    "wasPrice": 3478.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1137817_1.jpg?v=1793624632",
    "inStock": true,
@@ -564,6 +575,17 @@
    "inStock": true,
    "brand": "Logitech VC",
    "mpn": "LOG960001691"
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "LOG960001885",
+   "title": "Logitech VC MeetUp 2 Conference Camera, TAA - 960-001885",
+   "url": "https://www.beachcamera.com/products/logitech-vc-meetup-2-conference-camera-taa-960-001885",
+   "price": 1299.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1244248_1.jpg?v=1798761337",
+   "inStock": true,
+   "brand": "Logitech VC",
+   "mpn": "LOG960001885"
   },
   {
    "retailer": "us-beachcamera",
@@ -796,7 +818,7 @@
    "price": 1049.99,
    "wasPrice": 1199.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1139254_1_80facbf4-718e-47b4-a7c0-5936b8f044d7.jpg?v=1790673557",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM SYSTEM",
    "mpn": "OMV210070SU000"
   },
@@ -889,7 +911,7 @@
    "price": 1729.99,
    "wasPrice": 2399.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1199026_1.jpg?v=1783035052",
-   "inStock": true,
+   "inStock": false,
    "brand": "OM SYSTEMS",
    "mpn": "E8OMV210050SW000"
   },
@@ -1053,6 +1075,16 @@
    "price": 459.99,
    "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1191153_1.jpg?v=1793630124",
    "inStock": false
+  },
+  {
+   "retailer": "us-beachcamera",
+   "sku": "UBIUVCG6BULLETW",
+   "title": "Ubiquiti Inc UniFi G6 Bullet 4K PoE Camera, White - UVC-G6-Bullet-W",
+   "url": "https://www.beachcamera.com/products/ubiquiti-inc-g6-bullet",
+   "price": 299.99,
+   "image": "https://cdn.shopify.com/s/files/1/0504/3555/5511/files/1244474_1.jpg?v=1798761496",
+   "inStock": true,
+   "mpn": "UBIUVCG6BULLETW"
   }
  ]
 }

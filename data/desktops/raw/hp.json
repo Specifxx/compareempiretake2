@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T00:36:46.838Z",
+ "scrapedAt": "2027-01-01T00:30:48.277Z",
  "offers": [
   {
    "retailer": "hp",
@@ -304,7 +304,7 @@
    "mpn": "C0WU0PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 23.8 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0wu0pt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0wu0pt-4.html",
    "price": 3102,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/C/0/C0WU0PT-1_T1764205288.png",
    "inStock": false
@@ -315,7 +315,7 @@
    "mpn": "C0XD9PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 23.8 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0xd9pt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-23-8-inch-desktop-ai-pc-c0xd9pt-4.html",
    "price": 3239,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-8-aio-g1i-23.8-pc-front_3.png",
    "inStock": false
@@ -326,7 +326,7 @@
    "mpn": "C0UN6PT",
    "brand": "HP",
    "title": "HP EliteStudio 8 All-in-One G1i 27 inch Desktop AI PC",
-   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-27-inch-desktop-ai-pc-c0un6pt.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitestudio-8-all-in-one-g1i-27-inch-desktop-ai-pc-c0un6pt-4.html",
    "price": 3194,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitestudio-8-aio-g1i-27-pc-front_1_2.png",
    "inStock": false
@@ -608,17 +608,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "D0VL1AT",
-   "mpn": "D0VL1AT",
-   "brand": "HP",
-   "title": "HP Z1 Tower G1i Desktop PC",
-   "url": "https://www.hp.com/au-en/shop/hp-z1-tower-g1i-desktop-pc-d0vl1at.html",
-   "price": 2999,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/0/D0VL1AT-1_T1766123982.png",
-   "inStock": false
-  },
-  {
-   "retailer": "hp",
    "sku": "C2AJ1PT",
    "mpn": "C2AJ1PT",
    "brand": "HP",
@@ -627,6 +616,17 @@
    "price": 3599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/C/2/C2AJ1PT-1_T1753232462.png",
    "inStock": true
+  },
+  {
+   "retailer": "hp",
+   "sku": "D0VL1AT",
+   "mpn": "D0VL1AT",
+   "brand": "HP",
+   "title": "HP Z1 Tower G1i Desktop PC",
+   "url": "https://www.hp.com/au-en/shop/hp-z1-tower-g1i-desktop-pc-d0vl1at.html",
+   "price": 2999,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/D/0/D0VL1AT-1_T1766123982.png",
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -813,7 +813,7 @@
    "url": "https://www.hp.com/au-en/shop/omen-by-hp-45l-gaming-desktop-gt22-3004a-b87q2pa.html",
    "price": 5999,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/B/8/B87Q2PA-1_T1768197017.png",
-   "inStock": true
+   "inStock": false
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T01:19:29.788Z",
+ "scrapedAt": "2027-01-01T01:15:36.508Z",
  "offers": [
   {
    "retailer": "sg-challenger",
@@ -344,7 +344,7 @@
    "price": 297,
    "wasPrice": 379,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Q27G4_WS_F_KV.jpg?v=1762487320",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "sg-challenger",
@@ -535,7 +535,7 @@
    "url": "https://www.challenger.sg/products/asus-pa278cgrv-27-qhd-proart-monitor",
    "price": 529,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/pa278cgrv_1.jpg?v=1773820499",
-   "inStock": false,
+   "inStock": true,
    "brand": "ASUS"
   },
   {
@@ -563,7 +563,7 @@
    "sku": "0199291190740",
    "title": "Asus ProArt PA27UCDMR - 27\" UHD OLED Professional Monitor",
    "url": "https://www.challenger.sg/products/asus-pa27ucdmr-oled-27-proart-monitor-sil",
-   "price": 1729,
+   "price": 1699,
    "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/PA27UCDMR_1.jpg?v=1788401745",
    "inStock": false,
@@ -584,7 +584,7 @@
    "sku": "0192876463321",
    "title": "Asus ProArt PA27UCX-K - 27\" UHD IPS Professional Monitor",
    "url": "https://www.challenger.sg/products/asus-proart-display-pa27ucx-k-monitor-27-uhd-mled-ips-97-dci-p3",
-   "price": 2289,
+   "price": 2249,
    "wasPrice": 2799,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0192876463321_IKFwUTlhJCNIpogZv2eDmpr48CzwEt55Q4y6R1yh.jpg?v=1756445665",
    "inStock": false,
@@ -612,10 +612,20 @@
   },
   {
    "retailer": "sg-challenger",
+   "sku": "0199291494909",
+   "title": "Asus ProArt PA329CDV - 32\" UHD OLED Professional Monitor",
+   "url": "https://www.challenger.sg/products/asus-pa329cdv-oled-32-monitor",
+   "price": 1329,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/pa329cdv_1.jpg?v=1798684479",
+   "inStock": false,
+   "brand": "ASUS"
+  },
+  {
+   "retailer": "sg-challenger",
    "sku": "0197105564749",
    "title": "Asus ProArt PA32UCDM - 31.5\" UHD OLED Professional Monitor",
    "url": "https://www.challenger.sg/products/asus-31-5-240hz-4k-oled-uhd-monitor",
-   "price": 2229,
+   "price": 2199,
    "wasPrice": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0197105564749_1.jpg?v=1778831137",
    "inStock": false,
@@ -626,7 +636,8 @@
    "sku": "0197105717480",
    "title": "Asus ProArt PA32UCE - 32\" UHD IPS Professional Monitor",
    "url": "https://www.challenger.sg/products/asus-proart-pa32uce-32-display-4k-algr-monitor",
-   "price": 1229,
+   "price": 1179,
+   "wasPrice": 1229,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/PA32UCE_1.jpg?v=1768375973",
    "inStock": false,
    "brand": "ASUS"
@@ -636,7 +647,7 @@
    "sku": "0192876693568",
    "title": "Asus ProArt PA32UCX-PK - 32\" UHD IPS Professional Monitor",
    "url": "https://www.challenger.sg/products/asus-proart-pa32ucx-pk-uhd-mled-a60-ips5-hdr10-3w-1-07b-2tb3",
-   "price": 3789,
+   "price": 3699,
    "wasPrice": 4249,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0192876693568_fBxVlvfIXDo5YhhoAJeNi8l9RjxuCqjgkVRvP97e.jpg?v=1756445455",
    "inStock": false,
@@ -698,7 +709,8 @@
    "sku": "0199291121232",
    "title": "Asus ROG Strix XG27ACMES - 27\" QHD IPS Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-27-2k-255hz-f-ips-qhd-gaming-monitor-1",
-   "price": 409,
+   "price": 389,
+   "wasPrice": 409,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0199291121232_1.jpg?v=1778832133",
    "inStock": true,
    "brand": "ASUS"
@@ -738,8 +750,7 @@
    "sku": "0199291157637",
    "title": "Asus ROG Strix XG27AQDMES - 27\" QHD OLED Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-xg27aqdmes-27-qd-led-gaming-monitor",
-   "price": 699,
-   "wasPrice": 729,
+   "price": 729,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0199291157637_1.jpg?v=1778052676",
    "inStock": false,
    "brand": "ASUS"
@@ -759,7 +770,7 @@
    "sku": "0199291032583",
    "title": "Asus ROG Strix XG27AQDPG - 27\" QHD OLED Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-xg27aqdpg-27-500hz-qhd-qd-oled-gaming-monitor",
-   "price": 1279,
+   "price": 1259,
    "wasPrice": 1349,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/1_f6ae25ce-39f9-4125-9ec4-394a0339376c.jpg?v=1764215103",
    "inStock": true,
@@ -770,7 +781,7 @@
    "sku": "0197105958104",
    "title": "Asus ROG Strix XG27AQNGV - 27\" QHD IPS Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-xg27aqngv-27-qhd-gaming-monitor",
-   "price": 859,
+   "price": 839,
    "wasPrice": 909,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/xg27aqngv_1.jpg?v=1774237384",
    "inStock": true,
@@ -781,7 +792,8 @@
    "sku": "0199291470088",
    "title": "Asus ROG Strix XG27JCEG - 27\" 5K IPS Dual-Mode Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-xg27jceg-5k-27-gaming-monitor-bk",
-   "price": 859,
+   "price": 829,
+   "wasPrice": 859,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/XG27JCEG_1.jpg?v=1787903882",
    "inStock": true,
    "brand": "ASUS"
@@ -811,7 +823,8 @@
    "sku": "0199291314290",
    "title": "Asus ROG Strix XG32UQDMS - 32\" UHD OLED Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-xg32uqdms-32-oled-gaming-monitor",
-   "price": 1379,
+   "price": 1329,
+   "wasPrice": 1379,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0199291314290_1.jpg?v=1778052368",
    "inStock": true,
    "brand": "ASUS"
@@ -851,7 +864,7 @@
    "sku": "0195553891592",
    "title": "Asus ROG Swift PG27AQN - 27\" QHD Fast IPS 360Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-rog-swift-pg27aqn-gaming-monitor-27-qhd-fast-ips-360hz",
-   "price": 1279,
+   "price": 1269,
    "wasPrice": 1699,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0195553891592_TwD2PPmALHDXyfwmJuI5WmNtoL7UlUqXuOXrh4gJ.jpg?v=1755746053",
    "inStock": false,
@@ -872,7 +885,8 @@
    "sku": "0199291289567",
    "title": "Asus ROG Swift PG34WCDN - 34\" WQHD OLED Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-pg34wcdn-oled-34-gaming-monitor-bk",
-   "price": 1969,
+   "price": 1899,
+   "wasPrice": 1969,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/PG34WCDN_1.jpg?v=1788230433",
    "inStock": true,
    "brand": "ASUS"
@@ -912,7 +926,8 @@
    "sku": "0199291437418",
    "title": "Asus TUF Gaming VG27AQ5F - 27\" QHD IPS Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-vg27aq5f-27-qhd-gaming-monitor",
-   "price": 259,
+   "price": 245,
+   "wasPrice": 259,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/vg27aq5f_1.jpg?v=1786328089",
    "inStock": true,
    "brand": "ASUS"
@@ -972,7 +987,8 @@
    "sku": "0199291261068",
    "title": "Asus TUF Gaming VG27UQEL5A - 27\" UHD IPS Dual-Mode Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-vg27uqel5a-27-4k-gaming-monitor",
-   "price": 339,
+   "price": 319,
+   "wasPrice": 339,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/0199291261068_1.jpg?v=1778053209",
    "inStock": true,
    "brand": "ASUS"
@@ -992,7 +1008,8 @@
    "sku": "0199291580848",
    "title": "Asus TUF Gaming VG34WQ5F - 34\" WQHD VA Dual-Mode Curved Gaming Monitor",
    "url": "https://www.challenger.sg/products/asus-vg34wq5f-wqhd-34-curved-gaming-monitor-bk",
-   "price": 429,
+   "price": 409,
+   "wasPrice": 429,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/VG34WQ5F_1.jpg?v=1792462922",
    "inStock": true,
    "brand": "ASUS"
@@ -1015,6 +1032,36 @@
    "price": 459,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/vg34wqml5f_1.jpg?v=1797214447",
    "inStock": true,
+   "brand": "ASUS"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "0199291595224",
+   "title": "Asus VA249HG2 - 24\" FHD IPS Eye Care Monitor",
+   "url": "https://www.challenger.sg/products/asus-va249hg2-fhd-24-monitor",
+   "price": 129,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/va249hg2_1.jpg?v=1798683986",
+   "inStock": false,
+   "brand": "ASUS"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "0199291286443",
+   "title": "Asus VA249QGSE - 24\" FHD IPS Business Monitor",
+   "url": "https://www.challenger.sg/products/asus-va249qgse-fhd-24-monitor",
+   "price": 165,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/va249qgse_1.jpg?v=1798684302",
+   "inStock": false,
+   "brand": "ASUS"
+  },
+  {
+   "retailer": "sg-challenger",
+   "sku": "0199291595279",
+   "title": "Asus VA279HG2 - 27\" FHD IPS Eye Care Monitor",
+   "url": "https://www.challenger.sg/products/asus-va279hg2-fhd-27-monitor",
+   "price": 169,
+   "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/va279hg2_1.jpg?v=1798684114",
+   "inStock": false,
    "brand": "ASUS"
   },
   {
@@ -1103,7 +1150,8 @@
    "sku": "0199291444447",
    "title": "Asus ZenScreen MB16AHVE - 16\" Portable Monitor",
    "url": "https://www.challenger.sg/products/asus-mb16ahve-16-portable-monitor",
-   "price": 179,
+   "price": 169,
+   "wasPrice": 179,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/mb16ahve_1.jpg?v=1786329403",
    "inStock": true,
    "brand": "ASUS"
@@ -1133,7 +1181,8 @@
    "sku": "0199291292963",
    "title": "Asus ZenScreen MQ16FC - 16\" OLED Portable Monitor",
    "url": "https://www.challenger.sg/products/asus-mq16fc-16-oled-portable-monitor",
-   "price": 379,
+   "price": 359,
+   "wasPrice": 379,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/mq16fc-1.jpg?v=1777529720",
    "inStock": true,
    "brand": "ASUS"
@@ -1154,7 +1203,7 @@
    "sku": "0198156958815",
    "title": "Lenovo Legion 24-10 68C4GAC4MY - 23.8\" FHD IPS 240Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lenovo-legion-24-10-68c4gac4my-23-8-ips-fhd-240hz-ag",
-   "price": 139,
+   "price": 149,
    "wasPrice": 169,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Lenovo_Legion_24-10_Front_Spec_Icons.png?v=1787216642",
    "inStock": false,
@@ -1165,7 +1214,7 @@
    "sku": "0198157072053",
    "title": "Lenovo Legion 27-10 68C5GAC4MY - 27\" FHD IPS 240Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lenovo-legion-27-10-68c5gac4my-27-ips-fhd-240hz-monitor",
-   "price": 179,
+   "price": 199,
    "wasPrice": 209,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/Lenovo_Legion_27-10_Front_Spec_Icons.jpg?v=1787216566",
    "inStock": false,
@@ -1187,7 +1236,7 @@
    "sku": "0199274034290",
    "title": "Lenovo LOQ 32Q-10 68F7GAC1MY - 31.5\" VA QHD IPS 180Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lenovo-68f7gac1my-qhd-loq-32q-10-32-monitor-gy",
-   "price": 279,
+   "price": 299,
    "wasPrice": 309,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/LenovoLOQ32Q-10Monitor.jpg?v=1789527860",
    "inStock": true,
@@ -1198,7 +1247,8 @@
    "sku": "8806096385524",
    "title": "LG 27UP850K-W - 27\" UHD IPS Monitor",
    "url": "https://www.challenger.sg/products/lg-27up850k-w-uhd-4k-ips-monitor",
-   "price": 599,
+   "price": 549,
+   "wasPrice": 599,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806096385524_YTWkDlAPK24p6IhUC8WvnTsO3EWjuVsLIQMenaFZ.jpg?v=1761192210",
    "inStock": true
   },
@@ -1217,7 +1267,8 @@
    "sku": "8806096910184",
    "title": "LG UltraFine 32U720B-B - 32\" UHD VA Monitor",
    "url": "https://www.challenger.sg/products/lg-32u720b-b-32-uhd-4k-monitor-bk",
-   "price": 529,
+   "price": 499,
+   "wasPrice": 529,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/monitor-ultrafine-32u720b-infill-logo-2026-vpp-png-01.jpg?v=1797559894",
    "inStock": false
   },
@@ -1286,7 +1337,7 @@
    "sku": "8806096593127",
    "title": "LG UltraGear 32GX850A-B - 31.5\" UHD OLED 165Hz Gaming Monitor",
    "url": "https://www.challenger.sg/products/lg-32gx850a-b-31-5-uhd-4k-oled-165hz-0-03ms-gaming-monitor",
-   "price": 1599,
+   "price": 1499,
    "wasPrice": 1799,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/ultragear-gaming-32gx850a-2025-gallery-gallery-01.jpg?v=1761201771",
    "inStock": true
@@ -1305,7 +1356,8 @@
    "sku": "8806096912898",
    "title": "LG UltraGear 39GX90SB-W - 39\" UWQHD OLED Gaming Monitor with webOS",
    "url": "https://www.challenger.sg/products/lg-39gx90sb-w-39-oled-gaming-monitor-bk",
-   "price": 2099,
+   "price": 1999,
+   "wasPrice": 2099,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/monitor-ultragear-39gx90sb-infill-logo-2026-vpp-png-01.jpg?v=1797560289",
    "inStock": true
   },
@@ -1314,7 +1366,8 @@
    "sku": "8806096933046",
    "title": "LG UltraGear 45GX90SB-B - 45\" UWQHD OLED Gaming Monitor with webOS",
    "url": "https://www.challenger.sg/products/lg-45gx90sb-b-45-oled-gaming-monitor-bk",
-   "price": 2499,
+   "price": 2399,
+   "wasPrice": 2499,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/monitor-ultragear-45gx90sb-infill-logo-2026-vpp-png-01.jpg?v=1797560447",
    "inStock": true
   },
@@ -1733,7 +1786,7 @@
    "sku": "8806095804958",
    "title": "Samsung 24\" Essential S3 Monitor",
    "url": "https://www.challenger.sg/products/samsung-ls24d300gaexxs-24-essential-s3-s30gd-monitor",
-   "price": 163,
+   "price": 108,
    "wasPrice": 168,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806095804958_4D1BMeyZ8JbDriS4Ee6kKGEHx1XGBJ1wtxJql3hD.jpg?v=1754994287",
    "inStock": true,
@@ -1757,7 +1810,7 @@
    "price": 168,
    "wasPrice": 228,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/S30GD_001_Front_Black.jpg?v=1763951640",
-   "inStock": true,
+   "inStock": false,
    "brand": "SAMSUNG"
   },
   {
@@ -1886,7 +1939,7 @@
    "price": 540,
    "wasPrice": 698,
    "image": "https://cdn.shopify.com/s/files/1/0614/3180/8075/files/8806097335511_s7mOTKGK0ZjwE1Ah0HrwIgBXhFocHT3luRsuUPca.jpg?v=1755896477",
-   "inStock": false,
+   "inStock": true,
    "brand": "SAMSUNG"
   },
   {

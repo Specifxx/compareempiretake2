@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T00:36:17.402Z",
+ "scrapedAt": "2027-01-01T00:30:15.845Z",
  "offers": [
   {
    "retailer": "hp",
@@ -190,17 +190,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "C86MJPA",
-   "mpn": "C86MJPA",
-   "brand": "HP",
-   "title": "HP EliteBook 6 G1i 16 inch Laptop AI PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-elitebook-6-g1i-16-inch-notebook-ai-pc-c86mjpa.html",
-   "price": 3299,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitebook-6-g1i-16-wafer16-frontopen_1.png",
-   "inStock": true
-  },
-  {
-   "retailer": "hp",
    "sku": "C86NVPA",
    "mpn": "C86NVPA",
    "brand": "HP",
@@ -208,6 +197,17 @@
    "url": "https://www.hp.com/au-en/shop/hp-elitebook-6-g1i-16-inch-notebook-ai-pc-c86nvpa.html",
    "price": 2599,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-eli_3_6.png",
+   "inStock": true
+  },
+  {
+   "retailer": "hp",
+   "sku": "C86MJPA",
+   "mpn": "C86MJPA",
+   "brand": "HP",
+   "title": "HP EliteBook 6 G1i 16 inch Laptop AI PC, Silver",
+   "url": "https://www.hp.com/au-en/shop/hp-elitebook-6-g1i-16-inch-notebook-ai-pc-c86mjpa-4.html",
+   "price": 3299,
+   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-elitebook-6-g1i-16-wafer16-frontopen_1.png",
    "inStock": true
   },
   {
@@ -271,7 +271,7 @@
    "mpn": "C86MNPA",
    "brand": "HP",
    "title": "HP EliteBook 8 Flip G1i 13 inch Laptop AI PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-elitebook-8-flip-g1i-13-inch-notebook-ai-pc-c86mnpa-4.html",
+   "url": "https://www.hp.com/au-en/shop/hp-elitebook-8-flip-g1i-13-inch-notebook-ai-pc-c86mnpa.html",
    "price": 4549,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_elitebook_8_13_flip_g1i_machu13x_flipfrontright_2_touchcscreen.png",
    "inStock": true
@@ -483,7 +483,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-elitebook-x-flip-g2i-14-inch-notebook-next-gen-ai-pc-d71llpt.html",
    "price": 6790,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp3094_1.png",
-   "inStock": true
+   "inStock": false
   },
   {
    "retailer": "hp",
@@ -1136,17 +1136,6 @@
   },
   {
    "retailer": "hp",
-   "sku": "BD5Q8PA",
-   "mpn": "BD5Q8PA",
-   "brand": "HP",
-   "title": "HP OmniBook X Flip 16 inch Laptop Next Gen AI 16-as0001TU, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-omnibook-x-flipngai-16-as0001tu-bd5q8pa.html",
-   "price": 2999,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-omnibook-x-flip-16-inch-2-in-1-laptop-next-gen-ai-pc-clipperx-glacier-silver-tent-touchicon_1.png",
-   "inStock": false
-  },
-  {
-   "retailer": "hp",
    "sku": "BD5R0PA",
    "mpn": "BD5R0PA",
    "brand": "HP",
@@ -1253,7 +1242,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1i-14-inch-notebook-ai-pc-c86m2pa.html",
    "price": 2099,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp_probook_4_14_inch_g1i_rainbowcake14_front_2.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -1297,18 +1286,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1i-16-inch-notebook-ai-pc-c86m4pa.html",
    "price": 1899,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-pro_1_9.png",
-   "inStock": false
-  },
-  {
-   "retailer": "hp",
-   "sku": "BP9D6PT",
-   "mpn": "BP9D6PT",
-   "brand": "HP",
-   "title": "HP ProBook 4 G1i 16 inch Laptop AI PC, Silver",
-   "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1i-16-inch-notebook-ai-pc-bp9d6pt.html",
-   "price": 2375,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/r/a/rainbowcake16.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -1352,7 +1330,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-probook-4-g1q-14-inch-notebook-next-gen-ai-pc-bx2e6pt.html",
    "price": 2069,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/h/p/hp-probook-4-g1q-14-naturalsilve-frontopen_1.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -1385,7 +1363,7 @@
    "url": "https://www.hp.com/au-en/shop/hp-probook-4-g2i-14-inch-notebook-next-gen-ai-pc-df7j6pt.html",
    "price": 3646,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/D/F/DF7J6PT-1_T1797919329.png",
-   "inStock": false
+   "inStock": true
   },
   {
    "retailer": "hp",
@@ -1771,17 +1749,6 @@
    "price": 4499,
    "image": "https://au-media.apjonlinecdn.com/catalog/product/v/o/voco-black-1.png",
    "inStock": true
-  },
-  {
-   "retailer": "hp",
-   "sku": "D87GXPA",
-   "mpn": "D87GXPA",
-   "brand": "HP",
-   "title": "Victus 15.6 inch Gaming Laptop 15-fb3277AX, Silver",
-   "url": "https://www.hp.com/au-en/shop/victus-gaming-laptop-15-fb3277ax-d87gxpa.html",
-   "price": 2499,
-   "image": "https://au-media.apjonlinecdn.com/catalog/product/2/5/25c1_rokuopihr_1.png",
-   "inStock": false
   }
  ]
 }
