@@ -4,6 +4,7 @@ import { DayBar } from "@/components/plans/DayBar";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { loadMyAlerts, untilLine, writeStored, trackPremium, type MyAlert, type StoredPremium } from "@/lib/premium-member";
+import { silverPrice, usd } from "@/lib/plans";
 import { money, regionOf } from "@/lib/region";
 import { saved } from "@/lib/store";
 
@@ -112,7 +113,7 @@ export function AccountHub({ info }: { info: StoredPremium }) {
         <Link prefetch={false} href="/premium" onClick={() => trackPremium("profile_premium_click", {})} className="block rounded-lg bg-ink p-5 text-bg-card sm:p-6">
           <span className="block text-xs font-bold uppercase tracking-widest text-[#F5A524]">★ Premium · passes from US$0.99</span>
           <span className="mt-1 block text-lg font-bold">One Compare Empire account, everywhere</span>
-          <span className="mt-1 block text-sm opacity-80">US$4.99 a month or US$39.99 a year. Comparing prices stays free for everyone.</span>
+          <span className="mt-1 block text-sm opacity-80">US{usd(silverPrice().month)} a month or US{usd(silverPrice().year)} a year. Comparing prices stays free for everyone.</span>
         </Link>
       )}
 
