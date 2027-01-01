@@ -3483,3 +3483,12 @@ Our version of a new set is a phone launch, and our launch pages came late: the 
 from 2,044. `/guides/samsung-galaxy-s27-release-date` answers the question people ask before a launch (when, what changes, wait or buy now) with
 live S26 prices. Every S27 fact in it is a labelled rumour with its reporter linked; the day Samsung announces, rewrite it from Samsung's own page and
 add the launch to `src/content/launches.ts`. For the next launch: the same page about eight weeks ahead, one per launch, not one per model.
+
+## 2027-01-01: The region row is on the phone home page (owner)
+
+Owner: "On mobile phone we should include the region switcher on the home page to pick a region".
+
+- It replaces the phone rule that hid the row (26 November and 21 December, to cut clutter above the products): one line under the
+  search, flag and code, every region in view, no second row and no sideways scroll.
+- `globals.css` `region-strip` is the same block on every site; the header keeps its own region menu. Nothing changes at 640px and up.
+  `tests/phone-region-row.test.ts`.
