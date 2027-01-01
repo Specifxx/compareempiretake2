@@ -3475,3 +3475,11 @@ changing anything (2026-12-29) and then went straight to the last. That rule is 
 - Checked at 500 to 5,000 pixels a second, with thumb flicks on a slowed phone and with a wheel: every step shows up to about 1,500 a second and
   on repeated flicks. A single sweep of three or more screens a second can carry the stage off the screen before its last step.
   `tests/price-story.test.ts`.
+
+## 2027-01-01: a Galaxy S27 guide, seven weeks before the reported launch (owner)
+
+Owner: "every time a new set comes out, we can create guides and blog posts that can give us a lot more like traffic ... can we fix the other ones".
+Our version of a new set is a phone launch, and our launch pages came late: the iPhone pages had 4 Google clicks from 996 views, the Galaxy pages none
+from 2,044. `/guides/samsung-galaxy-s27-release-date` answers the question people ask before a launch (when, what changes, wait or buy now) with
+live S26 prices. Every S27 fact in it is a labelled rumour with its reporter linked; the day Samsung announces, rewrite it from Samsung's own page and
+add the launch to `src/content/launches.ts`. For the next launch: the same page about eight weeks ahead, one per launch, not one per model.
