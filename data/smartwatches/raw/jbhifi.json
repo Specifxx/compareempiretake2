@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T21:29:29.936Z",
+ "scrapedAt": "2027-01-01T21:55:51.727Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -318,16 +318,6 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-46mm-gold-titanium-case-gps-cellular-sport-band-m-l-light-blush",
    "price": 1149,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835983-Product-0-I-638930754003342282.jpg?v=1757478667",
-   "inStock": true,
-   "brand": "Apple"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "835964",
-   "title": "Apple Watch Series 11 46mm Jet Black Aluminium Case GPS + Cellular Sport Band (M/L) [Black]",
-   "url": "https://www.jbhifi.com.au/products/apple-watch-series-11-46mm-jet-black-aluminium-case-gps-cellular-sport-band-m-l-black",
-   "price": 749,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/835964-Product-0-I-638935734004330524.jpg?v=1757976666",
    "inStock": true,
    "brand": "Apple"
   },
@@ -1868,7 +1858,7 @@
    "url": "https://www.jbhifi.com.au/products/garmin-instinct-3-45mm-solar-smart-watch-black",
    "price": 729,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/795996-Product-0-I-638719893004365484.jpg?v=1736392567",
-   "inStock": true,
+   "inStock": false,
    "brand": "Garmin"
   },
   {
@@ -2946,7 +2936,8 @@
    "sku": "815302",
    "title": "Samsung Galaxy Watch8  Classic 46mm (White)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-classic-46mm-white",
-   "price": 899,
+   "price": 449,
+   "wasPrice": 899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815302-Product-0-I-638874469812101571.jpg?v=1751850251",
    "inStock": true,
    "brand": "Samsung"
@@ -2966,18 +2957,9 @@
    "sku": "815304",
    "title": "Samsung Galaxy Watch8  Classic LTE 46mm (White)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-classic-lte-46mm-white",
-   "price": 999,
+   "price": 499,
+   "wasPrice": 999,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815304-Product-0-I-638874469807913313.jpg?v=1751850251",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "815300",
-   "title": "Samsung Galaxy Watch8  LTE 44mm (Silver)",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-lte-44mm-silver",
-   "price": 799,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815300-Product-0-I-638874471605586787.jpg?v=1751850431",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -3008,16 +2990,6 @@
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-44mm-silver",
    "price": 699,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815298-Product-0-I-638874472804497838.jpg?v=1751850552",
-   "inStock": true,
-   "brand": "Samsung"
-  },
-  {
-   "retailer": "jbhifi",
-   "sku": "904715",
-   "title": "Samsung Galaxy Watch9 40mm (Cream)",
-   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch9-40mm-cream",
-   "price": 649,
-   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/904715-Product-0-I-639203614805141324.jpg?v=1793047190",
    "inStock": true,
    "brand": "Samsung"
   },
@@ -3196,8 +3168,7 @@
    "sku": "672419",
    "title": "Withings ScanWatch 2 (Black) [38mm]",
    "url": "https://www.jbhifi.com.au/products/withings-scanwatch-2-black-38mm",
-   "price": 478,
-   "wasPrice": 599,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/672419-Product-0-I-638380213805295950.jpg?v=1702424658",
    "inStock": false,
    "brand": "Withings"
@@ -3227,7 +3198,7 @@
    "sku": "672420",
    "title": "Withings ScanWatch 2 (White) [38mm]",
    "url": "https://www.jbhifi.com.au/products/withings-scanwatch-2-white-38mm",
-   "price": 478,
+   "price": 599,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/672420-Product-0-I-638380216806440472.jpg?v=1702424959",
    "inStock": false,
    "brand": "Withings"
