@@ -1,4 +1,5 @@
 "use client";
+import { PremiumLine } from "@/components/plans/PremiumLine";
 import { useSearchParams } from "next/navigation";
 import { Fragment, useMemo, useState } from "react";
 import Link from "next/link";
@@ -279,6 +280,7 @@ export function PhoneOffers({
           </p>
           </>
           )}
+          <PremiumLine at="item" />
           <p className="mt-3 text-xs text-ink-mute">
             {R.taxNote}, checked daily. Delivery and in-store availability vary — confirm on the retailer&apos;s site.{" "}
             <Link prefetch={false} href={withRegion("/stores", region)} className="underline underline-offset-2 hover:text-ink">Which stores we check</Link>

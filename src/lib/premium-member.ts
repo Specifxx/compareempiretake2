@@ -4,7 +4,7 @@
 // ask what it is worth (it re-reads the account every time, so nothing about a membership is copied here). Our own server checks the
 // same token against the service's public key for the member's price alerts (lib/member-token.ts, /api/alerts/mine), which stay in
 // Compare Empire's own table. The visitor never leaves this site to sign in by email; nothing names another site. DECISIONS.md, 2026-11-28.
-import type { PlanLevel } from "./plans";
+import { silverPrice, usd, type PlanLevel } from "./plans";
 import { popupUpsellFunnel } from "./popup-upsell";
 
 export const PREMIUM_SERVICE = "https://riftcompare.com";
@@ -14,9 +14,9 @@ export const PREMIUM_SIGN_IN = "/account";
 export const PREMIUM_STORE_KEY = "ce_premium_v1";
 /** How long a cached "is a member" answer is trusted before the browser asks again. */
 export const PREMIUM_RECHECK_MS = 60 * 60 * 1000;
-/** What new members pay from 1 January 2027, 00:00 in Sydney (owner, 8 Dec 2026). */
-const RISEN = Date.now() >= Date.UTC(2026, 11, 31, 13, 0, 0);
-export const PREMIUM_PRICE_LINE = `7 days free, then ${RISEN ? "US$5.99 a month or US$49.99" : "US$4.99 a month or US$39.99"} a year, cancel any time, or a one-off pass from US$0.99`;
+/** What new members pay today (lib/plans.ts holds the prices and the day of the next rise). */
+const SILVER = silverPrice();
+export const PREMIUM_PRICE_LINE = `7 days free, then US${usd(SILVER.month)} a month or US${usd(SILVER.year)} a year, cancel any time, or a one-off pass from US$0.99`;
 
 export interface StoredPremium {
   t: string;
