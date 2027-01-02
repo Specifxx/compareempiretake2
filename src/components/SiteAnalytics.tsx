@@ -1,5 +1,6 @@
 "use client";
-import { Analytics, type BeforeSendEvent } from "@vercel/analytics/next";
+import type { BeforeSendEvent } from "@vercel/analytics/next";
+import { HumanAnalytics } from "@/components/HumanAnalytics";
 import { track } from "@vercel/analytics";
 import Script from "next/script";
 import { useEffect, useState } from "react";
@@ -81,7 +82,7 @@ export function SiteAnalytics() {
   useEffect(() => setGa(Boolean(GA_ID) && countable()), []);
   return (
     <>
-      <Analytics beforeSend={beforeSend} />
+      <HumanAnalytics beforeSend={beforeSend} />
       {ga && (
         <>
           <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
