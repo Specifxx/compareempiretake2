@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2027-01-01T00:46:52.186Z",
+ "scrapedAt": "2027-01-02T01:02:05.540Z",
  "offers": [
   {
    "retailer": "us-glazers",
@@ -417,7 +417,7 @@
    "sku": "26474",
    "title": "DJI Osmo 360 Action Camera Adventure Combo",
    "url": "https://www.glazerscamera.com/products/dji-osmo-360-adventure-combo",
-   "price": 594.99,
+   "price": 519,
    "wasPrice": 699.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/26474_CP-OS-00000442-02_01_Hero.png?v=1753986655",
    "inStock": true
@@ -427,7 +427,7 @@
    "sku": "26467",
    "title": "DJI Osmo 360 Action Camera Standard Combo",
    "url": "https://www.glazerscamera.com/products/dji-osmo-360-standard-combo",
-   "price": 466.99,
+   "price": 409,
    "wasPrice": 549.99,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/26467_CP-OS-00000441-02_01_Hero.png?v=1753984362",
    "inStock": true
@@ -1868,7 +1868,7 @@
    "sku": "24999",
    "title": "Moab Artist Cards and Envelopes, Bright White, 190gsm, 5\" x 7\" (A7) - 100 Count",
    "url": "https://www.glazerscamera.com/products/moab-brt-artist-cards-5x7-100",
-   "price": 109.05,
+   "price": 114.51,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/24999_M66-MACA7BT100_01_Hero.png?v=1750447462",
    "inStock": true,
    "brand": "Moab"
@@ -1892,7 +1892,7 @@
    "price": 1999.95,
    "wasPrice": 2299.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/1503557424000_1351688.jpg?v=1614031621",
-   "inStock": true,
+   "inStock": false,
    "brand": "Nikon"
   },
   {
@@ -2033,7 +2033,7 @@
    "price": 4799.95,
    "wasPrice": 5899.95,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/products/NIkon-Z-9-square.jpg?v=1701453552",
-   "inStock": false,
+   "inStock": true,
    "brand": "Nikon"
   },
   {
@@ -2122,6 +2122,36 @@
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/18939_NIP-X100-SIL-BLKMIST25_01_Hero.png?v=1737648597",
    "inStock": true,
    "brand": "NiSi"
+  },
+  {
+   "retailer": "us-glazers",
+   "sku": "47252",
+   "title": "Nocs Provisions Portal AFN7 Adventure Camera - Galapagos Gray",
+   "url": "https://www.glazerscamera.com/products/portal-afn7-gray",
+   "price": 179.95,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/47252NOC-PTL-AFN7-GG01Hero.png?v=1797363438",
+   "inStock": false,
+   "brand": "Nocs Provisions"
+  },
+  {
+   "retailer": "us-glazers",
+   "sku": "47259",
+   "title": "Nocs Provisions Portal AFN7 Adventure Camera - Lassen Black",
+   "url": "https://www.glazerscamera.com/products/portal-afn7-black",
+   "price": 179.95,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/47259NOC-PTL-AFN7-LA01Hero.png?v=1797365310",
+   "inStock": false,
+   "brand": "Nocs Provisions"
+  },
+  {
+   "retailer": "us-glazers",
+   "sku": "47245",
+   "title": "Nocs Provisions Portal AFN7 Adventure Camera - Moonwalk White",
+   "url": "https://www.glazerscamera.com/products/portal-afn7-white",
+   "price": 179.95,
+   "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/47245NOC-PTL-AFN7-MW01Hero.png?v=1797366799",
+   "inStock": false,
+   "brand": "Nocs Provisions"
   },
   {
    "retailer": "us-glazers",
@@ -2506,8 +2536,7 @@
    "sku": "16136",
    "title": "Sennheiser Profile 2-Person Clip-On & Handheld Wireless Audio System/Recorder for Camera & Smartphone",
    "url": "https://www.glazerscamera.com/products/profile-wireless-2-channel-set",
-   "price": 199,
-   "wasPrice": 329,
+   "price": 329,
    "image": "https://cdn.shopify.com/s/files/1/0397/6167/4285/files/16136_700266_01_Hero.png?v=1733332203",
    "inStock": true,
    "brand": "Sennheiser"

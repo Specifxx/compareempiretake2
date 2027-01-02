@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-31T00:33:17.989Z",
+ "scrapedAt": "2027-01-02T00:43:34.969Z",
  "offers": [
   {
    "retailer": "dell",
@@ -101,17 +101,6 @@
   },
   {
    "retailer": "dell",
-   "sku": "precision7960tower",
-   "brand": "Dell",
-   "title": "Dell Precision 7960 Tower Workstation",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/precision7960tower",
-   "price": 10488.5,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/precision-t7690/media-gallery/tower/desktop-precision-7960-t-gray-gallery-2.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=595&qlt=100,0&resMode=sharp2&size=595,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
    "sku": "dellpro24allinone35wqc24251",
    "brand": "Dell",
    "title": "Dell Pro 24 All-in-One 35W Desktop",
@@ -189,78 +178,12 @@
   },
   {
    "retailer": "dell",
-   "sku": "dellproprecision71urackpw7r1260",
-   "brand": "Dell",
-   "title": "Dell Pro Precision 7 R1 Rack",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellproprecision71urackpw7r1260",
-   "price": 5233.8,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-7r1-rack-pw7r1260/media-gallery/server-precision-rack-pw7r1260-hdd-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1314&qlt=100,0&resMode=sharp2&size=1314,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellproprecision9t2pw9t2260",
-   "brand": "Dell",
-   "title": "Dell Pro Precision 9 T2 Desktop",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellproprecision9t2pw9t2260",
-   "price": 7365.6,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t2-pw9t2260/media-gallery/desktop-precision-pw9t2260-tower-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=553&qlt=100,0&resMode=sharp2&size=553,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellproprecision9t6pw9t6260",
-   "brand": "Dell",
-   "title": "Dell Pro Precision 9 T6 Desktop",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellproprecision9t6pw9t6260",
-   "price": 22183.7,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/workstations/fixed-workstations/precision/dell-pro-precision-9-t6-pw9t6260/media-gallery/desktop-precision-pw9t6260-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=617&qlt=100,0&resMode=sharp2&size=617,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellpromaxwithgb10fcm1253",
-   "brand": "Dell",
-   "title": "Dell Pro Precision with GB10",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellpromaxwithgb10fcm1253",
-   "price": 11693,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fcm1253/media-gallery/desktop-dell-pro-max-fcm1253-micro-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1592&qlt=100,0&resMode=sharp2&size=1592,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellpromaxwithgb300fct6263",
-   "brand": "Dell",
-   "title": "Dell Pro Precision with GB300",
-   "url": "https://www.dell.com/en-au/shop/workstation/spd/dellpromaxwithgb300fct6263",
-   "price": 257609,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro-max/fct6263/media-gallery/desktop-dell-pro-max-fct6263-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=566&qlt=100,0&resMode=sharp2&size=566,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
    "sku": "dellproslimqcs1255",
    "brand": "Dell",
    "title": "Dell Pro Slim Desktop",
    "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproslimqcs1255",
    "price": 2962.3,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qcs1255/media-gallery/non-odd/desktop-pro-qcs1255-slim-amd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=577&qlt=100,0&resMode=sharp2&size=577,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellproslimqcs1250",
-   "brand": "Dell",
-   "title": "Dell Pro Slim Desktop",
-   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellproslimqcs1250",
-   "price": 2674.1,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qcs1250/media-gallery/non-odd/desktop-pro-qcs1250-slim-nonodd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=580&qlt=100,0&resMode=sharp2&size=580,804",
    "inStock": true,
    "fromPrice": true
   },
@@ -305,17 +228,6 @@
    "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellprotowerqct1250",
    "price": 2658.7,
    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qct1250/media-gallery/desktop-dell-pro-qct1250-tower-nonodd-bk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=486&qlt=100,0&resMode=sharp2&size=486,804",
-   "inStock": true,
-   "fromPrice": true
-  },
-  {
-   "retailer": "dell",
-   "sku": "dellprotowerplusqbt1250",
-   "brand": "Dell",
-   "title": "Dell Pro Tower Plus Desktop",
-   "url": "https://www.dell.com/en-au/shop/desktop-computers/spd/dellprotowerplusqbt1250",
-   "price": 3400.1,
-   "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell-pro/qbt1250/media-gallery/nonodd/desktop-pro-qbt1250-tower-nonodd-black-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=498&qlt=100,0&resMode=sharp2&size=498,804",
    "inStock": true,
    "fromPrice": true
   },

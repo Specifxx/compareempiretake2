@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2027-01-01T01:03:05.744Z",
+ "scrapedAt": "2027-01-02T01:18:12.884Z",
  "offers": [
   {
    "retailer": "uk-fenwick",
@@ -22,6 +22,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "10472"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840965",
+   "title": "LEGO Animal Crossing Guaco's Tacos 77088 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-guacos-tacos77088-multi-77088",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997499_000_001.jpg?v=1798632807",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "77088"
   },
   {
    "retailer": "uk-fenwick",
@@ -58,12 +69,34 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01841055",
+   "title": "LEGO Art The Joker Wall Art Comic Cover 67012 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-super-heroes-6701267012-multi-67012",
+   "price": 149.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997552_000_001.jpg?v=1798632796",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67012"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840951",
+   "title": "LEGO Art Vincent van Gogh Almond Blossom 31222 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-art-31222-multi-31222",
+   "price": 189.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997452_000_001.jpg?v=1798633263",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31222"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01753590",
    "title": "LEGO Batmobile Tumbler 42239",
    "url": "https://www.fenwick.co.uk/products/lego-technic-42239-42239",
    "price": 169.99,
    "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A911709_000_001.jpg?v=1785495366",
-   "inStock": false,
+   "inStock": true,
    "brand": "LEGO",
    "mpn": "42239"
   },
@@ -124,6 +157,105 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840977",
+   "title": "LEGO Botanicals Bluebell Flowers 11534 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-bluebell-flowers-11534-multi-11534",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997458_000_001.jpg?v=1798633333",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11534"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840971",
+   "title": "LEGO Botanicals Buttercup Flowers 11532 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-buttercup-flowers-11532-multi-11532",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997456_000_001.jpg?v=1798633274",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11532"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840958",
+   "title": "LEGO Botanicals Cherry Blossom Branches 11516 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-cherry-blossom-branches-11516-multi-11516",
+   "price": 24.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997454_000_001.jpg?v=1798633059",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11516"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841021",
+   "title": "LEGO Botanicals Chicory Flowers 11537 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-chicory-flowers11537-multi-11537",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997461_000_001.jpg?v=1798633378",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11537"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840963",
+   "title": "LEGO Botanicals Lovely Plants 11518 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-lovely-plants-11518-multi-11518",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997455_000_001.jpg?v=1798633015",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11518"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840973",
+   "title": "LEGO Botanicals Malva Flowers 11533 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-malva-flowers-11533-multi-11533",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997457_000_001.jpg?v=1798633158",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11533"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841015",
+   "title": "LEGO Botanicals Nasturtium Flowers 11536 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-nasturtium-flowers11536-multi-11536",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997460_000_001.jpg?v=1798633198",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11536"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840954",
+   "title": "LEGO Botanicals Peony Bouquet 11515 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-peony-bouquet-11515-multi-11515",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997453_000_001.jpg?v=1798633122",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11515"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841011",
+   "title": "LEGO Botanicals Sweet Pea Flowers 11535 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-sweet-pea-flowers-11535-multi-11535",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997459_000_001.jpg?v=1798633369",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11535"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01731892",
    "title": "LEGO Brick Built Bluey Family 11217",
    "url": "https://www.fenwick.co.uk/products/lego-brick-built-bluey-family-6590587",
@@ -132,6 +264,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "11217"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841056",
+   "title": "LEGO Bugs Bunny Building Set 40920 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-bugs-bunny40920-multi-40920",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997538_000_001.jpg?v=1798633149",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "40920"
   },
   {
    "retailer": "uk-fenwick",
@@ -180,6 +323,182 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840966",
+   "title": "LEGO City Dump Truck, Bulldozer and Cement Mixer 60517 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-dump-truck-bulldozer-cement-mixer-60517-multi-60517",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997470_000_001.jpg?v=1798633300",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60517"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841041",
+   "title": "LEGO City F1 Alpine and Cadillac Race Cars 60526 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-f1-alpine-cadillac-race-cars60526-multi-60526",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997464_000_001.jpg?v=1798632801",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60526"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840952",
+   "title": "LEGO City F1 Driver with Mercedes-AMG Race Car 60530 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-f1-driver-with-mercedes-amg-race-car-60530-multi-60530",
+   "price": 10.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997467_000_001.jpg?v=1798633224",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60530"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841045",
+   "title": "LEGO City F1 Pit Wall with Williams and Aston Martin Race Cars 60527 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-f1-pit-wall-and-williams-and-aston-martin-f60527-multi-60527",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997465_000_001.jpg?v=1798633018",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60527"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840960",
+   "title": "LEGO City F1 Truck with RB22 VCARB and Haas F1 Race Cars 60528 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-f1-truck-with-rb22-vcarb-and-haas-f1-60528-multi-60528",
+   "price": 109.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997466_000_001.jpg?v=1798632896",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60528"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840959",
+   "title": "LEGO City Green Stunt Plane 60516 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-green-stunt-plane-60516-multi-60516",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997469_000_001.jpg?v=1798633195",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60516"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840972",
+   "title": "LEGO City Ice Cream Truck 60519 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-ice-cream-truck-60519-multi-60519",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997472_000_001.jpg?v=1798632781",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60519"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841022",
+   "title": "LEGO City Modular Police Station with Police Car 60535 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-modular-police-station-with-police-car-60535-multi-60535",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997477_000_001.jpg?v=1798633057",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60535"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841010",
+   "title": "LEGO City Police Car Chase 60532 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-police-car-chase-60532-multi-60532",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997474_000_001.jpg?v=1798633046",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60532"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841014",
+   "title": "LEGO City Police Helicopter Prison Break 60533 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-police-helicopter-prison-break-60533-multi-60533",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997475_000_001.jpg?v=1798633015",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60533"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841018",
+   "title": "LEGO City Police Truck and Undercover Police Car 60534 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-police-truck-and-undercover-police-car-60534-multi-60534",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997476_000_001.jpg?v=1798633153",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60534"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840956",
+   "title": "LEGO City Popcorn Tuk Tuk 60515 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-popcorn-tuk-tuk-60515-multi-60515",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997468_000_001.jpg?v=1798633225",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60515"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840976",
+   "title": "LEGO City Race Car vs Speed Boat 60521 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-race-car-vs-speed-boat-60521-multi-60521",
+   "price": 29.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997473_000_001.jpg?v=1798632767",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60521"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840967",
+   "title": "LEGO City Red and Black Monster Truck 60518 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-red-black-monster-truck-60518-multi-60518",
+   "price": 14.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997471_000_001.jpg?v=1798632886",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60518"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841027",
+   "title": "LEGO City Rides Garbage Recycling Truck 60514 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-rides-garbage-recycling-truck-60514-multi-60514",
+   "price": 7.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997463_000_001.jpg?v=1798633317",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60514"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841024",
+   "title": "LEGO City Rides The LEGO Van 60513 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-rides-the-lego-van60513-multi-60513",
+   "price": 7.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997462_000_001.jpg?v=1798633258",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "60513"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01731900",
    "title": "LEGO Classic Beach Streetcar 60506",
    "url": "https://www.fenwick.co.uk/products/lego-classic-beach-streetcar-6585661",
@@ -188,6 +507,17 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "60506"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841019",
+   "title": "LEGO Classic Creative Flower Garden with Animals 11046 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-creative-flower-garden-with-animals11046-multi-11046",
+   "price": 22.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997505_000_001.jpg?v=1798632851",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11046"
   },
   {
    "retailer": "uk-fenwick",
@@ -257,14 +587,179 @@
   },
   {
    "retailer": "uk-fenwick",
-   "sku": "F-01300961",
-   "title": "LEGO Creative Food Friends Construction Set 11039",
-   "url": "https://www.fenwick.co.uk/products/lego-creative-food-friends-11039",
-   "price": 8.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A729236_000_001.jpg?v=1780055459",
+   "sku": "F-01840950",
+   "title": "LEGO Creative Flowers Building Set 11229 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-creative-flowers-11229-multi-11229",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997451_000_001.jpg?v=1798632873",
    "inStock": true,
    "brand": "LEGO",
-   "mpn": "11039"
+   "mpn": "11229"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840988",
+   "title": "LEGO Creator Beautiful Butterflies with a Flower 31411 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-beautiful-butterflies-with-a-flower31411-multi-31411",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997513_000_001.jpg?v=1798633118",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31411"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841048",
+   "title": "LEGO Creator Cute Animals Playful Bunny 31400 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-cute-animals-playful-bunny31400-multi-31400",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997510_000_001.jpg?v=1798632889",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31400"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841028",
+   "title": "LEGO Creator Kawaii Style Bento Box 31397 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-kawaii-style-bento-box31397-multi-31397",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997507_000_001.jpg?v=1798632936",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31397"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841023",
+   "title": "LEGO Creator Magical Mermaid 31396 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-magical-mermaid31396-multi-31396",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997506_000_001.jpg?v=1798632812",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31396"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841043",
+   "title": "LEGO Creator Mecha Super Robot 31398 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-mecha-super-robot31398-multi-31398",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997508_000_001.jpg?v=1798633172",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31398"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841046",
+   "title": "LEGO Creator Micro Cyber Spaceship 31399 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-micro-cyber-spaceship31399-multi-31399",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997509_000_001.jpg?v=1798632834",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31399"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840985",
+   "title": "LEGO Creator Music Decor Beautiful Pink Guitar 31404 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-music-decor-beautiful-pink-guitar31404-multi-31404",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997512_000_001.jpg?v=1798632757",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31404"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840980",
+   "title": "LEGO Creator Wild Animals Tropical Macaw Parrot 31401 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-wild-animals-tropical-macaw-parrot31401-multi-31401",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997511_000_001.jpg?v=1798633177",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "31401"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841042",
+   "title": "LEGO Cutelings Charlii Trendy Cat 34103 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-charlii-trendy-cat-34103-multi-34103",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997480_000_001.jpg?v=1798633009",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "34103"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841026",
+   "title": "LEGO Cutelings Melodii Music Unicorn 34101 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-melodii-music-unicorn-34101-multi-34101",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997478_000_001.jpg?v=1798632770",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "34101"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841029",
+   "title": "LEGO Cutelings Sunnii Flower Bunny 34102 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-sunnii-flower-bunny-34102-multi-34102",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997479_000_001.jpg?v=1798632975",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "34102"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840970",
+   "title": "LEGO Cutelings Swiftii Adventure Puppy 34104 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-swiftii-adventure-puppy-34104-multi-34104",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997481_000_001.jpg?v=1798633154",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "34104"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840953",
+   "title": "LEGO Cutelings Yummii Picnic Panda 34105 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-yummii-picnic-panda-34105-multi-34105",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997482_000_001.jpg?v=1798633170",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "34105"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841039",
+   "title": "LEGO DC Batman Arkham Batman Batmobile 67009 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-arkham-batman-batmobile67009-multi-67009",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997551_000_001.jpg?v=1798632891",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67009"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841037",
+   "title": "LEGO DC Batman Returns Batmobile and Duck 67008 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-batman-returns-batmobile-and-duck67008-multi-67008",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997550_000_001.jpg?v=1798632882",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67008"
   },
   {
    "retailer": "uk-fenwick",
@@ -279,6 +774,50 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840974",
+   "title": "LEGO Disney Aurora's Mini Castle 43310 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-auroras-mini-castle-43310-multi-43310",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997487_000_001.jpg?v=1798633261",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43310"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841013",
+   "title": "LEGO Disney Elsa and the Nokk's Adventure 43315 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-elsa-and-the-nokks-adventure-43315-multi-43315",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997489_000_001.jpg?v=1798632908",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43315"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840978",
+   "title": "LEGO Disney Jasmine's Mini Palace 43311 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-jasmines-mini-palace-43311-multi-43311",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997488_000_001.jpg?v=1798633367",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43311"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840957",
+   "title": "LEGO Disney Lady and the Tramp 43324 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-lady-and-the-tramp-43324-multi-43324",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997483_000_001.jpg?v=1798632945",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43324"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01770480",
    "title": "LEGO Disney Princess Advent Calendar 2026 43298",
    "url": "https://www.fenwick.co.uk/products/lego-advent-calendar-2026-multi-43298",
@@ -288,6 +827,39 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "43298"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840961",
+   "title": "LEGO Disney Sulley, Mike and Boo 43340 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-sulley-mike-and-boo-43340-multi-43340",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997484_000_001.jpg?v=1798633132",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43340"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840964",
+   "title": "LEGO Disney Twirling Elsa and Snowgie 43308 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-twirling-elsa-and-snowgie-43308-multi-43308",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997485_000_001.jpg?v=1798633243",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43308"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840968",
+   "title": "LEGO Disney Twirling Olaf and Bruni 43309 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-twirling-olaf-and-bruni-43309-multi-43309",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997486_000_001.jpg?v=1798633125",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43309"
   },
   {
    "retailer": "uk-fenwick",
@@ -357,14 +929,58 @@
   },
   {
    "retailer": "uk-fenwick",
-   "sku": "F-01301608",
-   "title": "LEGO DUPLO Peppa Pig Camping Trip Building Toy 10452",
-   "url": "https://www.fenwick.co.uk/products/lego-peppa-pig-camping-trip-10452",
-   "price": 17.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A729455_000_001.jpg?v=1779286514",
-   "inStock": false,
+   "sku": "F-01841040",
+   "title": "LEGO DUPLO 3-in-1 Wild Animals with Babies 11096 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-3-in-1-wild-animals-with-babies-11096-multi-11096",
+   "price": 59.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997493_000_001.jpg?v=1798633232",
+   "inStock": true,
    "brand": "LEGO",
-   "mpn": "10452"
+   "mpn": "11096"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841044",
+   "title": "LEGO DUPLO Airport First Time Flying on an Airplane 11102 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-airport-first-time-flying-on-an-airplan-11102-multi-11102",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997494_000_001.jpg?v=1798633055",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11102"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841017",
+   "title": "LEGO DUPLO Baby Farm Animal Nursery 11091 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-baby-farm-animal-nursery-11091-multi-11091",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997490_000_001.jpg?v=1798633329",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11091"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841025",
+   "title": "LEGO DUPLO Farm Animals at the Barn with Tractor 11094 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-farm-animals-at-the-barn-with-tractor-11094-multi-11094",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997492_000_001.jpg?v=1798633030",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11094"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841020",
+   "title": "LEGO DUPLO Fire Station and Fire Truck with Ladder 11092 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-fire-station-and-fire-truck-with-ladder-11092-multi-11092",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997491_000_001.jpg?v=1798633092",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11092"
   },
   {
    "retailer": "uk-fenwick",
@@ -379,6 +995,28 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840962",
+   "title": "LEGO Editions F1 Race Week Calendar 2027 43057 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-editions-formula-1-43057-multi-43057",
+   "price": 79.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997498_000_001.jpg?v=1798633076",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43057"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841047",
+   "title": "LEGO Editions Lamine Yamal Football Highlights 43036 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-editions-sports-43036-multi-43036",
+   "price": 24.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997495_000_001.jpg?v=1798633231",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "43036"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01770483",
    "title": "LEGO Editions V 43024 Construction Set Multi",
    "url": "https://www.fenwick.co.uk/products/lego-editions-v-43024-multi-43024",
@@ -387,17 +1025,6 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "43024"
-  },
-  {
-   "retailer": "uk-fenwick",
-   "sku": "F-01075579",
-   "title": "LEGO Emergency Ambulance and Snowboarder Building Toy 60403",
-   "url": "https://www.fenwick.co.uk/products/lego-blue-monster-truck-60402",
-   "price": 12.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A684184_000_001.jpg?v=1779286587",
-   "inStock": true,
-   "brand": "LEGO",
-   "mpn": "60403"
   },
   {
    "retailer": "uk-fenwick",
@@ -420,17 +1047,6 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "42231"
-  },
-  {
-   "retailer": "uk-fenwick",
-   "sku": "F-01301939",
-   "title": "LEGO Fast and Furious Toyota Supra MK4 42204",
-   "url": "https://www.fenwick.co.uk/products/lego-fast-and-furious-toyota-supra-mk4-42204",
-   "price": 54.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A729467_000_001.jpg?v=1779884619",
-   "inStock": true,
-   "brand": "LEGO",
-   "mpn": "42204"
   },
   {
    "retailer": "uk-fenwick",
@@ -534,6 +1150,83 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840994",
+   "title": "LEGO Friends Baby Panda Playground 42706 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-baby-panda-playground42706-multi-42706",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997514_000_001.jpg?v=1798633203",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42706"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841031",
+   "title": "LEGO Friends Birthday Party Cupcake 42714 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-birthday-party-cupcake42714-multi-42714",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997518_000_001.jpg?v=1798633003",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42714"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840998",
+   "title": "LEGO Friends Bunny Spring Picnic 42708 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-bunny-spring-picnic42708-multi-42708",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997515_000_001.jpg?v=1798633000",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42708"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841005",
+   "title": "LEGO Friends Dog Fashion Show 42712 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-dog-fashion-show42712-multi-42712",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997516_000_001.jpg?v=1798633051",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42712"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841050",
+   "title": "LEGO Friends Heartlake City Art and Design School 42728 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-heartlake-city-art-design-school42728-multi-42728",
+   "price": 64.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997520_000_001.jpg?v=1798632979",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42728"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841036",
+   "title": "LEGO Friends Heartlake City Chocolate and Candy Store 42715 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-heartlake-city-chocolate-candy-store42715-multi-42715",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997519_000_001.jpg?v=1798632926",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42715"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841007",
+   "title": "LEGO Friends Yummy Donut Truck 42713 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-yummy-donut-truck42713-multi-42713",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997517_000_001.jpg?v=1798632853",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42713"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01731914",
    "title": "LEGO Frozen Creative Box with Elsa and Olaf 10462",
    "url": "https://www.fenwick.co.uk/products/lego-frozen-creative-box-with-elsa-and-olaf-6585486",
@@ -567,17 +1260,6 @@
   },
   {
    "retailer": "uk-fenwick",
-   "sku": "F-01075562",
-   "title": "LEGO GoKarts And Race Drivers Construction Set 60400",
-   "url": "https://www.fenwick.co.uk/products/lego-gokarts-and-race-drivers-60400",
-   "price": 8.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A684182_000_001.jpg?v=1780055298",
-   "inStock": true,
-   "brand": "LEGO",
-   "mpn": "60400"
-  },
-  {
-   "retailer": "uk-fenwick",
    "sku": "F-01731890",
    "title": "LEGO Grannies with Bingo and Bluey 11216",
    "url": "https://www.fenwick.co.uk/products/lego-grannies-with-bingo-and-bluey-6590585",
@@ -586,6 +1268,50 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "11216"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841012",
+   "title": "LEGO Harry Potter First Year at Hogwarts Castle 76483 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-first-year-at-hogwarts-castle76483-multi-76483",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997503_000_001.jpg?v=1798633091",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76483"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840979",
+   "title": "LEGO Harry Potter Gryffindor Common Room 76482 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-harry-potter76482-multi-76482",
+   "price": 79.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997502_000_001.jpg?v=1798632761",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76482"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840969",
+   "title": "LEGO Harry Potter Harry Meets Dobby 76479 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-harry-meets-dobby76479-multi-76479",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997500_000_001.jpg?v=1798632834",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76479"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840975",
+   "title": "LEGO Harry Potter Privet Drive 76481 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-harry-potter76481-multi-76481",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997501_000_001.jpg?v=1798632821",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "76481"
   },
   {
    "retailer": "uk-fenwick",
@@ -677,6 +1403,17 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01841016",
+   "title": "LEGO Icons French Bulldog Puppy 11394 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-icons-1139411394-multi-11394",
+   "price": 119.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997504_000_001.jpg?v=1798632831",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11394"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01753560",
    "title": "LEGO Jaguar 10381",
    "url": "https://www.fenwick.co.uk/products/lego-icons-11381-11381",
@@ -729,17 +1466,6 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "71864"
-  },
-  {
-   "retailer": "uk-fenwick",
-   "sku": "FEN-753446",
-   "title": "LEGO Kais Ninja Race Car EVO Construction Set 71780",
-   "url": "https://www.fenwick.co.uk/products/lego-71780-kais-ninja-race-car-evo-71780",
-   "price": 8.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A624483_000_001.jpg?v=1780055499",
-   "inStock": false,
-   "brand": "LEGO",
-   "mpn": "71780"
   },
   {
    "retailer": "uk-fenwick",
@@ -820,6 +1546,127 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01841052",
+   "title": "LEGO Love Letters Building Set 40867 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-love-letters40867-multi-40867",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997537_000_001.jpg?v=1798632811",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "40867"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840981",
+   "title": "LEGO Marvel Epic Battle Spider-Man vs Green Goblin 67004 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6700467004-multi-67004",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997556_000_001.jpg?v=1798632953",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67004"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841070",
+   "title": "LEGO Marvel Mech Battle Doctor Doom vs Thor 67003 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6700367003-multi-67003",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997555_000_001.jpg?v=1798633227",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67003"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840995",
+   "title": "LEGO Marvel Rivals Jeff the Land Shark 67023 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6702367023-multi-67023",
+   "price": 44.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997560_000_001.jpg?v=1798633272",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67023"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841064",
+   "title": "LEGO Marvel Scarlet Spider Mech vs Lasher 67002 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-scarlet-spider-mech-vs-lasher67002-multi-67002",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997554_000_001.jpg?v=1798633086",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67002"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840991",
+   "title": "LEGO Marvel Spider-Man 3 Logo 2-in-1 67022 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6702267022-multi-67022",
+   "price": 49.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997559_000_001.jpg?v=1798632907",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67022"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841059",
+   "title": "LEGO Marvel Spider-Man vs Demogoblin 67001 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-spider-man-vs-demogoblin67001-multi-67001",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997553_000_001.jpg?v=1798633097",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67001"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841000",
+   "title": "LEGO Marvel Spidey Helicopter, Hulk and Electro's Car 11223 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-spidey-helicopter-hulk-and-electros-car11223-multi-11223",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997541_000_001.jpg?v=1798633197",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11223"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841065",
+   "title": "LEGO Marvel Spidey Monster Truck vs Green Goblin 11222 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-spidey-monster-truck-vs-green-goblin11222-multi-11222",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997540_000_001.jpg?v=1798632816",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "11222"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840986",
+   "title": "LEGO Marvel The Marvel Skyline 67006 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6700667006-multi-67006",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997558_000_001.jpg?v=1798633036",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67006"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840982",
+   "title": "LEGO Marvel What If...? Doctor Strange Supreme 67005 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marvel-6700567005-multi-67005",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997557_000_001.jpg?v=1798632956",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "67005"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01720824",
    "title": "LEGO McLaren Mastercard F1 Team Oscar Piastri Helmet 43017",
    "url": "https://www.fenwick.co.uk/products/lego-editions-v-43017-43017",
@@ -850,6 +1697,83 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "21582"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841069",
+   "title": "LEGO Minecraft The Blaze Battle Arena 21602 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-blaze-battle-arena21602-multi-21602",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997525_000_001.jpg?v=1798632880",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21602"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840989",
+   "title": "LEGO Minecraft The Castle Joust 21606 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-castle-joust21606-multi-21606",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997528_000_001.jpg?v=1798633010",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21606"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841057",
+   "title": "LEGO Minecraft The Forest Attack 21599 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-forest-attack21599-multi-21599",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997522_000_001.jpg?v=1798633122",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21599"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841063",
+   "title": "LEGO Minecraft The Jungle Fort Skeleton Attack 21600 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-jungle-fort-skeleton-attack21600-multi-21600",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997523_000_001.jpg?v=1798632897",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21600"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840990",
+   "title": "LEGO Minecraft The Mineshaft Cave Expedition 21603 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-mineshaft-cave-expedition21603-multi-21603",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997526_000_001.jpg?v=1798633154",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21603"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840984",
+   "title": "LEGO Minecraft The Pig 21604 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-pig21604-multi-21604",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997527_000_001.jpg?v=1798633019",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21604"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841067",
+   "title": "LEGO Minecraft The Wolf Puppy House 21601 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-the-wolf-puppy-house21601-multi-21601",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997524_000_001.jpg?v=1798632785",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "21601"
   },
   {
    "retailer": "uk-fenwick",
@@ -894,6 +1818,94 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "76788"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841009",
+   "title": "LEGO NINJAGO Arin's Transforming Bike 71880 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-arins-transforming-bike71880-multi-71880",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997533_000_001.jpg?v=1798633174",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71880"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840992",
+   "title": "LEGO NINJAGO Cole vs Evil Cole Spinner 71873 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-cole-vs-evil-cole-spinner71873-multi-71873",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997529_000_001.jpg?v=1798633206",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71873"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841035",
+   "title": "LEGO NINJAGO Destiny's Bounty 71883 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-destinys-bounty71883-multi-71883",
+   "price": 119.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997535_000_001.jpg?v=1798633134",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71883"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841060",
+   "title": "LEGO NINJAGO Earth Mech Battle Unit 71889 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-earth-mech-battle-unit71889-multi-71889",
+   "price": 59.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997536_000_001.jpg?v=1798633145",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71889"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841003",
+   "title": "LEGO NINJAGO Jay's Transforming Jet 71877 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-jays-transforming-jet71877-multi-71877",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997532_000_001.jpg?v=1798632957",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71877"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841032",
+   "title": "LEGO NINJAGO Kai's Dual Pull-Back Racers 71881 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-kais-dual-pull-back-racers71881-multi-71881",
+   "price": 59.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997534_000_001.jpg?v=1798632932",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71881"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840999",
+   "title": "LEGO NINJAGO Kai's Red Fire Dragon 71876 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-kais-red-fire-dragon71876-multi-71876",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997531_000_001.jpg?v=1798632962",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71876"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840996",
+   "title": "LEGO NINJAGO Lloyd vs Ras Spinner Battle 71875 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-lloyd-vs-ras-spinner-battle71875-multi-71875",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997530_000_001.jpg?v=1798633115",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "71875"
   },
   {
    "retailer": "uk-fenwick",
@@ -1051,14 +2063,14 @@
   },
   {
    "retailer": "uk-fenwick",
-   "sku": "FEN-753482",
-   "title": "LEGO Space Shuttle Construction Set 31134",
-   "url": "https://www.fenwick.co.uk/products/lego-31134-space-shuttle-31134",
-   "price": 8.99,
-   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A624517_000_001.jpg?v=1780055747",
+   "sku": "F-01841061",
+   "title": "LEGO Speed Champions Lamborghini Fenomeno Super Sports Car 77280 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-lamborghini-fenomeno-super-sports-car77280-multi-77280",
+   "price": 24.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997539_000_001.jpg?v=1798633252",
    "inStock": true,
    "brand": "LEGO",
-   "mpn": "31134"
+   "mpn": "77280"
   },
   {
    "retailer": "uk-fenwick",
@@ -1107,6 +2119,17 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01840987",
+   "title": "LEGO Star Wars Anakin Skywalker's Jedi Starfighter 75464 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-anakin-skywalkers-jedi-starfighter75464-multi-75464",
+   "price": 22.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997543_000_001.jpg?v=1798632776",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75464"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01753582",
    "title": "LEGO Star Wars Boba Fett 75455",
    "url": "https://www.fenwick.co.uk/products/lego-star-wars-75455-75455",
@@ -1115,6 +2138,72 @@
    "inStock": true,
    "brand": "LEGO",
    "mpn": "75455"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840993",
+   "title": "LEGO Star Wars Darth Vader 2-in-1 Wall Art 75466 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-darth-vader-2-in-1-wall-art75466-multi-75466",
+   "price": 59.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997544_000_001.jpg?v=1798633131",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75466"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841008",
+   "title": "LEGO Star Wars Duel on Bespin 75480 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-duel-on-bespin75480-multi-75480",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997548_000_001.jpg?v=1798632815",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75480"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841002",
+   "title": "LEGO Star Wars Endor Battle Pack 75476 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-endor-battle-pack75476-multi-75476",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997546_000_001.jpg?v=1798632864",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75476"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840983",
+   "title": "LEGO Star Wars Luke Skywalker's X-Wing Microfighter 75463 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-luke-skywalkers-x-wing-microfighter75463-multi-75463",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997542_000_001.jpg?v=1798632767",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75463"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01840997",
+   "title": "LEGO Star Wars Mustafar Duel 75470 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-mustafar-duel75470-multi-75470",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997545_000_001.jpg?v=1798632987",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75470"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841004",
+   "title": "LEGO Star Wars Rebel Y-Wing Starfighter 75478 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-rebel-y-wing-starfighter75478-multi-75478",
+   "price": 69.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997547_000_001.jpg?v=1798633102",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "75478"
   },
   {
    "retailer": "uk-fenwick",
@@ -1206,6 +2295,94 @@
   },
   {
    "retailer": "uk-fenwick",
+   "sku": "F-01841051",
+   "title": "LEGO Super Mario Bowser's Rumbling Race 72058 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-bowsers-rumbling-race72058-multi-72058",
+   "price": 54.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997566_000_001.jpg?v=1798632815",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72058"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841058",
+   "title": "LEGO Super Mario Fire Luigi vs Koopa Troopa Battle 72061 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-fire-luigi-vs-koopa-troopa-battle72061-multi-72061",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997568_000_001.jpg?v=1798632824",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72061"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841054",
+   "title": "LEGO Super Mario Fire Mario and Bowser's Castle 72060 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-fire-mario-and-bowsers-castle72060-multi-72060",
+   "price": 89.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997567_000_001.jpg?v=1798633133",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72060"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841034",
+   "title": "LEGO Super Mario Luigi and Bowser Jr.'s Race 72056 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-luigi-and-bowser-jrs-race72056-multi-72056",
+   "price": 26.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997564_000_001.jpg?v=1798632868",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72056"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841030",
+   "title": "LEGO Super Mario Mario's Beach Adventures 72055 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marios-beach-adventures72055-multi-72055",
+   "price": 17.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997563_000_001.jpg?v=1798633041",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72055"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841001",
+   "title": "LEGO Super Mario Mario's Pipe Jump 72052 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-marios-pipe-jump72052-multi-72052",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997561_000_001.jpg?v=1798632948",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72052"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841006",
+   "title": "LEGO Super Mario Racing with Mario 72054 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-racing-with-mario72054-multi-72054",
+   "price": 12.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997562_000_001.jpg?v=1798632906",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72054"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841038",
+   "title": "LEGO Super Mario Yoshi at Mario's House 72057 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-yoshi-at-marios-house72057-multi-72057",
+   "price": 34.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997565_000_001.jpg?v=1798633074",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "72057"
+  },
+  {
+   "retailer": "uk-fenwick",
    "sku": "F-01731920",
    "title": "LEGO Supply Drop 77080",
    "url": "https://www.fenwick.co.uk/products/lego-supply-drop-6588727",
@@ -1225,6 +2402,50 @@
    "inStock": false,
    "brand": "LEGO",
    "mpn": "10464"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841066",
+   "title": "LEGO Technic Dune Buggy 42244 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-dune-buggy42244-multi-42244",
+   "price": 8.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997570_000_001.jpg?v=1798633339",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42244"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841062",
+   "title": "LEGO Technic Mighty Machines Series 2 42243 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-mighty-machines-series-242243-multi-42243",
+   "price": 4.49,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997569_000_001.jpg?v=1798633382",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42243"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841068",
+   "title": "LEGO Technic Monster Jam Classroom Crusher Pull-Back 42246 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-monster-jam-classroom-crusher-pull-back42246-multi-42246",
+   "price": 24.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997571_000_001.jpg?v=1798632918",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42246"
+  },
+  {
+   "retailer": "uk-fenwick",
+   "sku": "F-01841071",
+   "title": "LEGO Technic Monster Jam Dino SPIKE Pull-Back 42247 Multi",
+   "url": "https://www.fenwick.co.uk/products/lego-monster-jam-dino-spike-pull-back42247-multi-42247",
+   "price": 24.99,
+   "image": "https://cdn.shopify.com/s/files/1/0857/0706/3630/files/A0997572_000_001.jpg?v=1798632738",
+   "inStock": true,
+   "brand": "LEGO",
+   "mpn": "42247"
   },
   {
    "retailer": "uk-fenwick",
