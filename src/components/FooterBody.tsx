@@ -6,6 +6,7 @@ import { AMAZON_DISCLOSURE, AMAZON_TRADEMARK } from "@/lib/amazon";
 import { REGIONS, type RegionId } from "@/lib/region";
 import { useRegion } from "@/lib/use-region";
 import { FeedbackAsk } from "@/components/FeedbackAsk";
+import { RegionLine } from "./RegionLine";
 
 /** `year` is the import's year in the region (Footer.tsx), not the clock: a page cached over New Year still hydrates. */
 export interface FooterData { stores: number; products: number; checked: string; year: number; shop: string[][]; categories: string[][] }
@@ -30,6 +31,7 @@ export function FooterBody({ data }: { data: Partial<Record<RegionId, FooterData
           <p className="text-xs text-ink-mute">
             {d.products.toLocaleString()} products tracked · prices last checked {d.checked}
           </p>
+          <RegionLine place="footer" />
         </div>
         <FooterCol title="Shop" links={d.shop} />
         <FooterCol title="Categories" links={d.categories} />

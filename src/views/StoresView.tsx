@@ -8,6 +8,7 @@ import { UNCOVERED } from "@/lib/uncovered-stores";
 import { CATEGORIES } from "@/lib/categories";
 import { storeCheckedAt } from "@/lib/catalog";
 import type { CategoryId, RetailerId } from "@/lib/types";
+import { RegionLine } from "@/components/RegionLine";
 
 /**
  * Every store we check in a region: how many listings each has today, how many are in stock, and when its prices
@@ -40,6 +41,7 @@ export function StoresView({ region }: { region: RegionId }) {
         Every price comes from the store&apos;s own website or product feed, checked daily. {R.taxNote}. No store pays to be listed or to rank higher.
         Prices last imported {when(regionUpdatedAt(region))} ({R.timeZone.split("/")[1].replace(/_/g, " ")} time).
       </p>
+      <RegionLine />
       <ul className="az-list">
         {stores.map((r) => (
           <li key={r.id}>

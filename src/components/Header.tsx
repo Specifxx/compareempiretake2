@@ -13,6 +13,7 @@ import { Flag } from "./Flag";
 import { CartHeaderLink } from "./cart/CartHeaderLink";
 import { PremiumMenu, PremiumMenuList } from "./plans/PremiumMenu";
 import { AccountHeaderLink } from "./account/AccountHeaderLink";
+import { holdRegionNav, regionTarget } from "@/lib/region-target";
 
 const AU_NAV = [
   { href: "/deals", label: "Deals" },
@@ -216,26 +217,14 @@ function ThemeToggle() {
   );
 }
 
-/** Sections every country has (src/app/<region>/ folders): switching keeps the visitor on the same section. */
-const SHARED_SECTIONS = ["deals", "stores", "browse", "launches", "black-friday", "boxing-day", "cyber-monday", "january-sales", "lunar-new-year"];
-
 /** Flag button that switches country, staying on the same product (or category) when the other country has it. */
 function RegionSwitcher({ regions, nav }: { regions: RegionId[]; nav: Partial<Record<RegionId, NavDepartment[]>> }) {
   const region = useRegion();
   const path = usePathname() ?? "/";
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [path]);
-  const target = (to: RegionId) => {
-    if (isNeutralPath(path)) return path;
-    const rest = path === HOME_PATH[region] ? "/" : region === "au" ? path : path.slice(REGIONS[region].prefix.length) || "/";
-    const [, cat, slug] = rest.split("/");
-    const has = (nav[to] ?? []).some((d) => d.categories.some((c) => c.href === withRegion(`/${cat}`, to)));
-    if (SHARED_SECTIONS.includes(cat)) return withRegion(`/${cat}`, to);
-    if (!has) return withRegion("/", to);
-    // A product page goes to the same product in the other country (owner, 2026-12-23: switching sent him home). When
-    // that country doesn't sell it, the product route sends the visitor on to its category there (ProductView).
-    return slug ? withRegion(`/${cat}/${slug}`, to) : withRegion(`/${cat}`, to);
-  };
+  const target = (to: RegionId) => regionTarget(path, to, nav);
+  useEffect(() => holdRegionNav(nav), [nav]);
   const remember = rememberRegion;
   return (
     <div className="relative">
