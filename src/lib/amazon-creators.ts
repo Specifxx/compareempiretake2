@@ -6,7 +6,7 @@
  * Access (owner's AU Associates account, approved 2026-11-03): Associates Central → Tools → Creators API →
  * Create Application → Add New Credential. Amazon opens it only to accounts with qualifying sales (third-party
  * guides say 10 in the last 30 days) and suspends it after 30 days without one; a refused call is a 403/429 and
- * the site keeps its "Check price on Amazon" row. Limits: 1 request a second and 8,640 a day at first, then
+ * the site keeps its "Check on Amazon" row. Limits: 1 request a second and 8,640 a day at first, then
  * scaled by shipped revenue; one call is one request however many ASINs it carries (getItems takes ten).
  *
  * Credentials: AMAZON_CREATORS_<AU|US|UK|CA>_CLIENT_ID / _CLIENT_SECRET / _VERSION, GitHub secrets and Vercel
@@ -67,7 +67,7 @@ const BUYABLE = new Set(["IN_STOCK", "IN_STOCK_SCARCE"]);
 
 /**
  * The price we show for an item: the buy-box listing if it is new, in stock and in the market's currency,
- * else the cheapest such listing. Null when none qualifies (the row then says "Check price on Amazon").
+ * else the cheapest such listing. Null when none qualifies (the row then says "Check on Amazon").
  */
 export function pickListing(item: Item, currency: string): { amount: number; seller?: string } | null {
   const ok = (item.offersV2?.listings ?? []).filter(

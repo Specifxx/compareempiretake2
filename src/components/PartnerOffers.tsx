@@ -28,8 +28,8 @@ export function PartnerOffers({ region, placement }: { region: RegionId; placeme
                 </li>
               ))}
             </ul>
-            <a href={s.href} target="_blank" rel={SPONSORED_REL} data-buy={`awin-${s.advertiserId}`} data-buy-kind={`partner_offers_${placement}`} className="mt-3 inline-flex items-center justify-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
-              Shop at {s.name} <ExternalIcon className="h-3.5 w-3.5" />
+            <a href={s.href} target="_blank" rel={SPONSORED_REL} data-buy={`awin-${s.advertiserId}`} data-buy-kind={`partner_offers_${placement}`} className="mt-3 inline-flex items-center justify-center gap-1 btn-store rounded-lg px-3.5 py-2 text-sm font-semibold">
+              View deal <span className="sr-only">at {s.name}</span> <ExternalIcon className="h-3.5 w-3.5" />
             </a>
             <span className="mt-1 text-center text-[10px] text-ink-mute">Paid link</span>
           </li>
