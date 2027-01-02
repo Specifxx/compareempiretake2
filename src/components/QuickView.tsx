@@ -20,6 +20,7 @@ import { shareText } from "@/lib/share-link";
 import { RETAILERS } from "@/lib/retailers";
 import { RegionTag } from "./RegionTag";
 import { sized } from "@/lib/image-size";
+import { RegionSelect } from "./RegionLine";
 
 interface Head {
   href: string;
@@ -248,8 +249,9 @@ function Prices({ phone, href, vid, setVid }: { phone: Phone; href: string; vid:
       )}
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-sm font-semibold">Every store&apos;s price</h3>
-        <RegionTag region={region} tax />
+        <RegionSelect place="quickview" path={href.split(/[?#]/)[0]} />
       </div>
+      <p className="-mt-1 mb-3 text-xs text-ink-mute">{R.taxNote}</p>
       {rows.length ? (
         // eBay then Amazon rows at the top (owner, 2026-11-17).
         <ol className="space-y-2.5">

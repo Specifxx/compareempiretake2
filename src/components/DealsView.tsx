@@ -15,6 +15,7 @@ import { PartnerOffers } from "./PartnerOffers";
 import { NewsletterSignup } from "./NewsletterSignup";
 import { blackFriday as bfDate, cyberMonday, holidayFaq, longDate, seasonYear } from "@/lib/black-friday";
 import { CORE_SALES, saleHeading, saleIntro, salesInSeason, saleWhen, saleYear, type SaleSlug } from "@/lib/sale-seasons";
+import { RegionLine } from "@/components/RegionLine";
 
 /** The deals list for every category, or one. */
 export function DealsView({ category, region = "au", blackFriday = false, cyberMonday: cmPage = false, sale }: { category?: CategoryId; region?: RegionId; blackFriday?: boolean; cyberMonday?: boolean; sale?: SaleSlug }) {
@@ -58,6 +59,7 @@ export function DealsView({ category, region = "au", blackFriday = false, cyberM
           ))}
           <Link href="/is-this-a-good-price" prefetch={false} className="font-semibold text-accent hover:underline">Is this a good price?</Link>
         </p>
+        <RegionLine />
       </ListHead>
       <MoreRow>
         <nav className="deck-row" aria-label="Deal categories">

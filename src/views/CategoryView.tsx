@@ -23,6 +23,7 @@ import { ogImage } from "@/lib/og";
 import { pickShareProduct, sharePhotos } from "@/lib/share-rows";
 import { InlineAds } from "@/components/InlineAds";
 import { fanOf, ListHead } from "@/components/list/ListHead";
+import { RegionLine } from "@/components/RegionLine";
 
 /** Top categories that get an Amazon picks section (high-intent, well stocked on Amazon AU). */
 
@@ -123,6 +124,7 @@ export async function CategoryView({ params, region }: { params: CategoryParams;
         <p className="page-lede">
           {categoryLine({ region, products: products.length, stores: stores.length, from, readAt: regionUpdatedAt(region) })} {c.blurb}
         </p>
+        <RegionLine />
       </ListHead>
       {(siblings.length > 0 || (c.id === "lego" && (LEGO_POKEMON_REGIONS.includes(region) || HOT_TOYS_REGIONS.includes(region)))) && (
         <nav className="link-row" aria-label="Related lists">

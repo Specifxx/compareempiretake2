@@ -3,6 +3,7 @@ import { catalogDay, getSummaries } from "@/lib/catalog";
 import { launchCalendar, storePreorders, type CalendarLaunch, type StorePreorder } from "@/lib/launches";
 import { money, REGIONS, type RegionId } from "@/lib/region";
 import { sized } from "@/lib/image-size";
+import { RegionLine } from "@/components/RegionLine";
 
 // The launch calendar (owner, 2026-11-03: a fresh pipeline of new products, the hype launches first). Every launch in
 // content/launches.ts with the maker's dates, its source, and the region's cheapest store price today. Static.
@@ -78,6 +79,7 @@ export function LaunchesView({ region }: { region: RegionId }) {
           The big launches, with the release dates from each maker&apos;s own announcement, and what {REGIONS[region].adjective} stores charge for them today. Prices are
           checked every day; we never list a price before a store does.
         </p>
+      <RegionLine />
       </div>
       {soon.length > 0 && (
         <section className="mt-8">

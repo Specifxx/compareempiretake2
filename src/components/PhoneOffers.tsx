@@ -32,6 +32,7 @@ import { useRegionKit } from "@/lib/use-region";
 import { priceLabel } from "@/lib/price-label";
 import { sized } from "@/lib/image-size";
 import { BuyBarReveal } from "./BuyBarReveal";
+import { RegionLine } from "@/components/RegionLine";
 
 /** One row per retailer: its cheapest listing, with the colours it has at that price. */
 export function groupByRetailer(list: Offer[]) {
@@ -183,6 +184,7 @@ export function PhoneOffers({
           </div>
         </section>
         <section data-item="rows" className="order-6 min-w-0 scroll-mt-24 lg:order-none" id="prices">
+          <RegionLine place="prices" className="mb-3" />
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             {planRows.length > 0 ? (
             <div className="inline-flex rounded-xl border border-line bg-bg-sunk p-1" role="tablist">

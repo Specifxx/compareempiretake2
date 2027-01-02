@@ -8,6 +8,7 @@ import type { CategoryId } from "@/lib/types";
 import { fanOf, ListHead } from "@/components/list/ListHead";
 import { ListCard } from "@/components/list/ListCard";
 import { hubLanguages } from "@/views/region-meta";
+import { RegionLine } from "@/components/RegionLine";
 
 /**
  * Plain HTML lists of every product, A to Z, so every product page is reachable by a crawlable link
@@ -37,6 +38,7 @@ export function BrowseIndex({ region }: { region: RegionId }) {
       <ListHead photos={cats.slice(0, 3).flatMap((c) => fanOf(getSummaries(c.id as CategoryId, region)).slice(0, 1))}>
         <h1 className="page-title">Browse every product</h1>
         <p className="page-lede">Every category and product we compare in {IN[region]}, A to Z.</p>
+        <RegionLine />
       </ListHead>
       <ul className="line-up">
         {cats.map((c) => (
@@ -86,6 +88,7 @@ export async function BrowseCategory({ params, region }: { params: Params; regio
       <p className="page-lede">
         {getProducts(c.id as CategoryId, region).length.toLocaleString()} products{total > 1 ? ` · page ${n} of ${total}` : ""}. For filters and sorting, see <Link prefetch={false} href={withRegion(`/${c.id}`, region)} className="underline">{c.name}</Link>.
       </p>
+      <RegionLine />
       <ul className="az-list">
         {items.map((p) => (
           <li key={p.slug}>
