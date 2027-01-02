@@ -1,0 +1,35 @@
+name: Instagram probe (one-off)
+on:
+  push:
+    branches: [claude/project-thread-vlycet]
+    paths: [.github/workflows/ig-probe-oneoff.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      T: ${{ secrets.IG_ACCESS_TOKEN_RIFT }}
+      U: ${{ secrets.IG_USER_ID_RIFT }}
+      V: ${{ secrets.VERCEL_API_TOKEN }}
+      V2: ${{ secrets.VERCEL_TOKEN }}
+    steps:
+      - run: |
+          cat > p.mjs <<'X'
+          const t=process.env.T,u=process.env.U;
+          console.log('token', t?(t.startsWith('EAA')?'EAA':'IG'):'none','vercel',!!process.env.V,!!process.env.V2);
+          const G=t.startsWith('EAA')?'https://graph.facebook.com/v21.0':'https://graph.instagram.com/v21.0';
+          const g=async(p,q={})=>{const r=await fetch(`${G}/${p}?${new URLSearchParams({...q,access_token:t})}`);const j=await r.json();return j};
+          const safe=(j)=>JSON.stringify(j.error?{code:j.error.code,msg:j.error.message}:j);
+          console.log('me',safe(await g(u,{fields:'username,followers_count,media_count'})));
+          const perm=await g('me/permissions'); console.log('perm',safe(perm));
+          const m=await g(`${u}/media`,{fields:'id,permalink,comments_count,like_count,timestamp,media_type',limit:'60'});
+          if(m.error) console.log(safe(m));
+          const c=(m.data||[]).filter(x=>x.comments_count>0); console.log('media',(m.data||[]).length,'with comments',c.length);
+          for(const x of (m.data||[]).slice(0,6)) console.log(x.timestamp,x.media_type,x.like_count,x.comments_count,x.permalink);
+          for(const x of c.slice(0,3)){const k=await g(`${x.id}/comments`,{fields:'id,text,timestamp,username,from,parent_id',limit:'50'});
+            if(k.error){console.log('comments',safe(k));continue}
+            console.log('comments of',x.permalink,'count',x.comments_count,'got',k.data.length,'username',k.data.filter(y=>y.username).length,'from',k.data.filter(y=>y.from).length,'text',k.data.filter(y=>y.text).length)}
+          X
+          node p.mjs
