@@ -16,7 +16,7 @@ export const PREMIUM_STORE_KEY = "ce_premium_v1";
 export const PREMIUM_RECHECK_MS = 60 * 60 * 1000;
 /** What new members pay today (lib/plans.ts holds the prices and the day of the next rise). */
 const SILVER = silverPrice();
-export const PREMIUM_PRICE_LINE = `7 days free, then US${usd(SILVER.month)} a month or US${usd(SILVER.year)} a year, cancel any time, or a one-off pass from US$0.99`;
+export const PREMIUM_PRICE_LINE = `7 days free, then US${usd(SILVER.month)} a month or US${usd(SILVER.year)} a year, locked in while you stay, cancel any time, or a one-off pass from US$0.99`;
 
 export interface StoredPremium {
   t: string;
