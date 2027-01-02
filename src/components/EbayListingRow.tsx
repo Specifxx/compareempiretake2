@@ -3,6 +3,19 @@ import type { Phone } from "@/lib/types";
 import { CheckIcon, ExternalIcon } from "./icons";
 import { StoreVote } from "./StoreVote";
 import { CartAddButton } from "./cart/CartAddButton";
+import { buyButtonClass, checkButtonLabel, DEAL_LABEL } from "@/lib/buy-button";
+
+/**
+ * A price row's button (owner, 2027-01-02): "View deal", or "Check on eBay / Amazon" where the row has no price; green for those two, grey for
+ * every other store. `phone`: the copy under the price on a phone, where the row has no width for a button of its own; `wide`: the one from sm up.
+ */
+export function RowButton({ source, priced = true, at }: { source: string; priced?: boolean; at?: "phone" | "wide" }) {
+  return (
+    <span className={`${at === "phone" ? "mt-1.5 inline-flex sm:hidden" : at === "wide" ? "hidden sm:inline-flex" : "inline-flex"} shrink-0 items-center gap-1 whitespace-nowrap rounded-lg px-3 py-2 text-sm font-semibold sm:px-3.5 ${buyButtonClass(source)}`}>
+      {priced ? DEAL_LABEL : checkButtonLabel(source)} <ExternalIcon className="h-3.5 w-3.5" />
+    </span>
+  );
+}
 
 /**
  * The rows' marks. Since 2026-11-12 (owner: "too many colors … all the colored rows") the pinned eBay and Amazon rows carry no
@@ -61,13 +74,10 @@ export function EbayListingRow({ listing, product, money, cheapest, locale, time
       <div className="text-right">
         <div className="price text-xl sm:text-2xl">{money(listing.price)}</div>
         <div className="text-[11px] text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</div>
+        <RowButton source="ebay" at="phone" />
       </div>
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      {/* Phones (owner, 2026-12-23): the store row's small arrow, so the name and seller are not squeezed into one-word lines. */}
-      <ExternalIcon className="h-4 w-4 shrink-0 text-ink-mute sm:hidden" />
-      <span className="hidden shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink sm:inline-flex">
-        Buy on eBay <ExternalIcon className="h-3.5 w-3.5" />
-      </span>
+      <RowButton source="ebay" at="wide" />
     </a>
   );
 }
@@ -84,9 +94,7 @@ export function EbaySearchRow({ href, product, sellers }: { href: string; produc
         </div>
         <div className="mt-1 text-xs text-ink-soft">New, Buy It Now listings {sellers}, cheapest first</div>
       </div>
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink">
-        Search eBay <ExternalIcon className="h-3.5 w-3.5" />
-      </span>
+      <RowButton source="ebay" priced={false} />
     </a>
   );
 }
@@ -105,7 +113,7 @@ export function EbayQuickTile({ listing, search, product, money, page = false }:
         <span className="text-xs text-ink-mute">{listing ? "Ad · live listing" : "Ad"}</span>
         {listing && (
           <a href={search} target="_blank" rel={SPONSORED_REL} data-buy="ebay" data-buy-kind={`${kind}-search`} data-buy-product={product} className="ml-auto whitespace-nowrap text-xs font-semibold text-ink-soft underline-offset-2 hover:text-ink hover:underline">
-            Search eBay →
+            More on eBay →
           </a>
         )}
       </div>
@@ -130,14 +138,13 @@ export function EbayQuickTile({ listing, search, product, money, page = false }:
               <span className="line-clamp-2 text-sm leading-snug text-ink-soft">{listing.title}</span>
               <span className="price mt-1 block text-xl">{money(listing.price)}</span>
               <span className="block text-xs text-ink-mute">{listing.shipping === undefined ? "+ postage" : listing.shipping === 0 ? "Free postage" : `+ ${money(listing.shipping)} postage`}</span>
+              <RowButton source="ebay" at="phone" />
             </>
           ) : (
             <span className="text-sm text-ink-soft">New, Buy It Now listings</span>
           )}
         </span>
-        <span className={`shrink-0 items-center gap-1 whitespace-nowrap rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink ${listing ? "hidden sm:inline-flex" : "inline-flex"}`}>
-          {listing ? "Buy on eBay" : "Search eBay"} <ExternalIcon className="h-3.5 w-3.5" />
-        </span>
+        <RowButton source="ebay" priced={!!listing} at={listing ? "wide" : undefined} />
       </a>
     </section>
   );

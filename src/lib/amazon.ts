@@ -9,7 +9,7 @@
  * Prices: only from the Creators API, in every region with a tag (AU, US since the US approval of
  * 2026-11-05, UK), only on the product page's Amazon row and only while under 24 hours old
  * (lib/amazon-live.ts, DECISIONS 2026-11-03 and 2026-11-05). Until the API opens to a store's account,
- * its links say "Check price on Amazon". No ratings, ever. Links carry rel="sponsored nofollow noopener".
+ * its links say "Check on Amazon". No ratings, ever. Links carry rel="sponsored nofollow noopener".
  */
 export const AMAZON_AU_TAG = "cecompare-22";
 export const AMAZON_REL = "sponsored nofollow noopener";

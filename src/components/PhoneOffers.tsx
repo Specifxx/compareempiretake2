@@ -9,7 +9,7 @@ import { bigStoresFor } from "@/lib/big-stores";
 import { AMAZON_PRICE_DISCLAIMER } from "./AmazonLivePrice";
 import { amazonLink, amazonStore } from "@/lib/amazon";
 import { BEST_TAG_CLASS, bestPriceHint, bestTreatment } from "@/lib/best-price";
-import { EbayListingRow, EbayQuickTile, EbaySearchRow, PIN_OUTLINE, ebayIsCheapest } from "./EbayListingRow";
+import { EbayListingRow, EbayQuickTile, EbaySearchRow, PIN_OUTLINE, RowButton, ebayIsCheapest } from "./EbayListingRow";
 import { REGIONS, withRegion } from "@/lib/region";
 import { ebaySearch, ebaySellers, SPONSORED_REL } from "@/lib/ebay";
 import { RETAILERS } from "@/lib/retailers";
@@ -267,8 +267,9 @@ export function PhoneOffers({
                   <div className="text-right">
                     <div className="price text-xl sm:text-2xl">${(o.monthly ?? 0).toFixed(2)}<span className="text-sm font-medium text-ink-mute">/mth</span></div>
                     <div className="text-[11px] text-ink-mute">+ plan</div>
+                    <RowButton source={o.retailer} at="phone" />
                   </div>
-                  <ExternalIcon className="h-4 w-4 text-ink-mute" />
+                  <RowButton source={o.retailer} at="wide" />
                 </a>
               </li>
             ))}
@@ -318,12 +319,12 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
   // materials on your Site"), but never Amazon's price: that stays on the product page (24-hour licence).
   const found = variantId ? phone.amazon?.[variantId] : undefined;
   const live = compact ? undefined : found;
-  // Only with a live Amazon price (owner, 2026-11-12): no unpriced Amazon row, and none in the quick view.
+  // With a live Amazon price, Amazon's own row; without one, the "Check on Amazon" row below (owner, 2027-01-02).
   const amazonHref = live?.price ? (found?.url ?? amazonLink(region, mq, "product")) : null;
   const amazonName = amazonStore(region)?.name;
   // No live price (owner, 2026-11-17: "even if there are no Amazon prices available, we should have an option to check on Amazon in our price
-  // rows"): the unpriced "Check Amazon" row, an ordinary row AFTER the store list (`part` "more" or "all"), page and quick view, the model's
-  // own Amazon page where the ASIN finder matched it, else the tagged search. Never pinned, ranked, a price or the best price.
+  // rows"): the unpriced "Check on Amazon" row, right under eBay's on the page and in the quick view (owner, 2027-01-02), the model's
+  // own Amazon page where the ASIN finder matched it, else the tagged search. Never ranked, a price or the best price.
   const unpricedHref = !amazonHref && amazonStore(region) ? (found?.url ?? amazonLink(region, mq, "check")) : null;
   const ebay = markets.find((m) => m.id === "ebay")!;
   const cid = `p-${phone.category}-${phone.slug}`;
@@ -334,7 +335,7 @@ export function PinnedMarketplaces({ phone, variantId, variantQuery: mq, product
     { kind: "marketplace-refurbished", href: ebaySearch(mq, { condition: "refurbished", customid: `${cid}-refurb`, phones, region }), title: "Refurbished on eBay", note: "Often far cheaper; check the warranty" },
     { kind: "marketplace-used", href: ebaySearch(mq, { condition: "used", customid: `${cid}-used`, phones, region }), title: "Used on eBay", note: `The cheapest way in, ${ebaySellers(region)}` },
   ];
-  // Owner, 2026-11-17 (final): affiliated rows at the top: eBay, then Amazon (priced or the unpriced Check Amazon).
+  // Owner, 2026-11-17 (final): affiliated rows at the top: eBay, then Amazon (priced or the unpriced "Check on Amazon").
   const ebayNode = phone.ebay ? (
     <EbayListingRow listing={phone.ebay} product={product} money={$} cheapest={cheapest} locale={R.locale} timeZone={R.timeZone} cart={compact ? undefined : { title: phone.name, image: phone.image ?? null, currency: R.currency }} />
   ) : (
@@ -526,12 +527,10 @@ export function OutrightRow({
         {o.wasPrice && was && was.status !== "unknown" && <div className="text-xs text-ink-mute line-through">{$(o.wasPrice)}</div>}
         {o.wasPrice && was && was.status !== "unknown" && <WasNote w={was} />}
         {best && o !== best && o.price > best.price && <div className="text-[11px] text-hot">{$((o.price - best.price))} more than the cheapest</div>}
+        <RowButton source={o.retailer} at="phone" />
       </div>
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      <span className={`${link.paid ? "inline-flex" : "hidden sm:inline-flex"} shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink`}>
-        {link.paid ? "Buy at store" : "Go to store"} <ExternalIcon className="h-3.5 w-3.5" />
-      </span>
-      {!link.paid && <ExternalIcon className="h-4 w-4 text-ink-mute sm:hidden" />}
+      <RowButton source={o.retailer} at="wide" />
     </a>
   );
 }

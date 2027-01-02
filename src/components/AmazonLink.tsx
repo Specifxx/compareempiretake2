@@ -5,18 +5,18 @@ import { AmazonLivePrice } from "./AmazonLivePrice";
 import { CheckIcon } from "./icons";
 import { StoreVote } from "./StoreVote";
 import { CartAddButton } from "./cart/CartAddButton";
-import { PIN_OUTLINE } from "./EbayListingRow";
+import { PIN_OUTLINE, RowButton } from "./EbayListingRow";
 
 /**
  * Amazon AU links. No Amazon price, rating or stock is shown (we have no API access), only
- * "Check price on Amazon". `data-amazon` feeds the click tracking in SiteAnalytics.
+ * "Check on Amazon". `data-amazon` feeds the click tracking in SiteAnalytics.
  */
 type Props = { query: string; product?: string; placement: string };
 
 const track = (p: Props) => ({ "data-buy": "amazon", "data-buy-kind": `amazon-${p.placement}`, "data-buy-product": p.product, "data-amazon": p.placement });
 
 /**
- * A row shaped like the store rows on a product page, pinned above them. Owner, 2026-12-05: its button is the store row's own button (no amber, no coloured button); the compact `AmazonButton` keeps `.btn-amazon`. `href`/`name` override the AU link for the US and UK, which have no tag yet.
+ * A row shaped like the store rows on a product page, pinned above them. Its button, and the compact `AmazonButton`, are green like eBay's (owner, 2027-01-02). `href`/`name` override the AU link for the US and UK, which have no tag yet.
  */
 export function AmazonRow({ href, name = "Amazon AU", live, cart, ...p }: Props & { href?: string; name?: string; live?: { text: string; at: string; zone?: { locale: string; timeZone: string; label: string } }; /** The cart list's line (owner, 2026-11-17: every row gets one; without a live price it is an unpriced search line) (owner, 2026-11-06: like a store row; lib/cart-list.ts keeps it 24 hours). */ cart?: { title: string; priceCents: number; currency: string; image?: string | null } }) {
   const url = href ?? amazonAuLink(p.query);
@@ -36,13 +36,14 @@ export function AmazonRow({ href, name = "Amazon AU", live, cart, ...p }: Props 
           {add && <CartAddButton inline {...add} className="text-xs sm:hidden" />}
         </div>
       </div>
-      {live && <AmazonLivePrice text={live.text} at={live.at} zone={live.zone} />}
+      {live && (
+        <div className="text-right">
+          <AmazonLivePrice text={live.text} at={live.at} zone={live.zone} />
+          <RowButton source="amazon" at="phone" />
+        </div>
+      )}
       {add && <CartAddButton {...add} className="hidden shrink-0 text-ink-mute sm:inline-flex" />}
-      {/* Phones (owner, 2026-12-23): beside a price, the store row's small arrow, so "Amazon AU" is not squeezed into one-word lines. */}
-      {live && <ExternalIcon className="h-4 w-4 shrink-0 text-ink-mute sm:hidden" />}
-      <span className={`${live ? "hidden sm:inline-flex" : "inline-flex"} shrink-0 items-center gap-1 rounded-lg bg-brand px-3.5 py-2 text-sm font-semibold text-brand-ink`}>
-        {live ? "View on Amazon" : "Check Amazon"} <ExternalIcon className="h-3.5 w-3.5" />
-      </span>
+      <RowButton source="amazon" priced={!!live} at={live ? "wide" : undefined} />
     </a>
   );
 }
@@ -50,8 +51,8 @@ export function AmazonRow({ href, name = "Amazon AU", live, cart, ...p }: Props 
 /** A compact button for cards and tables. */
 export function AmazonButton({ className = "", ...p }: Props & { className?: string }) {
   return (
-    <a href={amazonAuLink(p.query)} target="_blank" rel={AMAZON_REL} {...track(p)} className={`btn-amazon inline-flex items-center justify-center gap-1 rounded-xl px-3 py-2 text-xs font-semibold transition ${className}`}>
-      Check price on Amazon <ExternalIcon className="h-3 w-3" />
+    <a href={amazonAuLink(p.query)} target="_blank" rel={AMAZON_REL} {...track(p)} className={`btn-deal inline-flex items-center justify-center gap-1 rounded-xl px-3 py-2 text-xs font-semibold transition ${className}`}>
+      Check on Amazon <ExternalIcon className="h-3 w-3" />
     </a>
   );
 }

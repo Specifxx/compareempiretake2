@@ -3544,3 +3544,13 @@ premium because that's our stable source of income ... do everything in our powe
   beside it. It used to open /premium, where the same button waited. An account that has had its free days is no longer told "7 days free" there.
 - **Nothing more is given away.** The day still takes 28 points, one a week, never for a member on a plan. No pop-up, no email. Presses are
   counted as `nudge:free-day` and `gate:price-history`. `tests/keep-the-day.test.ts`.
+
+## 2027-01-02: eBay and Amazon always open the price rows; one "View deal" button
+
+Bill, 2 January 2027: "EVEN IF THERE ISNT A PRICE - THE TOP THREE ROWS SHOULD BE 1. TCGPLAYER, 2. EBAY, 3. AMAZON - AND IF THERE IS NO PRICE JUST MAKE THE BUTTON SAY
+"CHECK ON XXX"", "ALL OTHER VIEW DEALS SHOULD BE GREY - BUT THE EBAY AND TCG PLAYER AND AMAZON ONES ARE GREEN", on all our sites. TCGplayer does not sell what this
+site compares, so here it is eBay, then Amazon.
+
+- Both rows are always drawn, each a tagged link; with no price the button says where it goes and no number is made up.
+- On a phone every row had only a small arrow; the button now sits under the price there, so the colour shows on phones too.
+- One button, two colours, same words: `lib/buy-button.ts`, pinned by `tests/three-rows.test.ts`. Green is no claim of being cheapest: the small tags still say that.

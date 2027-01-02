@@ -2,7 +2,7 @@
 /**
  * Amazon's price from the Creators API, with the time it was fetched and Amazon's disclaimer, as its licence
  * requires. Pages sit in the CDN for hours, so the browser checks the age again: past 24 hours the price gives
- * way to nothing (the row still says "Check price on Amazon" through its button) rather than a stale number.
+ * way to nothing (the row still says "Check on Amazon" through its button) rather than a stale number.
  */
 import { useEffect, useState } from "react";
 
