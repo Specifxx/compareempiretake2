@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2027-01-01T21:59:41.660Z",
+ "scrapedAt": "2027-01-02T20:11:11.926Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -8,7 +8,7 @@
    "url": "https://www.jbhifi.com.au/products/dji-romo-p-robot-vacuum",
    "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888664-Product-0-I-639081768604284001.jpg?v=1772580185",
-   "inStock": false,
+   "inStock": true,
    "brand": "Dji"
   },
   {
@@ -120,6 +120,16 @@
    "url": "https://www.jbhifi.com.au/products/dreame-l40s-pro-ultra-robot-vacuum-and-mop-with-auto-empty-and-mop-self-cleaning",
    "price": 1297,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811494-Product-0-I-638810464225415481.jpg?v=1745449694",
+   "inStock": true,
+   "brand": "Dreame"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "840343",
+   "title": "Dreame L50 Ultra Robot Vacuum Cleaner",
+   "url": "https://www.jbhifi.com.au/products/dreame-l50-ultra-robot-vacuum-cleaner",
+   "price": 997,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/840343-Product-0-I-638968706410945022.jpg?v=1761273911",
    "inStock": true,
    "brand": "Dreame"
   },
@@ -337,7 +347,7 @@
    "sku": "913313",
    "title": "MOVA E50 Ultra Wet and Dry Robot Vacuum",
    "url": "https://www.jbhifi.com.au/products/mova-e50-ultra-wet-and-dry-robot-vacuum",
-   "price": 1499,
+   "price": 684,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913313-Product-0-I-639273780606053667.jpg?v=1791781327",
    "inStock": true,
    "brand": "Mova"
@@ -350,6 +360,16 @@
    "price": 2288,
    "wasPrice": 3299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/896984-Product-0-I-639203659203075413.jpg?v=1784769186",
+   "inStock": true,
+   "brand": "Mova"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "811510",
+   "title": "MOVA Z50 Ultra Wet and Dry Robot Vacuum",
+   "url": "https://www.jbhifi.com.au/products/mova-z50-ultra-wet-and-dry-robot-vacuum",
+   "price": 997,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/811510-Product-0-I-638810590202036602.jpg?v=1745462298",
    "inStock": true,
    "brand": "Mova"
   },
@@ -440,7 +460,7 @@
    "sku": "888297",
    "title": "Roborock Edge 2 Pro Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-edge-2-pro-vacuum-cleaner",
-   "price": 2799,
+   "price": 1298,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888297-Product-0-I-639068982602521321.jpg?v=1771301526",
    "inStock": true,
    "brand": "Roborock"
@@ -520,7 +540,8 @@
    "sku": "890015",
    "title": "Roborock Saros 10R Robot Vacuum Cleaner",
    "url": "https://www.jbhifi.com.au/products/roborock-saros-10r-robot-vacuum-cleaner",
-   "price": 2899,
+   "price": 1299,
+   "wasPrice": 2899,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/890015-Product-0-I-639069615005139038.jpg?v=1771364828",
    "inStock": true,
    "brand": "Roborock"
@@ -532,6 +553,17 @@
    "url": "https://www.jbhifi.com.au/products/roborock-saros-20-flow-robot-vacuum-cleaner",
    "price": 2299,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/914316-Product-0-I-639264210007707079.jpg?v=1790824466",
+   "inStock": false,
+   "brand": "Roborock"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "888259",
+   "title": "Roborock Saros 20 Vacuum Cleaner",
+   "url": "https://www.jbhifi.com.au/products/roborock-saros-20-vacuum-cleaner",
+   "price": 1495,
+   "wasPrice": 1677,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/888259-Product-0-I-639106103409926210.jpg?v=1775013658",
    "inStock": false,
    "brand": "Roborock"
   },

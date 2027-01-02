@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2027-01-01T21:55:51.727Z",
+ "scrapedAt": "2027-01-02T20:07:51.024Z",
  "offers": [
   {
    "retailer": "jbhifi",
@@ -528,7 +528,7 @@
    "url": "https://www.jbhifi.com.au/products/apple-watch-series-12-42mm-radiant-gold-titanium-case-gps-cellular-sport-band-m-l-burgundy",
    "price": 1249,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/913736-Product-0-I-639246076206916916.jpg?v=1789010886",
-   "inStock": true,
+   "inStock": false,
    "brand": "Apple"
   },
   {
@@ -2528,7 +2528,7 @@
    "url": "https://www.jbhifi.com.au/products/noise-noisefit-endeavour-pro-smartwatch-black",
    "price": 289,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/846908-Product-0-I-639008395206036211.jpg?v=1765242845",
-   "inStock": true,
+   "inStock": false,
    "brand": "Noise"
   },
   {
@@ -2965,6 +2965,16 @@
   },
   {
    "retailer": "jbhifi",
+   "sku": "815300",
+   "title": "Samsung Galaxy Watch8  LTE 44mm (Silver)",
+   "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-lte-44mm-silver",
+   "price": 799,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/815300-Product-0-I-638874471605586787.jpg?v=1751850431",
+   "inStock": true,
+   "brand": "Samsung"
+  },
+  {
+   "retailer": "jbhifi",
    "sku": "815293",
    "title": "Samsung Galaxy Watch8 40mm (Graphite)",
    "url": "https://www.jbhifi.com.au/products/samsung-galaxy-watch8-40mm-graphite",
@@ -3090,6 +3100,16 @@
    "url": "https://www.jbhifi.com.au/products/spacetalk-adventurer-2-kids-video-smartwatch-4g-frost",
    "price": 349,
    "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/products/649966-Product-0-I-638198973009053995_5c5fbdb5-5e76-44b6-aa45-116bbaa53cab.jpg?v=1693949604",
+   "inStock": true,
+   "brand": "Spacetalk"
+  },
+  {
+   "retailer": "jbhifi",
+   "sku": "789736",
+   "title": "SpaceTalk Loop 4G Bundle (Dusk)",
+   "url": "https://www.jbhifi.com.au/products/spacetalk-loop-4g-bundle-dusk",
+   "price": 299,
+   "image": "https://cdn.shopify.com/s/files/1/0024/9803/5810/files/789736-Product-0-I-638658436202703987.jpg?v=1730246883",
    "inStock": true,
    "brand": "Spacetalk"
   },
